@@ -325,8 +325,15 @@ export default grammar({
 
     pseudo_class_arguments: $ => seq(
       token.immediate('('),
-      sep(',', choice($._selector, repeat1($._value))),
+      sep(',', choice($._selector, repeat1($._selector_value))),
       ')',
+    ),
+
+    // No `plain_value`: it can have a colon in it, as in `a:not`.
+    _selector_value: $ => choice(
+      $.integer_value,
+      $.float_value,
+      alias($._nth_functional_notation, $.plain_value),
     ),
 
     pseudo_class_with_selector_arguments: $ => seq(
@@ -338,22 +345,22 @@ export default grammar({
     pseudo_class_nth_child_arguments: $ => prec(-1, seq(
       token.immediate('('),
       choice(
-        alias('even', $.plain_value),
-        alias('odd', $.plain_value),
+        alias(/[eE][vV][eE][nN]/, $.plain_value),
+        alias(/[oO][dD][dD]/, $.plain_value),
         $.integer_value,
         alias($._nth_functional_notation, $.plain_value),
       ),
       optional(
         seq(
           'of',
-          $._selector,
+          sep1(',', $._selector),
         ),
       ),
       ')',
     )),
 
     // An+B notation for `nth-child`/`nth-last-child`.
-    _nth_functional_notation: _ => /-?(\d)*n\s*(\+\s*\d+)?/,
+    _nth_functional_notation: _ => /[+-]?\d*[nN](\s*[+-]\s*\d+)?/,
 
     pseudo_element_arguments: $ => seq(
       token.immediate('('),

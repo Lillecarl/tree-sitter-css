@@ -1785,7 +1785,7 @@
                       "type": "REPEAT1",
                       "content": {
                         "type": "SYMBOL",
-                        "name": "_value"
+                        "name": "_selector_value"
                       }
                     }
                   ]
@@ -1810,7 +1810,7 @@
                             "type": "REPEAT1",
                             "content": {
                               "type": "SYMBOL",
-                              "name": "_value"
+                              "name": "_selector_value"
                             }
                           }
                         ]
@@ -1828,6 +1828,28 @@
         {
           "type": "STRING",
           "value": ")"
+        }
+      ]
+    },
+    "_selector_value": {
+      "type": "CHOICE",
+      "members": [
+        {
+          "type": "SYMBOL",
+          "name": "integer_value"
+        },
+        {
+          "type": "SYMBOL",
+          "name": "float_value"
+        },
+        {
+          "type": "ALIAS",
+          "content": {
+            "type": "SYMBOL",
+            "name": "_nth_functional_notation"
+          },
+          "named": true,
+          "value": "plain_value"
         }
       ]
     },
@@ -1899,8 +1921,8 @@
               {
                 "type": "ALIAS",
                 "content": {
-                  "type": "STRING",
-                  "value": "even"
+                  "type": "PATTERN",
+                  "value": "[eE][vV][eE][nN]"
                 },
                 "named": true,
                 "value": "plain_value"
@@ -1908,8 +1930,8 @@
               {
                 "type": "ALIAS",
                 "content": {
-                  "type": "STRING",
-                  "value": "odd"
+                  "type": "PATTERN",
+                  "value": "[oO][dD][dD]"
                 },
                 "named": true,
                 "value": "plain_value"
@@ -1940,8 +1962,29 @@
                     "value": "of"
                   },
                   {
-                    "type": "SYMBOL",
-                    "name": "_selector"
+                    "type": "SEQ",
+                    "members": [
+                      {
+                        "type": "SYMBOL",
+                        "name": "_selector"
+                      },
+                      {
+                        "type": "REPEAT",
+                        "content": {
+                          "type": "SEQ",
+                          "members": [
+                            {
+                              "type": "STRING",
+                              "value": ","
+                            },
+                            {
+                              "type": "SYMBOL",
+                              "name": "_selector"
+                            }
+                          ]
+                        }
+                      }
+                    ]
                   }
                 ]
               },
@@ -1959,7 +2002,7 @@
     },
     "_nth_functional_notation": {
       "type": "PATTERN",
-      "value": "-?(\\d)*n\\s*(\\+\\s*\\d+)?"
+      "value": "[+-]?\\d*[nN](\\s*[+-]\\s*\\d+)?"
     },
     "pseudo_element_arguments": {
       "type": "SEQ",
