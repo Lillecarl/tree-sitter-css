@@ -259,3 +259,94 @@ Range queries
             (integer_value
               (unit))))))
     (block)))
+
+==============================
+Container statements
+==============================
+
+@container sidebar (min-width: 400px) {}
+@container sidebar {}
+@container card style(--theme: dark) and (width > 1px), not style(--a) {}
+@container scroll-state(stuck: top) {}
+@container style(--a > 1px) {}
+@container (400px < inline-size) {}
+a { @container b (width > 1px) { color: red; } }
+
+---
+
+(stylesheet
+  (container_statement
+    (container_name)
+    (feature_query
+      (feature_name)
+      (integer_value
+        (unit)))
+    (block))
+  (container_statement
+    (container_name)
+    (block))
+  (container_statement
+    (container_name)
+    (binary_query
+      (style_query
+        (function_name)
+        (feature_name)
+        (plain_value))
+      (range_query
+        (feature_name)
+        (integer_value
+          (unit))))
+    (unary_query
+      (style_query
+        (function_name)
+        (keyword_query)))
+    (block))
+  (container_statement
+    (style_query
+      (function_name)
+      (feature_name)
+      (plain_value))
+    (block))
+  (container_statement
+    (style_query
+      (function_name)
+      (feature_name)
+      (integer_value
+        (unit)))
+    (block))
+  (container_statement
+    (range_query
+      (integer_value
+        (unit))
+      (feature_name))
+    (block))
+  (rule_set
+    (selectors
+      (tag_name))
+    (block
+      (container_statement
+        (container_name)
+        (range_query
+          (feature_name)
+          (integer_value
+            (unit)))
+        (block
+          (declaration
+            (property_name)
+            (plain_value)))))))
+
+==============================
+Function calls in queries
+==============================
+
+@supports font-tech(color-COLRv1) {}
+
+---
+
+(stylesheet
+  (supports_statement
+    (call_expression
+      (function_name)
+      (arguments
+        (plain_value)))
+    (block)))
