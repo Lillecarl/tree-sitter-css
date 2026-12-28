@@ -366,3 +366,74 @@ Comments in declarations
         (property_name)
         (comment)
         (plain_value)))))
+
+==============================
+Strings with braces and semicolons
+==============================
+
+a { content: "{"; }
+b { content: '}{'; quotes: "\"{" "};" }
+c:is([d=";"]) { color: red; }
+
+---
+
+(stylesheet
+  (rule_set
+    (selectors
+      (tag_name))
+    (block
+      (declaration
+        (property_name)
+        (string_value
+          (string_content)))))
+  (rule_set
+    (selectors
+      (tag_name))
+    (block
+      (declaration
+        (property_name)
+        (string_value
+          (string_content)))
+      (declaration
+        (property_name)
+        (string_value
+          (escape_sequence)
+          (string_content))
+        (string_value
+          (string_content)))))
+  (rule_set
+    (selectors
+      (pseudo_class_selector
+        (tag_name)
+        (class_name)
+        (arguments
+          (attribute_selector
+            (attribute_name)
+            (string_value
+              (string_content))))))
+    (block
+      (declaration
+        (property_name)
+        (plain_value)))))
+
+==============================
+Comments with braces and semicolons
+==============================
+
+a:hover /* ; { **/ { color: red /* } { */; }
+
+---
+
+(stylesheet
+  (rule_set
+    (selectors
+      (pseudo_class_selector
+        (tag_name)
+        (class_name
+          (identifier))))
+    (comment)
+    (block
+      (declaration
+        (property_name)
+        (plain_value)
+        (comment)))))
