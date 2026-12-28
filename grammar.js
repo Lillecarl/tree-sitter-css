@@ -289,13 +289,16 @@ export default grammar({
     attribute_selector: $ => seq(
       optional($._selector),
       token(prec(1, '[')),
-      alias(choice($.identifier, $.namespace_selector), $.attribute_name),
+      alias(choice($.identifier, $._escaped_identifier, $.namespace_selector), $.attribute_name),
       optional(seq(
         choice('=', '~=', '^=', '|=', '*=', '$='),
         $._value,
+        optional($.attribute_flag),
       )),
       ']',
     ),
+
+    attribute_flag: _ => choice('i', 'I', 's', 'S'),
 
     child_selector: $ => prec.left(seq(optional($._selector), '>', $._selector)),
 
@@ -648,6 +651,9 @@ export default grammar({
     ),
 
     identifier: _ => /(--|-?[a-zA-Z_\xA0-\xFF])[a-zA-Z0-9-_\xA0-\xFF]*/,
+
+    // An identifier with at least one escape
+    _escaped_identifier: _ => /-?(--)?[a-zA-Z0-9-_\u{A0}-\u{10FFFF}]*(\\([0-9a-fA-F]{1,6}\s?|[^0-9a-fA-F\r\n])[a-zA-Z0-9-_\u{A0}-\u{10FFFF}]*)+/u,
 
     at_keyword: _ => /@[a-zA-Z-_]+/,
 

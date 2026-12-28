@@ -1449,6 +1449,10 @@
               },
               {
                 "type": "SYMBOL",
+                "name": "_escaped_identifier"
+              },
+              {
+                "type": "SYMBOL",
                 "name": "namespace_selector"
               }
             ]
@@ -1494,6 +1498,18 @@
                 {
                   "type": "SYMBOL",
                   "name": "_value"
+                },
+                {
+                  "type": "CHOICE",
+                  "members": [
+                    {
+                      "type": "SYMBOL",
+                      "name": "attribute_flag"
+                    },
+                    {
+                      "type": "BLANK"
+                    }
+                  ]
                 }
               ]
             },
@@ -1505,6 +1521,27 @@
         {
           "type": "STRING",
           "value": "]"
+        }
+      ]
+    },
+    "attribute_flag": {
+      "type": "CHOICE",
+      "members": [
+        {
+          "type": "STRING",
+          "value": "i"
+        },
+        {
+          "type": "STRING",
+          "value": "I"
+        },
+        {
+          "type": "STRING",
+          "value": "s"
+        },
+        {
+          "type": "STRING",
+          "value": "S"
         }
       ]
     },
@@ -3532,6 +3569,11 @@
     "identifier": {
       "type": "PATTERN",
       "value": "(--|-?[a-zA-Z_\\xA0-\\xFF])[a-zA-Z0-9-_\\xA0-\\xFF]*"
+    },
+    "_escaped_identifier": {
+      "type": "PATTERN",
+      "value": "-?(--)?[a-zA-Z0-9-_\\u{A0}-\\u{10FFFF}]*(\\\\([0-9a-fA-F]{1,6}\\s?|[^0-9a-fA-F\\r\\n])[a-zA-Z0-9-_\\u{A0}-\\u{10FFFF}]*)+",
+      "flags": "u"
     },
     "at_keyword": {
       "type": "PATTERN",
