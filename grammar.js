@@ -495,6 +495,7 @@ export default grammar({
       alias($._url, $.call_expression),
       alias($._url_keyword, $.plain_value),
       alias($._progid, $.call_expression),
+      alias($._if, $.call_expression),
       alias($._syntax_type, $.plain_value),
       $.important,
     )),
@@ -566,6 +567,37 @@ export default grammar({
     call_expression: $ => seq(
       alias($.identifier, $.function_name),
       $.arguments,
+    ),
+
+    _if: $ => seq(
+      alias('if', $.function_name),
+      alias($._if_arguments, $.arguments),
+    ),
+
+    _if_arguments: $ => seq(
+      token.immediate('('),
+      $.if_branch,
+      repeat(seq(';', $.if_branch)),
+      optional(';'),
+      ')',
+    ),
+
+    if_branch: $ => seq(
+      choice(
+        $._query,
+        $.supports_query,
+        $.media_query,
+        alias('else', $.keyword_query),
+      ),
+      ':',
+      sep(',', repeat1($._value)),
+    ),
+
+    media_query: $ => seq(
+      alias('media', $.function_name),
+      token.immediate('('),
+      choice($._feature, $._range, $._query),
+      ')',
     ),
 
     _progid: $ => seq(

@@ -777,3 +777,63 @@ a { filter: progid:DXImageTransform.Microsoft.gradient(startColorstr="#1", endCo
           (arguments
             (plain_value)
             (plain_value)))))))
+
+==============================
+Conditional values
+==============================
+
+a {
+  b: if(media(width > 1px): 1px; else: 2px);
+  c: if(style(--d: "e") and style(--f): var(--g); supports(h: i): j k;);
+}
+
+---
+
+(stylesheet
+  (rule_set
+    (selectors
+      (tag_name))
+    (block
+      (declaration
+        (property_name)
+        (call_expression
+          (function_name)
+          (arguments
+            (if_branch
+              (media_query
+                (function_name)
+                (feature_name)
+                (integer_value
+                  (unit)))
+              (integer_value
+                (unit)))
+            (if_branch
+              (keyword_query)
+              (integer_value
+                (unit))))))
+      (declaration
+        (property_name)
+        (call_expression
+          (function_name)
+          (arguments
+            (if_branch
+              (binary_query
+                (style_query
+                  (function_name)
+                  (feature_name)
+                  (string_value
+                    (string_content)))
+                (style_query
+                  (function_name)
+                  (keyword_query)))
+              (call_expression
+                (function_name)
+                (arguments
+                  (plain_value))))
+            (if_branch
+              (supports_query
+                (function_name)
+                (feature_name)
+                (plain_value))
+              (plain_value)
+              (plain_value))))))))
