@@ -86,7 +86,7 @@ export default grammar({
     namespace_statement: $ => seq(
       '@namespace',
       optional(alias($.identifier, $.namespace_name)),
-      choice($.string_value, $.call_expression),
+      choice($.string_value, $.call_expression, alias($._url, $.call_expression)),
       ';',
     ),
 
@@ -382,6 +382,7 @@ export default grammar({
       $.selector_query,
       $.style_query,
       $.call_expression,
+      alias($._url, $.call_expression),
       $.parenthesized_query,
     ),
 
@@ -468,6 +469,8 @@ export default grammar({
       $.binary_expression,
       $.parenthesized_value,
       $.call_expression,
+      alias($._url, $.call_expression),
+      alias($._url_keyword, $.plain_value),
       $.important,
     )),
 
@@ -539,6 +542,25 @@ export default grammar({
       alias($.identifier, $.function_name),
       $.arguments,
     ),
+
+    _url: $ => seq(
+      alias($._url_keyword, $.function_name),
+      alias($._url_arguments, $.arguments),
+    ),
+
+    _url_keyword: _ => token(choice('url', 'URL', 'Url')),
+
+    _url_arguments: $ => seq(
+      token.immediate('('),
+      optional(choice(
+        $.string_value,
+        // Whitespace in the URL is an error in CSS, but real data URLs have it.
+        repeat1(alias($._unquoted_url, $.plain_value)),
+      )),
+      ')',
+    ),
+
+    _unquoted_url: _ => token(prec(1, /([^"'()\\\s]|\\.)+/)),
 
     binary_expression: $ => prec.left(seq(
       $._value,

@@ -296,6 +296,15 @@
             {
               "type": "SYMBOL",
               "name": "call_expression"
+            },
+            {
+              "type": "ALIAS",
+              "content": {
+                "type": "SYMBOL",
+                "name": "_url"
+              },
+              "named": true,
+              "value": "call_expression"
             }
           ]
         },
@@ -2069,6 +2078,15 @@
           "name": "call_expression"
         },
         {
+          "type": "ALIAS",
+          "content": {
+            "type": "SYMBOL",
+            "name": "_url"
+          },
+          "named": true,
+          "value": "call_expression"
+        },
+        {
           "type": "SYMBOL",
           "name": "parenthesized_query"
         }
@@ -2454,6 +2472,24 @@
             "name": "call_expression"
           },
           {
+            "type": "ALIAS",
+            "content": {
+              "type": "SYMBOL",
+              "name": "_url"
+            },
+            "named": true,
+            "value": "call_expression"
+          },
+          {
+            "type": "ALIAS",
+            "content": {
+              "type": "SYMBOL",
+              "name": "_url_keyword"
+            },
+            "named": true,
+            "value": "plain_value"
+          },
+          {
             "type": "SYMBOL",
             "name": "important"
           }
@@ -2829,6 +2865,105 @@
           "name": "arguments"
         }
       ]
+    },
+    "_url": {
+      "type": "SEQ",
+      "members": [
+        {
+          "type": "ALIAS",
+          "content": {
+            "type": "SYMBOL",
+            "name": "_url_keyword"
+          },
+          "named": true,
+          "value": "function_name"
+        },
+        {
+          "type": "ALIAS",
+          "content": {
+            "type": "SYMBOL",
+            "name": "_url_arguments"
+          },
+          "named": true,
+          "value": "arguments"
+        }
+      ]
+    },
+    "_url_keyword": {
+      "type": "TOKEN",
+      "content": {
+        "type": "CHOICE",
+        "members": [
+          {
+            "type": "STRING",
+            "value": "url"
+          },
+          {
+            "type": "STRING",
+            "value": "URL"
+          },
+          {
+            "type": "STRING",
+            "value": "Url"
+          }
+        ]
+      }
+    },
+    "_url_arguments": {
+      "type": "SEQ",
+      "members": [
+        {
+          "type": "IMMEDIATE_TOKEN",
+          "content": {
+            "type": "STRING",
+            "value": "("
+          }
+        },
+        {
+          "type": "CHOICE",
+          "members": [
+            {
+              "type": "CHOICE",
+              "members": [
+                {
+                  "type": "SYMBOL",
+                  "name": "string_value"
+                },
+                {
+                  "type": "REPEAT1",
+                  "content": {
+                    "type": "ALIAS",
+                    "content": {
+                      "type": "SYMBOL",
+                      "name": "_unquoted_url"
+                    },
+                    "named": true,
+                    "value": "plain_value"
+                  }
+                }
+              ]
+            },
+            {
+              "type": "BLANK"
+            }
+          ]
+        },
+        {
+          "type": "STRING",
+          "value": ")"
+        }
+      ]
+    },
+    "_unquoted_url": {
+      "type": "TOKEN",
+      "content": {
+        "type": "PREC",
+        "value": 1,
+        "content": {
+          "type": "PATTERN",
+          "value": "([^\"'()\\\\\\s]|\\\\.)+"
+        }
+      }
     },
     "binary_expression": {
       "type": "PREC_LEFT",
