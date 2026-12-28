@@ -50,8 +50,25 @@ export default grammar({
     import_statement: $ => seq(
       '@import',
       $._value,
+      optional(choice(
+        alias('layer', $.keyword_query),
+        alias($._import_layer, $.call_expression),
+      )),
+      optional($.supports_query),
       sep(',', $._query),
       ';',
+    ),
+
+    _import_layer: $ => seq(
+      alias('layer', $.function_name),
+      $.arguments,
+    ),
+
+    supports_query: $ => seq(
+      alias('supports', $.function_name),
+      token.immediate('('),
+      choice($._feature, $._query),
+      ')',
     ),
 
     media_statement: $ => seq(
