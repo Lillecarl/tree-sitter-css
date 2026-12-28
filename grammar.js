@@ -126,15 +126,34 @@ export default grammar({
 
     postcss_statement: $ => prec(-1, seq(
       $.at_keyword,
-      repeat(choice($._value, $.important_value)),
+      repeat(choice($._value, $._dotted_value, $.important_value)),
       ';',
     )),
 
     at_rule: $ => seq(
       $.at_keyword,
-      sep(',', $._query),
+      sep(',', repeat1(choice($._at_rule_query, $.string_value))),
       choice(';', $.block),
     ),
+
+    // In a block, several words belong to a `postcss_statement`.
+    _nested_at_rule: $ => seq(
+      $.at_keyword,
+      sep(',', $._at_rule_query),
+      choice(';', $.block),
+    ),
+
+    _at_rule_query: $ => choice(
+      $._query,
+      alias($._dotted_name, $.keyword_query),
+      $.page_selector,
+    ),
+
+    _dotted_name: _ => token(prec(1, /-?[a-zA-Z_][a-zA-Z0-9-_]*(\.-?[a-zA-Z_][a-zA-Z0-9-_]*)+/)),
+
+    _dotted_value: $ => prec(-1, alias($._dotted_name, $.plain_value)),
+
+    page_selector: _ => token(prec(1, /(-?[a-zA-Z_][a-zA-Z0-9-_]*)?(:(left|right|first|blank))+/)),
 
     // Rule sets
 
@@ -164,7 +183,7 @@ export default grammar({
       $.scope_statement,
       $.container_statement,
       $.postcss_statement,
-      $.at_rule,
+      alias($._nested_at_rule, $.at_rule),
     ),
 
     // Selectors

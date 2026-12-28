@@ -202,6 +202,10 @@
           "named": true
         },
         {
+          "type": "page_selector",
+          "named": true
+        },
+        {
           "type": "parenthesized_query",
           "named": true
         },
@@ -211,6 +215,10 @@
         },
         {
           "type": "selector_query",
+          "named": true
+        },
+        {
+          "type": "string_value",
           "named": true
         },
         {
@@ -2572,6 +2580,10 @@
   {
     "type": "or",
     "named": false
+  },
+  {
+    "type": "page_selector",
+    "named": true
   },
   {
     "type": "plain_value",
