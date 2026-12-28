@@ -494,6 +494,8 @@ export default grammar({
       $.call_expression,
       alias($._url, $.call_expression),
       alias($._url_keyword, $.plain_value),
+      alias($._progid, $.call_expression),
+      alias($._syntax_type, $.plain_value),
       $.important,
     )),
 
@@ -557,7 +559,7 @@ export default grammar({
 
     grid_value: $ => seq(
       '[',
-      sep1(',', $._value),
+      sep(',', repeat1($._value)),
       ']',
     ),
 
@@ -565,6 +567,14 @@ export default grammar({
       alias($.identifier, $.function_name),
       $.arguments,
     ),
+
+    _progid: $ => seq(
+      alias(token(prec(1, /progid:[a-zA-Z0-9_.]+/)), $.function_name),
+      $.arguments,
+    ),
+
+    // `<length>`, `<color>#`, …
+    _syntax_type: _ => token(prec(1, /<[a-zA-Z-]+(\(\))?>[+#]?/)),
 
     _url: $ => seq(
       alias($._url_keyword, $.function_name),
