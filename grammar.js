@@ -593,7 +593,7 @@ export default grammar({
 
     arguments: $ => seq(
       token.immediate('('),
-      sep(choice(',', ';'), repeat1($._value)),
+      sep(choice(',', ';'), repeat($._value)),
       ')',
     ),
 
