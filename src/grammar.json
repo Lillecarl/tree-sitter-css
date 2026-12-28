@@ -1158,12 +1158,66 @@
         {
           "type": "SYMBOL",
           "name": "namespace_selector"
+        },
+        {
+          "type": "SYMBOL",
+          "name": "_nesting_type_selector"
+        },
+        {
+          "type": "SYMBOL",
+          "name": "_nesting_suffix_selector"
         }
       ]
     },
     "nesting_selector": {
       "type": "STRING",
       "value": "&"
+    },
+    "_nesting_suffix_selector": {
+      "type": "PREC",
+      "value": 1,
+      "content": {
+        "type": "SEQ",
+        "members": [
+          {
+            "type": "SYMBOL",
+            "name": "_selector"
+          },
+          {
+            "type": "ALIAS",
+            "content": {
+              "type": "IMMEDIATE_TOKEN",
+              "content": {
+                "type": "STRING",
+                "value": "&"
+              }
+            },
+            "named": true,
+            "value": "nesting_selector"
+          }
+        ]
+      }
+    },
+    "_nesting_type_selector": {
+      "type": "SEQ",
+      "members": [
+        {
+          "type": "SYMBOL",
+          "name": "nesting_selector"
+        },
+        {
+          "type": "ALIAS",
+          "content": {
+            "type": "IMMEDIATE_TOKEN",
+            "content": {
+              "type": "PATTERN",
+              "value": "-?[a-zA-Z_][a-zA-Z0-9-_]*"
+            }
+          },
+          "named": true,
+          "value": "tag_name"
+        }
+      ]
     },
     "universal_selector": {
       "type": "STRING",

@@ -103,7 +103,7 @@ bool tree_sitter_css_external_scanner_scan(void *payload, TSLexer *lexer, const 
         lexer->mark_end(lexer);
 
         if (lexer->lookahead == '#' || lexer->lookahead == '.' || lexer->lookahead == '[' || lexer->lookahead == '-' ||
-            lexer->lookahead == '*' || lexer->lookahead == '_' || lexer->lookahead == '\\' ||
+            lexer->lookahead == '*' || lexer->lookahead == '&' || lexer->lookahead == '_' || lexer->lookahead == '\\' ||
             lexer->lookahead >= 0xA0 || iswalnum(lexer->lookahead)) {
             return true;
         }
