@@ -202,6 +202,7 @@ export default grammar({
       $.container_statement,
       $.postcss_statement,
       alias($._nested_at_rule, $.at_rule),
+      ';',
     ),
 
     // Selectors
