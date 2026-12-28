@@ -104,12 +104,8 @@ export default grammar({
 
     scope_statement: $ => seq(
       '@scope',
-      optional(
-        seq(
-          '(', $._selector, ')',
-          optional(seq('to', '(', $._selector, ')')),
-        ),
-      ),
+      optional(seq('(', sep1(',', $._selector), ')')),
+      optional(seq('to', '(', sep1(',', $._selector), ')')),
       $.block,
     ),
 

@@ -521,3 +521,40 @@ a { @apply px-4 py-2; @include b.c; }
       (at_rule
         (at_keyword)
         (keyword_query)))))
+
+==============================
+Scope statements with lists
+==============================
+
+@scope (.a, .b) to (.c > .d, .e) {}
+@scope to (.b) {}
+@scope {}
+
+---
+
+(stylesheet
+  (scope_statement
+    (class_selector
+      (class_name
+        (identifier)))
+    (class_selector
+      (class_name
+        (identifier)))
+    (child_selector
+      (class_selector
+        (class_name
+          (identifier)))
+      (class_selector
+        (class_name
+          (identifier))))
+    (class_selector
+      (class_name
+        (identifier)))
+    (block))
+  (scope_statement
+    (class_selector
+      (class_name
+        (identifier)))
+    (block))
+  (scope_statement
+    (block)))
