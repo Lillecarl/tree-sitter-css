@@ -347,28 +347,50 @@ export default grammar({
 
     // Declarations
 
-    declaration: $ => seq(
-      alias($.identifier, $.property_name),
-      ':',
-      $._value,
-      repeat(seq(
-        optional(','),
+    declaration: $ => choice(
+      seq(
+        alias($.identifier, $.property_name),
+        ':',
         $._value,
-      )),
-      optional($.important),
-      ';',
+        repeat(seq(
+          optional(','),
+          $._value,
+        )),
+        optional($.important),
+        ';',
+      ),
+      seq($._custom_property, ';'),
     ),
 
-    last_declaration: $ => prec(1, seq(
-      alias($.identifier, $.property_name),
-      ':',
-      $._value,
-      repeat(seq(
-        optional(','),
+    last_declaration: $ => prec(1, choice(
+      seq(
+        alias($.identifier, $.property_name),
+        ':',
         $._value,
-      )),
-      optional($.important),
+        repeat(seq(
+          optional(','),
+          $._value,
+        )),
+        optional($.important),
+      ),
+      $._custom_property,
     )),
+
+    _custom_property: $ => seq(
+      alias($._custom_property_name, $.property_name),
+      ':',
+      repeat(choice(
+        $._value,
+        $.at_keyword,
+        $.block,
+        ',',
+        $._custom_property_punctuation,
+      )),
+    ),
+
+    _custom_property_punctuation: _ => /[:.&|~^?$<>]|=>?/,
+
+    _custom_property_name: _ => token(prec(1, /--([a-zA-Z0-9-_\u{A0}-\u{10FFFF}]|\\[0-9a-fA-F]{1,6}\s?|\\[^0-9a-fA-F\r\n])*/u)),
 
     important: _ => token(prec(1, /![ \t\r\n\f]*[iI][mM][pP][oO][rR][tT][aA][nN][tT]/)),
 
@@ -477,7 +499,7 @@ export default grammar({
 
     parenthesized_value: $ => seq(
       '(',
-      $._value,
+      sep1(',', repeat1($._value)),
       ')',
     ),
 

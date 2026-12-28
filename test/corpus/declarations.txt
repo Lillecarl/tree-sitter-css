@@ -604,3 +604,68 @@ a { b { c: d; }; e: f; }
       (declaration
         (property_name)
         (plain_value)))))
+
+==============================
+Custom properties with any value
+==============================
+
+a {
+  --a: ;
+  --b:;
+  --c: {d: e};
+  --f: g => (h, i j);
+  --k: l > m @n 30%/53% 5%;
+  --spacing-1\.5: 0.375rem !important;
+  --o:
+}
+b { --p:}
+
+---
+
+(stylesheet
+  (rule_set
+    (selectors
+      (tag_name))
+    (block
+      (declaration
+        (property_name))
+      (declaration
+        (property_name))
+      (declaration
+        (property_name)
+        (block
+          (declaration
+            (property_name)
+            (plain_value))))
+      (declaration
+        (property_name)
+        (plain_value)
+        (parenthesized_value
+          (plain_value)
+          (plain_value)
+          (plain_value)))
+      (declaration
+        (property_name)
+        (plain_value)
+        (plain_value)
+        (at_keyword)
+        (binary_expression
+          (integer_value
+            (unit))
+          (integer_value
+            (unit)))
+        (integer_value
+          (unit)))
+      (declaration
+        (property_name)
+        (float_value
+          (unit))
+        (important))
+      (declaration
+        (property_name))))
+  (rule_set
+    (selectors
+      (tag_name))
+    (block
+      (declaration
+        (property_name)))))
