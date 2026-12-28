@@ -95,7 +95,7 @@ export default grammar({
         '@keyframes',
         alias(/@[-a-z]+keyframes/, $.at_keyword),
       ),
-      alias(choice($.identifier, $.string_value), $.keyframes_name),
+      alias(choice($.identifier, $._escaped_identifier, $.string_value), $.keyframes_name),
       $.keyframe_block_list,
     ),
 
@@ -209,7 +209,7 @@ export default grammar({
 
     _selector: $ => choice(
       $.universal_selector,
-      alias($.identifier, $.tag_name),
+      alias(choice($.identifier, $._escaped_identifier), $.tag_name),
       $.class_selector,
       $.nesting_selector,
       $.pseudo_class_selector,
@@ -283,7 +283,7 @@ export default grammar({
     id_selector: $ => seq(
       optional($._selector),
       '#',
-      alias($.identifier, $.id_name),
+      alias(choice($.identifier, $._escaped_identifier), $.id_name),
     ),
 
     attribute_selector: $ => seq(
@@ -645,12 +645,12 @@ export default grammar({
     class_name: $ => seq(
       choice($.identifier, $.escape_sequence),
       repeat(choice(
-        alias(/[a-zA-Z0-9-_\xA0-\xFF]+/, $.identifier),
+        alias(/[a-zA-Z0-9-_\u{A0}-\u{10FFFF}]+/u, $.identifier),
         $.escape_sequence,
       )),
     ),
 
-    identifier: _ => /(--|-?[a-zA-Z_\xA0-\xFF])[a-zA-Z0-9-_\xA0-\xFF]*/,
+    identifier: _ => /(--|-?[a-zA-Z_\u{A0}-\u{10FFFF}])[a-zA-Z0-9-_\u{A0}-\u{10FFFF}]*/u,
 
     // An identifier with at least one escape
     _escaped_identifier: _ => /-?(--)?[a-zA-Z0-9-_\u{A0}-\u{10FFFF}]*(\\([0-9a-fA-F]{1,6}\s?|[^0-9a-fA-F\r\n])[a-zA-Z0-9-_\u{A0}-\u{10FFFF}]*)+/u,
