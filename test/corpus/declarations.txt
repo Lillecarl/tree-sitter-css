@@ -837,3 +837,24 @@ a {
                 (plain_value))
               (plain_value)
               (plain_value))))))))
+
+==============================
+Strings on several lines
+==============================
+
+a { content: "b\
+c"; }
+
+---
+
+(stylesheet
+  (rule_set
+    (selectors
+      (tag_name))
+    (block
+      (declaration
+        (property_name)
+        (string_value
+          (string_content)
+          (escape_sequence)
+          (string_content))))))

@@ -2963,6 +2963,10 @@
               {
                 "type": "PATTERN",
                 "value": "[^0-9a-fA-F\\n\\r]"
+              },
+              {
+                "type": "PATTERN",
+                "value": "\\r?\\n"
               }
             ]
           }
