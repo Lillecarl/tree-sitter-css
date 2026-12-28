@@ -73,7 +73,7 @@ export default grammar({
 
     media_statement: $ => seq(
       '@media',
-      sep1(',', $._query),
+      sep(',', $._query),
       $.block,
     ),
 
@@ -418,7 +418,7 @@ export default grammar({
     _feature: $ => seq(
       alias($.identifier, $.feature_name),
       ':',
-      repeat1($._value),
+      sep1(',', repeat1($._value)),
     ),
 
     style_query: $ => seq(

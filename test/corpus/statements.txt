@@ -656,3 +656,26 @@ Keyframes statements with other selectors
           (declaration
             (property_name)
             (plain_value)))))))
+
+==============================
+Feature queries with commas
+==============================
+
+@supports (transition: opacity 1s, color 1s) {}
+@media {}
+
+---
+
+(stylesheet
+  (supports_statement
+    (feature_query
+      (feature_name)
+      (plain_value)
+      (integer_value
+        (unit))
+      (plain_value)
+      (integer_value
+        (unit)))
+    (block))
+  (media_statement
+    (block)))
