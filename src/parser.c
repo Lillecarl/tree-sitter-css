@@ -2076,230 +2076,230 @@ static bool ts_lex(TSLexer *lexer, TSStateId state) {
     case 0:
       if (eof) ADVANCE(204);
       ADVANCE_MAP(
-        '!', 117,
-        '"', 358,
+        '!', 174,
+        '"', 357,
         '#', 259,
         '$', 74,
         '&', 234,
-        '\'', 352,
+        '\'', 351,
         '(', 214,
         ')', 215,
         '*', 235,
         '+', 273,
         ',', 209,
-        '-', 448,
+        '-', 447,
         '.', 237,
-        '/', 300,
+        '/', 299,
         ':', 283,
         ';', 210,
-        '<', 297,
+        '<', 296,
         '=', 261,
         '>', 269,
-        '@', 87,
+        '@', 86,
         'E', 61,
-        'T', 184,
+        'T', 179,
         'U', 79,
         '[', 260,
         '\\', 192,
         ']', 267,
         '^', 75,
-        'a', 135,
+        'a', 131,
         'e', 59,
         'h', 81,
-        'i', 159,
+        'i', 151,
         'l', 80,
-        'n', 141,
-        'o', 98,
-        's', 88,
+        'n', 136,
+        'o', 97,
+        's', 87,
         't', 78,
-        'u', 151,
-        'w', 114,
+        'u', 144,
+        'w', 113,
         '{', 221,
         '|', 275,
         '}', 222,
         '~', 271,
-        'F', 187,
-        'f', 187,
+        'F', 185,
+        'f', 185,
       );
       if (('\t' <= lookahead && lookahead <= '\r') ||
           lookahead == ' ') SKIP(201);
       if (('A' <= lookahead && lookahead <= 'D') ||
           ('b' <= lookahead && lookahead <= 'd')) ADVANCE(194);
-      if (('0' <= lookahead && lookahead <= '9')) ADVANCE(373);
+      if (('0' <= lookahead && lookahead <= '9')) ADVANCE(372);
       END_STATE();
     case 1:
       if (lookahead == '\n') ADVANCE(49);
-      if (lookahead == '*') ADVANCE(441);
-      if (lookahead != 0) ADVANCE(442);
+      if (lookahead == '*') ADVANCE(440);
+      if (lookahead != 0) ADVANCE(441);
       END_STATE();
     case 2:
       if (lookahead == '\n') SKIP(2);
-      if (lookahead == '"') ADVANCE(358);
-      if (lookahead == '/') ADVANCE(359);
+      if (lookahead == '"') ADVANCE(357);
+      if (lookahead == '/') ADVANCE(358);
       if (lookahead == '\\') ADVANCE(192);
       if (('\t' <= lookahead && lookahead <= '\r') ||
-          lookahead == ' ') ADVANCE(362);
-      if (lookahead != 0) ADVANCE(363);
+          lookahead == ' ') ADVANCE(361);
+      if (lookahead != 0) ADVANCE(362);
       END_STATE();
     case 3:
       if (lookahead == '\n') SKIP(3);
-      if (lookahead == '\'') ADVANCE(352);
-      if (lookahead == '/') ADVANCE(353);
+      if (lookahead == '\'') ADVANCE(351);
+      if (lookahead == '/') ADVANCE(352);
       if (lookahead == '\\') ADVANCE(192);
       if (('\t' <= lookahead && lookahead <= '\r') ||
-          lookahead == ' ') ADVANCE(356);
-      if (lookahead != 0) ADVANCE(357);
+          lookahead == ' ') ADVANCE(355);
+      if (lookahead != 0) ADVANCE(356);
       END_STATE();
     case 4:
       ADVANCE_MAP(
-        '!', 117,
-        '"', 358,
+        '!', 174,
+        '"', 357,
         '#', 259,
-        '%', 432,
-        '\'', 352,
+        '%', 431,
+        '\'', 351,
         '(', 227,
         '*', 235,
         '+', 273,
-        '-', 446,
+        '-', 445,
         '.', 189,
-        '/', 301,
+        '/', 300,
         ';', 210,
-        'U', 421,
-        '[', 433,
-        '_', 501,
-        'u', 423,
-        'E', 419,
-        'e', 419,
+        'U', 420,
+        '[', 432,
+        '_', 500,
+        'u', 422,
+        'E', 418,
+        'e', 418,
       );
       if (('\t' <= lookahead && lookahead <= '\r') ||
           lookahead == ' ') SKIP(8);
-      if (('0' <= lookahead && lookahead <= '9')) ADVANCE(371);
+      if (('0' <= lookahead && lookahead <= '9')) ADVANCE(370);
       if (('A' <= lookahead && lookahead <= 'Z') ||
-          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(424);
-      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(646);
+          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(423);
+      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(645);
       END_STATE();
     case 5:
       ADVANCE_MAP(
-        '!', 117,
-        '"', 358,
+        '!', 174,
+        '"', 357,
         '#', 259,
-        '\'', 352,
+        '\'', 351,
         '(', 214,
         '*', 235,
         '+', 273,
         ',', 209,
-        '-', 446,
+        '-', 445,
         '.', 189,
-        '/', 301,
+        '/', 300,
         ';', 210,
-        'U', 492,
-        '[', 433,
-        '_', 501,
-        'a', 495,
-        'o', 497,
-        'u', 496,
+        'U', 491,
+        '[', 432,
+        '_', 500,
+        'a', 494,
+        'o', 496,
+        'u', 495,
         '{', 221,
-        'E', 458,
-        'e', 458,
+        'E', 457,
+        'e', 457,
       );
       if (('\t' <= lookahead && lookahead <= '\r') ||
           lookahead == ' ') SKIP(7);
-      if (('0' <= lookahead && lookahead <= '9')) ADVANCE(371);
+      if (('0' <= lookahead && lookahead <= '9')) ADVANCE(370);
       if (('A' <= lookahead && lookahead <= 'Z') ||
-          ('b' <= lookahead && lookahead <= 'z')) ADVANCE(499);
-      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(646);
+          ('b' <= lookahead && lookahead <= 'z')) ADVANCE(498);
+      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(645);
       END_STATE();
     case 6:
       ADVANCE_MAP(
-        '!', 117,
-        '"', 358,
+        '!', 174,
+        '"', 357,
         '#', 259,
-        '\'', 352,
+        '\'', 351,
         '(', 214,
         '*', 235,
         '+', 273,
-        '-', 446,
+        '-', 445,
         '.', 189,
-        '/', 301,
+        '/', 300,
         ';', 210,
-        'U', 492,
-        '[', 433,
-        '_', 501,
-        'u', 496,
-        'E', 458,
-        'e', 458,
+        'U', 491,
+        '[', 432,
+        '_', 500,
+        'u', 495,
+        'E', 457,
+        'e', 457,
       );
       if (('\t' <= lookahead && lookahead <= '\r') ||
           lookahead == ' ') SKIP(8);
-      if (('0' <= lookahead && lookahead <= '9')) ADVANCE(371);
+      if (('0' <= lookahead && lookahead <= '9')) ADVANCE(370);
       if (('A' <= lookahead && lookahead <= 'Z') ||
-          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(499);
-      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(646);
+          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(498);
+      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(645);
       END_STATE();
     case 7:
       ADVANCE_MAP(
-        '!', 117,
-        '"', 358,
+        '!', 174,
+        '"', 357,
         '#', 259,
-        '\'', 352,
+        '\'', 351,
         '(', 227,
         '*', 235,
         '+', 273,
         ',', 209,
-        '-', 446,
+        '-', 445,
         '.', 189,
-        '/', 301,
+        '/', 300,
         ';', 210,
-        'U', 492,
-        '[', 433,
-        '_', 501,
-        'a', 495,
-        'o', 497,
-        'u', 496,
+        'U', 491,
+        '[', 432,
+        '_', 500,
+        'a', 494,
+        'o', 496,
+        'u', 495,
         '{', 221,
-        'E', 458,
-        'e', 458,
+        'E', 457,
+        'e', 457,
       );
       if (('\t' <= lookahead && lookahead <= '\r') ||
           lookahead == ' ') SKIP(7);
-      if (('0' <= lookahead && lookahead <= '9')) ADVANCE(371);
+      if (('0' <= lookahead && lookahead <= '9')) ADVANCE(370);
       if (('A' <= lookahead && lookahead <= 'Z') ||
-          ('b' <= lookahead && lookahead <= 'z')) ADVANCE(499);
-      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(646);
+          ('b' <= lookahead && lookahead <= 'z')) ADVANCE(498);
+      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(645);
       END_STATE();
     case 8:
       ADVANCE_MAP(
-        '!', 117,
-        '"', 358,
+        '!', 174,
+        '"', 357,
         '#', 259,
-        '\'', 352,
+        '\'', 351,
         '(', 227,
         '*', 235,
         '+', 273,
-        '-', 446,
+        '-', 445,
         '.', 189,
-        '/', 301,
+        '/', 300,
         ';', 210,
-        'U', 492,
-        '[', 433,
-        '_', 501,
-        'u', 496,
-        'E', 458,
-        'e', 458,
+        'U', 491,
+        '[', 432,
+        '_', 500,
+        'u', 495,
+        'E', 457,
+        'e', 457,
       );
       if (('\t' <= lookahead && lookahead <= '\r') ||
           lookahead == ' ') SKIP(8);
-      if (('0' <= lookahead && lookahead <= '9')) ADVANCE(371);
+      if (('0' <= lookahead && lookahead <= '9')) ADVANCE(370);
       if (('A' <= lookahead && lookahead <= 'Z') ||
-          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(499);
-      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(646);
+          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(498);
+      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(645);
       END_STATE();
     case 9:
       ADVANCE_MAP(
-        '!', 117,
-        '"', 358,
+        '!', 174,
+        '"', 357,
         '#', 259,
-        '\'', 352,
+        '\'', 351,
         '(', 227,
         '+', 67,
         ',', 209,
@@ -2307,90 +2307,90 @@ static bool ts_lex(TSLexer *lexer, TSStateId state) {
         '.', 189,
         '/', 47,
         ';', 210,
-        'U', 492,
-        '[', 433,
-        '_', 501,
-        'u', 496,
+        'U', 491,
+        '[', 432,
+        '_', 500,
+        'u', 495,
         '{', 221,
-        'E', 458,
-        'e', 458,
+        'E', 457,
+        'e', 457,
       );
       if (('\t' <= lookahead && lookahead <= '\r') ||
           lookahead == ' ') SKIP(9);
-      if (('0' <= lookahead && lookahead <= '9')) ADVANCE(371);
+      if (('0' <= lookahead && lookahead <= '9')) ADVANCE(370);
       if (('A' <= lookahead && lookahead <= 'Z') ||
-          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(499);
-      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(646);
+          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(498);
+      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(645);
       END_STATE();
     case 10:
       ADVANCE_MAP(
-        '!', 117,
-        '"', 358,
+        '!', 174,
+        '"', 357,
         '#', 259,
-        '\'', 352,
+        '\'', 351,
         '(', 227,
         '+', 67,
         '-', 56,
         '.', 189,
         '/', 47,
-        ':', 86,
+        ':', 85,
         ';', 210,
-        'U', 462,
-        '[', 433,
-        '_', 500,
-        'n', 476,
-        'o', 475,
-        's', 464,
-        'u', 479,
+        'U', 461,
+        '[', 432,
+        '_', 499,
+        'n', 475,
+        'o', 474,
+        's', 463,
+        'u', 478,
         '{', 221,
-        'E', 452,
-        'e', 452,
+        'E', 451,
+        'e', 451,
       );
       if (('\t' <= lookahead && lookahead <= '\r') ||
           lookahead == ' ') SKIP(10);
-      if (('0' <= lookahead && lookahead <= '9')) ADVANCE(371);
+      if (('0' <= lookahead && lookahead <= '9')) ADVANCE(370);
       if (('A' <= lookahead && lookahead <= 'Z') ||
-          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(490);
-      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(646);
+          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(489);
+      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(645);
       END_STATE();
     case 11:
       ADVANCE_MAP(
-        '!', 118,
-        '"', 358,
+        '!', 175,
+        '"', 357,
         '#', 259,
-        '%', 432,
-        '\'', 352,
+        '%', 431,
+        '\'', 351,
         '(', 227,
         ')', 215,
         '*', 235,
         '+', 273,
         ',', 209,
-        '-', 447,
+        '-', 446,
         '.', 189,
-        '/', 301,
+        '/', 300,
         ';', 210,
-        'U', 426,
-        '[', 433,
-        '_', 535,
-        'u', 428,
+        'U', 425,
+        '[', 432,
+        '_', 534,
+        'u', 427,
         '}', 222,
-        'E', 418,
-        'e', 418,
+        'E', 417,
+        'e', 417,
       );
       if (('\t' <= lookahead && lookahead <= '\r') ||
           lookahead == ' ') SKIP(16);
-      if (('0' <= lookahead && lookahead <= '9')) ADVANCE(371);
+      if (('0' <= lookahead && lookahead <= '9')) ADVANCE(370);
       if (('A' <= lookahead && lookahead <= 'Z') ||
-          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(429);
-      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(646);
+          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(428);
+      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(645);
       END_STATE();
     case 12:
       ADVANCE_MAP(
-        '!', 118,
-        '"', 358,
+        '!', 175,
+        '"', 357,
         '#', 259,
         '&', 234,
-        '\'', 352,
+        '\'', 351,
         '(', 227,
         ')', 215,
         '*', 235,
@@ -2400,152 +2400,152 @@ static bool ts_lex(TSLexer *lexer, TSStateId state) {
         '/', 47,
         ':', 72,
         '>', 268,
-        'U', 537,
+        'U', 536,
         '[', 260,
-        '_', 535,
-        'u', 554,
+        '_', 534,
+        'u', 553,
         '|', 274,
         '~', 270,
-        'E', 451,
-        'e', 451,
+        'E', 450,
+        'e', 450,
       );
       if (('\t' <= lookahead && lookahead <= '\r') ||
           lookahead == ' ') SKIP(12);
-      if (('0' <= lookahead && lookahead <= '9')) ADVANCE(371);
+      if (('0' <= lookahead && lookahead <= '9')) ADVANCE(370);
       if (('A' <= lookahead && lookahead <= 'Z') ||
-          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(565);
-      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(646);
+          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(564);
+      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(645);
       END_STATE();
     case 13:
       ADVANCE_MAP(
-        '!', 118,
-        '"', 358,
+        '!', 175,
+        '"', 357,
         '#', 259,
-        '\'', 352,
+        '\'', 351,
         '(', 214,
         ')', 215,
         '*', 235,
         '+', 273,
         ',', 209,
-        '-', 447,
+        '-', 446,
         '.', 237,
-        '/', 301,
+        '/', 300,
         ':', 72,
         '>', 268,
-        'U', 537,
+        'U', 536,
         '[', 260,
-        '_', 535,
-        'u', 554,
+        '_', 534,
+        'u', 553,
         '|', 274,
         '~', 270,
-        'E', 451,
-        'e', 451,
+        'E', 450,
+        'e', 450,
       );
       if (('\t' <= lookahead && lookahead <= '\r') ||
           lookahead == ' ') SKIP(15);
-      if (('0' <= lookahead && lookahead <= '9')) ADVANCE(371);
+      if (('0' <= lookahead && lookahead <= '9')) ADVANCE(370);
       if (('A' <= lookahead && lookahead <= 'Z') ||
-          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(565);
-      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(646);
+          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(564);
+      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(645);
       END_STATE();
     case 14:
       ADVANCE_MAP(
-        '!', 118,
-        '"', 358,
+        '!', 175,
+        '"', 357,
         '#', 259,
-        '\'', 352,
+        '\'', 351,
         '(', 214,
         ')', 215,
         '*', 235,
         '+', 273,
         ',', 209,
-        '-', 447,
+        '-', 446,
         '.', 189,
-        '/', 301,
+        '/', 300,
         ';', 210,
-        'U', 537,
-        '[', 433,
-        '_', 535,
-        'u', 554,
+        'U', 536,
+        '[', 432,
+        '_', 534,
+        'u', 553,
         '}', 222,
-        'E', 451,
-        'e', 451,
+        'E', 450,
+        'e', 450,
       );
       if (('\t' <= lookahead && lookahead <= '\r') ||
           lookahead == ' ') SKIP(16);
-      if (('0' <= lookahead && lookahead <= '9')) ADVANCE(371);
+      if (('0' <= lookahead && lookahead <= '9')) ADVANCE(370);
       if (('A' <= lookahead && lookahead <= 'Z') ||
-          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(565);
-      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(646);
+          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(564);
+      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(645);
       END_STATE();
     case 15:
       ADVANCE_MAP(
-        '!', 118,
-        '"', 358,
+        '!', 175,
+        '"', 357,
         '#', 259,
-        '\'', 352,
+        '\'', 351,
         '(', 227,
         ')', 215,
         '*', 235,
         '+', 273,
         ',', 209,
-        '-', 447,
+        '-', 446,
         '.', 237,
-        '/', 301,
+        '/', 300,
         ':', 72,
         '>', 268,
-        'U', 537,
+        'U', 536,
         '[', 260,
-        '_', 535,
-        'u', 554,
+        '_', 534,
+        'u', 553,
         '|', 274,
         '~', 270,
-        'E', 451,
-        'e', 451,
+        'E', 450,
+        'e', 450,
       );
       if (('\t' <= lookahead && lookahead <= '\r') ||
           lookahead == ' ') SKIP(15);
-      if (('0' <= lookahead && lookahead <= '9')) ADVANCE(371);
+      if (('0' <= lookahead && lookahead <= '9')) ADVANCE(370);
       if (('A' <= lookahead && lookahead <= 'Z') ||
-          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(565);
-      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(646);
+          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(564);
+      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(645);
       END_STATE();
     case 16:
       ADVANCE_MAP(
-        '!', 118,
-        '"', 358,
+        '!', 175,
+        '"', 357,
         '#', 259,
-        '\'', 352,
+        '\'', 351,
         '(', 227,
         ')', 215,
         '*', 235,
         '+', 273,
         ',', 209,
-        '-', 447,
+        '-', 446,
         '.', 189,
-        '/', 301,
+        '/', 300,
         ';', 210,
-        'U', 537,
-        '[', 433,
-        '_', 535,
-        'u', 554,
+        'U', 536,
+        '[', 432,
+        '_', 534,
+        'u', 553,
         '}', 222,
-        'E', 451,
-        'e', 451,
+        'E', 450,
+        'e', 450,
       );
       if (('\t' <= lookahead && lookahead <= '\r') ||
           lookahead == ' ') SKIP(16);
-      if (('0' <= lookahead && lookahead <= '9')) ADVANCE(371);
+      if (('0' <= lookahead && lookahead <= '9')) ADVANCE(370);
       if (('A' <= lookahead && lookahead <= 'Z') ||
-          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(565);
-      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(646);
+          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(564);
+      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(645);
       END_STATE();
     case 17:
       ADVANCE_MAP(
-        '!', 118,
-        '"', 358,
+        '!', 175,
+        '"', 357,
         '#', 259,
-        '\'', 352,
+        '\'', 351,
         '(', 227,
         ')', 215,
         '+', 67,
@@ -2554,55 +2554,55 @@ static bool ts_lex(TSLexer *lexer, TSStateId state) {
         '.', 189,
         '/', 47,
         ';', 210,
-        'U', 537,
-        '[', 433,
-        '_', 535,
-        'u', 554,
+        'U', 536,
+        '[', 432,
+        '_', 534,
+        'u', 553,
         '}', 222,
-        'E', 451,
-        'e', 451,
+        'E', 450,
+        'e', 450,
       );
       if (('\t' <= lookahead && lookahead <= '\r') ||
           lookahead == ' ') SKIP(17);
-      if (('0' <= lookahead && lookahead <= '9')) ADVANCE(371);
+      if (('0' <= lookahead && lookahead <= '9')) ADVANCE(370);
       if (('A' <= lookahead && lookahead <= 'Z') ||
-          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(565);
-      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(646);
+          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(564);
+      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(645);
       END_STATE();
     case 18:
       ADVANCE_MAP(
-        '!', 118,
-        '"', 358,
+        '!', 175,
+        '"', 357,
         '#', 259,
-        '\'', 352,
+        '\'', 351,
         '(', 227,
         '+', 67,
         '-', 66,
         '.', 189,
         '/', 47,
-        'U', 537,
-        '[', 433,
-        '_', 535,
-        'n', 551,
-        'o', 550,
-        's', 539,
-        'u', 554,
-        'E', 451,
-        'e', 451,
+        'U', 536,
+        '[', 432,
+        '_', 534,
+        'n', 550,
+        'o', 549,
+        's', 538,
+        'u', 553,
+        'E', 450,
+        'e', 450,
       );
       if (('\t' <= lookahead && lookahead <= '\r') ||
           lookahead == ' ') SKIP(18);
-      if (('0' <= lookahead && lookahead <= '9')) ADVANCE(371);
+      if (('0' <= lookahead && lookahead <= '9')) ADVANCE(370);
       if (('A' <= lookahead && lookahead <= 'Z') ||
-          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(565);
-      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(646);
+          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(564);
+      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(645);
       END_STATE();
     case 19:
       ADVANCE_MAP(
-        '"', 358,
+        '"', 357,
         '#', 259,
         '$', 74,
-        '\'', 352,
+        '\'', 351,
         '(', 227,
         ')', 215,
         '*', 76,
@@ -2615,14 +2615,14 @@ static bool ts_lex(TSLexer *lexer, TSStateId state) {
         ';', 210,
         '=', 261,
         '>', 268,
-        'U', 503,
+        'U', 502,
         '[', 260,
         ']', 267,
         '^', 75,
-        'n', 520,
-        'o', 519,
-        's', 505,
-        'u', 523,
+        'n', 519,
+        'o', 518,
+        's', 504,
+        'u', 522,
         '{', 221,
         '|', 275,
         '~', 271,
@@ -2631,98 +2631,98 @@ static bool ts_lex(TSLexer *lexer, TSStateId state) {
           lookahead == ' ') SKIP(19);
       if (('A' <= lookahead && lookahead <= 'Z') ||
           lookahead == '_' ||
-          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(533);
-      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(646);
+          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(532);
+      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(645);
       END_STATE();
     case 20:
       ADVANCE_MAP(
-        '"', 358,
-        '\'', 352,
+        '"', 357,
+        '\'', 351,
         '(', 214,
         ',', 209,
         '-', 195,
         '/', 46,
-        ':', 86,
+        ':', 85,
         ';', 210,
-        'U', 503,
-        'a', 517,
-        'n', 520,
-        'o', 518,
-        's', 505,
-        'u', 523,
+        'U', 502,
+        'a', 516,
+        'n', 519,
+        'o', 517,
+        's', 504,
+        'u', 522,
         '{', 221,
       );
       if (('\t' <= lookahead && lookahead <= '\r') ||
           lookahead == ' ') SKIP(22);
       if (('A' <= lookahead && lookahead <= 'Z') ||
           lookahead == '_' ||
-          ('b' <= lookahead && lookahead <= 'z')) ADVANCE(533);
-      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(646);
+          ('b' <= lookahead && lookahead <= 'z')) ADVANCE(532);
+      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(645);
       END_STATE();
     case 21:
-      if (lookahead == '"') ADVANCE(358);
-      if (lookahead == '\'') ADVANCE(352);
+      if (lookahead == '"') ADVANCE(357);
+      if (lookahead == '\'') ADVANCE(351);
       if (lookahead == '(') ADVANCE(214);
       if (lookahead == '-') ADVANCE(197);
       if (lookahead == '/') ADVANCE(46);
-      if (lookahead == 'U') ADVANCE(567);
-      if (lookahead == 'u') ADVANCE(614);
+      if (lookahead == 'U') ADVANCE(566);
+      if (lookahead == 'u') ADVANCE(613);
       if (('\t' <= lookahead && lookahead <= '\r') ||
           lookahead == ' ') SKIP(24);
       if (('A' <= lookahead && lookahead <= 'Z') ||
           lookahead == '_' ||
           ('a' <= lookahead && lookahead <= 'z') ||
-          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(646);
+          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(645);
       END_STATE();
     case 22:
       ADVANCE_MAP(
-        '"', 358,
-        '\'', 352,
+        '"', 357,
+        '\'', 351,
         '(', 227,
         ',', 209,
         '-', 195,
         '/', 46,
-        ':', 86,
+        ':', 85,
         ';', 210,
-        'U', 503,
-        'a', 517,
-        'n', 520,
-        'o', 518,
-        's', 505,
-        'u', 523,
+        'U', 502,
+        'a', 516,
+        'n', 519,
+        'o', 517,
+        's', 504,
+        'u', 522,
         '{', 221,
       );
       if (('\t' <= lookahead && lookahead <= '\r') ||
           lookahead == ' ') SKIP(22);
       if (('A' <= lookahead && lookahead <= 'Z') ||
           lookahead == '_' ||
-          ('b' <= lookahead && lookahead <= 'z')) ADVANCE(533);
-      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(646);
+          ('b' <= lookahead && lookahead <= 'z')) ADVANCE(532);
+      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(645);
       END_STATE();
     case 23:
-      if (lookahead == '"') ADVANCE(358);
-      if (lookahead == '\'') ADVANCE(352);
+      if (lookahead == '"') ADVANCE(357);
+      if (lookahead == '\'') ADVANCE(351);
       if (lookahead == ')') ADVANCE(215);
-      if (lookahead == '/') ADVANCE(440);
+      if (lookahead == '/') ADVANCE(439);
       if (lookahead == '\\') ADVANCE(200);
       if (('\t' <= lookahead && lookahead <= '\r') ||
           lookahead == ' ') SKIP(23);
       if (lookahead != 0 &&
-          (lookahead < '\'' || ')' < lookahead)) ADVANCE(443);
+          (lookahead < '\'' || ')' < lookahead)) ADVANCE(442);
       END_STATE();
     case 24:
-      if (lookahead == '"') ADVANCE(358);
-      if (lookahead == '\'') ADVANCE(352);
+      if (lookahead == '"') ADVANCE(357);
+      if (lookahead == '\'') ADVANCE(351);
       if (lookahead == '-') ADVANCE(197);
       if (lookahead == '/') ADVANCE(46);
-      if (lookahead == 'U') ADVANCE(567);
-      if (lookahead == 'u') ADVANCE(614);
+      if (lookahead == 'U') ADVANCE(566);
+      if (lookahead == 'u') ADVANCE(613);
       if (('\t' <= lookahead && lookahead <= '\r') ||
           lookahead == ' ') SKIP(24);
       if (('A' <= lookahead && lookahead <= 'Z') ||
           lookahead == '_' ||
           ('a' <= lookahead && lookahead <= 'z') ||
-          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(646);
+          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(645);
       END_STATE();
     case 25:
       ADVANCE_MAP(
@@ -2751,7 +2751,7 @@ static bool ts_lex(TSLexer *lexer, TSStateId state) {
       if (('-' <= lookahead && lookahead <= '9') ||
           ('A' <= lookahead && lookahead <= '_') ||
           ('a' <= lookahead && lookahead <= 'z') ||
-          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(450);
+          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(449);
       END_STATE();
     case 26:
       ADVANCE_MAP(
@@ -2779,30 +2779,30 @@ static bool ts_lex(TSLexer *lexer, TSStateId state) {
       if (('-' <= lookahead && lookahead <= '9') ||
           ('A' <= lookahead && lookahead <= '_') ||
           ('a' <= lookahead && lookahead <= 'z') ||
-          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(450);
+          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(449);
       END_STATE();
     case 27:
       ADVANCE_MAP(
-        '%', 432,
+        '%', 431,
         '(', 227,
         '*', 235,
         '+', 272,
-        '-', 449,
-        '/', 300,
+        '-', 448,
+        '/', 299,
         ';', 210,
-        'U', 385,
-        'l', 386,
-        'n', 399,
-        'o', 398,
-        's', 387,
-        'u', 405,
+        'U', 384,
+        'l', 385,
+        'n', 398,
+        'o', 397,
+        's', 386,
+        'u', 404,
       );
       if (('\t' <= lookahead && lookahead <= '\r') ||
           lookahead == ' ') SKIP(34);
       if (('A' <= lookahead && lookahead <= 'Z') ||
-          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(417);
+          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(416);
       if (lookahead == '_' ||
-          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(646);
+          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(645);
       END_STATE();
     case 28:
       ADVANCE_MAP(
@@ -2811,16 +2811,16 @@ static bool ts_lex(TSLexer *lexer, TSStateId state) {
         '*', 235,
         '+', 272,
         ',', 209,
-        '-', 445,
-        '/', 300,
+        '-', 444,
+        '/', 299,
         ':', 282,
         ';', 210,
-        '<', 297,
+        '<', 296,
         '=', 261,
         '>', 269,
         ']', 267,
-        'a', 134,
-        'o', 109,
+        'a', 130,
+        'o', 108,
         '{', 221,
       );
       if (('\t' <= lookahead && lookahead <= '\r') ||
@@ -2835,12 +2835,12 @@ static bool ts_lex(TSLexer *lexer, TSStateId state) {
         '/', 46,
         ':', 282,
         ';', 210,
-        '<', 297,
+        '<', 296,
         '=', 261,
         '>', 269,
-        'a', 134,
-        'o', 109,
-        't', 142,
+        'a', 130,
+        'o', 108,
+        't', 137,
         '{', 221,
         '+', 67,
         '-', 67,
@@ -2849,29 +2849,29 @@ static bool ts_lex(TSLexer *lexer, TSStateId state) {
       );
       if (('\t' <= lookahead && lookahead <= '\r') ||
           lookahead == ' ') SKIP(43);
-      if (('0' <= lookahead && lookahead <= '9')) ADVANCE(371);
+      if (('0' <= lookahead && lookahead <= '9')) ADVANCE(370);
       END_STATE();
     case 30:
       ADVANCE_MAP(
         '(', 214,
         '*', 235,
         '+', 272,
-        '-', 449,
-        '/', 300,
+        '-', 448,
+        '/', 299,
         ';', 210,
-        'U', 567,
-        'l', 568,
-        'n', 607,
-        'o', 604,
-        's', 572,
-        'u', 614,
+        'U', 566,
+        'l', 567,
+        'n', 606,
+        'o', 603,
+        's', 571,
+        'u', 613,
       );
       if (('\t' <= lookahead && lookahead <= '\r') ||
           lookahead == ' ') SKIP(34);
       if (('A' <= lookahead && lookahead <= 'Z') ||
           lookahead == '_' ||
           ('a' <= lookahead && lookahead <= 'z') ||
-          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(646);
+          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(645);
       END_STATE();
     case 31:
       ADVANCE_MAP(
@@ -2879,12 +2879,12 @@ static bool ts_lex(TSLexer *lexer, TSStateId state) {
         ',', 209,
         '-', 197,
         '/', 46,
-        'U', 567,
-        'a', 602,
-        'n', 607,
-        'o', 603,
-        's', 573,
-        'u', 614,
+        'U', 566,
+        'a', 601,
+        'n', 606,
+        'o', 602,
+        's', 572,
+        'u', 613,
         '{', 221,
       );
       if (('\t' <= lookahead && lookahead <= '\r') ||
@@ -2892,7 +2892,7 @@ static bool ts_lex(TSLexer *lexer, TSStateId state) {
       if (('A' <= lookahead && lookahead <= 'Z') ||
           lookahead == '_' ||
           ('b' <= lookahead && lookahead <= 'z') ||
-          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(646);
+          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(645);
       END_STATE();
     case 32:
       ADVANCE_MAP(
@@ -2900,18 +2900,18 @@ static bool ts_lex(TSLexer *lexer, TSStateId state) {
         '-', 197,
         '/', 46,
         ';', 210,
-        'U', 567,
-        'n', 607,
-        'o', 604,
-        's', 572,
-        'u', 614,
+        'U', 566,
+        'n', 606,
+        'o', 603,
+        's', 571,
+        'u', 613,
       );
       if (('\t' <= lookahead && lookahead <= '\r') ||
           lookahead == ' ') SKIP(38);
       if (('A' <= lookahead && lookahead <= 'Z') ||
           lookahead == '_' ||
           ('a' <= lookahead && lookahead <= 'z') ||
-          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(646);
+          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(645);
       END_STATE();
     case 33:
       ADVANCE_MAP(
@@ -2920,18 +2920,18 @@ static bool ts_lex(TSLexer *lexer, TSStateId state) {
         '*', 235,
         '+', 272,
         ',', 209,
-        '-', 449,
-        '/', 300,
+        '-', 448,
+        '/', 299,
         ';', 210,
-        '<', 297,
+        '<', 296,
         '=', 261,
         '>', 269,
-        'U', 567,
-        'l', 568,
-        'n', 607,
-        'o', 604,
-        's', 572,
-        'u', 614,
+        'U', 566,
+        'l', 567,
+        'n', 606,
+        'o', 603,
+        's', 571,
+        'u', 613,
         '{', 221,
       );
       if (('\t' <= lookahead && lookahead <= '\r') ||
@@ -2939,29 +2939,29 @@ static bool ts_lex(TSLexer *lexer, TSStateId state) {
       if (('A' <= lookahead && lookahead <= 'Z') ||
           lookahead == '_' ||
           ('a' <= lookahead && lookahead <= 'z') ||
-          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(646);
+          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(645);
       END_STATE();
     case 34:
       ADVANCE_MAP(
         '(', 227,
         '*', 235,
         '+', 272,
-        '-', 449,
-        '/', 300,
+        '-', 448,
+        '/', 299,
         ';', 210,
-        'U', 567,
-        'l', 568,
-        'n', 607,
-        'o', 604,
-        's', 572,
-        'u', 614,
+        'U', 566,
+        'l', 567,
+        'n', 606,
+        'o', 603,
+        's', 571,
+        'u', 613,
       );
       if (('\t' <= lookahead && lookahead <= '\r') ||
           lookahead == ' ') SKIP(34);
       if (('A' <= lookahead && lookahead <= 'Z') ||
           lookahead == '_' ||
           ('a' <= lookahead && lookahead <= 'z') ||
-          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(646);
+          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(645);
       END_STATE();
     case 35:
       ADVANCE_MAP(
@@ -2970,37 +2970,37 @@ static bool ts_lex(TSLexer *lexer, TSStateId state) {
         '-', 68,
         '.', 189,
         '/', 46,
-        'U', 567,
-        'n', 607,
-        'o', 604,
-        's', 573,
-        'u', 614,
-        'E', 457,
-        'e', 457,
+        'U', 566,
+        'n', 606,
+        'o', 603,
+        's', 572,
+        'u', 613,
+        'E', 456,
+        'e', 456,
       );
       if (('\t' <= lookahead && lookahead <= '\r') ||
           lookahead == ' ') SKIP(35);
-      if (('0' <= lookahead && lookahead <= '9')) ADVANCE(371);
+      if (('0' <= lookahead && lookahead <= '9')) ADVANCE(370);
       if (('A' <= lookahead && lookahead <= 'Z') ||
           lookahead == '_' ||
           ('a' <= lookahead && lookahead <= 'z') ||
-          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(646);
+          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(645);
       END_STATE();
     case 36:
       ADVANCE_MAP(
         '(', 227,
         '+', 191,
-        '-', 138,
+        '-', 134,
         '/', 46,
-        'e', 178,
+        'e', 168,
         'n', 280,
-        'o', 97,
-        't', 142,
+        'o', 96,
+        't', 137,
         '{', 221,
       );
       if (('\t' <= lookahead && lookahead <= '\r') ||
           lookahead == ' ') SKIP(36);
-      if (('0' <= lookahead && lookahead <= '9')) ADVANCE(374);
+      if (('0' <= lookahead && lookahead <= '9')) ADVANCE(373);
       END_STATE();
     case 37:
       ADVANCE_MAP(
@@ -3008,12 +3008,12 @@ static bool ts_lex(TSLexer *lexer, TSStateId state) {
         ',', 209,
         '-', 197,
         '/', 46,
-        'U', 567,
-        'a', 602,
-        'n', 607,
-        'o', 603,
-        's', 573,
-        'u', 614,
+        'U', 566,
+        'a', 601,
+        'n', 606,
+        'o', 602,
+        's', 572,
+        'u', 613,
         '{', 221,
       );
       if (('\t' <= lookahead && lookahead <= '\r') ||
@@ -3021,7 +3021,7 @@ static bool ts_lex(TSLexer *lexer, TSStateId state) {
       if (('A' <= lookahead && lookahead <= 'Z') ||
           lookahead == '_' ||
           ('b' <= lookahead && lookahead <= 'z') ||
-          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(646);
+          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(645);
       END_STATE();
     case 38:
       ADVANCE_MAP(
@@ -3029,18 +3029,18 @@ static bool ts_lex(TSLexer *lexer, TSStateId state) {
         '-', 197,
         '/', 46,
         ';', 210,
-        'U', 567,
-        'n', 607,
-        'o', 604,
-        's', 572,
-        'u', 614,
+        'U', 566,
+        'n', 606,
+        'o', 603,
+        's', 571,
+        'u', 613,
       );
       if (('\t' <= lookahead && lookahead <= '\r') ||
           lookahead == ' ') SKIP(38);
       if (('A' <= lookahead && lookahead <= 'Z') ||
           lookahead == '_' ||
           ('a' <= lookahead && lookahead <= 'z') ||
-          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(646);
+          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(645);
       END_STATE();
     case 39:
       ADVANCE_MAP(
@@ -3048,18 +3048,18 @@ static bool ts_lex(TSLexer *lexer, TSStateId state) {
         '-', 197,
         '/', 46,
         ';', 210,
-        'U', 567,
-        'n', 607,
-        'o', 604,
-        's', 573,
-        'u', 614,
+        'U', 566,
+        'n', 606,
+        'o', 603,
+        's', 572,
+        'u', 613,
       );
       if (('\t' <= lookahead && lookahead <= '\r') ||
           lookahead == ' ') SKIP(39);
       if (('A' <= lookahead && lookahead <= 'Z') ||
           lookahead == '_' ||
           ('a' <= lookahead && lookahead <= 'z') ||
-          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(646);
+          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(645);
       END_STATE();
     case 40:
       ADVANCE_MAP(
@@ -3067,16 +3067,16 @@ static bool ts_lex(TSLexer *lexer, TSStateId state) {
         '*', 235,
         '+', 272,
         ',', 209,
-        '-', 445,
-        '/', 300,
+        '-', 444,
+        '/', 299,
         ':', 282,
         ';', 210,
-        '<', 297,
+        '<', 296,
         '=', 261,
         '>', 269,
         ']', 267,
-        'a', 134,
-        'o', 109,
+        'a', 130,
+        'o', 108,
         '{', 221,
       );
       if (('\t' <= lookahead && lookahead <= '\r') ||
@@ -3088,10 +3088,10 @@ static bool ts_lex(TSLexer *lexer, TSStateId state) {
         '*', 235,
         '+', 272,
         ',', 209,
-        '-', 445,
-        '/', 300,
+        '-', 444,
+        '/', 299,
         ';', 210,
-        '<', 297,
+        '<', 296,
         '=', 261,
         '>', 269,
         ']', 267,
@@ -3106,10 +3106,10 @@ static bool ts_lex(TSLexer *lexer, TSStateId state) {
         '*', 235,
         '+', 272,
         ',', 209,
-        '-', 445,
-        '/', 300,
+        '-', 444,
+        '/', 299,
         ';', 210,
-        '<', 297,
+        '<', 296,
         '=', 261,
         '>', 269,
         ']', 267,
@@ -3119,7 +3119,7 @@ static bool ts_lex(TSLexer *lexer, TSStateId state) {
           lookahead == ' ') SKIP(41);
       if (lookahead == '%' ||
           ('A' <= lookahead && lookahead <= 'Z') ||
-          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(432);
+          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(431);
       END_STATE();
     case 43:
       ADVANCE_MAP(
@@ -3129,12 +3129,12 @@ static bool ts_lex(TSLexer *lexer, TSStateId state) {
         '/', 46,
         ':', 282,
         ';', 210,
-        '<', 297,
+        '<', 296,
         '=', 261,
         '>', 269,
-        'a', 134,
-        'o', 109,
-        't', 142,
+        'a', 130,
+        'o', 108,
+        't', 137,
         '{', 221,
         '+', 67,
         '-', 67,
@@ -3143,37 +3143,37 @@ static bool ts_lex(TSLexer *lexer, TSStateId state) {
       );
       if (('\t' <= lookahead && lookahead <= '\r') ||
           lookahead == ' ') SKIP(43);
-      if (('0' <= lookahead && lookahead <= '9')) ADVANCE(371);
+      if (('0' <= lookahead && lookahead <= '9')) ADVANCE(370);
       END_STATE();
     case 44:
       if (lookahead == ')') ADVANCE(215);
       if (lookahead == '/') ADVANCE(46);
-      if (lookahead == 'o') ADVANCE(431);
+      if (lookahead == 'o') ADVANCE(430);
       if (('\t' <= lookahead && lookahead <= '\r') ||
           lookahead == ' ') SKIP(45);
       if (lookahead == '%' ||
           ('A' <= lookahead && lookahead <= 'Z') ||
-          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(432);
+          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(431);
       END_STATE();
     case 45:
       if (lookahead == ')') ADVANCE(215);
       if (lookahead == '/') ADVANCE(46);
-      if (lookahead == 'o') ADVANCE(108);
+      if (lookahead == 'o') ADVANCE(107);
       if (('\t' <= lookahead && lookahead <= '\r') ||
           lookahead == ' ') SKIP(45);
       END_STATE();
     case 46:
       if (lookahead == '*') ADVANCE(49);
-      if (lookahead == '/') ADVANCE(708);
+      if (lookahead == '/') ADVANCE(707);
       END_STATE();
     case 47:
       if (lookahead == '*') ADVANCE(49);
-      if (lookahead == '/') ADVANCE(705);
+      if (lookahead == '/') ADVANCE(704);
       if ((!eof && set_contains(sym_plain_value_character_set_2, 10, lookahead))) ADVANCE(71);
       END_STATE();
     case 48:
       if (lookahead == '*') ADVANCE(48);
-      if (lookahead == '/') ADVANCE(710);
+      if (lookahead == '/') ADVANCE(709);
       if (lookahead != 0) ADVANCE(49);
       END_STATE();
     case 49:
@@ -3187,20 +3187,20 @@ static bool ts_lex(TSLexer *lexer, TSStateId state) {
         '.', 189,
         '/', 46,
         '}', 222,
-        'E', 457,
-        'e', 457,
-        'F', 642,
-        'f', 642,
-        'T', 640,
-        't', 640,
+        'E', 456,
+        'e', 456,
+        'F', 641,
+        'f', 641,
+        'T', 639,
+        't', 639,
       );
       if (('\t' <= lookahead && lookahead <= '\r') ||
           lookahead == ' ') SKIP(50);
-      if (('0' <= lookahead && lookahead <= '9')) ADVANCE(371);
+      if (('0' <= lookahead && lookahead <= '9')) ADVANCE(370);
       if (('A' <= lookahead && lookahead <= 'Z') ||
           lookahead == '_' ||
           ('a' <= lookahead && lookahead <= 'z') ||
-          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(646);
+          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(645);
       END_STATE();
     case 51:
       if (lookahead == '+') ADVANCE(67);
@@ -3208,32 +3208,32 @@ static bool ts_lex(TSLexer *lexer, TSStateId state) {
       if (lookahead == '.') ADVANCE(189);
       if (lookahead == '/') ADVANCE(46);
       if (lookahead == 'E' ||
-          lookahead == 'e') ADVANCE(457);
+          lookahead == 'e') ADVANCE(456);
       if (('\t' <= lookahead && lookahead <= '\r') ||
           lookahead == ' ') SKIP(51);
-      if (('0' <= lookahead && lookahead <= '9')) ADVANCE(371);
+      if (('0' <= lookahead && lookahead <= '9')) ADVANCE(370);
       if (('A' <= lookahead && lookahead <= 'Z') ||
           lookahead == '_' ||
           ('a' <= lookahead && lookahead <= 'z') ||
-          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(646);
+          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(645);
       END_STATE();
     case 52:
-      if (lookahead == '-') ADVANCE(89);
+      if (lookahead == '-') ADVANCE(88);
       END_STATE();
     case 53:
       if (lookahead == '-') ADVANCE(197);
       if (lookahead == '/') ADVANCE(46);
       if (lookahead == '\\') ADVANCE(192);
-      if (lookahead == 'h') ADVANCE(569);
-      if (lookahead == 'i') ADVANCE(621);
-      if (lookahead == 'n') ADVANCE(606);
-      if (lookahead == 'w') ADVANCE(590);
+      if (lookahead == 'h') ADVANCE(568);
+      if (lookahead == 'i') ADVANCE(620);
+      if (lookahead == 'n') ADVANCE(605);
+      if (lookahead == 'w') ADVANCE(589);
       if (('\t' <= lookahead && lookahead <= '\r') ||
           lookahead == ' ') SKIP(53);
       if (('A' <= lookahead && lookahead <= 'Z') ||
           lookahead == '_' ||
           ('a' <= lookahead && lookahead <= 'z') ||
-          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(646);
+          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(645);
       END_STATE();
     case 54:
       if (lookahead == '-') ADVANCE(197);
@@ -3242,11 +3242,11 @@ static bool ts_lex(TSLexer *lexer, TSStateId state) {
           lookahead == ' ') SKIP(55);
       if (('0' <= lookahead && lookahead <= '9')) ADVANCE(194);
       if (('A' <= lookahead && lookahead <= 'F') ||
-          ('a' <= lookahead && lookahead <= 'f')) ADVANCE(645);
+          ('a' <= lookahead && lookahead <= 'f')) ADVANCE(644);
       if (('G' <= lookahead && lookahead <= 'Z') ||
           lookahead == '_' ||
           ('g' <= lookahead && lookahead <= 'z') ||
-          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(646);
+          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(645);
       END_STATE();
     case 55:
       if (lookahead == '-') ADVANCE(197);
@@ -3256,31 +3256,31 @@ static bool ts_lex(TSLexer *lexer, TSStateId state) {
       if (('A' <= lookahead && lookahead <= 'Z') ||
           lookahead == '_' ||
           ('a' <= lookahead && lookahead <= 'z') ||
-          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(646);
+          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(645);
       END_STATE();
     case 56:
-      if (lookahead == '-') ADVANCE(535);
+      if (lookahead == '-') ADVANCE(534);
+      if (lookahead == '.') ADVANCE(189);
+      if (lookahead == '/') ADVANCE(198);
+      if (lookahead == '_') ADVANCE(499);
+      if (lookahead == 'E' ||
+          lookahead == 'e') ADVANCE(451);
+      if (('0' <= lookahead && lookahead <= '9')) ADVANCE(370);
+      if (('A' <= lookahead && lookahead <= 'Z') ||
+          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(489);
+      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(645);
+      END_STATE();
+    case 57:
+      if (lookahead == '-') ADVANCE(534);
       if (lookahead == '.') ADVANCE(189);
       if (lookahead == '/') ADVANCE(198);
       if (lookahead == '_') ADVANCE(500);
       if (lookahead == 'E' ||
-          lookahead == 'e') ADVANCE(452);
-      if (('0' <= lookahead && lookahead <= '9')) ADVANCE(371);
+          lookahead == 'e') ADVANCE(457);
+      if (('0' <= lookahead && lookahead <= '9')) ADVANCE(370);
       if (('A' <= lookahead && lookahead <= 'Z') ||
-          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(490);
-      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(646);
-      END_STATE();
-    case 57:
-      if (lookahead == '-') ADVANCE(535);
-      if (lookahead == '.') ADVANCE(189);
-      if (lookahead == '/') ADVANCE(198);
-      if (lookahead == '_') ADVANCE(501);
-      if (lookahead == 'E' ||
-          lookahead == 'e') ADVANCE(458);
-      if (('0' <= lookahead && lookahead <= '9')) ADVANCE(371);
-      if (('A' <= lookahead && lookahead <= 'Z') ||
-          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(499);
-      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(646);
+          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(498);
+      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(645);
       END_STATE();
     case 58:
       if (lookahead == '-') ADVANCE(196);
@@ -3290,66 +3290,66 @@ static bool ts_lex(TSLexer *lexer, TSStateId state) {
       END_STATE();
     case 59:
       if (lookahead == '-') ADVANCE(190);
-      if (lookahead == 'v') ADVANCE(105);
-      if (('0' <= lookahead && lookahead <= '9')) ADVANCE(381);
+      if (lookahead == 'v') ADVANCE(104);
+      if (('0' <= lookahead && lookahead <= '9')) ADVANCE(380);
       if (('A' <= lookahead && lookahead <= 'F') ||
           ('a' <= lookahead && lookahead <= 'f')) ADVANCE(193);
       END_STATE();
     case 60:
       if (lookahead == '-') ADVANCE(190);
-      if (lookahead == 'v') ADVANCE(105);
-      if (('0' <= lookahead && lookahead <= '9')) ADVANCE(380);
+      if (lookahead == 'v') ADVANCE(104);
+      if (('0' <= lookahead && lookahead <= '9')) ADVANCE(379);
       END_STATE();
     case 61:
       if (lookahead == '-') ADVANCE(190);
-      if (('0' <= lookahead && lookahead <= '9')) ADVANCE(381);
+      if (('0' <= lookahead && lookahead <= '9')) ADVANCE(380);
       if (('A' <= lookahead && lookahead <= 'F') ||
           ('a' <= lookahead && lookahead <= 'f')) ADVANCE(193);
       END_STATE();
     case 62:
       if (lookahead == '-') ADVANCE(190);
-      if (('0' <= lookahead && lookahead <= '9')) ADVANCE(380);
+      if (('0' <= lookahead && lookahead <= '9')) ADVANCE(379);
       END_STATE();
     case 63:
       if (lookahead == '-') ADVANCE(190);
-      if (('0' <= lookahead && lookahead <= '9')) ADVANCE(340);
+      if (('0' <= lookahead && lookahead <= '9')) ADVANCE(339);
       if (('A' <= lookahead && lookahead <= 'F') ||
-          ('a' <= lookahead && lookahead <= 'f')) ADVANCE(349);
+          ('a' <= lookahead && lookahead <= 'f')) ADVANCE(348);
       END_STATE();
     case 64:
-      if (lookahead == '-') ADVANCE(92);
+      if (lookahead == '-') ADVANCE(91);
       END_STATE();
     case 65:
-      if (lookahead == '-') ADVANCE(164);
+      if (lookahead == '-') ADVANCE(156);
       END_STATE();
     case 66:
       if (lookahead == '.') ADVANCE(189);
       if (lookahead == '/') ADVANCE(198);
       if (lookahead == '-' ||
-          lookahead == '_') ADVANCE(535);
+          lookahead == '_') ADVANCE(534);
       if (lookahead == 'E' ||
-          lookahead == 'e') ADVANCE(451);
-      if (('0' <= lookahead && lookahead <= '9')) ADVANCE(371);
+          lookahead == 'e') ADVANCE(450);
+      if (('0' <= lookahead && lookahead <= '9')) ADVANCE(370);
       if (('A' <= lookahead && lookahead <= 'Z') ||
-          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(565);
-      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(646);
+          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(564);
+      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(645);
       END_STATE();
     case 67:
       if (lookahead == '.') ADVANCE(189);
       if (lookahead == 'E' ||
           lookahead == 'e') ADVANCE(62);
-      if (('0' <= lookahead && lookahead <= '9')) ADVANCE(371);
+      if (('0' <= lookahead && lookahead <= '9')) ADVANCE(370);
       END_STATE();
     case 68:
       if (lookahead == '.') ADVANCE(189);
       if (lookahead == 'E' ||
-          lookahead == 'e') ADVANCE(457);
-      if (('0' <= lookahead && lookahead <= '9')) ADVANCE(371);
+          lookahead == 'e') ADVANCE(456);
+      if (('0' <= lookahead && lookahead <= '9')) ADVANCE(370);
       if (lookahead == '-' ||
           ('A' <= lookahead && lookahead <= 'Z') ||
           lookahead == '_' ||
           ('a' <= lookahead && lookahead <= 'z') ||
-          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(646);
+          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(645);
       END_STATE();
     case 69:
       if (lookahead == '/') ADVANCE(46);
@@ -3369,17 +3369,17 @@ static bool ts_lex(TSLexer *lexer, TSStateId state) {
       if (lookahead == '-' ||
           lookahead == '_') ADVANCE(71);
       if (('A' <= lookahead && lookahead <= 'Z') ||
-          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(727);
+          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(726);
       END_STATE();
     case 72:
       if (lookahead == ':') ADVANCE(258);
       END_STATE();
     case 73:
       if (lookahead == ':') ADVANCE(258);
-      if (lookahead == 'b') ADVANCE(131);
-      if (lookahead == 'f') ADVANCE(122);
-      if (lookahead == 'l') ADVANCE(104);
-      if (lookahead == 'r') ADVANCE(119);
+      if (lookahead == 'b') ADVANCE(126);
+      if (lookahead == 'f') ADVANCE(118);
+      if (lookahead == 'l') ADVANCE(103);
+      if (lookahead == 'r') ADVANCE(116);
       END_STATE();
     case 74:
       if (lookahead == '=') ADVANCE(266);
@@ -3391,7 +3391,7 @@ static bool ts_lex(TSLexer *lexer, TSStateId state) {
       if (lookahead == '=') ADVANCE(265);
       END_STATE();
     case 77:
-      if (lookahead == 'L') ADVANCE(434);
+      if (lookahead == 'L') ADVANCE(433);
       END_STATE();
     case 78:
       if (lookahead == 'O') ADVANCE(224);
@@ -3399,367 +3399,387 @@ static bool ts_lex(TSLexer *lexer, TSStateId state) {
       END_STATE();
     case 79:
       if (lookahead == 'R') ADVANCE(77);
-      if (lookahead == 'r') ADVANCE(124);
+      if (lookahead == 'r') ADVANCE(121);
       END_STATE();
     case 80:
-      if (lookahead == 'a') ADVANCE(181);
+      if (lookahead == 'a') ADVANCE(171);
       END_STATE();
     case 81:
-      if (lookahead == 'a') ADVANCE(160);
-      if (lookahead == 'o') ADVANCE(162);
+      if (lookahead == 'a') ADVANCE(152);
+      if (lookahead == 'o') ADVANCE(154);
       END_STATE();
     case 82:
-      if (lookahead == 'a') ADVANCE(163);
+      if (lookahead == 'a') ADVANCE(155);
       END_STATE();
     case 83:
-      if (lookahead == 'a') ADVANCE(137);
+      if (lookahead == 'a') ADVANCE(133);
       END_STATE();
     case 84:
-      if (lookahead == 'a') ADVANCE(176);
+      if (lookahead == 'a') ADVANCE(166);
       END_STATE();
     case 85:
-      if (lookahead == 'a') ADVANCE(140);
+      if (lookahead == 'b') ADVANCE(126);
+      if (lookahead == 'f') ADVANCE(118);
+      if (lookahead == 'l') ADVANCE(103);
+      if (lookahead == 'r') ADVANCE(116);
       END_STATE();
     case 86:
-      if (lookahead == 'b') ADVANCE(131);
-      if (lookahead == 'f') ADVANCE(122);
-      if (lookahead == 'l') ADVANCE(104);
-      if (lookahead == 'r') ADVANCE(119);
+      if (lookahead == 'c') ADVANCE(668);
+      if (lookahead == 'i') ADVANCE(671);
+      if (lookahead == 'k') ADVANCE(656);
+      if (lookahead == 'm') ADVANCE(657);
+      if (lookahead == 'n') ADVANCE(649);
+      if (lookahead == 's') ADVANCE(653);
+      if (lookahead == '-' ||
+          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(702);
+      if (('A' <= lookahead && lookahead <= 'Z') ||
+          lookahead == '_') ADVANCE(703);
       END_STATE();
     case 87:
-      if (lookahead == 'c') ADVANCE(669);
-      if (lookahead == 'i') ADVANCE(672);
-      if (lookahead == 'k') ADVANCE(657);
-      if (lookahead == 'm') ADVANCE(658);
-      if (lookahead == 'n') ADVANCE(650);
-      if (lookahead == 's') ADVANCE(654);
-      if (lookahead == '-' ||
-          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(703);
-      if (('A' <= lookahead && lookahead <= 'Z') ||
-          lookahead == '_') ADVANCE(704);
+      if (lookahead == 'c') ADVANCE(145);
+      if (lookahead == 'e') ADVANCE(124);
+      if (lookahead == 't') ADVANCE(172);
+      if (lookahead == 'u') ADVANCE(142);
       END_STATE();
     case 88:
-      if (lookahead == 'c') ADVANCE(152);
-      if (lookahead == 'e') ADVANCE(127);
-      if (lookahead == 't') ADVANCE(182);
-      if (lookahead == 'u') ADVANCE(148);
-      END_STATE();
-    case 89:
-      if (lookahead == 'c') ADVANCE(113);
+      if (lookahead == 'c') ADVANCE(112);
       if (lookahead == 'l') ADVANCE(82);
       END_STATE();
+    case 89:
+      if (lookahead == 'c') ADVANCE(167);
+      END_STATE();
     case 90:
-      if (lookahead == 'c') ADVANCE(177);
+      if (lookahead == 'c') ADVANCE(138);
       END_STATE();
     case 91:
-      if (lookahead == 'c') ADVANCE(143);
+      if (lookahead == 'c') ADVANCE(115);
       END_STATE();
     case 92:
-      if (lookahead == 'c') ADVANCE(116);
+      if (lookahead == 'd') ADVANCE(301);
       END_STATE();
     case 93:
-      if (lookahead == 'd') ADVANCE(302);
-      END_STATE();
-    case 94:
       if (lookahead == 'd') ADVANCE(277);
       END_STATE();
-    case 95:
+    case 94:
       if (lookahead == 'd') ADVANCE(254);
       END_STATE();
-    case 96:
+    case 95:
       if (lookahead == 'd') ADVANCE(256);
       END_STATE();
+    case 96:
+      if (lookahead == 'd') ADVANCE(93);
+      END_STATE();
     case 97:
-      if (lookahead == 'd') ADVANCE(94);
+      if (lookahead == 'd') ADVANCE(93);
+      if (lookahead == 'f') ADVANCE(278);
+      if (lookahead == 'n') ADVANCE(125);
+      if (lookahead == 'r') ADVANCE(305);
       END_STATE();
     case 98:
-      if (lookahead == 'd') ADVANCE(94);
-      if (lookahead == 'f') ADVANCE(278);
-      if (lookahead == 'n') ADVANCE(128);
-      if (lookahead == 'r') ADVANCE(306);
+      if (lookahead == 'e') ADVANCE(89);
       END_STATE();
     case 99:
-      if (lookahead == 'e') ADVANCE(90);
+      if (lookahead == 'e') ADVANCE(285);
       END_STATE();
     case 100:
-      if (lookahead == 'e') ADVANCE(286);
-      END_STATE();
-    case 101:
       if (lookahead == 'e') ADVANCE(248);
       END_STATE();
+    case 101:
+      if (lookahead == 'e') ADVANCE(169);
+      END_STATE();
     case 102:
-      if (lookahead == 'e') ADVANCE(179);
+      if (lookahead == 'e') ADVANCE(291);
       END_STATE();
     case 103:
-      if (lookahead == 'e') ADVANCE(292);
+      if (lookahead == 'e') ADVANCE(109);
       END_STATE();
     case 104:
-      if (lookahead == 'e') ADVANCE(110);
+      if (lookahead == 'e') ADVANCE(132);
       END_STATE();
     case 105:
-      if (lookahead == 'e') ADVANCE(136);
+      if (lookahead == 'e') ADVANCE(149);
       END_STATE();
     case 106:
-      if (lookahead == 'e') ADVANCE(156);
+      if (lookahead == 'e') ADVANCE(146);
       END_STATE();
     case 107:
-      if (lookahead == 'e') ADVANCE(153);
+      if (lookahead == 'f') ADVANCE(278);
       END_STATE();
     case 108:
       if (lookahead == 'f') ADVANCE(278);
+      if (lookahead == 'r') ADVANCE(305);
       END_STATE();
     case 109:
-      if (lookahead == 'f') ADVANCE(278);
-      if (lookahead == 'r') ADVANCE(306);
+      if (lookahead == 'f') ADVANCE(161);
       END_STATE();
     case 110:
-      if (lookahead == 'f') ADVANCE(170);
+      if (lookahead == 'g') ADVANCE(114);
       END_STATE();
     case 111:
-      if (lookahead == 'g') ADVANCE(115);
-      END_STATE();
-    case 112:
       if (lookahead == 'h') ADVANCE(52);
       END_STATE();
+    case 112:
+      if (lookahead == 'h') ADVANCE(117);
+      END_STATE();
     case 113:
-      if (lookahead == 'h') ADVANCE(120);
+      if (lookahead == 'h') ADVANCE(105);
       END_STATE();
     case 114:
-      if (lookahead == 'h') ADVANCE(106);
+      if (lookahead == 'h') ADVANCE(161);
       END_STATE();
     case 115:
-      if (lookahead == 'h') ADVANCE(170);
+      if (lookahead == 'h') ADVANCE(119);
       END_STATE();
     case 116:
-      if (lookahead == 'h') ADVANCE(121);
+      if (lookahead == 'i') ADVANCE(110);
       END_STATE();
     case 117:
-      if (lookahead == 'i') ADVANCE(730);
-      if (('A' <= lookahead && lookahead <= 'Z') ||
-          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(737);
+      if (lookahead == 'i') ADVANCE(123);
       END_STATE();
     case 118:
-      if (lookahead == 'i') ADVANCE(133);
+      if (lookahead == 'i') ADVANCE(150);
       END_STATE();
     case 119:
-      if (lookahead == 'i') ADVANCE(111);
+      if (lookahead == 'i') ADVANCE(127);
       END_STATE();
     case 120:
-      if (lookahead == 'i') ADVANCE(126);
-      END_STATE();
-    case 121:
-      if (lookahead == 'i') ADVANCE(129);
-      END_STATE();
-    case 122:
-      if (lookahead == 'i') ADVANCE(158);
-      END_STATE();
-    case 123:
       if (lookahead == 'k') ADVANCE(232);
       END_STATE();
-    case 124:
-      if (lookahead == 'l') ADVANCE(434);
+    case 121:
+      if (lookahead == 'l') ADVANCE(433);
       END_STATE();
-    case 125:
+    case 122:
       if (lookahead == 'l') ADVANCE(65);
       END_STATE();
+    case 123:
+      if (lookahead == 'l') ADVANCE(94);
+      END_STATE();
+    case 124:
+      if (lookahead == 'l') ADVANCE(98);
+      END_STATE();
+    case 125:
+      if (lookahead == 'l') ADVANCE(170);
+      END_STATE();
     case 126:
-      if (lookahead == 'l') ADVANCE(95);
-      END_STATE();
-    case 127:
-      if (lookahead == 'l') ADVANCE(99);
-      END_STATE();
-    case 128:
-      if (lookahead == 'l') ADVANCE(180);
-      END_STATE();
-    case 129:
-      if (lookahead == 'l') ADVANCE(96);
-      END_STATE();
-    case 130:
-      if (lookahead == 'l') ADVANCE(100);
-      END_STATE();
-    case 131:
       if (lookahead == 'l') ADVANCE(83);
       END_STATE();
-    case 132:
-      if (lookahead == 'l') ADVANCE(125);
+    case 127:
+      if (lookahead == 'l') ADVANCE(95);
       END_STATE();
-    case 133:
-      if (lookahead == 'm') ADVANCE(150);
+    case 128:
+      if (lookahead == 'l') ADVANCE(99);
       END_STATE();
-    case 134:
-      if (lookahead == 'n') ADVANCE(93);
+    case 129:
+      if (lookahead == 'l') ADVANCE(122);
       END_STATE();
-    case 135:
-      if (lookahead == 'n') ADVANCE(93);
+    case 130:
+      if (lookahead == 'n') ADVANCE(92);
+      END_STATE();
+    case 131:
+      if (lookahead == 'n') ADVANCE(92);
       if (('0' <= lookahead && lookahead <= '9') ||
           ('A' <= lookahead && lookahead <= 'F') ||
           ('a' <= lookahead && lookahead <= 'f')) ADVANCE(193);
       END_STATE();
-    case 136:
+    case 132:
       if (lookahead == 'n') ADVANCE(276);
       END_STATE();
-    case 137:
-      if (lookahead == 'n') ADVANCE(123);
+    case 133:
+      if (lookahead == 'n') ADVANCE(120);
       END_STATE();
-    case 138:
+    case 134:
       if (lookahead == 'n') ADVANCE(280);
-      if (('0' <= lookahead && lookahead <= '9')) ADVANCE(374);
+      if (('0' <= lookahead && lookahead <= '9')) ADVANCE(373);
       END_STATE();
-    case 139:
-      if (lookahead == 'n') ADVANCE(175);
+    case 135:
+      if (lookahead == 'n') ADVANCE(165);
       END_STATE();
-    case 140:
-      if (lookahead == 'n') ADVANCE(169);
+    case 136:
+      if (lookahead == 'o') ADVANCE(158);
+      if (lookahead == 't') ADVANCE(111);
       END_STATE();
-    case 141:
-      if (lookahead == 'o') ADVANCE(166);
-      if (lookahead == 't') ADVANCE(112);
-      END_STATE();
-    case 142:
+    case 137:
       if (lookahead == 'o') ADVANCE(228);
       END_STATE();
+    case 138:
+      if (lookahead == 'o') ADVANCE(135);
+      END_STATE();
+    case 139:
+      if (lookahead == 'o') ADVANCE(129);
+      END_STATE();
+    case 140:
+      if (lookahead == 'o') ADVANCE(148);
+      END_STATE();
+    case 141:
+      if (lookahead == 'o') ADVANCE(147);
+      END_STATE();
+    case 142:
+      if (lookahead == 'p') ADVANCE(143);
+      END_STATE();
     case 143:
-      if (lookahead == 'o') ADVANCE(139);
+      if (lookahead == 'p') ADVANCE(140);
       END_STATE();
     case 144:
-      if (lookahead == 'o') ADVANCE(132);
+      if (lookahead == 'r') ADVANCE(121);
       END_STATE();
     case 145:
-      if (lookahead == 'o') ADVANCE(155);
+      if (lookahead == 'r') ADVANCE(139);
       END_STATE();
     case 146:
-      if (lookahead == 'o') ADVANCE(154);
-      END_STATE();
-    case 147:
-      if (lookahead == 'o') ADVANCE(157);
-      END_STATE();
-    case 148:
-      if (lookahead == 'p') ADVANCE(149);
-      END_STATE();
-    case 149:
-      if (lookahead == 'p') ADVANCE(145);
-      END_STATE();
-    case 150:
-      if (lookahead == 'p') ADVANCE(147);
-      END_STATE();
-    case 151:
-      if (lookahead == 'r') ADVANCE(124);
-      END_STATE();
-    case 152:
-      if (lookahead == 'r') ADVANCE(144);
-      END_STATE();
-    case 153:
       if (lookahead == 'r') ADVANCE(206);
       END_STATE();
-    case 154:
-      if (lookahead == 'r') ADVANCE(316);
+    case 147:
+      if (lookahead == 'r') ADVANCE(315);
       END_STATE();
-    case 155:
-      if (lookahead == 'r') ADVANCE(174);
+    case 148:
+      if (lookahead == 'r') ADVANCE(164);
       END_STATE();
-    case 156:
-      if (lookahead == 'r') ADVANCE(101);
+    case 149:
+      if (lookahead == 'r') ADVANCE(100);
       END_STATE();
-    case 157:
-      if (lookahead == 'r') ADVANCE(173);
+    case 150:
+      if (lookahead == 'r') ADVANCE(157);
       END_STATE();
-    case 158:
-      if (lookahead == 'r') ADVANCE(165);
-      END_STATE();
-    case 159:
+    case 151:
       if (lookahead == 's') ADVANCE(246);
       END_STATE();
-    case 160:
+    case 152:
       if (lookahead == 's') ADVANCE(238);
       END_STATE();
-    case 161:
+    case 153:
       if (lookahead == 's') ADVANCE(211);
       END_STATE();
-    case 162:
-      if (lookahead == 's') ADVANCE(167);
+    case 154:
+      if (lookahead == 's') ADVANCE(159);
       END_STATE();
-    case 163:
-      if (lookahead == 's') ADVANCE(172);
+    case 155:
+      if (lookahead == 's') ADVANCE(163);
       END_STATE();
-    case 164:
-      if (lookahead == 's') ADVANCE(171);
+    case 156:
+      if (lookahead == 's') ADVANCE(162);
       END_STATE();
-    case 165:
-      if (lookahead == 's') ADVANCE(170);
+    case 157:
+      if (lookahead == 's') ADVANCE(161);
       END_STATE();
-    case 166:
+    case 158:
       if (lookahead == 't') ADVANCE(240);
       END_STATE();
-    case 167:
+    case 159:
       if (lookahead == 't') ADVANCE(250);
       END_STATE();
-    case 168:
+    case 160:
       if (lookahead == 't') ADVANCE(252);
       END_STATE();
-    case 169:
-      if (lookahead == 't') ADVANCE(284);
-      END_STATE();
-    case 170:
+    case 161:
       if (lookahead == 't') ADVANCE(232);
       END_STATE();
-    case 171:
+    case 162:
       if (lookahead == 't') ADVANCE(84);
       END_STATE();
-    case 172:
+    case 163:
       if (lookahead == 't') ADVANCE(64);
       END_STATE();
-    case 173:
-      if (lookahead == 't') ADVANCE(85);
+    case 164:
+      if (lookahead == 't') ADVANCE(153);
       END_STATE();
-    case 174:
-      if (lookahead == 't') ADVANCE(161);
+    case 165:
+      if (lookahead == 't') ADVANCE(101);
       END_STATE();
-    case 175:
+    case 166:
       if (lookahead == 't') ADVANCE(102);
       END_STATE();
+    case 167:
+      if (lookahead == 't') ADVANCE(141);
+      END_STATE();
+    case 168:
+      if (lookahead == 'v') ADVANCE(104);
+      END_STATE();
+    case 169:
+      if (lookahead == 'x') ADVANCE(160);
+      END_STATE();
+    case 170:
+      if (lookahead == 'y') ADVANCE(309);
+      END_STATE();
+    case 171:
+      if (lookahead == 'y') ADVANCE(106);
+      END_STATE();
+    case 172:
+      if (lookahead == 'y') ADVANCE(128);
+      END_STATE();
+    case 173:
+      if (lookahead == 'A' ||
+          lookahead == 'a') ADVANCE(178);
+      END_STATE();
+    case 174:
+      if (lookahead == 'I' ||
+          lookahead == 'i') ADVANCE(729);
+      if (lookahead == '\t' ||
+          lookahead == '\n' ||
+          lookahead == '\f' ||
+          lookahead == '\r' ||
+          lookahead == ' ') ADVANCE(175);
+      if (('A' <= lookahead && lookahead <= 'Z') ||
+          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(736);
+      END_STATE();
+    case 175:
+      if (lookahead == 'I' ||
+          lookahead == 'i') ADVANCE(176);
+      if (lookahead == '\t' ||
+          lookahead == '\n' ||
+          lookahead == '\f' ||
+          lookahead == '\r' ||
+          lookahead == ' ') ADVANCE(175);
+      END_STATE();
     case 176:
-      if (lookahead == 't') ADVANCE(103);
+      if (lookahead == 'M' ||
+          lookahead == 'm') ADVANCE(182);
       END_STATE();
     case 177:
-      if (lookahead == 't') ADVANCE(146);
-      END_STATE();
-    case 178:
-      if (lookahead == 'v') ADVANCE(105);
-      END_STATE();
-    case 179:
-      if (lookahead == 'x') ADVANCE(168);
-      END_STATE();
-    case 180:
-      if (lookahead == 'y') ADVANCE(310);
-      END_STATE();
-    case 181:
-      if (lookahead == 'y') ADVANCE(107);
-      END_STATE();
-    case 182:
-      if (lookahead == 'y') ADVANCE(130);
-      END_STATE();
-    case 183:
       if (lookahead == 'M' ||
           lookahead == 'm') ADVANCE(223);
       END_STATE();
-    case 184:
+    case 178:
+      if (lookahead == 'N' ||
+          lookahead == 'n') ADVANCE(187);
+      END_STATE();
+    case 179:
       if (lookahead == 'O' ||
           lookahead == 'o') ADVANCE(224);
       END_STATE();
-    case 185:
+    case 180:
       if (lookahead == 'O' ||
           lookahead == 'o') ADVANCE(183);
       END_STATE();
-    case 186:
-      if (lookahead == 'R' ||
-          lookahead == 'r') ADVANCE(185);
+    case 181:
+      if (lookahead == 'O' ||
+          lookahead == 'o') ADVANCE(177);
       END_STATE();
-    case 187:
+    case 182:
+      if (lookahead == 'P' ||
+          lookahead == 'p') ADVANCE(180);
+      END_STATE();
+    case 183:
       if (lookahead == 'R' ||
-          lookahead == 'r') ADVANCE(185);
+          lookahead == 'r') ADVANCE(186);
+      END_STATE();
+    case 184:
+      if (lookahead == 'R' ||
+          lookahead == 'r') ADVANCE(181);
+      END_STATE();
+    case 185:
+      if (lookahead == 'R' ||
+          lookahead == 'r') ADVANCE(181);
       if (('0' <= lookahead && lookahead <= '9') ||
           ('A' <= lookahead && lookahead <= 'F') ||
           ('a' <= lookahead && lookahead <= 'f')) ADVANCE(193);
+      END_STATE();
+    case 186:
+      if (lookahead == 'T' ||
+          lookahead == 't') ADVANCE(173);
+      END_STATE();
+    case 187:
+      if (lookahead == 'T' ||
+          lookahead == 't') ADVANCE(284);
       END_STATE();
     case 188:
       if (('\t' <= lookahead && lookahead <= '\r') ||
@@ -3767,26 +3787,26 @@ static bool ts_lex(TSLexer *lexer, TSStateId state) {
       if (('0' <= lookahead && lookahead <= '9')) ADVANCE(281);
       END_STATE();
     case 189:
-      if (('0' <= lookahead && lookahead <= '9')) ADVANCE(379);
+      if (('0' <= lookahead && lookahead <= '9')) ADVANCE(378);
       END_STATE();
     case 190:
-      if (('0' <= lookahead && lookahead <= '9')) ADVANCE(380);
+      if (('0' <= lookahead && lookahead <= '9')) ADVANCE(379);
       END_STATE();
     case 191:
-      if (('0' <= lookahead && lookahead <= '9')) ADVANCE(375);
+      if (('0' <= lookahead && lookahead <= '9')) ADVANCE(374);
       END_STATE();
     case 192:
       if (('0' <= lookahead && lookahead <= '9') ||
           ('A' <= lookahead && lookahead <= 'F') ||
-          ('a' <= lookahead && lookahead <= 'f')) ADVANCE(370);
+          ('a' <= lookahead && lookahead <= 'f')) ADVANCE(369);
       if (lookahead != 0 &&
           lookahead != '\n' &&
-          lookahead != '\r') ADVANCE(364);
+          lookahead != '\r') ADVANCE(363);
       END_STATE();
     case 193:
       if (('0' <= lookahead && lookahead <= '9') ||
           ('A' <= lookahead && lookahead <= 'F') ||
-          ('a' <= lookahead && lookahead <= 'f')) ADVANCE(349);
+          ('a' <= lookahead && lookahead <= 'f')) ADVANCE(348);
       END_STATE();
     case 194:
       if (('0' <= lookahead && lookahead <= '9') ||
@@ -3796,9 +3816,9 @@ static bool ts_lex(TSLexer *lexer, TSStateId state) {
     case 195:
       if (('A' <= lookahead && lookahead <= 'Z') ||
           lookahead == '_' ||
-          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(533);
+          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(532);
       if (lookahead == '-' ||
-          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(646);
+          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(645);
       END_STATE();
     case 196:
       if (('A' <= lookahead && lookahead <= 'Z') ||
@@ -3810,77 +3830,77 @@ static bool ts_lex(TSLexer *lexer, TSStateId state) {
           ('A' <= lookahead && lookahead <= 'Z') ||
           lookahead == '_' ||
           ('a' <= lookahead && lookahead <= 'z') ||
-          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(646);
+          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(645);
       END_STATE();
     case 198:
       if ((!eof && set_contains(sym_plain_value_character_set_1, 10, lookahead))) ADVANCE(71);
       END_STATE();
     case 199:
-      if ((!eof && set_contains(sym_plain_value_character_set_1, 10, lookahead))) ADVANCE(727);
+      if ((!eof && set_contains(sym_plain_value_character_set_1, 10, lookahead))) ADVANCE(726);
       END_STATE();
     case 200:
       if (lookahead != 0 &&
-          lookahead != '\n') ADVANCE(443);
+          lookahead != '\n') ADVANCE(442);
       END_STATE();
     case 201:
       if (eof) ADVANCE(204);
       ADVANCE_MAP(
-        '!', 117,
-        '"', 358,
+        '!', 174,
+        '"', 357,
         '#', 259,
         '$', 74,
         '&', 234,
-        '\'', 352,
+        '\'', 351,
         '(', 227,
         ')', 215,
         '*', 235,
         '+', 273,
         ',', 209,
-        '-', 448,
+        '-', 447,
         '.', 237,
-        '/', 300,
+        '/', 299,
         ':', 283,
         ';', 210,
-        '<', 297,
+        '<', 296,
         '=', 261,
         '>', 269,
-        '@', 87,
+        '@', 86,
         'E', 62,
-        'T', 184,
+        'T', 179,
         'U', 79,
         '[', 260,
         '\\', 192,
         ']', 267,
         '^', 75,
-        'a', 134,
+        'a', 130,
         'e', 60,
         'h', 81,
-        'i', 159,
+        'i', 151,
         'l', 80,
-        'n', 141,
-        'o', 98,
-        's', 88,
+        'n', 136,
+        'o', 97,
+        's', 87,
         't', 78,
-        'u', 151,
-        'w', 114,
+        'u', 144,
+        'w', 113,
         '{', 221,
         '|', 275,
         '}', 222,
         '~', 271,
-        'F', 186,
-        'f', 186,
+        'F', 184,
+        'f', 184,
       );
       if (('\t' <= lookahead && lookahead <= '\r') ||
           lookahead == ' ') SKIP(201);
-      if (('0' <= lookahead && lookahead <= '9')) ADVANCE(371);
+      if (('0' <= lookahead && lookahead <= '9')) ADVANCE(370);
       END_STATE();
     case 202:
       if (eof) ADVANCE(204);
       ADVANCE_MAP(
-        '"', 358,
+        '"', 357,
         '#', 259,
         '&', 234,
-        '\'', 352,
+        '\'', 351,
         '(', 214,
         ')', 215,
         '*', 235,
@@ -3891,10 +3911,10 @@ static bool ts_lex(TSLexer *lexer, TSStateId state) {
         '/', 46,
         ':', 283,
         ';', 210,
-        '<', 297,
+        '<', 296,
         '=', 261,
         '>', 269,
-        '@', 87,
+        '@', 86,
         '[', 260,
         '\\', 192,
         ']', 267,
@@ -3908,15 +3928,15 @@ static bool ts_lex(TSLexer *lexer, TSStateId state) {
       if (('A' <= lookahead && lookahead <= 'Z') ||
           lookahead == '_' ||
           ('a' <= lookahead && lookahead <= 'z') ||
-          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(646);
+          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(645);
       END_STATE();
     case 203:
       if (eof) ADVANCE(204);
       ADVANCE_MAP(
-        '"', 358,
+        '"', 357,
         '#', 259,
         '&', 234,
-        '\'', 352,
+        '\'', 351,
         ')', 215,
         '*', 235,
         '+', 272,
@@ -3926,10 +3946,10 @@ static bool ts_lex(TSLexer *lexer, TSStateId state) {
         '/', 46,
         ':', 283,
         ';', 210,
-        '<', 297,
+        '<', 296,
         '=', 261,
         '>', 269,
-        '@', 87,
+        '@', 86,
         '[', 260,
         '\\', 192,
         ']', 267,
@@ -3943,31 +3963,31 @@ static bool ts_lex(TSLexer *lexer, TSStateId state) {
       if (('A' <= lookahead && lookahead <= 'Z') ||
           lookahead == '_' ||
           ('a' <= lookahead && lookahead <= 'z') ||
-          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(646);
+          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(645);
       END_STATE();
     case 204:
       ACCEPT_TOKEN(ts_builtin_sym_end);
       END_STATE();
     case 205:
       ACCEPT_TOKEN(anon_sym_ATimport);
-      if (lookahead == 'k') ADVANCE(666);
+      if (lookahead == 'k') ADVANCE(665);
       if (lookahead == '-' ||
-          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(703);
+          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(702);
       if (('A' <= lookahead && lookahead <= 'Z') ||
-          lookahead == '_') ADVANCE(704);
+          lookahead == '_') ADVANCE(703);
       END_STATE();
     case 206:
       ACCEPT_TOKEN(anon_sym_layer);
       END_STATE();
     case 207:
       ACCEPT_TOKEN(anon_sym_layer);
-      if (lookahead == '%') ADVANCE(432);
+      if (lookahead == '%') ADVANCE(431);
       if (('A' <= lookahead && lookahead <= 'Z') ||
-          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(417);
+          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(416);
       if (lookahead == '-' ||
           ('0' <= lookahead && lookahead <= '9') ||
           lookahead == '_' ||
-          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(646);
+          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(645);
       END_STATE();
     case 208:
       ACCEPT_TOKEN(anon_sym_layer);
@@ -3976,7 +3996,7 @@ static bool ts_lex(TSLexer *lexer, TSStateId state) {
           ('A' <= lookahead && lookahead <= 'Z') ||
           lookahead == '_' ||
           ('a' <= lookahead && lookahead <= 'z') ||
-          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(646);
+          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(645);
       END_STATE();
     case 209:
       ACCEPT_TOKEN(anon_sym_COMMA);
@@ -3989,13 +4009,13 @@ static bool ts_lex(TSLexer *lexer, TSStateId state) {
       END_STATE();
     case 212:
       ACCEPT_TOKEN(anon_sym_supports);
-      if (lookahead == '%') ADVANCE(432);
+      if (lookahead == '%') ADVANCE(431);
       if (('A' <= lookahead && lookahead <= 'Z') ||
-          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(417);
+          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(416);
       if (lookahead == '-' ||
           ('0' <= lookahead && lookahead <= '9') ||
           lookahead == '_' ||
-          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(646);
+          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(645);
       END_STATE();
     case 213:
       ACCEPT_TOKEN(anon_sym_supports);
@@ -4004,7 +4024,7 @@ static bool ts_lex(TSLexer *lexer, TSStateId state) {
           ('A' <= lookahead && lookahead <= 'Z') ||
           lookahead == '_' ||
           ('a' <= lookahead && lookahead <= 'z') ||
-          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(646);
+          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(645);
       END_STATE();
     case 214:
       ACCEPT_TOKEN(anon_sym_LPAREN);
@@ -4014,43 +4034,43 @@ static bool ts_lex(TSLexer *lexer, TSStateId state) {
       END_STATE();
     case 216:
       ACCEPT_TOKEN(anon_sym_ATmedia);
-      if (lookahead == 'k') ADVANCE(666);
+      if (lookahead == 'k') ADVANCE(665);
       if (lookahead == '-' ||
-          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(703);
+          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(702);
       if (('A' <= lookahead && lookahead <= 'Z') ||
-          lookahead == '_') ADVANCE(704);
+          lookahead == '_') ADVANCE(703);
       END_STATE();
     case 217:
       ACCEPT_TOKEN(anon_sym_ATcharset);
-      if (lookahead == 'k') ADVANCE(666);
+      if (lookahead == 'k') ADVANCE(665);
       if (lookahead == '-' ||
-          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(703);
+          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(702);
       if (('A' <= lookahead && lookahead <= 'Z') ||
-          lookahead == '_') ADVANCE(704);
+          lookahead == '_') ADVANCE(703);
       END_STATE();
     case 218:
       ACCEPT_TOKEN(anon_sym_ATnamespace);
-      if (lookahead == 'k') ADVANCE(666);
+      if (lookahead == 'k') ADVANCE(665);
       if (lookahead == '-' ||
-          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(703);
+          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(702);
       if (('A' <= lookahead && lookahead <= 'Z') ||
-          lookahead == '_') ADVANCE(704);
+          lookahead == '_') ADVANCE(703);
       END_STATE();
     case 219:
       ACCEPT_TOKEN(anon_sym_ATkeyframes);
-      if (lookahead == 'k') ADVANCE(666);
+      if (lookahead == 'k') ADVANCE(665);
       if (lookahead == '-' ||
-          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(703);
+          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(702);
       if (('A' <= lookahead && lookahead <= 'Z') ||
-          lookahead == '_') ADVANCE(704);
+          lookahead == '_') ADVANCE(703);
       END_STATE();
     case 220:
       ACCEPT_TOKEN(aux_sym_keyframes_statement_token1);
-      if (lookahead == 'k') ADVANCE(666);
+      if (lookahead == 'k') ADVANCE(665);
       if (lookahead == '-' ||
-          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(703);
+          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(702);
       if (('A' <= lookahead && lookahead <= 'Z') ||
-          lookahead == '_') ADVANCE(704);
+          lookahead == '_') ADVANCE(703);
       END_STATE();
     case 221:
       ACCEPT_TOKEN(anon_sym_LBRACE);
@@ -4066,19 +4086,19 @@ static bool ts_lex(TSLexer *lexer, TSStateId state) {
       END_STATE();
     case 225:
       ACCEPT_TOKEN(anon_sym_ATsupports);
-      if (lookahead == 'k') ADVANCE(666);
+      if (lookahead == 'k') ADVANCE(665);
       if (lookahead == '-' ||
-          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(703);
+          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(702);
       if (('A' <= lookahead && lookahead <= 'Z') ||
-          lookahead == '_') ADVANCE(704);
+          lookahead == '_') ADVANCE(703);
       END_STATE();
     case 226:
       ACCEPT_TOKEN(anon_sym_ATscope);
-      if (lookahead == 'k') ADVANCE(666);
+      if (lookahead == 'k') ADVANCE(665);
       if (lookahead == '-' ||
-          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(703);
+          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(702);
       if (('A' <= lookahead && lookahead <= 'Z') ||
-          lookahead == '_') ADVANCE(704);
+          lookahead == '_') ADVANCE(703);
       END_STATE();
     case 227:
       ACCEPT_TOKEN(anon_sym_LPAREN2);
@@ -4088,15 +4108,15 @@ static bool ts_lex(TSLexer *lexer, TSStateId state) {
       END_STATE();
     case 229:
       ACCEPT_TOKEN(anon_sym_ATcontainer);
-      if (lookahead == 'k') ADVANCE(666);
+      if (lookahead == 'k') ADVANCE(665);
       if (lookahead == '-' ||
-          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(703);
+          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(702);
       if (('A' <= lookahead && lookahead <= 'Z') ||
-          lookahead == '_') ADVANCE(704);
+          lookahead == '_') ADVANCE(703);
       END_STATE();
     case 230:
       ACCEPT_TOKEN(sym__dotted_name);
-      if (lookahead == '.') ADVANCE(711);
+      if (lookahead == '.') ADVANCE(710);
       if (lookahead == '-' ||
           ('0' <= lookahead && lookahead <= '9') ||
           ('A' <= lookahead && lookahead <= 'Z') ||
@@ -4114,11 +4134,11 @@ static bool ts_lex(TSLexer *lexer, TSStateId state) {
       END_STATE();
     case 232:
       ACCEPT_TOKEN(sym_page_selector);
-      if (lookahead == ':') ADVANCE(86);
+      if (lookahead == ':') ADVANCE(85);
       END_STATE();
     case 233:
       ACCEPT_TOKEN(sym_page_selector);
-      if (lookahead == ':') ADVANCE(713);
+      if (lookahead == ':') ADVANCE(712);
       END_STATE();
     case 234:
       ACCEPT_TOKEN(sym_nesting_selector);
@@ -4131,7 +4151,7 @@ static bool ts_lex(TSLexer *lexer, TSStateId state) {
       END_STATE();
     case 237:
       ACCEPT_TOKEN(anon_sym_DOT);
-      if (('0' <= lookahead && lookahead <= '9')) ADVANCE(379);
+      if (('0' <= lookahead && lookahead <= '9')) ADVANCE(378);
       END_STATE();
     case 238:
       ACCEPT_TOKEN(anon_sym_has);
@@ -4143,43 +4163,43 @@ static bool ts_lex(TSLexer *lexer, TSStateId state) {
           ('A' <= lookahead && lookahead <= 'Z') ||
           lookahead == '_' ||
           ('a' <= lookahead && lookahead <= 'z') ||
-          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(646);
+          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(645);
       END_STATE();
     case 240:
       ACCEPT_TOKEN(anon_sym_not);
       END_STATE();
     case 241:
       ACCEPT_TOKEN(anon_sym_not);
-      if (lookahead == '%') ADVANCE(432);
+      if (lookahead == '%') ADVANCE(431);
       if (('A' <= lookahead && lookahead <= 'Z') ||
-          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(417);
+          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(416);
       if (lookahead == '-' ||
           ('0' <= lookahead && lookahead <= '9') ||
           lookahead == '_' ||
-          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(646);
+          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(645);
       END_STATE();
     case 242:
       ACCEPT_TOKEN(anon_sym_not);
-      if (lookahead == '.') ADVANCE(711);
+      if (lookahead == '.') ADVANCE(710);
       if (lookahead == '/') ADVANCE(199);
-      if (lookahead == ':') ADVANCE(713);
+      if (lookahead == ':') ADVANCE(712);
       if (('-' <= lookahead && lookahead <= '9') ||
           ('A' <= lookahead && lookahead <= 'Z') ||
           lookahead == '_' ||
-          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(490);
-      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(565);
-      if ((!eof && set_contains(sym_plain_value_character_set_2, 10, lookahead))) ADVANCE(727);
+          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(489);
+      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(564);
+      if ((!eof && set_contains(sym_plain_value_character_set_2, 10, lookahead))) ADVANCE(726);
       END_STATE();
     case 243:
       ACCEPT_TOKEN(anon_sym_not);
       if (lookahead == '.') ADVANCE(58);
-      if (lookahead == ':') ADVANCE(86);
+      if (lookahead == ':') ADVANCE(85);
       if (lookahead == '-' ||
           ('0' <= lookahead && lookahead <= '9') ||
           ('A' <= lookahead && lookahead <= 'Z') ||
           lookahead == '_' ||
-          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(533);
-      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(646);
+          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(532);
+      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(645);
       END_STATE();
     case 244:
       ACCEPT_TOKEN(anon_sym_not);
@@ -4189,8 +4209,8 @@ static bool ts_lex(TSLexer *lexer, TSStateId state) {
           ('A' <= lookahead && lookahead <= 'Z') ||
           lookahead == '_' ||
           ('a' <= lookahead && lookahead <= 'z') ||
-          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(565);
-      if ((!eof && set_contains(sym_plain_value_character_set_2, 10, lookahead))) ADVANCE(727);
+          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(564);
+      if ((!eof && set_contains(sym_plain_value_character_set_2, 10, lookahead))) ADVANCE(726);
       END_STATE();
     case 245:
       ACCEPT_TOKEN(anon_sym_not);
@@ -4199,7 +4219,7 @@ static bool ts_lex(TSLexer *lexer, TSStateId state) {
           ('A' <= lookahead && lookahead <= 'Z') ||
           lookahead == '_' ||
           ('a' <= lookahead && lookahead <= 'z') ||
-          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(646);
+          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(645);
       END_STATE();
     case 246:
       ACCEPT_TOKEN(anon_sym_is);
@@ -4211,7 +4231,7 @@ static bool ts_lex(TSLexer *lexer, TSStateId state) {
           ('A' <= lookahead && lookahead <= 'Z') ||
           lookahead == '_' ||
           ('a' <= lookahead && lookahead <= 'z') ||
-          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(646);
+          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(645);
       END_STATE();
     case 248:
       ACCEPT_TOKEN(anon_sym_where);
@@ -4223,20 +4243,20 @@ static bool ts_lex(TSLexer *lexer, TSStateId state) {
           ('A' <= lookahead && lookahead <= 'Z') ||
           lookahead == '_' ||
           ('a' <= lookahead && lookahead <= 'z') ||
-          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(646);
+          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(645);
       END_STATE();
     case 250:
       ACCEPT_TOKEN(anon_sym_host);
-      if (lookahead == '-') ADVANCE(91);
+      if (lookahead == '-') ADVANCE(90);
       END_STATE();
     case 251:
       ACCEPT_TOKEN(anon_sym_host);
-      if (lookahead == '-') ADVANCE(576);
+      if (lookahead == '-') ADVANCE(575);
       if (('0' <= lookahead && lookahead <= '9') ||
           ('A' <= lookahead && lookahead <= 'Z') ||
           lookahead == '_' ||
           ('a' <= lookahead && lookahead <= 'z') ||
-          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(646);
+          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(645);
       END_STATE();
     case 252:
       ACCEPT_TOKEN(anon_sym_host_DASHcontext);
@@ -4248,7 +4268,7 @@ static bool ts_lex(TSLexer *lexer, TSStateId state) {
           ('A' <= lookahead && lookahead <= 'Z') ||
           lookahead == '_' ||
           ('a' <= lookahead && lookahead <= 'z') ||
-          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(646);
+          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(645);
       END_STATE();
     case 254:
       ACCEPT_TOKEN(anon_sym_nth_DASHchild);
@@ -4260,7 +4280,7 @@ static bool ts_lex(TSLexer *lexer, TSStateId state) {
           ('A' <= lookahead && lookahead <= 'Z') ||
           lookahead == '_' ||
           ('a' <= lookahead && lookahead <= 'z') ||
-          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(646);
+          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(645);
       END_STATE();
     case 256:
       ACCEPT_TOKEN(anon_sym_nth_DASHlast_DASHchild);
@@ -4272,7 +4292,7 @@ static bool ts_lex(TSLexer *lexer, TSStateId state) {
           ('A' <= lookahead && lookahead <= 'Z') ||
           lookahead == '_' ||
           ('a' <= lookahead && lookahead <= 'z') ||
-          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(646);
+          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(645);
       END_STATE();
     case 258:
       ACCEPT_TOKEN(anon_sym_COLON_COLON);
@@ -4309,7 +4329,7 @@ static bool ts_lex(TSLexer *lexer, TSStateId state) {
       END_STATE();
     case 269:
       ACCEPT_TOKEN(anon_sym_GT);
-      if (lookahead == '=') ADVANCE(299);
+      if (lookahead == '=') ADVANCE(298);
       END_STATE();
     case 270:
       ACCEPT_TOKEN(anon_sym_TILDE);
@@ -4326,7 +4346,7 @@ static bool ts_lex(TSLexer *lexer, TSStateId state) {
       if (lookahead == '.') ADVANCE(189);
       if (lookahead == 'E' ||
           lookahead == 'e') ADVANCE(62);
-      if (('0' <= lookahead && lookahead <= '9')) ADVANCE(371);
+      if (('0' <= lookahead && lookahead <= '9')) ADVANCE(370);
       END_STATE();
     case 274:
       ACCEPT_TOKEN(anon_sym_PIPE);
@@ -4348,7 +4368,7 @@ static bool ts_lex(TSLexer *lexer, TSStateId state) {
       ACCEPT_TOKEN(anon_sym_of);
       if (lookahead == '%' ||
           ('A' <= lookahead && lookahead <= 'Z') ||
-          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(432);
+          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(431);
       END_STATE();
     case 280:
       ACCEPT_TOKEN(sym__nth_functional_notation);
@@ -4371,96 +4391,88 @@ static bool ts_lex(TSLexer *lexer, TSStateId state) {
       ACCEPT_TOKEN(sym_important);
       END_STATE();
     case 285:
-      ACCEPT_TOKEN(sym_important);
-      if (lookahead == '-' ||
-          ('0' <= lookahead && lookahead <= '9') ||
-          ('A' <= lookahead && lookahead <= 'Z') ||
-          lookahead == '_' ||
-          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(737);
+      ACCEPT_TOKEN(anon_sym_style);
       END_STATE();
     case 286:
       ACCEPT_TOKEN(anon_sym_style);
+      if (lookahead == '%') ADVANCE(431);
+      if (('A' <= lookahead && lookahead <= 'Z') ||
+          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(416);
+      if (lookahead == '-' ||
+          ('0' <= lookahead && lookahead <= '9') ||
+          lookahead == '_' ||
+          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(645);
       END_STATE();
     case 287:
       ACCEPT_TOKEN(anon_sym_style);
-      if (lookahead == '%') ADVANCE(432);
-      if (('A' <= lookahead && lookahead <= 'Z') ||
-          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(417);
-      if (lookahead == '-' ||
-          ('0' <= lookahead && lookahead <= '9') ||
+      if (lookahead == '.') ADVANCE(710);
+      if (lookahead == '/') ADVANCE(199);
+      if (lookahead == ':') ADVANCE(712);
+      if (('-' <= lookahead && lookahead <= '9') ||
+          ('A' <= lookahead && lookahead <= 'Z') ||
           lookahead == '_' ||
-          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(646);
+          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(489);
+      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(564);
+      if ((!eof && set_contains(sym_plain_value_character_set_2, 10, lookahead))) ADVANCE(726);
       END_STATE();
     case 288:
       ACCEPT_TOKEN(anon_sym_style);
-      if (lookahead == '.') ADVANCE(711);
-      if (lookahead == '/') ADVANCE(199);
-      if (lookahead == ':') ADVANCE(713);
-      if (('-' <= lookahead && lookahead <= '9') ||
+      if (lookahead == '.') ADVANCE(58);
+      if (lookahead == ':') ADVANCE(85);
+      if (lookahead == '-' ||
+          ('0' <= lookahead && lookahead <= '9') ||
           ('A' <= lookahead && lookahead <= 'Z') ||
           lookahead == '_' ||
-          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(490);
-      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(565);
-      if ((!eof && set_contains(sym_plain_value_character_set_2, 10, lookahead))) ADVANCE(727);
+          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(532);
+      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(645);
       END_STATE();
     case 289:
       ACCEPT_TOKEN(anon_sym_style);
-      if (lookahead == '.') ADVANCE(58);
-      if (lookahead == ':') ADVANCE(86);
+      if (lookahead == '/') ADVANCE(199);
       if (lookahead == '-' ||
           ('0' <= lookahead && lookahead <= '9') ||
           ('A' <= lookahead && lookahead <= 'Z') ||
           lookahead == '_' ||
-          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(533);
-      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(646);
+          ('a' <= lookahead && lookahead <= 'z') ||
+          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(564);
+      if ((!eof && set_contains(sym_plain_value_character_set_2, 10, lookahead))) ADVANCE(726);
       END_STATE();
     case 290:
       ACCEPT_TOKEN(anon_sym_style);
-      if (lookahead == '/') ADVANCE(199);
       if (lookahead == '-' ||
           ('0' <= lookahead && lookahead <= '9') ||
           ('A' <= lookahead && lookahead <= 'Z') ||
           lookahead == '_' ||
           ('a' <= lookahead && lookahead <= 'z') ||
-          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(565);
-      if ((!eof && set_contains(sym_plain_value_character_set_2, 10, lookahead))) ADVANCE(727);
+          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(645);
       END_STATE();
     case 291:
-      ACCEPT_TOKEN(anon_sym_style);
-      if (lookahead == '-' ||
-          ('0' <= lookahead && lookahead <= '9') ||
-          ('A' <= lookahead && lookahead <= 'Z') ||
-          lookahead == '_' ||
-          ('a' <= lookahead && lookahead <= 'z') ||
-          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(646);
+      ACCEPT_TOKEN(anon_sym_scroll_DASHstate);
       END_STATE();
     case 292:
       ACCEPT_TOKEN(anon_sym_scroll_DASHstate);
-      END_STATE();
-    case 293:
-      ACCEPT_TOKEN(anon_sym_scroll_DASHstate);
-      if (lookahead == '.') ADVANCE(711);
+      if (lookahead == '.') ADVANCE(710);
       if (lookahead == '/') ADVANCE(199);
-      if (lookahead == ':') ADVANCE(713);
+      if (lookahead == ':') ADVANCE(712);
       if (('-' <= lookahead && lookahead <= '9') ||
           ('A' <= lookahead && lookahead <= 'Z') ||
           lookahead == '_' ||
-          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(490);
-      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(565);
-      if ((!eof && set_contains(sym_plain_value_character_set_2, 10, lookahead))) ADVANCE(727);
+          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(489);
+      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(564);
+      if ((!eof && set_contains(sym_plain_value_character_set_2, 10, lookahead))) ADVANCE(726);
       END_STATE();
-    case 294:
+    case 293:
       ACCEPT_TOKEN(anon_sym_scroll_DASHstate);
       if (lookahead == '.') ADVANCE(58);
-      if (lookahead == ':') ADVANCE(86);
+      if (lookahead == ':') ADVANCE(85);
       if (lookahead == '-' ||
           ('0' <= lookahead && lookahead <= '9') ||
           ('A' <= lookahead && lookahead <= 'Z') ||
           lookahead == '_' ||
-          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(533);
-      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(646);
+          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(532);
+      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(645);
       END_STATE();
-    case 295:
+    case 294:
       ACCEPT_TOKEN(anon_sym_scroll_DASHstate);
       if (lookahead == '/') ADVANCE(199);
       if (lookahead == '-' ||
@@ -4468,199 +4480,199 @@ static bool ts_lex(TSLexer *lexer, TSStateId state) {
           ('A' <= lookahead && lookahead <= 'Z') ||
           lookahead == '_' ||
           ('a' <= lookahead && lookahead <= 'z') ||
-          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(565);
-      if ((!eof && set_contains(sym_plain_value_character_set_2, 10, lookahead))) ADVANCE(727);
+          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(564);
+      if ((!eof && set_contains(sym_plain_value_character_set_2, 10, lookahead))) ADVANCE(726);
       END_STATE();
-    case 296:
+    case 295:
       ACCEPT_TOKEN(anon_sym_scroll_DASHstate);
       if (lookahead == '-' ||
           ('0' <= lookahead && lookahead <= '9') ||
           ('A' <= lookahead && lookahead <= 'Z') ||
           lookahead == '_' ||
           ('a' <= lookahead && lookahead <= 'z') ||
-          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(646);
+          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(645);
+      END_STATE();
+    case 296:
+      ACCEPT_TOKEN(anon_sym_LT);
+      if (lookahead == '=') ADVANCE(297);
       END_STATE();
     case 297:
-      ACCEPT_TOKEN(anon_sym_LT);
-      if (lookahead == '=') ADVANCE(298);
-      END_STATE();
-    case 298:
       ACCEPT_TOKEN(anon_sym_LT_EQ);
       END_STATE();
-    case 299:
+    case 298:
       ACCEPT_TOKEN(anon_sym_GT_EQ);
+      END_STATE();
+    case 299:
+      ACCEPT_TOKEN(anon_sym_SLASH);
+      if (lookahead == '*') ADVANCE(49);
       END_STATE();
     case 300:
       ACCEPT_TOKEN(anon_sym_SLASH);
       if (lookahead == '*') ADVANCE(49);
+      if (lookahead == '/') ADVANCE(704);
+      if ((!eof && set_contains(sym_plain_value_character_set_2, 10, lookahead))) ADVANCE(71);
       END_STATE();
     case 301:
-      ACCEPT_TOKEN(anon_sym_SLASH);
-      if (lookahead == '*') ADVANCE(49);
-      if (lookahead == '/') ADVANCE(705);
-      if ((!eof && set_contains(sym_plain_value_character_set_2, 10, lookahead))) ADVANCE(71);
+      ACCEPT_TOKEN(anon_sym_and);
       END_STATE();
     case 302:
       ACCEPT_TOKEN(anon_sym_and);
+      if (lookahead == '.') ADVANCE(710);
+      if (lookahead == '/') ADVANCE(199);
+      if (('-' <= lookahead && lookahead <= '9') ||
+          ('A' <= lookahead && lookahead <= 'Z') ||
+          lookahead == '_' ||
+          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(498);
+      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(564);
+      if ((!eof && set_contains(sym_plain_value_character_set_2, 10, lookahead))) ADVANCE(726);
       END_STATE();
     case 303:
       ACCEPT_TOKEN(anon_sym_and);
-      if (lookahead == '.') ADVANCE(711);
-      if (lookahead == '/') ADVANCE(199);
-      if (('-' <= lookahead && lookahead <= '9') ||
+      if (lookahead == '.') ADVANCE(58);
+      if (lookahead == ':') ADVANCE(85);
+      if (lookahead == '-' ||
+          ('0' <= lookahead && lookahead <= '9') ||
           ('A' <= lookahead && lookahead <= 'Z') ||
           lookahead == '_' ||
-          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(499);
-      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(565);
-      if ((!eof && set_contains(sym_plain_value_character_set_2, 10, lookahead))) ADVANCE(727);
+          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(532);
+      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(645);
       END_STATE();
     case 304:
       ACCEPT_TOKEN(anon_sym_and);
-      if (lookahead == '.') ADVANCE(58);
-      if (lookahead == ':') ADVANCE(86);
-      if (lookahead == '-' ||
-          ('0' <= lookahead && lookahead <= '9') ||
-          ('A' <= lookahead && lookahead <= 'Z') ||
-          lookahead == '_' ||
-          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(533);
-      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(646);
-      END_STATE();
-    case 305:
-      ACCEPT_TOKEN(anon_sym_and);
       if (lookahead == '-' ||
           ('0' <= lookahead && lookahead <= '9') ||
           ('A' <= lookahead && lookahead <= 'Z') ||
           lookahead == '_' ||
           ('a' <= lookahead && lookahead <= 'z') ||
-          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(646);
+          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(645);
+      END_STATE();
+    case 305:
+      ACCEPT_TOKEN(anon_sym_or);
       END_STATE();
     case 306:
       ACCEPT_TOKEN(anon_sym_or);
+      if (lookahead == '.') ADVANCE(710);
+      if (lookahead == '/') ADVANCE(199);
+      if (('-' <= lookahead && lookahead <= '9') ||
+          ('A' <= lookahead && lookahead <= 'Z') ||
+          lookahead == '_' ||
+          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(498);
+      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(564);
+      if ((!eof && set_contains(sym_plain_value_character_set_2, 10, lookahead))) ADVANCE(726);
       END_STATE();
     case 307:
       ACCEPT_TOKEN(anon_sym_or);
-      if (lookahead == '.') ADVANCE(711);
-      if (lookahead == '/') ADVANCE(199);
-      if (('-' <= lookahead && lookahead <= '9') ||
+      if (lookahead == '.') ADVANCE(58);
+      if (lookahead == ':') ADVANCE(85);
+      if (lookahead == '-' ||
+          ('0' <= lookahead && lookahead <= '9') ||
           ('A' <= lookahead && lookahead <= 'Z') ||
           lookahead == '_' ||
-          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(499);
-      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(565);
-      if ((!eof && set_contains(sym_plain_value_character_set_2, 10, lookahead))) ADVANCE(727);
+          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(532);
+      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(645);
       END_STATE();
     case 308:
       ACCEPT_TOKEN(anon_sym_or);
-      if (lookahead == '.') ADVANCE(58);
-      if (lookahead == ':') ADVANCE(86);
-      if (lookahead == '-' ||
-          ('0' <= lookahead && lookahead <= '9') ||
-          ('A' <= lookahead && lookahead <= 'Z') ||
-          lookahead == '_' ||
-          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(533);
-      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(646);
-      END_STATE();
-    case 309:
-      ACCEPT_TOKEN(anon_sym_or);
       if (lookahead == '-' ||
           ('0' <= lookahead && lookahead <= '9') ||
           ('A' <= lookahead && lookahead <= 'Z') ||
           lookahead == '_' ||
           ('a' <= lookahead && lookahead <= 'z') ||
-          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(646);
+          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(645);
+      END_STATE();
+    case 309:
+      ACCEPT_TOKEN(anon_sym_only);
       END_STATE();
     case 310:
       ACCEPT_TOKEN(anon_sym_only);
+      if (lookahead == '%') ADVANCE(431);
+      if (('A' <= lookahead && lookahead <= 'Z') ||
+          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(416);
+      if (lookahead == '-' ||
+          ('0' <= lookahead && lookahead <= '9') ||
+          lookahead == '_' ||
+          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(645);
       END_STATE();
     case 311:
       ACCEPT_TOKEN(anon_sym_only);
-      if (lookahead == '%') ADVANCE(432);
-      if (('A' <= lookahead && lookahead <= 'Z') ||
-          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(417);
-      if (lookahead == '-' ||
-          ('0' <= lookahead && lookahead <= '9') ||
+      if (lookahead == '.') ADVANCE(710);
+      if (lookahead == '/') ADVANCE(199);
+      if (lookahead == ':') ADVANCE(712);
+      if (('-' <= lookahead && lookahead <= '9') ||
+          ('A' <= lookahead && lookahead <= 'Z') ||
           lookahead == '_' ||
-          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(646);
+          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(489);
+      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(564);
+      if ((!eof && set_contains(sym_plain_value_character_set_2, 10, lookahead))) ADVANCE(726);
       END_STATE();
     case 312:
       ACCEPT_TOKEN(anon_sym_only);
-      if (lookahead == '.') ADVANCE(711);
-      if (lookahead == '/') ADVANCE(199);
-      if (lookahead == ':') ADVANCE(713);
-      if (('-' <= lookahead && lookahead <= '9') ||
+      if (lookahead == '.') ADVANCE(58);
+      if (lookahead == ':') ADVANCE(85);
+      if (lookahead == '-' ||
+          ('0' <= lookahead && lookahead <= '9') ||
           ('A' <= lookahead && lookahead <= 'Z') ||
           lookahead == '_' ||
-          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(490);
-      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(565);
-      if ((!eof && set_contains(sym_plain_value_character_set_2, 10, lookahead))) ADVANCE(727);
+          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(532);
+      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(645);
       END_STATE();
     case 313:
       ACCEPT_TOKEN(anon_sym_only);
-      if (lookahead == '.') ADVANCE(58);
-      if (lookahead == ':') ADVANCE(86);
+      if (lookahead == '/') ADVANCE(199);
       if (lookahead == '-' ||
           ('0' <= lookahead && lookahead <= '9') ||
           ('A' <= lookahead && lookahead <= 'Z') ||
           lookahead == '_' ||
-          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(533);
-      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(646);
+          ('a' <= lookahead && lookahead <= 'z') ||
+          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(564);
+      if ((!eof && set_contains(sym_plain_value_character_set_2, 10, lookahead))) ADVANCE(726);
       END_STATE();
     case 314:
       ACCEPT_TOKEN(anon_sym_only);
-      if (lookahead == '/') ADVANCE(199);
       if (lookahead == '-' ||
           ('0' <= lookahead && lookahead <= '9') ||
           ('A' <= lookahead && lookahead <= 'Z') ||
           lookahead == '_' ||
           ('a' <= lookahead && lookahead <= 'z') ||
-          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(565);
-      if ((!eof && set_contains(sym_plain_value_character_set_2, 10, lookahead))) ADVANCE(727);
+          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(645);
       END_STATE();
     case 315:
-      ACCEPT_TOKEN(anon_sym_only);
-      if (lookahead == '-' ||
-          ('0' <= lookahead && lookahead <= '9') ||
-          ('A' <= lookahead && lookahead <= 'Z') ||
-          lookahead == '_' ||
-          ('a' <= lookahead && lookahead <= 'z') ||
-          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(646);
+      ACCEPT_TOKEN(anon_sym_selector);
       END_STATE();
     case 316:
       ACCEPT_TOKEN(anon_sym_selector);
+      if (lookahead == '%') ADVANCE(431);
+      if (('A' <= lookahead && lookahead <= 'Z') ||
+          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(416);
+      if (lookahead == '-' ||
+          ('0' <= lookahead && lookahead <= '9') ||
+          lookahead == '_' ||
+          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(645);
       END_STATE();
     case 317:
       ACCEPT_TOKEN(anon_sym_selector);
-      if (lookahead == '%') ADVANCE(432);
-      if (('A' <= lookahead && lookahead <= 'Z') ||
-          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(417);
-      if (lookahead == '-' ||
-          ('0' <= lookahead && lookahead <= '9') ||
-          lookahead == '_' ||
-          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(646);
-      END_STATE();
-    case 318:
-      ACCEPT_TOKEN(anon_sym_selector);
-      if (lookahead == '.') ADVANCE(711);
+      if (lookahead == '.') ADVANCE(710);
       if (lookahead == '/') ADVANCE(199);
-      if (lookahead == ':') ADVANCE(713);
+      if (lookahead == ':') ADVANCE(712);
       if (('-' <= lookahead && lookahead <= '9') ||
           ('A' <= lookahead && lookahead <= 'Z') ||
           lookahead == '_' ||
-          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(490);
-      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(565);
-      if ((!eof && set_contains(sym_plain_value_character_set_2, 10, lookahead))) ADVANCE(727);
+          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(489);
+      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(564);
+      if ((!eof && set_contains(sym_plain_value_character_set_2, 10, lookahead))) ADVANCE(726);
       END_STATE();
-    case 319:
+    case 318:
       ACCEPT_TOKEN(anon_sym_selector);
       if (lookahead == '.') ADVANCE(58);
-      if (lookahead == ':') ADVANCE(86);
+      if (lookahead == ':') ADVANCE(85);
       if (lookahead == '-' ||
           ('0' <= lookahead && lookahead <= '9') ||
           ('A' <= lookahead && lookahead <= 'Z') ||
           lookahead == '_' ||
-          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(533);
-      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(646);
+          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(532);
+      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(645);
       END_STATE();
-    case 320:
+    case 319:
       ACCEPT_TOKEN(anon_sym_selector);
       if (lookahead == '/') ADVANCE(199);
       if (lookahead == '-' ||
@@ -4668,93 +4680,102 @@ static bool ts_lex(TSLexer *lexer, TSStateId state) {
           ('A' <= lookahead && lookahead <= 'Z') ||
           lookahead == '_' ||
           ('a' <= lookahead && lookahead <= 'z') ||
-          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(565);
-      if ((!eof && set_contains(sym_plain_value_character_set_2, 10, lookahead))) ADVANCE(727);
+          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(564);
+      if ((!eof && set_contains(sym_plain_value_character_set_2, 10, lookahead))) ADVANCE(726);
       END_STATE();
-    case 321:
+    case 320:
       ACCEPT_TOKEN(anon_sym_selector);
       if (lookahead == '-' ||
           ('0' <= lookahead && lookahead <= '9') ||
           ('A' <= lookahead && lookahead <= 'Z') ||
           lookahead == '_' ||
           ('a' <= lookahead && lookahead <= 'z') ||
-          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(646);
+          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(645);
+      END_STATE();
+    case 321:
+      ACCEPT_TOKEN(aux_sym_color_value_token1);
       END_STATE();
     case 322:
       ACCEPT_TOKEN(aux_sym_color_value_token1);
+      if (lookahead == '-') ADVANCE(190);
+      if (('0' <= lookahead && lookahead <= '9')) ADVANCE(379);
       END_STATE();
     case 323:
       ACCEPT_TOKEN(aux_sym_color_value_token1);
       if (lookahead == '-') ADVANCE(190);
-      if (('0' <= lookahead && lookahead <= '9')) ADVANCE(380);
+      if (('0' <= lookahead && lookahead <= '9')) ADVANCE(334);
+      if (('A' <= lookahead && lookahead <= 'F') ||
+          ('a' <= lookahead && lookahead <= 'f')) ADVANCE(321);
       END_STATE();
     case 324:
       ACCEPT_TOKEN(aux_sym_color_value_token1);
       if (lookahead == '-') ADVANCE(190);
       if (('0' <= lookahead && lookahead <= '9')) ADVANCE(335);
       if (('A' <= lookahead && lookahead <= 'F') ||
-          ('a' <= lookahead && lookahead <= 'f')) ADVANCE(322);
+          ('a' <= lookahead && lookahead <= 'f')) ADVANCE(340);
       END_STATE();
     case 325:
       ACCEPT_TOKEN(aux_sym_color_value_token1);
       if (lookahead == '-') ADVANCE(190);
       if (('0' <= lookahead && lookahead <= '9')) ADVANCE(336);
       if (('A' <= lookahead && lookahead <= 'F') ||
-          ('a' <= lookahead && lookahead <= 'f')) ADVANCE(341);
+          ('a' <= lookahead && lookahead <= 'f')) ADVANCE(342);
       END_STATE();
     case 326:
       ACCEPT_TOKEN(aux_sym_color_value_token1);
       if (lookahead == '-') ADVANCE(190);
       if (('0' <= lookahead && lookahead <= '9')) ADVANCE(337);
       if (('A' <= lookahead && lookahead <= 'F') ||
-          ('a' <= lookahead && lookahead <= 'f')) ADVANCE(343);
+          ('a' <= lookahead && lookahead <= 'f')) ADVANCE(344);
       END_STATE();
     case 327:
       ACCEPT_TOKEN(aux_sym_color_value_token1);
       if (lookahead == '-') ADVANCE(190);
       if (('0' <= lookahead && lookahead <= '9')) ADVANCE(338);
       if (('A' <= lookahead && lookahead <= 'F') ||
-          ('a' <= lookahead && lookahead <= 'f')) ADVANCE(345);
+          ('a' <= lookahead && lookahead <= 'f')) ADVANCE(346);
       END_STATE();
     case 328:
       ACCEPT_TOKEN(aux_sym_color_value_token1);
-      if (lookahead == '-') ADVANCE(190);
-      if (('0' <= lookahead && lookahead <= '9')) ADVANCE(339);
-      if (('A' <= lookahead && lookahead <= 'F') ||
-          ('a' <= lookahead && lookahead <= 'f')) ADVANCE(347);
+      if (lookahead == '.') ADVANCE(189);
+      if (lookahead == 'E' ||
+          lookahead == 'e') ADVANCE(62);
+      if (('0' <= lookahead && lookahead <= '9')) ADVANCE(370);
       END_STATE();
     case 329:
       ACCEPT_TOKEN(aux_sym_color_value_token1);
       if (lookahead == '.') ADVANCE(189);
       if (lookahead == 'E' ||
-          lookahead == 'e') ADVANCE(62);
-      if (('0' <= lookahead && lookahead <= '9')) ADVANCE(371);
+          lookahead == 'e') ADVANCE(322);
+      if (('A' <= lookahead && lookahead <= 'F') ||
+          ('a' <= lookahead && lookahead <= 'f')) ADVANCE(321);
+      if (('0' <= lookahead && lookahead <= '9')) ADVANCE(328);
       END_STATE();
     case 330:
       ACCEPT_TOKEN(aux_sym_color_value_token1);
       if (lookahead == '.') ADVANCE(189);
       if (lookahead == 'E' ||
-          lookahead == 'e') ADVANCE(323);
+          lookahead == 'e') ADVANCE(324);
       if (('A' <= lookahead && lookahead <= 'F') ||
-          ('a' <= lookahead && lookahead <= 'f')) ADVANCE(322);
-      if (('0' <= lookahead && lookahead <= '9')) ADVANCE(329);
+          ('a' <= lookahead && lookahead <= 'f')) ADVANCE(342);
+      if (('0' <= lookahead && lookahead <= '9')) ADVANCE(331);
       END_STATE();
     case 331:
       ACCEPT_TOKEN(aux_sym_color_value_token1);
       if (lookahead == '.') ADVANCE(189);
       if (lookahead == 'E' ||
-          lookahead == 'e') ADVANCE(325);
+          lookahead == 'e') ADVANCE(323);
       if (('A' <= lookahead && lookahead <= 'F') ||
-          ('a' <= lookahead && lookahead <= 'f')) ADVANCE(343);
-      if (('0' <= lookahead && lookahead <= '9')) ADVANCE(332);
+          ('a' <= lookahead && lookahead <= 'f')) ADVANCE(340);
+      if (('0' <= lookahead && lookahead <= '9')) ADVANCE(329);
       END_STATE();
     case 332:
       ACCEPT_TOKEN(aux_sym_color_value_token1);
       if (lookahead == '.') ADVANCE(189);
       if (lookahead == 'E' ||
-          lookahead == 'e') ADVANCE(324);
+          lookahead == 'e') ADVANCE(325);
       if (('A' <= lookahead && lookahead <= 'F') ||
-          ('a' <= lookahead && lookahead <= 'f')) ADVANCE(341);
+          ('a' <= lookahead && lookahead <= 'f')) ADVANCE(344);
       if (('0' <= lookahead && lookahead <= '9')) ADVANCE(330);
       END_STATE();
     case 333:
@@ -4763,252 +4784,251 @@ static bool ts_lex(TSLexer *lexer, TSStateId state) {
       if (lookahead == 'E' ||
           lookahead == 'e') ADVANCE(326);
       if (('A' <= lookahead && lookahead <= 'F') ||
-          ('a' <= lookahead && lookahead <= 'f')) ADVANCE(345);
-      if (('0' <= lookahead && lookahead <= '9')) ADVANCE(331);
+          ('a' <= lookahead && lookahead <= 'f')) ADVANCE(346);
+      if (('0' <= lookahead && lookahead <= '9')) ADVANCE(332);
       END_STATE();
     case 334:
       ACCEPT_TOKEN(aux_sym_color_value_token1);
-      if (lookahead == '.') ADVANCE(189);
-      if (lookahead == 'E' ||
-          lookahead == 'e') ADVANCE(327);
-      if (('A' <= lookahead && lookahead <= 'F') ||
-          ('a' <= lookahead && lookahead <= 'f')) ADVANCE(347);
-      if (('0' <= lookahead && lookahead <= '9')) ADVANCE(333);
+      if (('0' <= lookahead && lookahead <= '9')) ADVANCE(379);
       END_STATE();
     case 335:
       ACCEPT_TOKEN(aux_sym_color_value_token1);
-      if (('0' <= lookahead && lookahead <= '9')) ADVANCE(380);
+      if (('0' <= lookahead && lookahead <= '9')) ADVANCE(334);
+      if (('A' <= lookahead && lookahead <= 'F') ||
+          ('a' <= lookahead && lookahead <= 'f')) ADVANCE(321);
       END_STATE();
     case 336:
       ACCEPT_TOKEN(aux_sym_color_value_token1);
       if (('0' <= lookahead && lookahead <= '9')) ADVANCE(335);
       if (('A' <= lookahead && lookahead <= 'F') ||
-          ('a' <= lookahead && lookahead <= 'f')) ADVANCE(322);
+          ('a' <= lookahead && lookahead <= 'f')) ADVANCE(340);
       END_STATE();
     case 337:
       ACCEPT_TOKEN(aux_sym_color_value_token1);
       if (('0' <= lookahead && lookahead <= '9')) ADVANCE(336);
       if (('A' <= lookahead && lookahead <= 'F') ||
-          ('a' <= lookahead && lookahead <= 'f')) ADVANCE(341);
+          ('a' <= lookahead && lookahead <= 'f')) ADVANCE(342);
       END_STATE();
     case 338:
       ACCEPT_TOKEN(aux_sym_color_value_token1);
       if (('0' <= lookahead && lookahead <= '9')) ADVANCE(337);
       if (('A' <= lookahead && lookahead <= 'F') ||
-          ('a' <= lookahead && lookahead <= 'f')) ADVANCE(343);
+          ('a' <= lookahead && lookahead <= 'f')) ADVANCE(344);
       END_STATE();
     case 339:
       ACCEPT_TOKEN(aux_sym_color_value_token1);
       if (('0' <= lookahead && lookahead <= '9')) ADVANCE(338);
       if (('A' <= lookahead && lookahead <= 'F') ||
-          ('a' <= lookahead && lookahead <= 'f')) ADVANCE(345);
+          ('a' <= lookahead && lookahead <= 'f')) ADVANCE(346);
       END_STATE();
     case 340:
       ACCEPT_TOKEN(aux_sym_color_value_token1);
-      if (('0' <= lookahead && lookahead <= '9')) ADVANCE(339);
-      if (('A' <= lookahead && lookahead <= 'F') ||
-          ('a' <= lookahead && lookahead <= 'f')) ADVANCE(347);
+      if (('0' <= lookahead && lookahead <= '9') ||
+          ('A' <= lookahead && lookahead <= 'F') ||
+          ('a' <= lookahead && lookahead <= 'f')) ADVANCE(321);
       END_STATE();
     case 341:
       ACCEPT_TOKEN(aux_sym_color_value_token1);
       if (('0' <= lookahead && lookahead <= '9') ||
           ('A' <= lookahead && lookahead <= 'F') ||
-          ('a' <= lookahead && lookahead <= 'f')) ADVANCE(322);
+          ('a' <= lookahead && lookahead <= 'f')) ADVANCE(350);
+      if (lookahead == '-' ||
+          ('G' <= lookahead && lookahead <= 'Z') ||
+          lookahead == '_' ||
+          ('g' <= lookahead && lookahead <= 'z') ||
+          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(645);
       END_STATE();
     case 342:
       ACCEPT_TOKEN(aux_sym_color_value_token1);
       if (('0' <= lookahead && lookahead <= '9') ||
           ('A' <= lookahead && lookahead <= 'F') ||
-          ('a' <= lookahead && lookahead <= 'f')) ADVANCE(351);
-      if (lookahead == '-' ||
-          ('G' <= lookahead && lookahead <= 'Z') ||
-          lookahead == '_' ||
-          ('g' <= lookahead && lookahead <= 'z') ||
-          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(646);
+          ('a' <= lookahead && lookahead <= 'f')) ADVANCE(340);
       END_STATE();
     case 343:
       ACCEPT_TOKEN(aux_sym_color_value_token1);
       if (('0' <= lookahead && lookahead <= '9') ||
           ('A' <= lookahead && lookahead <= 'F') ||
           ('a' <= lookahead && lookahead <= 'f')) ADVANCE(341);
+      if (lookahead == '-' ||
+          ('G' <= lookahead && lookahead <= 'Z') ||
+          lookahead == '_' ||
+          ('g' <= lookahead && lookahead <= 'z') ||
+          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(645);
       END_STATE();
     case 344:
       ACCEPT_TOKEN(aux_sym_color_value_token1);
       if (('0' <= lookahead && lookahead <= '9') ||
           ('A' <= lookahead && lookahead <= 'F') ||
           ('a' <= lookahead && lookahead <= 'f')) ADVANCE(342);
-      if (lookahead == '-' ||
-          ('G' <= lookahead && lookahead <= 'Z') ||
-          lookahead == '_' ||
-          ('g' <= lookahead && lookahead <= 'z') ||
-          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(646);
       END_STATE();
     case 345:
       ACCEPT_TOKEN(aux_sym_color_value_token1);
       if (('0' <= lookahead && lookahead <= '9') ||
           ('A' <= lookahead && lookahead <= 'F') ||
           ('a' <= lookahead && lookahead <= 'f')) ADVANCE(343);
+      if (lookahead == '-' ||
+          ('G' <= lookahead && lookahead <= 'Z') ||
+          lookahead == '_' ||
+          ('g' <= lookahead && lookahead <= 'z') ||
+          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(645);
       END_STATE();
     case 346:
       ACCEPT_TOKEN(aux_sym_color_value_token1);
       if (('0' <= lookahead && lookahead <= '9') ||
           ('A' <= lookahead && lookahead <= 'F') ||
           ('a' <= lookahead && lookahead <= 'f')) ADVANCE(344);
-      if (lookahead == '-' ||
-          ('G' <= lookahead && lookahead <= 'Z') ||
-          lookahead == '_' ||
-          ('g' <= lookahead && lookahead <= 'z') ||
-          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(646);
       END_STATE();
     case 347:
       ACCEPT_TOKEN(aux_sym_color_value_token1);
       if (('0' <= lookahead && lookahead <= '9') ||
           ('A' <= lookahead && lookahead <= 'F') ||
           ('a' <= lookahead && lookahead <= 'f')) ADVANCE(345);
+      if (lookahead == '-' ||
+          ('G' <= lookahead && lookahead <= 'Z') ||
+          lookahead == '_' ||
+          ('g' <= lookahead && lookahead <= 'z') ||
+          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(645);
       END_STATE();
     case 348:
       ACCEPT_TOKEN(aux_sym_color_value_token1);
       if (('0' <= lookahead && lookahead <= '9') ||
           ('A' <= lookahead && lookahead <= 'F') ||
           ('a' <= lookahead && lookahead <= 'f')) ADVANCE(346);
-      if (lookahead == '-' ||
-          ('G' <= lookahead && lookahead <= 'Z') ||
-          lookahead == '_' ||
-          ('g' <= lookahead && lookahead <= 'z') ||
-          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(646);
       END_STATE();
     case 349:
       ACCEPT_TOKEN(aux_sym_color_value_token1);
       if (('0' <= lookahead && lookahead <= '9') ||
           ('A' <= lookahead && lookahead <= 'F') ||
           ('a' <= lookahead && lookahead <= 'f')) ADVANCE(347);
-      END_STATE();
-    case 350:
-      ACCEPT_TOKEN(aux_sym_color_value_token1);
-      if (('0' <= lookahead && lookahead <= '9') ||
-          ('A' <= lookahead && lookahead <= 'F') ||
-          ('a' <= lookahead && lookahead <= 'f')) ADVANCE(348);
       if (lookahead == '-' ||
           ('G' <= lookahead && lookahead <= 'Z') ||
           lookahead == '_' ||
           ('g' <= lookahead && lookahead <= 'z') ||
-          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(646);
+          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(645);
       END_STATE();
-    case 351:
+    case 350:
       ACCEPT_TOKEN(aux_sym_color_value_token1);
       if (lookahead == '-' ||
           ('0' <= lookahead && lookahead <= '9') ||
           ('A' <= lookahead && lookahead <= 'Z') ||
           lookahead == '_' ||
           ('a' <= lookahead && lookahead <= 'z') ||
-          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(646);
+          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(645);
+      END_STATE();
+    case 351:
+      ACCEPT_TOKEN(anon_sym_SQUOTE);
       END_STATE();
     case 352:
-      ACCEPT_TOKEN(anon_sym_SQUOTE);
+      ACCEPT_TOKEN(aux_sym_string_value_token1);
+      if (lookahead == '*') ADVANCE(354);
+      if (lookahead == '/') ADVANCE(356);
+      if (lookahead != 0 &&
+          lookahead != '\n' &&
+          lookahead != '\'' &&
+          lookahead != '\\') ADVANCE(356);
       END_STATE();
     case 353:
       ACCEPT_TOKEN(aux_sym_string_value_token1);
-      if (lookahead == '*') ADVANCE(355);
-      if (lookahead == '/') ADVANCE(357);
-      if (lookahead != 0 &&
-          lookahead != '\n' &&
-          lookahead != '\'' &&
-          lookahead != '\\') ADVANCE(357);
+      if (lookahead == '*') ADVANCE(353);
+      if (lookahead == '/') ADVANCE(356);
+      if (lookahead == '\n' ||
+          lookahead == '\'' ||
+          lookahead == '\\') ADVANCE(49);
+      if (lookahead != 0) ADVANCE(354);
       END_STATE();
     case 354:
       ACCEPT_TOKEN(aux_sym_string_value_token1);
-      if (lookahead == '*') ADVANCE(354);
-      if (lookahead == '/') ADVANCE(357);
+      if (lookahead == '*') ADVANCE(353);
       if (lookahead == '\n' ||
           lookahead == '\'' ||
           lookahead == '\\') ADVANCE(49);
-      if (lookahead != 0) ADVANCE(355);
+      if (lookahead != 0) ADVANCE(354);
       END_STATE();
     case 355:
       ACCEPT_TOKEN(aux_sym_string_value_token1);
-      if (lookahead == '*') ADVANCE(354);
-      if (lookahead == '\n' ||
-          lookahead == '\'' ||
-          lookahead == '\\') ADVANCE(49);
-      if (lookahead != 0) ADVANCE(355);
+      if (lookahead == '/') ADVANCE(352);
+      if (lookahead == '\t' ||
+          (0x0b <= lookahead && lookahead <= '\r') ||
+          lookahead == ' ') ADVANCE(355);
+      if (lookahead != 0 &&
+          (lookahead < '\t' || '\r' < lookahead) &&
+          lookahead != '\'' &&
+          lookahead != '\\') ADVANCE(356);
       END_STATE();
     case 356:
       ACCEPT_TOKEN(aux_sym_string_value_token1);
-      if (lookahead == '/') ADVANCE(353);
-      if (lookahead == '\t' ||
-          (0x0b <= lookahead && lookahead <= '\r') ||
-          lookahead == ' ') ADVANCE(356);
-      if (lookahead != 0 &&
-          (lookahead < '\t' || '\r' < lookahead) &&
-          lookahead != '\'' &&
-          lookahead != '\\') ADVANCE(357);
-      END_STATE();
-    case 357:
-      ACCEPT_TOKEN(aux_sym_string_value_token1);
       if (lookahead != 0 &&
           lookahead != '\n' &&
           lookahead != '\'' &&
-          lookahead != '\\') ADVANCE(357);
+          lookahead != '\\') ADVANCE(356);
+      END_STATE();
+    case 357:
+      ACCEPT_TOKEN(anon_sym_DQUOTE);
       END_STATE();
     case 358:
-      ACCEPT_TOKEN(anon_sym_DQUOTE);
+      ACCEPT_TOKEN(aux_sym_string_value_token2);
+      if (lookahead == '*') ADVANCE(360);
+      if (lookahead == '/') ADVANCE(362);
+      if (lookahead != 0 &&
+          lookahead != '\n' &&
+          lookahead != '"' &&
+          lookahead != '\\') ADVANCE(362);
       END_STATE();
     case 359:
       ACCEPT_TOKEN(aux_sym_string_value_token2);
-      if (lookahead == '*') ADVANCE(361);
-      if (lookahead == '/') ADVANCE(363);
-      if (lookahead != 0 &&
-          lookahead != '\n' &&
-          lookahead != '"' &&
-          lookahead != '\\') ADVANCE(363);
+      if (lookahead == '*') ADVANCE(359);
+      if (lookahead == '/') ADVANCE(362);
+      if (lookahead == '\n' ||
+          lookahead == '"' ||
+          lookahead == '\\') ADVANCE(49);
+      if (lookahead != 0) ADVANCE(360);
       END_STATE();
     case 360:
       ACCEPT_TOKEN(aux_sym_string_value_token2);
-      if (lookahead == '*') ADVANCE(360);
-      if (lookahead == '/') ADVANCE(363);
+      if (lookahead == '*') ADVANCE(359);
       if (lookahead == '\n' ||
           lookahead == '"' ||
           lookahead == '\\') ADVANCE(49);
-      if (lookahead != 0) ADVANCE(361);
+      if (lookahead != 0) ADVANCE(360);
       END_STATE();
     case 361:
       ACCEPT_TOKEN(aux_sym_string_value_token2);
-      if (lookahead == '*') ADVANCE(360);
-      if (lookahead == '\n' ||
-          lookahead == '"' ||
-          lookahead == '\\') ADVANCE(49);
-      if (lookahead != 0) ADVANCE(361);
-      END_STATE();
-    case 362:
-      ACCEPT_TOKEN(aux_sym_string_value_token2);
-      if (lookahead == '/') ADVANCE(359);
+      if (lookahead == '/') ADVANCE(358);
       if (lookahead == '\t' ||
           (0x0b <= lookahead && lookahead <= '\r') ||
-          lookahead == ' ') ADVANCE(362);
+          lookahead == ' ') ADVANCE(361);
       if (lookahead != 0 &&
           (lookahead < '\t' || '\r' < lookahead) &&
           lookahead != '"' &&
-          lookahead != '\\') ADVANCE(363);
+          lookahead != '\\') ADVANCE(362);
       END_STATE();
-    case 363:
+    case 362:
       ACCEPT_TOKEN(aux_sym_string_value_token2);
       if (lookahead != 0 &&
           lookahead != '\n' &&
           lookahead != '"' &&
-          lookahead != '\\') ADVANCE(363);
+          lookahead != '\\') ADVANCE(362);
+      END_STATE();
+    case 363:
+      ACCEPT_TOKEN(sym_escape_sequence);
       END_STATE();
     case 364:
       ACCEPT_TOKEN(sym_escape_sequence);
+      if (('\t' <= lookahead && lookahead <= '\r') ||
+          lookahead == ' ') ADVANCE(363);
       END_STATE();
     case 365:
       ACCEPT_TOKEN(sym_escape_sequence);
       if (('\t' <= lookahead && lookahead <= '\r') ||
-          lookahead == ' ') ADVANCE(364);
+          lookahead == ' ') ADVANCE(363);
+      if (('0' <= lookahead && lookahead <= '9') ||
+          ('A' <= lookahead && lookahead <= 'F') ||
+          ('a' <= lookahead && lookahead <= 'f')) ADVANCE(364);
       END_STATE();
     case 366:
       ACCEPT_TOKEN(sym_escape_sequence);
       if (('\t' <= lookahead && lookahead <= '\r') ||
-          lookahead == ' ') ADVANCE(364);
+          lookahead == ' ') ADVANCE(363);
       if (('0' <= lookahead && lookahead <= '9') ||
           ('A' <= lookahead && lookahead <= 'F') ||
           ('a' <= lookahead && lookahead <= 'f')) ADVANCE(365);
@@ -5016,7 +5036,7 @@ static bool ts_lex(TSLexer *lexer, TSStateId state) {
     case 367:
       ACCEPT_TOKEN(sym_escape_sequence);
       if (('\t' <= lookahead && lookahead <= '\r') ||
-          lookahead == ' ') ADVANCE(364);
+          lookahead == ' ') ADVANCE(363);
       if (('0' <= lookahead && lookahead <= '9') ||
           ('A' <= lookahead && lookahead <= 'F') ||
           ('a' <= lookahead && lookahead <= 'f')) ADVANCE(366);
@@ -5024,7 +5044,7 @@ static bool ts_lex(TSLexer *lexer, TSStateId state) {
     case 368:
       ACCEPT_TOKEN(sym_escape_sequence);
       if (('\t' <= lookahead && lookahead <= '\r') ||
-          lookahead == ' ') ADVANCE(364);
+          lookahead == ' ') ADVANCE(363);
       if (('0' <= lookahead && lookahead <= '9') ||
           ('A' <= lookahead && lookahead <= 'F') ||
           ('a' <= lookahead && lookahead <= 'f')) ADVANCE(367);
@@ -5032,772 +5052,773 @@ static bool ts_lex(TSLexer *lexer, TSStateId state) {
     case 369:
       ACCEPT_TOKEN(sym_escape_sequence);
       if (('\t' <= lookahead && lookahead <= '\r') ||
-          lookahead == ' ') ADVANCE(364);
+          lookahead == ' ') ADVANCE(363);
       if (('0' <= lookahead && lookahead <= '9') ||
           ('A' <= lookahead && lookahead <= 'F') ||
           ('a' <= lookahead && lookahead <= 'f')) ADVANCE(368);
       END_STATE();
     case 370:
-      ACCEPT_TOKEN(sym_escape_sequence);
-      if (('\t' <= lookahead && lookahead <= '\r') ||
-          lookahead == ' ') ADVANCE(364);
-      if (('0' <= lookahead && lookahead <= '9') ||
-          ('A' <= lookahead && lookahead <= 'F') ||
-          ('a' <= lookahead && lookahead <= 'f')) ADVANCE(369);
+      ACCEPT_TOKEN(aux_sym_integer_value_token1);
+      if (lookahead == '.') ADVANCE(189);
+      if (lookahead == 'E' ||
+          lookahead == 'e') ADVANCE(62);
+      if (('0' <= lookahead && lookahead <= '9')) ADVANCE(370);
       END_STATE();
     case 371:
       ACCEPT_TOKEN(aux_sym_integer_value_token1);
       if (lookahead == '.') ADVANCE(189);
       if (lookahead == 'E' ||
-          lookahead == 'e') ADVANCE(62);
-      if (('0' <= lookahead && lookahead <= '9')) ADVANCE(371);
+          lookahead == 'e') ADVANCE(327);
+      if (('A' <= lookahead && lookahead <= 'F') ||
+          ('a' <= lookahead && lookahead <= 'f')) ADVANCE(348);
+      if (('0' <= lookahead && lookahead <= '9')) ADVANCE(333);
       END_STATE();
     case 372:
-      ACCEPT_TOKEN(aux_sym_integer_value_token1);
-      if (lookahead == '.') ADVANCE(189);
-      if (lookahead == 'E' ||
-          lookahead == 'e') ADVANCE(328);
-      if (('A' <= lookahead && lookahead <= 'F') ||
-          ('a' <= lookahead && lookahead <= 'f')) ADVANCE(349);
-      if (('0' <= lookahead && lookahead <= '9')) ADVANCE(334);
-      END_STATE();
-    case 373:
       ACCEPT_TOKEN(aux_sym_integer_value_token1);
       if (lookahead == '.') ADVANCE(189);
       if (lookahead == 'E' ||
           lookahead == 'e') ADVANCE(63);
       if (('A' <= lookahead && lookahead <= 'F') ||
           ('a' <= lookahead && lookahead <= 'f')) ADVANCE(193);
-      if (('0' <= lookahead && lookahead <= '9')) ADVANCE(372);
+      if (('0' <= lookahead && lookahead <= '9')) ADVANCE(371);
+      END_STATE();
+    case 373:
+      ACCEPT_TOKEN(aux_sym_integer_value_token1);
+      if (lookahead == 'n') ADVANCE(280);
+      if (('0' <= lookahead && lookahead <= '9')) ADVANCE(373);
       END_STATE();
     case 374:
       ACCEPT_TOKEN(aux_sym_integer_value_token1);
-      if (lookahead == 'n') ADVANCE(280);
       if (('0' <= lookahead && lookahead <= '9')) ADVANCE(374);
       END_STATE();
     case 375:
-      ACCEPT_TOKEN(aux_sym_integer_value_token1);
+      ACCEPT_TOKEN(aux_sym_float_value_token1);
+      if (lookahead == '.') ADVANCE(710);
+      if (lookahead == '/') ADVANCE(199);
+      if (lookahead == ':') ADVANCE(712);
       if (('0' <= lookahead && lookahead <= '9')) ADVANCE(375);
+      if (lookahead == '-' ||
+          ('A' <= lookahead && lookahead <= 'Z') ||
+          lookahead == '_' ||
+          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(489);
+      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(564);
+      if ((!eof && set_contains(sym_plain_value_character_set_2, 10, lookahead))) ADVANCE(726);
       END_STATE();
     case 376:
       ACCEPT_TOKEN(aux_sym_float_value_token1);
-      if (lookahead == '.') ADVANCE(711);
+      if (lookahead == '.') ADVANCE(710);
       if (lookahead == '/') ADVANCE(199);
-      if (lookahead == ':') ADVANCE(713);
       if (('0' <= lookahead && lookahead <= '9')) ADVANCE(376);
       if (lookahead == '-' ||
           ('A' <= lookahead && lookahead <= 'Z') ||
           lookahead == '_' ||
-          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(490);
-      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(565);
-      if ((!eof && set_contains(sym_plain_value_character_set_2, 10, lookahead))) ADVANCE(727);
+          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(498);
+      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(564);
+      if ((!eof && set_contains(sym_plain_value_character_set_2, 10, lookahead))) ADVANCE(726);
       END_STATE();
     case 377:
       ACCEPT_TOKEN(aux_sym_float_value_token1);
-      if (lookahead == '.') ADVANCE(711);
       if (lookahead == '/') ADVANCE(199);
       if (('0' <= lookahead && lookahead <= '9')) ADVANCE(377);
       if (lookahead == '-' ||
           ('A' <= lookahead && lookahead <= 'Z') ||
           lookahead == '_' ||
-          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(499);
-      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(565);
-      if ((!eof && set_contains(sym_plain_value_character_set_2, 10, lookahead))) ADVANCE(727);
+          ('a' <= lookahead && lookahead <= 'z') ||
+          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(564);
+      if ((!eof && set_contains(sym_plain_value_character_set_2, 10, lookahead))) ADVANCE(726);
       END_STATE();
     case 378:
       ACCEPT_TOKEN(aux_sym_float_value_token1);
-      if (lookahead == '/') ADVANCE(199);
+      if (lookahead == 'E' ||
+          lookahead == 'e') ADVANCE(62);
       if (('0' <= lookahead && lookahead <= '9')) ADVANCE(378);
-      if (lookahead == '-' ||
-          ('A' <= lookahead && lookahead <= 'Z') ||
-          lookahead == '_' ||
-          ('a' <= lookahead && lookahead <= 'z') ||
-          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(565);
-      if ((!eof && set_contains(sym_plain_value_character_set_2, 10, lookahead))) ADVANCE(727);
       END_STATE();
     case 379:
       ACCEPT_TOKEN(aux_sym_float_value_token1);
-      if (lookahead == 'E' ||
-          lookahead == 'e') ADVANCE(62);
       if (('0' <= lookahead && lookahead <= '9')) ADVANCE(379);
       END_STATE();
     case 380:
       ACCEPT_TOKEN(aux_sym_float_value_token1);
-      if (('0' <= lookahead && lookahead <= '9')) ADVANCE(380);
+      if (('0' <= lookahead && lookahead <= '9')) ADVANCE(339);
+      if (('A' <= lookahead && lookahead <= 'F') ||
+          ('a' <= lookahead && lookahead <= 'f')) ADVANCE(348);
       END_STATE();
     case 381:
       ACCEPT_TOKEN(aux_sym_float_value_token1);
-      if (('0' <= lookahead && lookahead <= '9')) ADVANCE(340);
-      if (('A' <= lookahead && lookahead <= 'F') ||
-          ('a' <= lookahead && lookahead <= 'f')) ADVANCE(349);
-      END_STATE();
-    case 382:
-      ACCEPT_TOKEN(aux_sym_float_value_token1);
-      if (('0' <= lookahead && lookahead <= '9')) ADVANCE(382);
+      if (('0' <= lookahead && lookahead <= '9')) ADVANCE(381);
       if (lookahead == '-' ||
           ('A' <= lookahead && lookahead <= 'Z') ||
           lookahead == '_' ||
           ('a' <= lookahead && lookahead <= 'z') ||
-          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(646);
+          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(645);
+      END_STATE();
+    case 382:
+      ACCEPT_TOKEN(sym_unit);
+      if (lookahead == '%') ADVANCE(431);
+      if (lookahead == '-') ADVANCE(622);
+      if (('A' <= lookahead && lookahead <= 'Z') ||
+          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(416);
+      if (('0' <= lookahead && lookahead <= '9') ||
+          lookahead == '_' ||
+          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(645);
       END_STATE();
     case 383:
       ACCEPT_TOKEN(sym_unit);
-      if (lookahead == '%') ADVANCE(432);
-      if (lookahead == '-') ADVANCE(623);
+      if (lookahead == '%') ADVANCE(431);
+      if (lookahead == 'L') ADVANCE(416);
       if (('A' <= lookahead && lookahead <= 'Z') ||
-          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(417);
-      if (('0' <= lookahead && lookahead <= '9') ||
+          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(416);
+      if (lookahead == '-' ||
+          ('0' <= lookahead && lookahead <= '9') ||
           lookahead == '_' ||
-          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(646);
+          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(645);
       END_STATE();
     case 384:
       ACCEPT_TOKEN(sym_unit);
-      if (lookahead == '%') ADVANCE(432);
-      if (lookahead == 'L') ADVANCE(417);
+      if (lookahead == '%') ADVANCE(431);
+      if (lookahead == 'R') ADVANCE(383);
+      if (lookahead == 'r') ADVANCE(391);
       if (('A' <= lookahead && lookahead <= 'Z') ||
-          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(417);
+          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(416);
       if (lookahead == '-' ||
           ('0' <= lookahead && lookahead <= '9') ||
           lookahead == '_' ||
-          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(646);
+          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(645);
       END_STATE();
     case 385:
       ACCEPT_TOKEN(sym_unit);
-      if (lookahead == '%') ADVANCE(432);
-      if (lookahead == 'R') ADVANCE(384);
-      if (lookahead == 'r') ADVANCE(392);
+      if (lookahead == '%') ADVANCE(431);
+      if (lookahead == 'a') ADVANCE(413);
       if (('A' <= lookahead && lookahead <= 'Z') ||
-          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(417);
+          ('b' <= lookahead && lookahead <= 'z')) ADVANCE(416);
       if (lookahead == '-' ||
           ('0' <= lookahead && lookahead <= '9') ||
           lookahead == '_' ||
-          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(646);
+          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(645);
       END_STATE();
     case 386:
       ACCEPT_TOKEN(sym_unit);
-      if (lookahead == '%') ADVANCE(432);
-      if (lookahead == 'a') ADVANCE(414);
+      if (lookahead == '%') ADVANCE(431);
+      if (lookahead == 'c') ADVANCE(407);
+      if (lookahead == 'e') ADVANCE(393);
+      if (lookahead == 't') ADVANCE(415);
+      if (lookahead == 'u') ADVANCE(402);
       if (('A' <= lookahead && lookahead <= 'Z') ||
-          ('b' <= lookahead && lookahead <= 'z')) ADVANCE(417);
+          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(416);
       if (lookahead == '-' ||
           ('0' <= lookahead && lookahead <= '9') ||
           lookahead == '_' ||
-          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(646);
+          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(645);
       END_STATE();
     case 387:
       ACCEPT_TOKEN(sym_unit);
-      if (lookahead == '%') ADVANCE(432);
-      if (lookahead == 'c') ADVANCE(408);
-      if (lookahead == 'e') ADVANCE(394);
-      if (lookahead == 't') ADVANCE(416);
-      if (lookahead == 'u') ADVANCE(403);
+      if (lookahead == '%') ADVANCE(431);
+      if (lookahead == 'c') ADVANCE(412);
       if (('A' <= lookahead && lookahead <= 'Z') ||
-          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(417);
+          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(416);
       if (lookahead == '-' ||
           ('0' <= lookahead && lookahead <= '9') ||
           lookahead == '_' ||
-          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(646);
+          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(645);
       END_STATE();
     case 388:
       ACCEPT_TOKEN(sym_unit);
-      if (lookahead == '%') ADVANCE(432);
-      if (lookahead == 'c') ADVANCE(413);
+      if (lookahead == '%') ADVANCE(431);
+      if (lookahead == 'e') ADVANCE(387);
       if (('A' <= lookahead && lookahead <= 'Z') ||
-          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(417);
+          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(416);
       if (lookahead == '-' ||
           ('0' <= lookahead && lookahead <= '9') ||
           lookahead == '_' ||
-          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(646);
+          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(645);
       END_STATE();
     case 389:
       ACCEPT_TOKEN(sym_unit);
-      if (lookahead == '%') ADVANCE(432);
-      if (lookahead == 'e') ADVANCE(388);
+      if (lookahead == '%') ADVANCE(431);
+      if (lookahead == 'e') ADVANCE(286);
       if (('A' <= lookahead && lookahead <= 'Z') ||
-          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(417);
+          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(416);
       if (lookahead == '-' ||
           ('0' <= lookahead && lookahead <= '9') ||
           lookahead == '_' ||
-          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(646);
+          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(645);
       END_STATE();
     case 390:
       ACCEPT_TOKEN(sym_unit);
-      if (lookahead == '%') ADVANCE(432);
-      if (lookahead == 'e') ADVANCE(287);
+      if (lookahead == '%') ADVANCE(431);
+      if (lookahead == 'e') ADVANCE(405);
       if (('A' <= lookahead && lookahead <= 'Z') ||
-          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(417);
+          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(416);
       if (lookahead == '-' ||
           ('0' <= lookahead && lookahead <= '9') ||
           lookahead == '_' ||
-          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(646);
+          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(645);
       END_STATE();
     case 391:
       ACCEPT_TOKEN(sym_unit);
-      if (lookahead == '%') ADVANCE(432);
-      if (lookahead == 'e') ADVANCE(406);
+      if (lookahead == '%') ADVANCE(431);
+      if (lookahead == 'l') ADVANCE(416);
       if (('A' <= lookahead && lookahead <= 'Z') ||
-          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(417);
+          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(416);
       if (lookahead == '-' ||
           ('0' <= lookahead && lookahead <= '9') ||
           lookahead == '_' ||
-          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(646);
+          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(645);
       END_STATE();
     case 392:
       ACCEPT_TOKEN(sym_unit);
-      if (lookahead == '%') ADVANCE(432);
-      if (lookahead == 'l') ADVANCE(417);
+      if (lookahead == '%') ADVANCE(431);
+      if (lookahead == 'l') ADVANCE(382);
       if (('A' <= lookahead && lookahead <= 'Z') ||
-          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(417);
+          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(416);
       if (lookahead == '-' ||
           ('0' <= lookahead && lookahead <= '9') ||
           lookahead == '_' ||
-          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(646);
+          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(645);
       END_STATE();
     case 393:
       ACCEPT_TOKEN(sym_unit);
-      if (lookahead == '%') ADVANCE(432);
-      if (lookahead == 'l') ADVANCE(383);
+      if (lookahead == '%') ADVANCE(431);
+      if (lookahead == 'l') ADVANCE(388);
       if (('A' <= lookahead && lookahead <= 'Z') ||
-          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(417);
+          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(416);
       if (lookahead == '-' ||
           ('0' <= lookahead && lookahead <= '9') ||
           lookahead == '_' ||
-          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(646);
+          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(645);
       END_STATE();
     case 394:
       ACCEPT_TOKEN(sym_unit);
-      if (lookahead == '%') ADVANCE(432);
-      if (lookahead == 'l') ADVANCE(389);
+      if (lookahead == '%') ADVANCE(431);
+      if (lookahead == 'l') ADVANCE(414);
       if (('A' <= lookahead && lookahead <= 'Z') ||
-          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(417);
+          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(416);
       if (lookahead == '-' ||
           ('0' <= lookahead && lookahead <= '9') ||
           lookahead == '_' ||
-          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(646);
+          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(645);
       END_STATE();
     case 395:
       ACCEPT_TOKEN(sym_unit);
-      if (lookahead == '%') ADVANCE(432);
-      if (lookahead == 'l') ADVANCE(415);
+      if (lookahead == '%') ADVANCE(431);
+      if (lookahead == 'l') ADVANCE(389);
       if (('A' <= lookahead && lookahead <= 'Z') ||
-          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(417);
+          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(416);
       if (lookahead == '-' ||
           ('0' <= lookahead && lookahead <= '9') ||
           lookahead == '_' ||
-          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(646);
+          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(645);
       END_STATE();
     case 396:
       ACCEPT_TOKEN(sym_unit);
-      if (lookahead == '%') ADVANCE(432);
-      if (lookahead == 'l') ADVANCE(390);
+      if (lookahead == '%') ADVANCE(431);
+      if (lookahead == 'l') ADVANCE(392);
       if (('A' <= lookahead && lookahead <= 'Z') ||
-          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(417);
+          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(416);
       if (lookahead == '-' ||
           ('0' <= lookahead && lookahead <= '9') ||
           lookahead == '_' ||
-          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(646);
+          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(645);
       END_STATE();
     case 397:
       ACCEPT_TOKEN(sym_unit);
-      if (lookahead == '%') ADVANCE(432);
-      if (lookahead == 'l') ADVANCE(393);
+      if (lookahead == '%') ADVANCE(431);
+      if (lookahead == 'n') ADVANCE(394);
       if (('A' <= lookahead && lookahead <= 'Z') ||
-          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(417);
+          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(416);
       if (lookahead == '-' ||
           ('0' <= lookahead && lookahead <= '9') ||
           lookahead == '_' ||
-          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(646);
+          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(645);
       END_STATE();
     case 398:
       ACCEPT_TOKEN(sym_unit);
-      if (lookahead == '%') ADVANCE(432);
-      if (lookahead == 'n') ADVANCE(395);
+      if (lookahead == '%') ADVANCE(431);
+      if (lookahead == 'o') ADVANCE(410);
       if (('A' <= lookahead && lookahead <= 'Z') ||
-          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(417);
+          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(416);
       if (lookahead == '-' ||
           ('0' <= lookahead && lookahead <= '9') ||
           lookahead == '_' ||
-          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(646);
+          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(645);
       END_STATE();
     case 399:
       ACCEPT_TOKEN(sym_unit);
-      if (lookahead == '%') ADVANCE(432);
-      if (lookahead == 'o') ADVANCE(411);
+      if (lookahead == '%') ADVANCE(431);
+      if (lookahead == 'o') ADVANCE(408);
       if (('A' <= lookahead && lookahead <= 'Z') ||
-          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(417);
+          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(416);
       if (lookahead == '-' ||
           ('0' <= lookahead && lookahead <= '9') ||
           lookahead == '_' ||
-          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(646);
+          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(645);
       END_STATE();
     case 400:
       ACCEPT_TOKEN(sym_unit);
-      if (lookahead == '%') ADVANCE(432);
-      if (lookahead == 'o') ADVANCE(409);
+      if (lookahead == '%') ADVANCE(431);
+      if (lookahead == 'o') ADVANCE(406);
       if (('A' <= lookahead && lookahead <= 'Z') ||
-          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(417);
+          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(416);
       if (lookahead == '-' ||
           ('0' <= lookahead && lookahead <= '9') ||
           lookahead == '_' ||
-          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(646);
+          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(645);
       END_STATE();
     case 401:
       ACCEPT_TOKEN(sym_unit);
-      if (lookahead == '%') ADVANCE(432);
-      if (lookahead == 'o') ADVANCE(407);
+      if (lookahead == '%') ADVANCE(431);
+      if (lookahead == 'o') ADVANCE(396);
       if (('A' <= lookahead && lookahead <= 'Z') ||
-          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(417);
+          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(416);
       if (lookahead == '-' ||
           ('0' <= lookahead && lookahead <= '9') ||
           lookahead == '_' ||
-          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(646);
+          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(645);
       END_STATE();
     case 402:
       ACCEPT_TOKEN(sym_unit);
-      if (lookahead == '%') ADVANCE(432);
-      if (lookahead == 'o') ADVANCE(397);
+      if (lookahead == '%') ADVANCE(431);
+      if (lookahead == 'p') ADVANCE(403);
       if (('A' <= lookahead && lookahead <= 'Z') ||
-          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(417);
+          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(416);
       if (lookahead == '-' ||
           ('0' <= lookahead && lookahead <= '9') ||
           lookahead == '_' ||
-          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(646);
+          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(645);
       END_STATE();
     case 403:
       ACCEPT_TOKEN(sym_unit);
-      if (lookahead == '%') ADVANCE(432);
-      if (lookahead == 'p') ADVANCE(404);
+      if (lookahead == '%') ADVANCE(431);
+      if (lookahead == 'p') ADVANCE(399);
       if (('A' <= lookahead && lookahead <= 'Z') ||
-          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(417);
+          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(416);
       if (lookahead == '-' ||
           ('0' <= lookahead && lookahead <= '9') ||
           lookahead == '_' ||
-          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(646);
+          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(645);
       END_STATE();
     case 404:
       ACCEPT_TOKEN(sym_unit);
-      if (lookahead == '%') ADVANCE(432);
-      if (lookahead == 'p') ADVANCE(400);
+      if (lookahead == '%') ADVANCE(431);
+      if (lookahead == 'r') ADVANCE(391);
       if (('A' <= lookahead && lookahead <= 'Z') ||
-          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(417);
+          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(416);
       if (lookahead == '-' ||
           ('0' <= lookahead && lookahead <= '9') ||
           lookahead == '_' ||
-          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(646);
+          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(645);
       END_STATE();
     case 405:
       ACCEPT_TOKEN(sym_unit);
-      if (lookahead == '%') ADVANCE(432);
-      if (lookahead == 'r') ADVANCE(392);
+      if (lookahead == '%') ADVANCE(431);
+      if (lookahead == 'r') ADVANCE(207);
       if (('A' <= lookahead && lookahead <= 'Z') ||
-          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(417);
+          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(416);
       if (lookahead == '-' ||
           ('0' <= lookahead && lookahead <= '9') ||
           lookahead == '_' ||
-          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(646);
+          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(645);
       END_STATE();
     case 406:
       ACCEPT_TOKEN(sym_unit);
-      if (lookahead == '%') ADVANCE(432);
-      if (lookahead == 'r') ADVANCE(207);
+      if (lookahead == '%') ADVANCE(431);
+      if (lookahead == 'r') ADVANCE(316);
       if (('A' <= lookahead && lookahead <= 'Z') ||
-          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(417);
+          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(416);
       if (lookahead == '-' ||
           ('0' <= lookahead && lookahead <= '9') ||
           lookahead == '_' ||
-          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(646);
+          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(645);
       END_STATE();
     case 407:
       ACCEPT_TOKEN(sym_unit);
-      if (lookahead == '%') ADVANCE(432);
-      if (lookahead == 'r') ADVANCE(317);
+      if (lookahead == '%') ADVANCE(431);
+      if (lookahead == 'r') ADVANCE(401);
       if (('A' <= lookahead && lookahead <= 'Z') ||
-          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(417);
+          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(416);
       if (lookahead == '-' ||
           ('0' <= lookahead && lookahead <= '9') ||
           lookahead == '_' ||
-          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(646);
+          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(645);
       END_STATE();
     case 408:
       ACCEPT_TOKEN(sym_unit);
-      if (lookahead == '%') ADVANCE(432);
-      if (lookahead == 'r') ADVANCE(402);
+      if (lookahead == '%') ADVANCE(431);
+      if (lookahead == 'r') ADVANCE(411);
       if (('A' <= lookahead && lookahead <= 'Z') ||
-          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(417);
+          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(416);
       if (lookahead == '-' ||
           ('0' <= lookahead && lookahead <= '9') ||
           lookahead == '_' ||
-          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(646);
+          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(645);
       END_STATE();
     case 409:
       ACCEPT_TOKEN(sym_unit);
-      if (lookahead == '%') ADVANCE(432);
-      if (lookahead == 'r') ADVANCE(412);
+      if (lookahead == '%') ADVANCE(431);
+      if (lookahead == 's') ADVANCE(212);
       if (('A' <= lookahead && lookahead <= 'Z') ||
-          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(417);
+          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(416);
       if (lookahead == '-' ||
           ('0' <= lookahead && lookahead <= '9') ||
           lookahead == '_' ||
-          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(646);
+          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(645);
       END_STATE();
     case 410:
       ACCEPT_TOKEN(sym_unit);
-      if (lookahead == '%') ADVANCE(432);
-      if (lookahead == 's') ADVANCE(212);
+      if (lookahead == '%') ADVANCE(431);
+      if (lookahead == 't') ADVANCE(241);
       if (('A' <= lookahead && lookahead <= 'Z') ||
-          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(417);
+          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(416);
       if (lookahead == '-' ||
           ('0' <= lookahead && lookahead <= '9') ||
           lookahead == '_' ||
-          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(646);
+          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(645);
       END_STATE();
     case 411:
       ACCEPT_TOKEN(sym_unit);
-      if (lookahead == '%') ADVANCE(432);
-      if (lookahead == 't') ADVANCE(241);
+      if (lookahead == '%') ADVANCE(431);
+      if (lookahead == 't') ADVANCE(409);
       if (('A' <= lookahead && lookahead <= 'Z') ||
-          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(417);
+          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(416);
       if (lookahead == '-' ||
           ('0' <= lookahead && lookahead <= '9') ||
           lookahead == '_' ||
-          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(646);
+          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(645);
       END_STATE();
     case 412:
       ACCEPT_TOKEN(sym_unit);
-      if (lookahead == '%') ADVANCE(432);
-      if (lookahead == 't') ADVANCE(410);
+      if (lookahead == '%') ADVANCE(431);
+      if (lookahead == 't') ADVANCE(400);
       if (('A' <= lookahead && lookahead <= 'Z') ||
-          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(417);
+          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(416);
       if (lookahead == '-' ||
           ('0' <= lookahead && lookahead <= '9') ||
           lookahead == '_' ||
-          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(646);
+          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(645);
       END_STATE();
     case 413:
       ACCEPT_TOKEN(sym_unit);
-      if (lookahead == '%') ADVANCE(432);
-      if (lookahead == 't') ADVANCE(401);
+      if (lookahead == '%') ADVANCE(431);
+      if (lookahead == 'y') ADVANCE(390);
       if (('A' <= lookahead && lookahead <= 'Z') ||
-          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(417);
+          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(416);
       if (lookahead == '-' ||
           ('0' <= lookahead && lookahead <= '9') ||
           lookahead == '_' ||
-          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(646);
+          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(645);
       END_STATE();
     case 414:
       ACCEPT_TOKEN(sym_unit);
-      if (lookahead == '%') ADVANCE(432);
-      if (lookahead == 'y') ADVANCE(391);
+      if (lookahead == '%') ADVANCE(431);
+      if (lookahead == 'y') ADVANCE(310);
       if (('A' <= lookahead && lookahead <= 'Z') ||
-          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(417);
+          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(416);
       if (lookahead == '-' ||
           ('0' <= lookahead && lookahead <= '9') ||
           lookahead == '_' ||
-          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(646);
+          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(645);
       END_STATE();
     case 415:
       ACCEPT_TOKEN(sym_unit);
-      if (lookahead == '%') ADVANCE(432);
-      if (lookahead == 'y') ADVANCE(311);
+      if (lookahead == '%') ADVANCE(431);
+      if (lookahead == 'y') ADVANCE(395);
       if (('A' <= lookahead && lookahead <= 'Z') ||
-          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(417);
+          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(416);
       if (lookahead == '-' ||
           ('0' <= lookahead && lookahead <= '9') ||
           lookahead == '_' ||
-          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(646);
+          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(645);
       END_STATE();
     case 416:
       ACCEPT_TOKEN(sym_unit);
-      if (lookahead == '%') ADVANCE(432);
-      if (lookahead == 'y') ADVANCE(396);
+      if (lookahead == '%') ADVANCE(431);
       if (('A' <= lookahead && lookahead <= 'Z') ||
-          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(417);
+          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(416);
       if (lookahead == '-' ||
           ('0' <= lookahead && lookahead <= '9') ||
           lookahead == '_' ||
-          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(646);
+          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(645);
       END_STATE();
     case 417:
       ACCEPT_TOKEN(sym_unit);
-      if (lookahead == '%') ADVANCE(432);
+      if (lookahead == '%') ADVANCE(429);
+      if (lookahead == '-') ADVANCE(563);
+      if (lookahead == '/') ADVANCE(199);
+      if (('0' <= lookahead && lookahead <= '9')) ADVANCE(377);
       if (('A' <= lookahead && lookahead <= 'Z') ||
-          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(417);
-      if (lookahead == '-' ||
-          ('0' <= lookahead && lookahead <= '9') ||
-          lookahead == '_' ||
-          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(646);
+          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(428);
+      if (lookahead == '_' ||
+          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(564);
+      if ((!eof && set_contains(sym_plain_value_character_set_2, 10, lookahead))) ADVANCE(726);
       END_STATE();
     case 418:
       ACCEPT_TOKEN(sym_unit);
-      if (lookahead == '%') ADVANCE(430);
-      if (lookahead == '-') ADVANCE(564);
+      if (lookahead == '%') ADVANCE(429);
+      if (lookahead == '-') ADVANCE(497);
+      if (lookahead == '.') ADVANCE(710);
       if (lookahead == '/') ADVANCE(199);
-      if (('0' <= lookahead && lookahead <= '9')) ADVANCE(378);
+      if (lookahead == '_') ADVANCE(498);
+      if (('0' <= lookahead && lookahead <= '9')) ADVANCE(376);
       if (('A' <= lookahead && lookahead <= 'Z') ||
-          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(429);
-      if (lookahead == '_' ||
-          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(565);
-      if ((!eof && set_contains(sym_plain_value_character_set_2, 10, lookahead))) ADVANCE(727);
+          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(423);
+      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(564);
+      if ((!eof && set_contains(sym_plain_value_character_set_2, 10, lookahead))) ADVANCE(726);
       END_STATE();
     case 419:
       ACCEPT_TOKEN(sym_unit);
-      if (lookahead == '%') ADVANCE(430);
-      if (lookahead == '-') ADVANCE(498);
-      if (lookahead == '.') ADVANCE(711);
+      if (lookahead == '%') ADVANCE(429);
+      if (lookahead == '.') ADVANCE(710);
       if (lookahead == '/') ADVANCE(199);
-      if (lookahead == '_') ADVANCE(499);
-      if (('0' <= lookahead && lookahead <= '9')) ADVANCE(377);
+      if (lookahead == 'L') ADVANCE(423);
+      if (('-' <= lookahead && lookahead <= '9') ||
+          lookahead == '_') ADVANCE(498);
       if (('A' <= lookahead && lookahead <= 'Z') ||
-          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(424);
-      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(565);
-      if ((!eof && set_contains(sym_plain_value_character_set_2, 10, lookahead))) ADVANCE(727);
+          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(423);
+      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(564);
+      if ((!eof && set_contains(sym_plain_value_character_set_2, 10, lookahead))) ADVANCE(726);
       END_STATE();
     case 420:
       ACCEPT_TOKEN(sym_unit);
-      if (lookahead == '%') ADVANCE(430);
-      if (lookahead == '.') ADVANCE(711);
+      if (lookahead == '%') ADVANCE(429);
+      if (lookahead == '.') ADVANCE(710);
       if (lookahead == '/') ADVANCE(199);
-      if (lookahead == 'L') ADVANCE(424);
+      if (lookahead == 'R') ADVANCE(419);
+      if (lookahead == 'r') ADVANCE(421);
       if (('-' <= lookahead && lookahead <= '9') ||
-          lookahead == '_') ADVANCE(499);
+          lookahead == '_') ADVANCE(498);
       if (('A' <= lookahead && lookahead <= 'Z') ||
-          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(424);
-      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(565);
-      if ((!eof && set_contains(sym_plain_value_character_set_2, 10, lookahead))) ADVANCE(727);
+          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(423);
+      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(564);
+      if ((!eof && set_contains(sym_plain_value_character_set_2, 10, lookahead))) ADVANCE(726);
       END_STATE();
     case 421:
       ACCEPT_TOKEN(sym_unit);
-      if (lookahead == '%') ADVANCE(430);
-      if (lookahead == '.') ADVANCE(711);
+      if (lookahead == '%') ADVANCE(429);
+      if (lookahead == '.') ADVANCE(710);
       if (lookahead == '/') ADVANCE(199);
-      if (lookahead == 'R') ADVANCE(420);
-      if (lookahead == 'r') ADVANCE(422);
+      if (lookahead == 'l') ADVANCE(423);
       if (('-' <= lookahead && lookahead <= '9') ||
-          lookahead == '_') ADVANCE(499);
+          lookahead == '_') ADVANCE(498);
       if (('A' <= lookahead && lookahead <= 'Z') ||
-          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(424);
-      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(565);
-      if ((!eof && set_contains(sym_plain_value_character_set_2, 10, lookahead))) ADVANCE(727);
+          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(423);
+      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(564);
+      if ((!eof && set_contains(sym_plain_value_character_set_2, 10, lookahead))) ADVANCE(726);
       END_STATE();
     case 422:
       ACCEPT_TOKEN(sym_unit);
-      if (lookahead == '%') ADVANCE(430);
-      if (lookahead == '.') ADVANCE(711);
+      if (lookahead == '%') ADVANCE(429);
+      if (lookahead == '.') ADVANCE(710);
       if (lookahead == '/') ADVANCE(199);
-      if (lookahead == 'l') ADVANCE(424);
+      if (lookahead == 'r') ADVANCE(421);
       if (('-' <= lookahead && lookahead <= '9') ||
-          lookahead == '_') ADVANCE(499);
+          lookahead == '_') ADVANCE(498);
       if (('A' <= lookahead && lookahead <= 'Z') ||
-          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(424);
-      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(565);
-      if ((!eof && set_contains(sym_plain_value_character_set_2, 10, lookahead))) ADVANCE(727);
+          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(423);
+      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(564);
+      if ((!eof && set_contains(sym_plain_value_character_set_2, 10, lookahead))) ADVANCE(726);
       END_STATE();
     case 423:
       ACCEPT_TOKEN(sym_unit);
-      if (lookahead == '%') ADVANCE(430);
-      if (lookahead == '.') ADVANCE(711);
+      if (lookahead == '%') ADVANCE(429);
+      if (lookahead == '.') ADVANCE(710);
       if (lookahead == '/') ADVANCE(199);
-      if (lookahead == 'r') ADVANCE(422);
       if (('-' <= lookahead && lookahead <= '9') ||
-          lookahead == '_') ADVANCE(499);
+          lookahead == '_') ADVANCE(498);
       if (('A' <= lookahead && lookahead <= 'Z') ||
-          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(424);
-      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(565);
-      if ((!eof && set_contains(sym_plain_value_character_set_2, 10, lookahead))) ADVANCE(727);
+          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(423);
+      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(564);
+      if ((!eof && set_contains(sym_plain_value_character_set_2, 10, lookahead))) ADVANCE(726);
       END_STATE();
     case 424:
       ACCEPT_TOKEN(sym_unit);
-      if (lookahead == '%') ADVANCE(430);
-      if (lookahead == '.') ADVANCE(711);
+      if (lookahead == '%') ADVANCE(429);
       if (lookahead == '/') ADVANCE(199);
-      if (('-' <= lookahead && lookahead <= '9') ||
-          lookahead == '_') ADVANCE(499);
+      if (lookahead == 'L') ADVANCE(428);
       if (('A' <= lookahead && lookahead <= 'Z') ||
-          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(424);
-      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(565);
-      if ((!eof && set_contains(sym_plain_value_character_set_2, 10, lookahead))) ADVANCE(727);
+          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(428);
+      if (lookahead == '-' ||
+          ('0' <= lookahead && lookahead <= '9') ||
+          lookahead == '_' ||
+          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(564);
+      if ((!eof && set_contains(sym_plain_value_character_set_2, 10, lookahead))) ADVANCE(726);
       END_STATE();
     case 425:
       ACCEPT_TOKEN(sym_unit);
-      if (lookahead == '%') ADVANCE(430);
+      if (lookahead == '%') ADVANCE(429);
       if (lookahead == '/') ADVANCE(199);
-      if (lookahead == 'L') ADVANCE(429);
+      if (lookahead == 'R') ADVANCE(424);
+      if (lookahead == 'r') ADVANCE(426);
       if (('A' <= lookahead && lookahead <= 'Z') ||
-          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(429);
+          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(428);
       if (lookahead == '-' ||
           ('0' <= lookahead && lookahead <= '9') ||
           lookahead == '_' ||
-          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(565);
-      if ((!eof && set_contains(sym_plain_value_character_set_2, 10, lookahead))) ADVANCE(727);
+          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(564);
+      if ((!eof && set_contains(sym_plain_value_character_set_2, 10, lookahead))) ADVANCE(726);
       END_STATE();
     case 426:
       ACCEPT_TOKEN(sym_unit);
-      if (lookahead == '%') ADVANCE(430);
+      if (lookahead == '%') ADVANCE(429);
       if (lookahead == '/') ADVANCE(199);
-      if (lookahead == 'R') ADVANCE(425);
-      if (lookahead == 'r') ADVANCE(427);
+      if (lookahead == 'l') ADVANCE(428);
       if (('A' <= lookahead && lookahead <= 'Z') ||
-          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(429);
+          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(428);
       if (lookahead == '-' ||
           ('0' <= lookahead && lookahead <= '9') ||
           lookahead == '_' ||
-          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(565);
-      if ((!eof && set_contains(sym_plain_value_character_set_2, 10, lookahead))) ADVANCE(727);
+          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(564);
+      if ((!eof && set_contains(sym_plain_value_character_set_2, 10, lookahead))) ADVANCE(726);
       END_STATE();
     case 427:
       ACCEPT_TOKEN(sym_unit);
-      if (lookahead == '%') ADVANCE(430);
+      if (lookahead == '%') ADVANCE(429);
       if (lookahead == '/') ADVANCE(199);
-      if (lookahead == 'l') ADVANCE(429);
+      if (lookahead == 'r') ADVANCE(426);
       if (('A' <= lookahead && lookahead <= 'Z') ||
-          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(429);
+          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(428);
       if (lookahead == '-' ||
           ('0' <= lookahead && lookahead <= '9') ||
           lookahead == '_' ||
-          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(565);
-      if ((!eof && set_contains(sym_plain_value_character_set_2, 10, lookahead))) ADVANCE(727);
+          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(564);
+      if ((!eof && set_contains(sym_plain_value_character_set_2, 10, lookahead))) ADVANCE(726);
       END_STATE();
     case 428:
       ACCEPT_TOKEN(sym_unit);
-      if (lookahead == '%') ADVANCE(430);
+      if (lookahead == '%') ADVANCE(429);
       if (lookahead == '/') ADVANCE(199);
-      if (lookahead == 'r') ADVANCE(427);
       if (('A' <= lookahead && lookahead <= 'Z') ||
-          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(429);
+          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(428);
       if (lookahead == '-' ||
           ('0' <= lookahead && lookahead <= '9') ||
           lookahead == '_' ||
-          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(565);
-      if ((!eof && set_contains(sym_plain_value_character_set_2, 10, lookahead))) ADVANCE(727);
+          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(564);
+      if ((!eof && set_contains(sym_plain_value_character_set_2, 10, lookahead))) ADVANCE(726);
       END_STATE();
     case 429:
-      ACCEPT_TOKEN(sym_unit);
-      if (lookahead == '%') ADVANCE(430);
-      if (lookahead == '/') ADVANCE(199);
-      if (('A' <= lookahead && lookahead <= 'Z') ||
-          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(429);
-      if (lookahead == '-' ||
-          ('0' <= lookahead && lookahead <= '9') ||
-          lookahead == '_' ||
-          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(565);
-      if ((!eof && set_contains(sym_plain_value_character_set_2, 10, lookahead))) ADVANCE(727);
-      END_STATE();
-    case 430:
       ACCEPT_TOKEN(sym_unit);
       if (lookahead == '/') ADVANCE(199);
       if (lookahead == '%' ||
           ('A' <= lookahead && lookahead <= 'Z') ||
-          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(430);
-      if ((!eof && set_contains(sym_plain_value_character_set_2, 10, lookahead))) ADVANCE(727);
+          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(429);
+      if ((!eof && set_contains(sym_plain_value_character_set_2, 10, lookahead))) ADVANCE(726);
       END_STATE();
-    case 431:
+    case 430:
       ACCEPT_TOKEN(sym_unit);
       if (lookahead == 'f') ADVANCE(279);
       if (lookahead == '%' ||
           ('A' <= lookahead && lookahead <= 'Z') ||
-          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(432);
+          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(431);
       END_STATE();
-    case 432:
+    case 431:
       ACCEPT_TOKEN(sym_unit);
       if (lookahead == '%' ||
           ('A' <= lookahead && lookahead <= 'Z') ||
-          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(432);
+          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(431);
+      END_STATE();
+    case 432:
+      ACCEPT_TOKEN(anon_sym_LBRACK2);
       END_STATE();
     case 433:
-      ACCEPT_TOKEN(anon_sym_LBRACK2);
+      ACCEPT_TOKEN(sym__url_keyword);
       END_STATE();
     case 434:
       ACCEPT_TOKEN(sym__url_keyword);
+      if (lookahead == '.') ADVANCE(710);
+      if (lookahead == '/') ADVANCE(199);
+      if (lookahead == ':') ADVANCE(712);
+      if (('-' <= lookahead && lookahead <= '9') ||
+          ('A' <= lookahead && lookahead <= 'Z') ||
+          lookahead == '_' ||
+          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(489);
+      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(564);
+      if ((!eof && set_contains(sym_plain_value_character_set_2, 10, lookahead))) ADVANCE(726);
       END_STATE();
     case 435:
       ACCEPT_TOKEN(sym__url_keyword);
-      if (lookahead == '.') ADVANCE(711);
+      if (lookahead == '.') ADVANCE(710);
       if (lookahead == '/') ADVANCE(199);
-      if (lookahead == ':') ADVANCE(713);
       if (('-' <= lookahead && lookahead <= '9') ||
           ('A' <= lookahead && lookahead <= 'Z') ||
           lookahead == '_' ||
-          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(490);
-      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(565);
-      if ((!eof && set_contains(sym_plain_value_character_set_2, 10, lookahead))) ADVANCE(727);
+          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(498);
+      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(564);
+      if ((!eof && set_contains(sym_plain_value_character_set_2, 10, lookahead))) ADVANCE(726);
       END_STATE();
     case 436:
       ACCEPT_TOKEN(sym__url_keyword);
-      if (lookahead == '.') ADVANCE(711);
-      if (lookahead == '/') ADVANCE(199);
-      if (('-' <= lookahead && lookahead <= '9') ||
+      if (lookahead == '.') ADVANCE(58);
+      if (lookahead == ':') ADVANCE(85);
+      if (lookahead == '-' ||
+          ('0' <= lookahead && lookahead <= '9') ||
           ('A' <= lookahead && lookahead <= 'Z') ||
           lookahead == '_' ||
-          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(499);
-      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(565);
-      if ((!eof && set_contains(sym_plain_value_character_set_2, 10, lookahead))) ADVANCE(727);
+          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(532);
+      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(645);
       END_STATE();
     case 437:
       ACCEPT_TOKEN(sym__url_keyword);
-      if (lookahead == '.') ADVANCE(58);
-      if (lookahead == ':') ADVANCE(86);
-      if (lookahead == '-' ||
-          ('0' <= lookahead && lookahead <= '9') ||
-          ('A' <= lookahead && lookahead <= 'Z') ||
-          lookahead == '_' ||
-          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(533);
-      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(646);
-      END_STATE();
-    case 438:
-      ACCEPT_TOKEN(sym__url_keyword);
       if (lookahead == '/') ADVANCE(199);
       if (lookahead == '-' ||
           ('0' <= lookahead && lookahead <= '9') ||
           ('A' <= lookahead && lookahead <= 'Z') ||
           lookahead == '_' ||
           ('a' <= lookahead && lookahead <= 'z') ||
-          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(565);
-      if ((!eof && set_contains(sym_plain_value_character_set_2, 10, lookahead))) ADVANCE(727);
+          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(564);
+      if ((!eof && set_contains(sym_plain_value_character_set_2, 10, lookahead))) ADVANCE(726);
       END_STATE();
-    case 439:
+    case 438:
       ACCEPT_TOKEN(sym__url_keyword);
       if (lookahead == '-' ||
           ('0' <= lookahead && lookahead <= '9') ||
           ('A' <= lookahead && lookahead <= 'Z') ||
           lookahead == '_' ||
           ('a' <= lookahead && lookahead <= 'z') ||
-          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(646);
+          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(645);
       END_STATE();
-    case 440:
-      ACCEPT_TOKEN(sym__unquoted_url);
-      if (lookahead == '*') ADVANCE(442);
-      if (lookahead == '/') ADVANCE(444);
-      if (lookahead == '\\') ADVANCE(200);
-      if (lookahead != 0 &&
-          (lookahead < '\t' || '\r' < lookahead) &&
-          lookahead != ' ' &&
-          lookahead != '"' &&
-          (lookahead < '\'' || '*' < lookahead)) ADVANCE(443);
-      END_STATE();
-    case 441:
+    case 439:
       ACCEPT_TOKEN(sym__unquoted_url);
       if (lookahead == '*') ADVANCE(441);
       if (lookahead == '/') ADVANCE(443);
-      if (lookahead == '\\') ADVANCE(1);
+      if (lookahead == '\\') ADVANCE(200);
       if (lookahead != 0 &&
           (lookahead < '\t' || '\r' < lookahead) &&
           lookahead != ' ' &&
           lookahead != '"' &&
           (lookahead < '\'' || '*' < lookahead)) ADVANCE(442);
+      END_STATE();
+    case 440:
+      ACCEPT_TOKEN(sym__unquoted_url);
+      if (lookahead == '*') ADVANCE(440);
+      if (lookahead == '/') ADVANCE(442);
+      if (lookahead == '\\') ADVANCE(1);
+      if (lookahead != 0 &&
+          (lookahead < '\t' || '\r' < lookahead) &&
+          lookahead != ' ' &&
+          lookahead != '"' &&
+          (lookahead < '\'' || '*' < lookahead)) ADVANCE(441);
+      END_STATE();
+    case 441:
+      ACCEPT_TOKEN(sym__unquoted_url);
+      if (lookahead == '*') ADVANCE(440);
+      if (lookahead == '\\') ADVANCE(1);
+      if (lookahead != 0 &&
+          (lookahead < '\t' || '\r' < lookahead) &&
+          lookahead != ' ' &&
+          lookahead != '"' &&
+          (lookahead < '\'' || '*' < lookahead)) ADVANCE(441);
       END_STATE();
     case 442:
       ACCEPT_TOKEN(sym__unquoted_url);
-      if (lookahead == '*') ADVANCE(441);
-      if (lookahead == '\\') ADVANCE(1);
+      if (lookahead == '\\') ADVANCE(200);
       if (lookahead != 0 &&
           (lookahead < '\t' || '\r' < lookahead) &&
           lookahead != ' ' &&
           lookahead != '"' &&
-          (lookahead < '\'' || '*' < lookahead)) ADVANCE(442);
+          (lookahead < '\'' || ')' < lookahead)) ADVANCE(442);
       END_STATE();
     case 443:
       ACCEPT_TOKEN(sym__unquoted_url);
-      if (lookahead == '\\') ADVANCE(200);
+      if (lookahead == '\\') ADVANCE(708);
       if (lookahead != 0 &&
           (lookahead < '\t' || '\r' < lookahead) &&
           lookahead != ' ' &&
@@ -5805,1216 +5826,1243 @@ static bool ts_lex(TSLexer *lexer, TSStateId state) {
           (lookahead < '\'' || ')' < lookahead)) ADVANCE(443);
       END_STATE();
     case 444:
-      ACCEPT_TOKEN(sym__unquoted_url);
-      if (lookahead == '\\') ADVANCE(709);
-      if (lookahead != 0 &&
-          (lookahead < '\t' || '\r' < lookahead) &&
-          lookahead != ' ' &&
-          lookahead != '"' &&
-          (lookahead < '\'' || ')' < lookahead)) ADVANCE(444);
+      ACCEPT_TOKEN(anon_sym_DASH);
       END_STATE();
     case 445:
       ACCEPT_TOKEN(anon_sym_DASH);
-      END_STATE();
-    case 446:
-      ACCEPT_TOKEN(anon_sym_DASH);
-      if (lookahead == '-') ADVANCE(535);
+      if (lookahead == '-') ADVANCE(534);
       if (lookahead == '.') ADVANCE(189);
       if (lookahead == '/') ADVANCE(198);
-      if (lookahead == '_') ADVANCE(501);
+      if (lookahead == '_') ADVANCE(500);
       if (lookahead == 'E' ||
-          lookahead == 'e') ADVANCE(458);
-      if (('0' <= lookahead && lookahead <= '9')) ADVANCE(371);
+          lookahead == 'e') ADVANCE(457);
+      if (('0' <= lookahead && lookahead <= '9')) ADVANCE(370);
       if (('A' <= lookahead && lookahead <= 'Z') ||
-          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(499);
-      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(646);
+          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(498);
+      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(645);
       END_STATE();
-    case 447:
+    case 446:
       ACCEPT_TOKEN(anon_sym_DASH);
       if (lookahead == '.') ADVANCE(189);
       if (lookahead == '/') ADVANCE(198);
       if (lookahead == '-' ||
-          lookahead == '_') ADVANCE(535);
+          lookahead == '_') ADVANCE(534);
       if (lookahead == 'E' ||
-          lookahead == 'e') ADVANCE(451);
-      if (('0' <= lookahead && lookahead <= '9')) ADVANCE(371);
+          lookahead == 'e') ADVANCE(450);
+      if (('0' <= lookahead && lookahead <= '9')) ADVANCE(370);
       if (('A' <= lookahead && lookahead <= 'Z') ||
-          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(565);
-      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(646);
+          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(564);
+      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(645);
       END_STATE();
-    case 448:
+    case 447:
       ACCEPT_TOKEN(anon_sym_DASH);
       if (lookahead == '.') ADVANCE(189);
       if (lookahead == 'E' ||
           lookahead == 'e') ADVANCE(62);
-      if (('0' <= lookahead && lookahead <= '9')) ADVANCE(371);
+      if (('0' <= lookahead && lookahead <= '9')) ADVANCE(370);
       END_STATE();
-    case 449:
+    case 448:
       ACCEPT_TOKEN(anon_sym_DASH);
       if (lookahead == '-' ||
           ('A' <= lookahead && lookahead <= 'Z') ||
           lookahead == '_' ||
           ('a' <= lookahead && lookahead <= 'z') ||
-          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(646);
+          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(645);
       END_STATE();
-    case 450:
+    case 449:
       ACCEPT_TOKEN(aux_sym_class_name_token1);
       if (lookahead == '-' ||
           ('0' <= lookahead && lookahead <= '9') ||
           ('A' <= lookahead && lookahead <= 'Z') ||
           lookahead == '_' ||
           ('a' <= lookahead && lookahead <= 'z') ||
-          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(450);
+          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(449);
       END_STATE();
-    case 451:
+    case 450:
       ACCEPT_TOKEN(sym_identifier);
-      if (lookahead == '-') ADVANCE(564);
-      if (lookahead == '/') ADVANCE(199);
-      if (('0' <= lookahead && lookahead <= '9')) ADVANCE(378);
-      if (('A' <= lookahead && lookahead <= 'Z') ||
-          lookahead == '_' ||
-          ('a' <= lookahead && lookahead <= 'z') ||
-          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(565);
-      if ((!eof && set_contains(sym_plain_value_character_set_2, 10, lookahead))) ADVANCE(727);
-      END_STATE();
-    case 452:
-      ACCEPT_TOKEN(sym_identifier);
-      if (lookahead == '-') ADVANCE(489);
-      if (lookahead == '.') ADVANCE(711);
-      if (lookahead == '/') ADVANCE(199);
-      if (lookahead == ':') ADVANCE(713);
-      if (('0' <= lookahead && lookahead <= '9')) ADVANCE(376);
-      if (('A' <= lookahead && lookahead <= 'Z') ||
-          lookahead == '_' ||
-          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(490);
-      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(565);
-      if ((!eof && set_contains(sym_plain_value_character_set_2, 10, lookahead))) ADVANCE(727);
-      END_STATE();
-    case 453:
-      ACCEPT_TOKEN(sym_identifier);
-      if (lookahead == '-') ADVANCE(482);
-      if (lookahead == '.') ADVANCE(711);
-      if (lookahead == '/') ADVANCE(199);
-      if (lookahead == ':') ADVANCE(713);
-      if (('0' <= lookahead && lookahead <= '9') ||
-          ('A' <= lookahead && lookahead <= 'Z') ||
-          lookahead == '_' ||
-          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(490);
-      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(565);
-      if ((!eof && set_contains(sym_plain_value_character_set_2, 10, lookahead))) ADVANCE(727);
-      END_STATE();
-    case 454:
-      ACCEPT_TOKEN(sym_identifier);
-      if (lookahead == '-') ADVANCE(557);
-      if (lookahead == '/') ADVANCE(199);
-      if (('0' <= lookahead && lookahead <= '9') ||
-          ('A' <= lookahead && lookahead <= 'Z') ||
-          lookahead == '_' ||
-          ('a' <= lookahead && lookahead <= 'z') ||
-          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(565);
-      if ((!eof && set_contains(sym_plain_value_character_set_2, 10, lookahead))) ADVANCE(727);
-      END_STATE();
-    case 455:
-      ACCEPT_TOKEN(sym_identifier);
-      if (lookahead == '-') ADVANCE(526);
-      if (lookahead == '.') ADVANCE(58);
-      if (lookahead == ':') ADVANCE(86);
-      if (('0' <= lookahead && lookahead <= '9') ||
-          ('A' <= lookahead && lookahead <= 'Z') ||
-          lookahead == '_' ||
-          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(533);
-      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(646);
-      END_STATE();
-    case 456:
-      ACCEPT_TOKEN(sym_identifier);
-      if (lookahead == '-') ADVANCE(623);
-      if (('0' <= lookahead && lookahead <= '9') ||
-          ('A' <= lookahead && lookahead <= 'Z') ||
-          lookahead == '_' ||
-          ('a' <= lookahead && lookahead <= 'z') ||
-          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(646);
-      END_STATE();
-    case 457:
-      ACCEPT_TOKEN(sym_identifier);
-      if (lookahead == '-') ADVANCE(643);
-      if (('0' <= lookahead && lookahead <= '9')) ADVANCE(382);
-      if (('A' <= lookahead && lookahead <= 'Z') ||
-          lookahead == '_' ||
-          ('a' <= lookahead && lookahead <= 'z') ||
-          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(646);
-      END_STATE();
-    case 458:
-      ACCEPT_TOKEN(sym_identifier);
-      if (lookahead == '-') ADVANCE(498);
-      if (lookahead == '.') ADVANCE(711);
+      if (lookahead == '-') ADVANCE(563);
       if (lookahead == '/') ADVANCE(199);
       if (('0' <= lookahead && lookahead <= '9')) ADVANCE(377);
       if (('A' <= lookahead && lookahead <= 'Z') ||
           lookahead == '_' ||
-          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(499);
-      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(565);
-      if ((!eof && set_contains(sym_plain_value_character_set_2, 10, lookahead))) ADVANCE(727);
+          ('a' <= lookahead && lookahead <= 'z') ||
+          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(564);
+      if ((!eof && set_contains(sym_plain_value_character_set_2, 10, lookahead))) ADVANCE(726);
+      END_STATE();
+    case 451:
+      ACCEPT_TOKEN(sym_identifier);
+      if (lookahead == '-') ADVANCE(488);
+      if (lookahead == '.') ADVANCE(710);
+      if (lookahead == '/') ADVANCE(199);
+      if (lookahead == ':') ADVANCE(712);
+      if (('0' <= lookahead && lookahead <= '9')) ADVANCE(375);
+      if (('A' <= lookahead && lookahead <= 'Z') ||
+          lookahead == '_' ||
+          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(489);
+      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(564);
+      if ((!eof && set_contains(sym_plain_value_character_set_2, 10, lookahead))) ADVANCE(726);
+      END_STATE();
+    case 452:
+      ACCEPT_TOKEN(sym_identifier);
+      if (lookahead == '-') ADVANCE(481);
+      if (lookahead == '.') ADVANCE(710);
+      if (lookahead == '/') ADVANCE(199);
+      if (lookahead == ':') ADVANCE(712);
+      if (('0' <= lookahead && lookahead <= '9') ||
+          ('A' <= lookahead && lookahead <= 'Z') ||
+          lookahead == '_' ||
+          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(489);
+      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(564);
+      if ((!eof && set_contains(sym_plain_value_character_set_2, 10, lookahead))) ADVANCE(726);
+      END_STATE();
+    case 453:
+      ACCEPT_TOKEN(sym_identifier);
+      if (lookahead == '-') ADVANCE(556);
+      if (lookahead == '/') ADVANCE(199);
+      if (('0' <= lookahead && lookahead <= '9') ||
+          ('A' <= lookahead && lookahead <= 'Z') ||
+          lookahead == '_' ||
+          ('a' <= lookahead && lookahead <= 'z') ||
+          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(564);
+      if ((!eof && set_contains(sym_plain_value_character_set_2, 10, lookahead))) ADVANCE(726);
+      END_STATE();
+    case 454:
+      ACCEPT_TOKEN(sym_identifier);
+      if (lookahead == '-') ADVANCE(525);
+      if (lookahead == '.') ADVANCE(58);
+      if (lookahead == ':') ADVANCE(85);
+      if (('0' <= lookahead && lookahead <= '9') ||
+          ('A' <= lookahead && lookahead <= 'Z') ||
+          lookahead == '_' ||
+          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(532);
+      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(645);
+      END_STATE();
+    case 455:
+      ACCEPT_TOKEN(sym_identifier);
+      if (lookahead == '-') ADVANCE(622);
+      if (('0' <= lookahead && lookahead <= '9') ||
+          ('A' <= lookahead && lookahead <= 'Z') ||
+          lookahead == '_' ||
+          ('a' <= lookahead && lookahead <= 'z') ||
+          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(645);
+      END_STATE();
+    case 456:
+      ACCEPT_TOKEN(sym_identifier);
+      if (lookahead == '-') ADVANCE(642);
+      if (('0' <= lookahead && lookahead <= '9')) ADVANCE(381);
+      if (('A' <= lookahead && lookahead <= 'Z') ||
+          lookahead == '_' ||
+          ('a' <= lookahead && lookahead <= 'z') ||
+          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(645);
+      END_STATE();
+    case 457:
+      ACCEPT_TOKEN(sym_identifier);
+      if (lookahead == '-') ADVANCE(497);
+      if (lookahead == '.') ADVANCE(710);
+      if (lookahead == '/') ADVANCE(199);
+      if (('0' <= lookahead && lookahead <= '9')) ADVANCE(376);
+      if (('A' <= lookahead && lookahead <= 'Z') ||
+          lookahead == '_' ||
+          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(498);
+      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(564);
+      if ((!eof && set_contains(sym_plain_value_character_set_2, 10, lookahead))) ADVANCE(726);
+      END_STATE();
+    case 458:
+      ACCEPT_TOKEN(sym_identifier);
+      if (lookahead == '-') ADVANCE(574);
+      if (('0' <= lookahead && lookahead <= '9') ||
+          ('A' <= lookahead && lookahead <= 'Z') ||
+          lookahead == '_' ||
+          ('a' <= lookahead && lookahead <= 'z') ||
+          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(645);
       END_STATE();
     case 459:
       ACCEPT_TOKEN(sym_identifier);
-      if (lookahead == '-') ADVANCE(575);
+      if (lookahead == '-') ADVANCE(576);
       if (('0' <= lookahead && lookahead <= '9') ||
           ('A' <= lookahead && lookahead <= 'Z') ||
           lookahead == '_' ||
           ('a' <= lookahead && lookahead <= 'z') ||
-          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(646);
+          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(645);
       END_STATE();
     case 460:
       ACCEPT_TOKEN(sym_identifier);
-      if (lookahead == '-') ADVANCE(577);
-      if (('0' <= lookahead && lookahead <= '9') ||
+      if (lookahead == '.') ADVANCE(710);
+      if (lookahead == '/') ADVANCE(199);
+      if (lookahead == ':') ADVANCE(712);
+      if (lookahead == 'L') ADVANCE(434);
+      if (('-' <= lookahead && lookahead <= '9') ||
           ('A' <= lookahead && lookahead <= 'Z') ||
           lookahead == '_' ||
-          ('a' <= lookahead && lookahead <= 'z') ||
-          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(646);
+          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(489);
+      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(564);
+      if ((!eof && set_contains(sym_plain_value_character_set_2, 10, lookahead))) ADVANCE(726);
       END_STATE();
     case 461:
       ACCEPT_TOKEN(sym_identifier);
-      if (lookahead == '.') ADVANCE(711);
+      if (lookahead == '.') ADVANCE(710);
       if (lookahead == '/') ADVANCE(199);
-      if (lookahead == ':') ADVANCE(713);
-      if (lookahead == 'L') ADVANCE(435);
+      if (lookahead == ':') ADVANCE(712);
+      if (lookahead == 'R') ADVANCE(460);
+      if (lookahead == 'r') ADVANCE(468);
       if (('-' <= lookahead && lookahead <= '9') ||
           ('A' <= lookahead && lookahead <= 'Z') ||
           lookahead == '_' ||
-          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(490);
-      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(565);
-      if ((!eof && set_contains(sym_plain_value_character_set_2, 10, lookahead))) ADVANCE(727);
+          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(489);
+      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(564);
+      if ((!eof && set_contains(sym_plain_value_character_set_2, 10, lookahead))) ADVANCE(726);
       END_STATE();
     case 462:
       ACCEPT_TOKEN(sym_identifier);
-      if (lookahead == '.') ADVANCE(711);
+      if (lookahead == '.') ADVANCE(710);
       if (lookahead == '/') ADVANCE(199);
-      if (lookahead == ':') ADVANCE(713);
-      if (lookahead == 'R') ADVANCE(461);
-      if (lookahead == 'r') ADVANCE(469);
+      if (lookahead == ':') ADVANCE(712);
+      if (lookahead == 'a') ADVANCE(485);
       if (('-' <= lookahead && lookahead <= '9') ||
           ('A' <= lookahead && lookahead <= 'Z') ||
           lookahead == '_' ||
-          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(490);
-      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(565);
-      if ((!eof && set_contains(sym_plain_value_character_set_2, 10, lookahead))) ADVANCE(727);
+          ('b' <= lookahead && lookahead <= 'z')) ADVANCE(489);
+      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(564);
+      if ((!eof && set_contains(sym_plain_value_character_set_2, 10, lookahead))) ADVANCE(726);
       END_STATE();
     case 463:
       ACCEPT_TOKEN(sym_identifier);
-      if (lookahead == '.') ADVANCE(711);
+      if (lookahead == '.') ADVANCE(710);
       if (lookahead == '/') ADVANCE(199);
-      if (lookahead == ':') ADVANCE(713);
-      if (lookahead == 'a') ADVANCE(486);
+      if (lookahead == ':') ADVANCE(712);
+      if (lookahead == 'c') ADVANCE(480);
+      if (lookahead == 'e') ADVANCE(469);
+      if (lookahead == 't') ADVANCE(487);
       if (('-' <= lookahead && lookahead <= '9') ||
           ('A' <= lookahead && lookahead <= 'Z') ||
           lookahead == '_' ||
-          ('b' <= lookahead && lookahead <= 'z')) ADVANCE(490);
-      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(565);
-      if ((!eof && set_contains(sym_plain_value_character_set_2, 10, lookahead))) ADVANCE(727);
+          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(489);
+      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(564);
+      if ((!eof && set_contains(sym_plain_value_character_set_2, 10, lookahead))) ADVANCE(726);
       END_STATE();
     case 464:
       ACCEPT_TOKEN(sym_identifier);
-      if (lookahead == '.') ADVANCE(711);
+      if (lookahead == '.') ADVANCE(710);
       if (lookahead == '/') ADVANCE(199);
-      if (lookahead == ':') ADVANCE(713);
-      if (lookahead == 'c') ADVANCE(481);
-      if (lookahead == 'e') ADVANCE(470);
-      if (lookahead == 't') ADVANCE(488);
+      if (lookahead == ':') ADVANCE(712);
+      if (lookahead == 'c') ADVANCE(484);
       if (('-' <= lookahead && lookahead <= '9') ||
           ('A' <= lookahead && lookahead <= 'Z') ||
           lookahead == '_' ||
-          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(490);
-      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(565);
-      if ((!eof && set_contains(sym_plain_value_character_set_2, 10, lookahead))) ADVANCE(727);
+          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(489);
+      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(564);
+      if ((!eof && set_contains(sym_plain_value_character_set_2, 10, lookahead))) ADVANCE(726);
       END_STATE();
     case 465:
       ACCEPT_TOKEN(sym_identifier);
-      if (lookahead == '.') ADVANCE(711);
+      if (lookahead == '.') ADVANCE(710);
       if (lookahead == '/') ADVANCE(199);
-      if (lookahead == ':') ADVANCE(713);
-      if (lookahead == 'c') ADVANCE(485);
+      if (lookahead == ':') ADVANCE(712);
+      if (lookahead == 'e') ADVANCE(464);
       if (('-' <= lookahead && lookahead <= '9') ||
           ('A' <= lookahead && lookahead <= 'Z') ||
           lookahead == '_' ||
-          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(490);
-      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(565);
-      if ((!eof && set_contains(sym_plain_value_character_set_2, 10, lookahead))) ADVANCE(727);
+          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(489);
+      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(564);
+      if ((!eof && set_contains(sym_plain_value_character_set_2, 10, lookahead))) ADVANCE(726);
       END_STATE();
     case 466:
       ACCEPT_TOKEN(sym_identifier);
-      if (lookahead == '.') ADVANCE(711);
+      if (lookahead == '.') ADVANCE(710);
       if (lookahead == '/') ADVANCE(199);
-      if (lookahead == ':') ADVANCE(713);
-      if (lookahead == 'e') ADVANCE(465);
+      if (lookahead == ':') ADVANCE(712);
+      if (lookahead == 'e') ADVANCE(287);
       if (('-' <= lookahead && lookahead <= '9') ||
           ('A' <= lookahead && lookahead <= 'Z') ||
           lookahead == '_' ||
-          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(490);
-      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(565);
-      if ((!eof && set_contains(sym_plain_value_character_set_2, 10, lookahead))) ADVANCE(727);
+          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(489);
+      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(564);
+      if ((!eof && set_contains(sym_plain_value_character_set_2, 10, lookahead))) ADVANCE(726);
       END_STATE();
     case 467:
       ACCEPT_TOKEN(sym_identifier);
-      if (lookahead == '.') ADVANCE(711);
+      if (lookahead == '.') ADVANCE(710);
       if (lookahead == '/') ADVANCE(199);
-      if (lookahead == ':') ADVANCE(713);
-      if (lookahead == 'e') ADVANCE(288);
+      if (lookahead == ':') ADVANCE(712);
+      if (lookahead == 'e') ADVANCE(292);
       if (('-' <= lookahead && lookahead <= '9') ||
           ('A' <= lookahead && lookahead <= 'Z') ||
           lookahead == '_' ||
-          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(490);
-      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(565);
-      if ((!eof && set_contains(sym_plain_value_character_set_2, 10, lookahead))) ADVANCE(727);
+          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(489);
+      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(564);
+      if ((!eof && set_contains(sym_plain_value_character_set_2, 10, lookahead))) ADVANCE(726);
       END_STATE();
     case 468:
       ACCEPT_TOKEN(sym_identifier);
-      if (lookahead == '.') ADVANCE(711);
+      if (lookahead == '.') ADVANCE(710);
       if (lookahead == '/') ADVANCE(199);
-      if (lookahead == ':') ADVANCE(713);
-      if (lookahead == 'e') ADVANCE(293);
+      if (lookahead == ':') ADVANCE(712);
+      if (lookahead == 'l') ADVANCE(434);
       if (('-' <= lookahead && lookahead <= '9') ||
           ('A' <= lookahead && lookahead <= 'Z') ||
           lookahead == '_' ||
-          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(490);
-      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(565);
-      if ((!eof && set_contains(sym_plain_value_character_set_2, 10, lookahead))) ADVANCE(727);
+          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(489);
+      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(564);
+      if ((!eof && set_contains(sym_plain_value_character_set_2, 10, lookahead))) ADVANCE(726);
       END_STATE();
     case 469:
       ACCEPT_TOKEN(sym_identifier);
-      if (lookahead == '.') ADVANCE(711);
+      if (lookahead == '.') ADVANCE(710);
       if (lookahead == '/') ADVANCE(199);
-      if (lookahead == ':') ADVANCE(713);
-      if (lookahead == 'l') ADVANCE(435);
+      if (lookahead == ':') ADVANCE(712);
+      if (lookahead == 'l') ADVANCE(465);
       if (('-' <= lookahead && lookahead <= '9') ||
           ('A' <= lookahead && lookahead <= 'Z') ||
           lookahead == '_' ||
-          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(490);
-      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(565);
-      if ((!eof && set_contains(sym_plain_value_character_set_2, 10, lookahead))) ADVANCE(727);
+          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(489);
+      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(564);
+      if ((!eof && set_contains(sym_plain_value_character_set_2, 10, lookahead))) ADVANCE(726);
       END_STATE();
     case 470:
       ACCEPT_TOKEN(sym_identifier);
-      if (lookahead == '.') ADVANCE(711);
+      if (lookahead == '.') ADVANCE(710);
       if (lookahead == '/') ADVANCE(199);
-      if (lookahead == ':') ADVANCE(713);
+      if (lookahead == ':') ADVANCE(712);
+      if (lookahead == 'l') ADVANCE(452);
+      if (('-' <= lookahead && lookahead <= '9') ||
+          ('A' <= lookahead && lookahead <= 'Z') ||
+          lookahead == '_' ||
+          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(489);
+      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(564);
+      if ((!eof && set_contains(sym_plain_value_character_set_2, 10, lookahead))) ADVANCE(726);
+      END_STATE();
+    case 471:
+      ACCEPT_TOKEN(sym_identifier);
+      if (lookahead == '.') ADVANCE(710);
+      if (lookahead == '/') ADVANCE(199);
+      if (lookahead == ':') ADVANCE(712);
+      if (lookahead == 'l') ADVANCE(486);
+      if (('-' <= lookahead && lookahead <= '9') ||
+          ('A' <= lookahead && lookahead <= 'Z') ||
+          lookahead == '_' ||
+          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(489);
+      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(564);
+      if ((!eof && set_contains(sym_plain_value_character_set_2, 10, lookahead))) ADVANCE(726);
+      END_STATE();
+    case 472:
+      ACCEPT_TOKEN(sym_identifier);
+      if (lookahead == '.') ADVANCE(710);
+      if (lookahead == '/') ADVANCE(199);
+      if (lookahead == ':') ADVANCE(712);
       if (lookahead == 'l') ADVANCE(466);
       if (('-' <= lookahead && lookahead <= '9') ||
           ('A' <= lookahead && lookahead <= 'Z') ||
           lookahead == '_' ||
-          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(490);
-      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(565);
-      if ((!eof && set_contains(sym_plain_value_character_set_2, 10, lookahead))) ADVANCE(727);
-      END_STATE();
-    case 471:
-      ACCEPT_TOKEN(sym_identifier);
-      if (lookahead == '.') ADVANCE(711);
-      if (lookahead == '/') ADVANCE(199);
-      if (lookahead == ':') ADVANCE(713);
-      if (lookahead == 'l') ADVANCE(453);
-      if (('-' <= lookahead && lookahead <= '9') ||
-          ('A' <= lookahead && lookahead <= 'Z') ||
-          lookahead == '_' ||
-          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(490);
-      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(565);
-      if ((!eof && set_contains(sym_plain_value_character_set_2, 10, lookahead))) ADVANCE(727);
-      END_STATE();
-    case 472:
-      ACCEPT_TOKEN(sym_identifier);
-      if (lookahead == '.') ADVANCE(711);
-      if (lookahead == '/') ADVANCE(199);
-      if (lookahead == ':') ADVANCE(713);
-      if (lookahead == 'l') ADVANCE(487);
-      if (('-' <= lookahead && lookahead <= '9') ||
-          ('A' <= lookahead && lookahead <= 'Z') ||
-          lookahead == '_' ||
-          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(490);
-      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(565);
-      if ((!eof && set_contains(sym_plain_value_character_set_2, 10, lookahead))) ADVANCE(727);
+          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(489);
+      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(564);
+      if ((!eof && set_contains(sym_plain_value_character_set_2, 10, lookahead))) ADVANCE(726);
       END_STATE();
     case 473:
       ACCEPT_TOKEN(sym_identifier);
-      if (lookahead == '.') ADVANCE(711);
+      if (lookahead == '.') ADVANCE(710);
       if (lookahead == '/') ADVANCE(199);
-      if (lookahead == ':') ADVANCE(713);
-      if (lookahead == 'l') ADVANCE(467);
+      if (lookahead == ':') ADVANCE(712);
+      if (lookahead == 'l') ADVANCE(470);
       if (('-' <= lookahead && lookahead <= '9') ||
           ('A' <= lookahead && lookahead <= 'Z') ||
           lookahead == '_' ||
-          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(490);
-      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(565);
-      if ((!eof && set_contains(sym_plain_value_character_set_2, 10, lookahead))) ADVANCE(727);
+          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(489);
+      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(564);
+      if ((!eof && set_contains(sym_plain_value_character_set_2, 10, lookahead))) ADVANCE(726);
       END_STATE();
     case 474:
       ACCEPT_TOKEN(sym_identifier);
-      if (lookahead == '.') ADVANCE(711);
+      if (lookahead == '.') ADVANCE(710);
       if (lookahead == '/') ADVANCE(199);
-      if (lookahead == ':') ADVANCE(713);
-      if (lookahead == 'l') ADVANCE(471);
+      if (lookahead == ':') ADVANCE(712);
+      if (lookahead == 'n') ADVANCE(471);
       if (('-' <= lookahead && lookahead <= '9') ||
           ('A' <= lookahead && lookahead <= 'Z') ||
           lookahead == '_' ||
-          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(490);
-      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(565);
-      if ((!eof && set_contains(sym_plain_value_character_set_2, 10, lookahead))) ADVANCE(727);
+          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(489);
+      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(564);
+      if ((!eof && set_contains(sym_plain_value_character_set_2, 10, lookahead))) ADVANCE(726);
       END_STATE();
     case 475:
       ACCEPT_TOKEN(sym_identifier);
-      if (lookahead == '.') ADVANCE(711);
+      if (lookahead == '.') ADVANCE(710);
       if (lookahead == '/') ADVANCE(199);
-      if (lookahead == ':') ADVANCE(713);
-      if (lookahead == 'n') ADVANCE(472);
+      if (lookahead == ':') ADVANCE(712);
+      if (lookahead == 'o') ADVANCE(482);
       if (('-' <= lookahead && lookahead <= '9') ||
           ('A' <= lookahead && lookahead <= 'Z') ||
           lookahead == '_' ||
-          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(490);
-      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(565);
-      if ((!eof && set_contains(sym_plain_value_character_set_2, 10, lookahead))) ADVANCE(727);
+          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(489);
+      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(564);
+      if ((!eof && set_contains(sym_plain_value_character_set_2, 10, lookahead))) ADVANCE(726);
       END_STATE();
     case 476:
       ACCEPT_TOKEN(sym_identifier);
-      if (lookahead == '.') ADVANCE(711);
+      if (lookahead == '.') ADVANCE(710);
       if (lookahead == '/') ADVANCE(199);
-      if (lookahead == ':') ADVANCE(713);
-      if (lookahead == 'o') ADVANCE(483);
+      if (lookahead == ':') ADVANCE(712);
+      if (lookahead == 'o') ADVANCE(479);
       if (('-' <= lookahead && lookahead <= '9') ||
           ('A' <= lookahead && lookahead <= 'Z') ||
           lookahead == '_' ||
-          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(490);
-      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(565);
-      if ((!eof && set_contains(sym_plain_value_character_set_2, 10, lookahead))) ADVANCE(727);
+          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(489);
+      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(564);
+      if ((!eof && set_contains(sym_plain_value_character_set_2, 10, lookahead))) ADVANCE(726);
       END_STATE();
     case 477:
       ACCEPT_TOKEN(sym_identifier);
-      if (lookahead == '.') ADVANCE(711);
+      if (lookahead == '.') ADVANCE(710);
       if (lookahead == '/') ADVANCE(199);
-      if (lookahead == ':') ADVANCE(713);
-      if (lookahead == 'o') ADVANCE(480);
+      if (lookahead == ':') ADVANCE(712);
+      if (lookahead == 'o') ADVANCE(473);
       if (('-' <= lookahead && lookahead <= '9') ||
           ('A' <= lookahead && lookahead <= 'Z') ||
           lookahead == '_' ||
-          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(490);
-      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(565);
-      if ((!eof && set_contains(sym_plain_value_character_set_2, 10, lookahead))) ADVANCE(727);
+          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(489);
+      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(564);
+      if ((!eof && set_contains(sym_plain_value_character_set_2, 10, lookahead))) ADVANCE(726);
       END_STATE();
     case 478:
       ACCEPT_TOKEN(sym_identifier);
-      if (lookahead == '.') ADVANCE(711);
+      if (lookahead == '.') ADVANCE(710);
       if (lookahead == '/') ADVANCE(199);
-      if (lookahead == ':') ADVANCE(713);
-      if (lookahead == 'o') ADVANCE(474);
+      if (lookahead == ':') ADVANCE(712);
+      if (lookahead == 'r') ADVANCE(468);
       if (('-' <= lookahead && lookahead <= '9') ||
           ('A' <= lookahead && lookahead <= 'Z') ||
           lookahead == '_' ||
-          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(490);
-      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(565);
-      if ((!eof && set_contains(sym_plain_value_character_set_2, 10, lookahead))) ADVANCE(727);
+          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(489);
+      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(564);
+      if ((!eof && set_contains(sym_plain_value_character_set_2, 10, lookahead))) ADVANCE(726);
       END_STATE();
     case 479:
       ACCEPT_TOKEN(sym_identifier);
-      if (lookahead == '.') ADVANCE(711);
+      if (lookahead == '.') ADVANCE(710);
       if (lookahead == '/') ADVANCE(199);
-      if (lookahead == ':') ADVANCE(713);
-      if (lookahead == 'r') ADVANCE(469);
+      if (lookahead == ':') ADVANCE(712);
+      if (lookahead == 'r') ADVANCE(317);
       if (('-' <= lookahead && lookahead <= '9') ||
           ('A' <= lookahead && lookahead <= 'Z') ||
           lookahead == '_' ||
-          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(490);
-      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(565);
-      if ((!eof && set_contains(sym_plain_value_character_set_2, 10, lookahead))) ADVANCE(727);
+          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(489);
+      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(564);
+      if ((!eof && set_contains(sym_plain_value_character_set_2, 10, lookahead))) ADVANCE(726);
       END_STATE();
     case 480:
       ACCEPT_TOKEN(sym_identifier);
-      if (lookahead == '.') ADVANCE(711);
+      if (lookahead == '.') ADVANCE(710);
       if (lookahead == '/') ADVANCE(199);
-      if (lookahead == ':') ADVANCE(713);
-      if (lookahead == 'r') ADVANCE(318);
+      if (lookahead == ':') ADVANCE(712);
+      if (lookahead == 'r') ADVANCE(477);
       if (('-' <= lookahead && lookahead <= '9') ||
           ('A' <= lookahead && lookahead <= 'Z') ||
           lookahead == '_' ||
-          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(490);
-      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(565);
-      if ((!eof && set_contains(sym_plain_value_character_set_2, 10, lookahead))) ADVANCE(727);
+          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(489);
+      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(564);
+      if ((!eof && set_contains(sym_plain_value_character_set_2, 10, lookahead))) ADVANCE(726);
       END_STATE();
     case 481:
       ACCEPT_TOKEN(sym_identifier);
-      if (lookahead == '.') ADVANCE(711);
+      if (lookahead == '.') ADVANCE(710);
       if (lookahead == '/') ADVANCE(199);
-      if (lookahead == ':') ADVANCE(713);
-      if (lookahead == 'r') ADVANCE(478);
+      if (lookahead == ':') ADVANCE(712);
+      if (lookahead == 's') ADVANCE(483);
       if (('-' <= lookahead && lookahead <= '9') ||
           ('A' <= lookahead && lookahead <= 'Z') ||
           lookahead == '_' ||
-          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(490);
-      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(565);
-      if ((!eof && set_contains(sym_plain_value_character_set_2, 10, lookahead))) ADVANCE(727);
+          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(489);
+      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(564);
+      if ((!eof && set_contains(sym_plain_value_character_set_2, 10, lookahead))) ADVANCE(726);
       END_STATE();
     case 482:
       ACCEPT_TOKEN(sym_identifier);
-      if (lookahead == '.') ADVANCE(711);
+      if (lookahead == '.') ADVANCE(710);
       if (lookahead == '/') ADVANCE(199);
-      if (lookahead == ':') ADVANCE(713);
-      if (lookahead == 's') ADVANCE(484);
-      if (('-' <= lookahead && lookahead <= '9') ||
-          ('A' <= lookahead && lookahead <= 'Z') ||
-          lookahead == '_' ||
-          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(490);
-      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(565);
-      if ((!eof && set_contains(sym_plain_value_character_set_2, 10, lookahead))) ADVANCE(727);
-      END_STATE();
-    case 483:
-      ACCEPT_TOKEN(sym_identifier);
-      if (lookahead == '.') ADVANCE(711);
-      if (lookahead == '/') ADVANCE(199);
-      if (lookahead == ':') ADVANCE(713);
+      if (lookahead == ':') ADVANCE(712);
       if (lookahead == 't') ADVANCE(242);
       if (('-' <= lookahead && lookahead <= '9') ||
           ('A' <= lookahead && lookahead <= 'Z') ||
           lookahead == '_' ||
-          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(490);
-      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(565);
-      if ((!eof && set_contains(sym_plain_value_character_set_2, 10, lookahead))) ADVANCE(727);
+          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(489);
+      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(564);
+      if ((!eof && set_contains(sym_plain_value_character_set_2, 10, lookahead))) ADVANCE(726);
+      END_STATE();
+    case 483:
+      ACCEPT_TOKEN(sym_identifier);
+      if (lookahead == '.') ADVANCE(710);
+      if (lookahead == '/') ADVANCE(199);
+      if (lookahead == ':') ADVANCE(712);
+      if (lookahead == 't') ADVANCE(462);
+      if (('-' <= lookahead && lookahead <= '9') ||
+          ('A' <= lookahead && lookahead <= 'Z') ||
+          lookahead == '_' ||
+          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(489);
+      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(564);
+      if ((!eof && set_contains(sym_plain_value_character_set_2, 10, lookahead))) ADVANCE(726);
       END_STATE();
     case 484:
       ACCEPT_TOKEN(sym_identifier);
-      if (lookahead == '.') ADVANCE(711);
+      if (lookahead == '.') ADVANCE(710);
       if (lookahead == '/') ADVANCE(199);
-      if (lookahead == ':') ADVANCE(713);
-      if (lookahead == 't') ADVANCE(463);
+      if (lookahead == ':') ADVANCE(712);
+      if (lookahead == 't') ADVANCE(476);
       if (('-' <= lookahead && lookahead <= '9') ||
           ('A' <= lookahead && lookahead <= 'Z') ||
           lookahead == '_' ||
-          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(490);
-      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(565);
-      if ((!eof && set_contains(sym_plain_value_character_set_2, 10, lookahead))) ADVANCE(727);
+          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(489);
+      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(564);
+      if ((!eof && set_contains(sym_plain_value_character_set_2, 10, lookahead))) ADVANCE(726);
       END_STATE();
     case 485:
       ACCEPT_TOKEN(sym_identifier);
-      if (lookahead == '.') ADVANCE(711);
+      if (lookahead == '.') ADVANCE(710);
       if (lookahead == '/') ADVANCE(199);
-      if (lookahead == ':') ADVANCE(713);
-      if (lookahead == 't') ADVANCE(477);
+      if (lookahead == ':') ADVANCE(712);
+      if (lookahead == 't') ADVANCE(467);
       if (('-' <= lookahead && lookahead <= '9') ||
           ('A' <= lookahead && lookahead <= 'Z') ||
           lookahead == '_' ||
-          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(490);
-      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(565);
-      if ((!eof && set_contains(sym_plain_value_character_set_2, 10, lookahead))) ADVANCE(727);
+          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(489);
+      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(564);
+      if ((!eof && set_contains(sym_plain_value_character_set_2, 10, lookahead))) ADVANCE(726);
       END_STATE();
     case 486:
       ACCEPT_TOKEN(sym_identifier);
-      if (lookahead == '.') ADVANCE(711);
+      if (lookahead == '.') ADVANCE(710);
       if (lookahead == '/') ADVANCE(199);
-      if (lookahead == ':') ADVANCE(713);
-      if (lookahead == 't') ADVANCE(468);
+      if (lookahead == ':') ADVANCE(712);
+      if (lookahead == 'y') ADVANCE(311);
       if (('-' <= lookahead && lookahead <= '9') ||
           ('A' <= lookahead && lookahead <= 'Z') ||
           lookahead == '_' ||
-          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(490);
-      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(565);
-      if ((!eof && set_contains(sym_plain_value_character_set_2, 10, lookahead))) ADVANCE(727);
+          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(489);
+      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(564);
+      if ((!eof && set_contains(sym_plain_value_character_set_2, 10, lookahead))) ADVANCE(726);
       END_STATE();
     case 487:
       ACCEPT_TOKEN(sym_identifier);
-      if (lookahead == '.') ADVANCE(711);
+      if (lookahead == '.') ADVANCE(710);
       if (lookahead == '/') ADVANCE(199);
-      if (lookahead == ':') ADVANCE(713);
-      if (lookahead == 'y') ADVANCE(312);
+      if (lookahead == ':') ADVANCE(712);
+      if (lookahead == 'y') ADVANCE(472);
       if (('-' <= lookahead && lookahead <= '9') ||
           ('A' <= lookahead && lookahead <= 'Z') ||
           lookahead == '_' ||
-          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(490);
-      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(565);
-      if ((!eof && set_contains(sym_plain_value_character_set_2, 10, lookahead))) ADVANCE(727);
+          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(489);
+      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(564);
+      if ((!eof && set_contains(sym_plain_value_character_set_2, 10, lookahead))) ADVANCE(726);
       END_STATE();
     case 488:
       ACCEPT_TOKEN(sym_identifier);
-      if (lookahead == '.') ADVANCE(711);
+      if (lookahead == '.') ADVANCE(710);
       if (lookahead == '/') ADVANCE(199);
-      if (lookahead == ':') ADVANCE(713);
-      if (lookahead == 'y') ADVANCE(473);
-      if (('-' <= lookahead && lookahead <= '9') ||
+      if (lookahead == ':') ADVANCE(712);
+      if (('0' <= lookahead && lookahead <= '9')) ADVANCE(375);
+      if (lookahead == '-' ||
           ('A' <= lookahead && lookahead <= 'Z') ||
           lookahead == '_' ||
-          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(490);
-      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(565);
-      if ((!eof && set_contains(sym_plain_value_character_set_2, 10, lookahead))) ADVANCE(727);
+          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(489);
+      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(564);
+      if ((!eof && set_contains(sym_plain_value_character_set_2, 10, lookahead))) ADVANCE(726);
       END_STATE();
     case 489:
       ACCEPT_TOKEN(sym_identifier);
-      if (lookahead == '.') ADVANCE(711);
+      if (lookahead == '.') ADVANCE(710);
       if (lookahead == '/') ADVANCE(199);
-      if (lookahead == ':') ADVANCE(713);
+      if (lookahead == ':') ADVANCE(712);
+      if (('-' <= lookahead && lookahead <= '9') ||
+          ('A' <= lookahead && lookahead <= 'Z') ||
+          lookahead == '_' ||
+          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(489);
+      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(564);
+      if ((!eof && set_contains(sym_plain_value_character_set_2, 10, lookahead))) ADVANCE(726);
+      END_STATE();
+    case 490:
+      ACCEPT_TOKEN(sym_identifier);
+      if (lookahead == '.') ADVANCE(710);
+      if (lookahead == '/') ADVANCE(199);
+      if (lookahead == 'L') ADVANCE(435);
+      if (('-' <= lookahead && lookahead <= '9') ||
+          ('A' <= lookahead && lookahead <= 'Z') ||
+          lookahead == '_' ||
+          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(498);
+      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(564);
+      if ((!eof && set_contains(sym_plain_value_character_set_2, 10, lookahead))) ADVANCE(726);
+      END_STATE();
+    case 491:
+      ACCEPT_TOKEN(sym_identifier);
+      if (lookahead == '.') ADVANCE(710);
+      if (lookahead == '/') ADVANCE(199);
+      if (lookahead == 'R') ADVANCE(490);
+      if (lookahead == 'r') ADVANCE(493);
+      if (('-' <= lookahead && lookahead <= '9') ||
+          ('A' <= lookahead && lookahead <= 'Z') ||
+          lookahead == '_' ||
+          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(498);
+      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(564);
+      if ((!eof && set_contains(sym_plain_value_character_set_2, 10, lookahead))) ADVANCE(726);
+      END_STATE();
+    case 492:
+      ACCEPT_TOKEN(sym_identifier);
+      if (lookahead == '.') ADVANCE(710);
+      if (lookahead == '/') ADVANCE(199);
+      if (lookahead == 'd') ADVANCE(302);
+      if (('-' <= lookahead && lookahead <= '9') ||
+          ('A' <= lookahead && lookahead <= 'Z') ||
+          lookahead == '_' ||
+          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(498);
+      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(564);
+      if ((!eof && set_contains(sym_plain_value_character_set_2, 10, lookahead))) ADVANCE(726);
+      END_STATE();
+    case 493:
+      ACCEPT_TOKEN(sym_identifier);
+      if (lookahead == '.') ADVANCE(710);
+      if (lookahead == '/') ADVANCE(199);
+      if (lookahead == 'l') ADVANCE(435);
+      if (('-' <= lookahead && lookahead <= '9') ||
+          ('A' <= lookahead && lookahead <= 'Z') ||
+          lookahead == '_' ||
+          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(498);
+      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(564);
+      if ((!eof && set_contains(sym_plain_value_character_set_2, 10, lookahead))) ADVANCE(726);
+      END_STATE();
+    case 494:
+      ACCEPT_TOKEN(sym_identifier);
+      if (lookahead == '.') ADVANCE(710);
+      if (lookahead == '/') ADVANCE(199);
+      if (lookahead == 'n') ADVANCE(492);
+      if (('-' <= lookahead && lookahead <= '9') ||
+          ('A' <= lookahead && lookahead <= 'Z') ||
+          lookahead == '_' ||
+          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(498);
+      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(564);
+      if ((!eof && set_contains(sym_plain_value_character_set_2, 10, lookahead))) ADVANCE(726);
+      END_STATE();
+    case 495:
+      ACCEPT_TOKEN(sym_identifier);
+      if (lookahead == '.') ADVANCE(710);
+      if (lookahead == '/') ADVANCE(199);
+      if (lookahead == 'r') ADVANCE(493);
+      if (('-' <= lookahead && lookahead <= '9') ||
+          ('A' <= lookahead && lookahead <= 'Z') ||
+          lookahead == '_' ||
+          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(498);
+      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(564);
+      if ((!eof && set_contains(sym_plain_value_character_set_2, 10, lookahead))) ADVANCE(726);
+      END_STATE();
+    case 496:
+      ACCEPT_TOKEN(sym_identifier);
+      if (lookahead == '.') ADVANCE(710);
+      if (lookahead == '/') ADVANCE(199);
+      if (lookahead == 'r') ADVANCE(306);
+      if (('-' <= lookahead && lookahead <= '9') ||
+          ('A' <= lookahead && lookahead <= 'Z') ||
+          lookahead == '_' ||
+          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(498);
+      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(564);
+      if ((!eof && set_contains(sym_plain_value_character_set_2, 10, lookahead))) ADVANCE(726);
+      END_STATE();
+    case 497:
+      ACCEPT_TOKEN(sym_identifier);
+      if (lookahead == '.') ADVANCE(710);
+      if (lookahead == '/') ADVANCE(199);
       if (('0' <= lookahead && lookahead <= '9')) ADVANCE(376);
       if (lookahead == '-' ||
           ('A' <= lookahead && lookahead <= 'Z') ||
           lookahead == '_' ||
-          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(490);
-      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(565);
-      if ((!eof && set_contains(sym_plain_value_character_set_2, 10, lookahead))) ADVANCE(727);
-      END_STATE();
-    case 490:
-      ACCEPT_TOKEN(sym_identifier);
-      if (lookahead == '.') ADVANCE(711);
-      if (lookahead == '/') ADVANCE(199);
-      if (lookahead == ':') ADVANCE(713);
-      if (('-' <= lookahead && lookahead <= '9') ||
-          ('A' <= lookahead && lookahead <= 'Z') ||
-          lookahead == '_' ||
-          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(490);
-      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(565);
-      if ((!eof && set_contains(sym_plain_value_character_set_2, 10, lookahead))) ADVANCE(727);
-      END_STATE();
-    case 491:
-      ACCEPT_TOKEN(sym_identifier);
-      if (lookahead == '.') ADVANCE(711);
-      if (lookahead == '/') ADVANCE(199);
-      if (lookahead == 'L') ADVANCE(436);
-      if (('-' <= lookahead && lookahead <= '9') ||
-          ('A' <= lookahead && lookahead <= 'Z') ||
-          lookahead == '_' ||
-          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(499);
-      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(565);
-      if ((!eof && set_contains(sym_plain_value_character_set_2, 10, lookahead))) ADVANCE(727);
-      END_STATE();
-    case 492:
-      ACCEPT_TOKEN(sym_identifier);
-      if (lookahead == '.') ADVANCE(711);
-      if (lookahead == '/') ADVANCE(199);
-      if (lookahead == 'R') ADVANCE(491);
-      if (lookahead == 'r') ADVANCE(494);
-      if (('-' <= lookahead && lookahead <= '9') ||
-          ('A' <= lookahead && lookahead <= 'Z') ||
-          lookahead == '_' ||
-          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(499);
-      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(565);
-      if ((!eof && set_contains(sym_plain_value_character_set_2, 10, lookahead))) ADVANCE(727);
-      END_STATE();
-    case 493:
-      ACCEPT_TOKEN(sym_identifier);
-      if (lookahead == '.') ADVANCE(711);
-      if (lookahead == '/') ADVANCE(199);
-      if (lookahead == 'd') ADVANCE(303);
-      if (('-' <= lookahead && lookahead <= '9') ||
-          ('A' <= lookahead && lookahead <= 'Z') ||
-          lookahead == '_' ||
-          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(499);
-      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(565);
-      if ((!eof && set_contains(sym_plain_value_character_set_2, 10, lookahead))) ADVANCE(727);
-      END_STATE();
-    case 494:
-      ACCEPT_TOKEN(sym_identifier);
-      if (lookahead == '.') ADVANCE(711);
-      if (lookahead == '/') ADVANCE(199);
-      if (lookahead == 'l') ADVANCE(436);
-      if (('-' <= lookahead && lookahead <= '9') ||
-          ('A' <= lookahead && lookahead <= 'Z') ||
-          lookahead == '_' ||
-          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(499);
-      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(565);
-      if ((!eof && set_contains(sym_plain_value_character_set_2, 10, lookahead))) ADVANCE(727);
-      END_STATE();
-    case 495:
-      ACCEPT_TOKEN(sym_identifier);
-      if (lookahead == '.') ADVANCE(711);
-      if (lookahead == '/') ADVANCE(199);
-      if (lookahead == 'n') ADVANCE(493);
-      if (('-' <= lookahead && lookahead <= '9') ||
-          ('A' <= lookahead && lookahead <= 'Z') ||
-          lookahead == '_' ||
-          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(499);
-      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(565);
-      if ((!eof && set_contains(sym_plain_value_character_set_2, 10, lookahead))) ADVANCE(727);
-      END_STATE();
-    case 496:
-      ACCEPT_TOKEN(sym_identifier);
-      if (lookahead == '.') ADVANCE(711);
-      if (lookahead == '/') ADVANCE(199);
-      if (lookahead == 'r') ADVANCE(494);
-      if (('-' <= lookahead && lookahead <= '9') ||
-          ('A' <= lookahead && lookahead <= 'Z') ||
-          lookahead == '_' ||
-          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(499);
-      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(565);
-      if ((!eof && set_contains(sym_plain_value_character_set_2, 10, lookahead))) ADVANCE(727);
-      END_STATE();
-    case 497:
-      ACCEPT_TOKEN(sym_identifier);
-      if (lookahead == '.') ADVANCE(711);
-      if (lookahead == '/') ADVANCE(199);
-      if (lookahead == 'r') ADVANCE(307);
-      if (('-' <= lookahead && lookahead <= '9') ||
-          ('A' <= lookahead && lookahead <= 'Z') ||
-          lookahead == '_' ||
-          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(499);
-      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(565);
-      if ((!eof && set_contains(sym_plain_value_character_set_2, 10, lookahead))) ADVANCE(727);
+          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(498);
+      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(564);
+      if ((!eof && set_contains(sym_plain_value_character_set_2, 10, lookahead))) ADVANCE(726);
       END_STATE();
     case 498:
       ACCEPT_TOKEN(sym_identifier);
-      if (lookahead == '.') ADVANCE(711);
-      if (lookahead == '/') ADVANCE(199);
-      if (('0' <= lookahead && lookahead <= '9')) ADVANCE(377);
-      if (lookahead == '-' ||
-          ('A' <= lookahead && lookahead <= 'Z') ||
-          lookahead == '_' ||
-          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(499);
-      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(565);
-      if ((!eof && set_contains(sym_plain_value_character_set_2, 10, lookahead))) ADVANCE(727);
-      END_STATE();
-    case 499:
-      ACCEPT_TOKEN(sym_identifier);
-      if (lookahead == '.') ADVANCE(711);
+      if (lookahead == '.') ADVANCE(710);
       if (lookahead == '/') ADVANCE(199);
       if (('-' <= lookahead && lookahead <= '9') ||
           ('A' <= lookahead && lookahead <= 'Z') ||
           lookahead == '_' ||
-          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(499);
-      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(565);
-      if ((!eof && set_contains(sym_plain_value_character_set_2, 10, lookahead))) ADVANCE(727);
+          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(498);
+      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(564);
+      if ((!eof && set_contains(sym_plain_value_character_set_2, 10, lookahead))) ADVANCE(726);
+      END_STATE();
+    case 499:
+      ACCEPT_TOKEN(sym_identifier);
+      if (lookahead == '.') ADVANCE(58);
+      if (lookahead == '/') ADVANCE(198);
+      if (lookahead == ':') ADVANCE(85);
+      if (lookahead == '-' ||
+          lookahead == '_') ADVANCE(499);
+      if (('0' <= lookahead && lookahead <= '9')) ADVANCE(532);
+      if (('A' <= lookahead && lookahead <= 'Z') ||
+          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(489);
+      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(645);
       END_STATE();
     case 500:
       ACCEPT_TOKEN(sym_identifier);
       if (lookahead == '.') ADVANCE(58);
       if (lookahead == '/') ADVANCE(198);
-      if (lookahead == ':') ADVANCE(86);
       if (lookahead == '-' ||
           lookahead == '_') ADVANCE(500);
       if (('0' <= lookahead && lookahead <= '9')) ADVANCE(533);
       if (('A' <= lookahead && lookahead <= 'Z') ||
-          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(490);
-      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(646);
+          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(498);
+      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(645);
       END_STATE();
     case 501:
       ACCEPT_TOKEN(sym_identifier);
       if (lookahead == '.') ADVANCE(58);
-      if (lookahead == '/') ADVANCE(198);
+      if (lookahead == ':') ADVANCE(85);
+      if (lookahead == 'L') ADVANCE(436);
       if (lookahead == '-' ||
-          lookahead == '_') ADVANCE(501);
-      if (('0' <= lookahead && lookahead <= '9')) ADVANCE(534);
-      if (('A' <= lookahead && lookahead <= 'Z') ||
-          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(499);
-      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(646);
+          ('0' <= lookahead && lookahead <= '9') ||
+          ('A' <= lookahead && lookahead <= 'Z') ||
+          lookahead == '_' ||
+          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(532);
+      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(645);
       END_STATE();
     case 502:
       ACCEPT_TOKEN(sym_identifier);
       if (lookahead == '.') ADVANCE(58);
-      if (lookahead == ':') ADVANCE(86);
-      if (lookahead == 'L') ADVANCE(437);
+      if (lookahead == ':') ADVANCE(85);
+      if (lookahead == 'R') ADVANCE(501);
+      if (lookahead == 'r') ADVANCE(510);
       if (lookahead == '-' ||
           ('0' <= lookahead && lookahead <= '9') ||
           ('A' <= lookahead && lookahead <= 'Z') ||
           lookahead == '_' ||
-          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(533);
-      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(646);
+          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(532);
+      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(645);
       END_STATE();
     case 503:
       ACCEPT_TOKEN(sym_identifier);
       if (lookahead == '.') ADVANCE(58);
-      if (lookahead == ':') ADVANCE(86);
-      if (lookahead == 'R') ADVANCE(502);
-      if (lookahead == 'r') ADVANCE(511);
+      if (lookahead == ':') ADVANCE(85);
+      if (lookahead == 'a') ADVANCE(529);
       if (lookahead == '-' ||
           ('0' <= lookahead && lookahead <= '9') ||
           ('A' <= lookahead && lookahead <= 'Z') ||
           lookahead == '_' ||
-          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(533);
-      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(646);
+          ('b' <= lookahead && lookahead <= 'z')) ADVANCE(532);
+      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(645);
       END_STATE();
     case 504:
       ACCEPT_TOKEN(sym_identifier);
       if (lookahead == '.') ADVANCE(58);
-      if (lookahead == ':') ADVANCE(86);
-      if (lookahead == 'a') ADVANCE(530);
+      if (lookahead == ':') ADVANCE(85);
+      if (lookahead == 'c') ADVANCE(524);
+      if (lookahead == 'e') ADVANCE(511);
+      if (lookahead == 't') ADVANCE(531);
       if (lookahead == '-' ||
           ('0' <= lookahead && lookahead <= '9') ||
           ('A' <= lookahead && lookahead <= 'Z') ||
           lookahead == '_' ||
-          ('b' <= lookahead && lookahead <= 'z')) ADVANCE(533);
-      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(646);
+          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(532);
+      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(645);
       END_STATE();
     case 505:
       ACCEPT_TOKEN(sym_identifier);
       if (lookahead == '.') ADVANCE(58);
-      if (lookahead == ':') ADVANCE(86);
-      if (lookahead == 'c') ADVANCE(525);
-      if (lookahead == 'e') ADVANCE(512);
-      if (lookahead == 't') ADVANCE(532);
+      if (lookahead == ':') ADVANCE(85);
+      if (lookahead == 'c') ADVANCE(528);
       if (lookahead == '-' ||
           ('0' <= lookahead && lookahead <= '9') ||
           ('A' <= lookahead && lookahead <= 'Z') ||
           lookahead == '_' ||
-          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(533);
-      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(646);
+          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(532);
+      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(645);
       END_STATE();
     case 506:
       ACCEPT_TOKEN(sym_identifier);
       if (lookahead == '.') ADVANCE(58);
-      if (lookahead == ':') ADVANCE(86);
-      if (lookahead == 'c') ADVANCE(529);
+      if (lookahead == ':') ADVANCE(85);
+      if (lookahead == 'd') ADVANCE(303);
       if (lookahead == '-' ||
           ('0' <= lookahead && lookahead <= '9') ||
           ('A' <= lookahead && lookahead <= 'Z') ||
           lookahead == '_' ||
-          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(533);
-      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(646);
+          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(532);
+      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(645);
       END_STATE();
     case 507:
       ACCEPT_TOKEN(sym_identifier);
       if (lookahead == '.') ADVANCE(58);
-      if (lookahead == ':') ADVANCE(86);
-      if (lookahead == 'd') ADVANCE(304);
+      if (lookahead == ':') ADVANCE(85);
+      if (lookahead == 'e') ADVANCE(505);
       if (lookahead == '-' ||
           ('0' <= lookahead && lookahead <= '9') ||
           ('A' <= lookahead && lookahead <= 'Z') ||
           lookahead == '_' ||
-          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(533);
-      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(646);
+          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(532);
+      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(645);
       END_STATE();
     case 508:
       ACCEPT_TOKEN(sym_identifier);
       if (lookahead == '.') ADVANCE(58);
-      if (lookahead == ':') ADVANCE(86);
-      if (lookahead == 'e') ADVANCE(506);
+      if (lookahead == ':') ADVANCE(85);
+      if (lookahead == 'e') ADVANCE(288);
       if (lookahead == '-' ||
           ('0' <= lookahead && lookahead <= '9') ||
           ('A' <= lookahead && lookahead <= 'Z') ||
           lookahead == '_' ||
-          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(533);
-      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(646);
+          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(532);
+      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(645);
       END_STATE();
     case 509:
       ACCEPT_TOKEN(sym_identifier);
       if (lookahead == '.') ADVANCE(58);
-      if (lookahead == ':') ADVANCE(86);
-      if (lookahead == 'e') ADVANCE(289);
+      if (lookahead == ':') ADVANCE(85);
+      if (lookahead == 'e') ADVANCE(293);
       if (lookahead == '-' ||
           ('0' <= lookahead && lookahead <= '9') ||
           ('A' <= lookahead && lookahead <= 'Z') ||
           lookahead == '_' ||
-          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(533);
-      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(646);
+          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(532);
+      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(645);
       END_STATE();
     case 510:
       ACCEPT_TOKEN(sym_identifier);
       if (lookahead == '.') ADVANCE(58);
-      if (lookahead == ':') ADVANCE(86);
-      if (lookahead == 'e') ADVANCE(294);
+      if (lookahead == ':') ADVANCE(85);
+      if (lookahead == 'l') ADVANCE(436);
       if (lookahead == '-' ||
           ('0' <= lookahead && lookahead <= '9') ||
           ('A' <= lookahead && lookahead <= 'Z') ||
           lookahead == '_' ||
-          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(533);
-      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(646);
+          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(532);
+      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(645);
       END_STATE();
     case 511:
       ACCEPT_TOKEN(sym_identifier);
       if (lookahead == '.') ADVANCE(58);
-      if (lookahead == ':') ADVANCE(86);
-      if (lookahead == 'l') ADVANCE(437);
+      if (lookahead == ':') ADVANCE(85);
+      if (lookahead == 'l') ADVANCE(507);
       if (lookahead == '-' ||
           ('0' <= lookahead && lookahead <= '9') ||
           ('A' <= lookahead && lookahead <= 'Z') ||
           lookahead == '_' ||
-          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(533);
-      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(646);
+          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(532);
+      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(645);
       END_STATE();
     case 512:
       ACCEPT_TOKEN(sym_identifier);
       if (lookahead == '.') ADVANCE(58);
-      if (lookahead == ':') ADVANCE(86);
+      if (lookahead == ':') ADVANCE(85);
+      if (lookahead == 'l') ADVANCE(454);
+      if (lookahead == '-' ||
+          ('0' <= lookahead && lookahead <= '9') ||
+          ('A' <= lookahead && lookahead <= 'Z') ||
+          lookahead == '_' ||
+          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(532);
+      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(645);
+      END_STATE();
+    case 513:
+      ACCEPT_TOKEN(sym_identifier);
+      if (lookahead == '.') ADVANCE(58);
+      if (lookahead == ':') ADVANCE(85);
+      if (lookahead == 'l') ADVANCE(530);
+      if (lookahead == '-' ||
+          ('0' <= lookahead && lookahead <= '9') ||
+          ('A' <= lookahead && lookahead <= 'Z') ||
+          lookahead == '_' ||
+          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(532);
+      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(645);
+      END_STATE();
+    case 514:
+      ACCEPT_TOKEN(sym_identifier);
+      if (lookahead == '.') ADVANCE(58);
+      if (lookahead == ':') ADVANCE(85);
       if (lookahead == 'l') ADVANCE(508);
       if (lookahead == '-' ||
           ('0' <= lookahead && lookahead <= '9') ||
           ('A' <= lookahead && lookahead <= 'Z') ||
           lookahead == '_' ||
-          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(533);
-      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(646);
-      END_STATE();
-    case 513:
-      ACCEPT_TOKEN(sym_identifier);
-      if (lookahead == '.') ADVANCE(58);
-      if (lookahead == ':') ADVANCE(86);
-      if (lookahead == 'l') ADVANCE(455);
-      if (lookahead == '-' ||
-          ('0' <= lookahead && lookahead <= '9') ||
-          ('A' <= lookahead && lookahead <= 'Z') ||
-          lookahead == '_' ||
-          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(533);
-      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(646);
-      END_STATE();
-    case 514:
-      ACCEPT_TOKEN(sym_identifier);
-      if (lookahead == '.') ADVANCE(58);
-      if (lookahead == ':') ADVANCE(86);
-      if (lookahead == 'l') ADVANCE(531);
-      if (lookahead == '-' ||
-          ('0' <= lookahead && lookahead <= '9') ||
-          ('A' <= lookahead && lookahead <= 'Z') ||
-          lookahead == '_' ||
-          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(533);
-      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(646);
+          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(532);
+      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(645);
       END_STATE();
     case 515:
       ACCEPT_TOKEN(sym_identifier);
       if (lookahead == '.') ADVANCE(58);
-      if (lookahead == ':') ADVANCE(86);
-      if (lookahead == 'l') ADVANCE(509);
+      if (lookahead == ':') ADVANCE(85);
+      if (lookahead == 'l') ADVANCE(512);
       if (lookahead == '-' ||
           ('0' <= lookahead && lookahead <= '9') ||
           ('A' <= lookahead && lookahead <= 'Z') ||
           lookahead == '_' ||
-          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(533);
-      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(646);
+          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(532);
+      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(645);
       END_STATE();
     case 516:
       ACCEPT_TOKEN(sym_identifier);
       if (lookahead == '.') ADVANCE(58);
-      if (lookahead == ':') ADVANCE(86);
-      if (lookahead == 'l') ADVANCE(513);
+      if (lookahead == ':') ADVANCE(85);
+      if (lookahead == 'n') ADVANCE(506);
       if (lookahead == '-' ||
           ('0' <= lookahead && lookahead <= '9') ||
           ('A' <= lookahead && lookahead <= 'Z') ||
           lookahead == '_' ||
-          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(533);
-      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(646);
+          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(532);
+      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(645);
       END_STATE();
     case 517:
       ACCEPT_TOKEN(sym_identifier);
       if (lookahead == '.') ADVANCE(58);
-      if (lookahead == ':') ADVANCE(86);
-      if (lookahead == 'n') ADVANCE(507);
+      if (lookahead == ':') ADVANCE(85);
+      if (lookahead == 'n') ADVANCE(513);
+      if (lookahead == 'r') ADVANCE(307);
       if (lookahead == '-' ||
           ('0' <= lookahead && lookahead <= '9') ||
           ('A' <= lookahead && lookahead <= 'Z') ||
           lookahead == '_' ||
-          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(533);
-      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(646);
+          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(532);
+      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(645);
       END_STATE();
     case 518:
       ACCEPT_TOKEN(sym_identifier);
       if (lookahead == '.') ADVANCE(58);
-      if (lookahead == ':') ADVANCE(86);
-      if (lookahead == 'n') ADVANCE(514);
-      if (lookahead == 'r') ADVANCE(308);
+      if (lookahead == ':') ADVANCE(85);
+      if (lookahead == 'n') ADVANCE(513);
       if (lookahead == '-' ||
           ('0' <= lookahead && lookahead <= '9') ||
           ('A' <= lookahead && lookahead <= 'Z') ||
           lookahead == '_' ||
-          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(533);
-      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(646);
+          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(532);
+      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(645);
       END_STATE();
     case 519:
       ACCEPT_TOKEN(sym_identifier);
       if (lookahead == '.') ADVANCE(58);
-      if (lookahead == ':') ADVANCE(86);
-      if (lookahead == 'n') ADVANCE(514);
+      if (lookahead == ':') ADVANCE(85);
+      if (lookahead == 'o') ADVANCE(526);
       if (lookahead == '-' ||
           ('0' <= lookahead && lookahead <= '9') ||
           ('A' <= lookahead && lookahead <= 'Z') ||
           lookahead == '_' ||
-          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(533);
-      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(646);
+          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(532);
+      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(645);
       END_STATE();
     case 520:
       ACCEPT_TOKEN(sym_identifier);
       if (lookahead == '.') ADVANCE(58);
-      if (lookahead == ':') ADVANCE(86);
-      if (lookahead == 'o') ADVANCE(527);
+      if (lookahead == ':') ADVANCE(85);
+      if (lookahead == 'o') ADVANCE(523);
       if (lookahead == '-' ||
           ('0' <= lookahead && lookahead <= '9') ||
           ('A' <= lookahead && lookahead <= 'Z') ||
           lookahead == '_' ||
-          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(533);
-      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(646);
+          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(532);
+      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(645);
       END_STATE();
     case 521:
       ACCEPT_TOKEN(sym_identifier);
       if (lookahead == '.') ADVANCE(58);
-      if (lookahead == ':') ADVANCE(86);
-      if (lookahead == 'o') ADVANCE(524);
+      if (lookahead == ':') ADVANCE(85);
+      if (lookahead == 'o') ADVANCE(515);
       if (lookahead == '-' ||
           ('0' <= lookahead && lookahead <= '9') ||
           ('A' <= lookahead && lookahead <= 'Z') ||
           lookahead == '_' ||
-          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(533);
-      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(646);
+          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(532);
+      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(645);
       END_STATE();
     case 522:
       ACCEPT_TOKEN(sym_identifier);
       if (lookahead == '.') ADVANCE(58);
-      if (lookahead == ':') ADVANCE(86);
-      if (lookahead == 'o') ADVANCE(516);
+      if (lookahead == ':') ADVANCE(85);
+      if (lookahead == 'r') ADVANCE(510);
       if (lookahead == '-' ||
           ('0' <= lookahead && lookahead <= '9') ||
           ('A' <= lookahead && lookahead <= 'Z') ||
           lookahead == '_' ||
-          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(533);
-      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(646);
+          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(532);
+      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(645);
       END_STATE();
     case 523:
       ACCEPT_TOKEN(sym_identifier);
       if (lookahead == '.') ADVANCE(58);
-      if (lookahead == ':') ADVANCE(86);
-      if (lookahead == 'r') ADVANCE(511);
+      if (lookahead == ':') ADVANCE(85);
+      if (lookahead == 'r') ADVANCE(318);
       if (lookahead == '-' ||
           ('0' <= lookahead && lookahead <= '9') ||
           ('A' <= lookahead && lookahead <= 'Z') ||
           lookahead == '_' ||
-          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(533);
-      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(646);
+          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(532);
+      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(645);
       END_STATE();
     case 524:
       ACCEPT_TOKEN(sym_identifier);
       if (lookahead == '.') ADVANCE(58);
-      if (lookahead == ':') ADVANCE(86);
-      if (lookahead == 'r') ADVANCE(319);
+      if (lookahead == ':') ADVANCE(85);
+      if (lookahead == 'r') ADVANCE(521);
       if (lookahead == '-' ||
           ('0' <= lookahead && lookahead <= '9') ||
           ('A' <= lookahead && lookahead <= 'Z') ||
           lookahead == '_' ||
-          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(533);
-      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(646);
+          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(532);
+      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(645);
       END_STATE();
     case 525:
       ACCEPT_TOKEN(sym_identifier);
       if (lookahead == '.') ADVANCE(58);
-      if (lookahead == ':') ADVANCE(86);
-      if (lookahead == 'r') ADVANCE(522);
+      if (lookahead == ':') ADVANCE(85);
+      if (lookahead == 's') ADVANCE(527);
       if (lookahead == '-' ||
           ('0' <= lookahead && lookahead <= '9') ||
           ('A' <= lookahead && lookahead <= 'Z') ||
           lookahead == '_' ||
-          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(533);
-      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(646);
+          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(532);
+      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(645);
       END_STATE();
     case 526:
       ACCEPT_TOKEN(sym_identifier);
       if (lookahead == '.') ADVANCE(58);
-      if (lookahead == ':') ADVANCE(86);
-      if (lookahead == 's') ADVANCE(528);
-      if (lookahead == '-' ||
-          ('0' <= lookahead && lookahead <= '9') ||
-          ('A' <= lookahead && lookahead <= 'Z') ||
-          lookahead == '_' ||
-          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(533);
-      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(646);
-      END_STATE();
-    case 527:
-      ACCEPT_TOKEN(sym_identifier);
-      if (lookahead == '.') ADVANCE(58);
-      if (lookahead == ':') ADVANCE(86);
+      if (lookahead == ':') ADVANCE(85);
       if (lookahead == 't') ADVANCE(243);
       if (lookahead == '-' ||
           ('0' <= lookahead && lookahead <= '9') ||
           ('A' <= lookahead && lookahead <= 'Z') ||
           lookahead == '_' ||
-          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(533);
-      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(646);
+          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(532);
+      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(645);
+      END_STATE();
+    case 527:
+      ACCEPT_TOKEN(sym_identifier);
+      if (lookahead == '.') ADVANCE(58);
+      if (lookahead == ':') ADVANCE(85);
+      if (lookahead == 't') ADVANCE(503);
+      if (lookahead == '-' ||
+          ('0' <= lookahead && lookahead <= '9') ||
+          ('A' <= lookahead && lookahead <= 'Z') ||
+          lookahead == '_' ||
+          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(532);
+      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(645);
       END_STATE();
     case 528:
       ACCEPT_TOKEN(sym_identifier);
       if (lookahead == '.') ADVANCE(58);
-      if (lookahead == ':') ADVANCE(86);
-      if (lookahead == 't') ADVANCE(504);
+      if (lookahead == ':') ADVANCE(85);
+      if (lookahead == 't') ADVANCE(520);
       if (lookahead == '-' ||
           ('0' <= lookahead && lookahead <= '9') ||
           ('A' <= lookahead && lookahead <= 'Z') ||
           lookahead == '_' ||
-          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(533);
-      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(646);
+          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(532);
+      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(645);
       END_STATE();
     case 529:
       ACCEPT_TOKEN(sym_identifier);
       if (lookahead == '.') ADVANCE(58);
-      if (lookahead == ':') ADVANCE(86);
-      if (lookahead == 't') ADVANCE(521);
+      if (lookahead == ':') ADVANCE(85);
+      if (lookahead == 't') ADVANCE(509);
       if (lookahead == '-' ||
           ('0' <= lookahead && lookahead <= '9') ||
           ('A' <= lookahead && lookahead <= 'Z') ||
           lookahead == '_' ||
-          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(533);
-      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(646);
+          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(532);
+      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(645);
       END_STATE();
     case 530:
       ACCEPT_TOKEN(sym_identifier);
       if (lookahead == '.') ADVANCE(58);
-      if (lookahead == ':') ADVANCE(86);
-      if (lookahead == 't') ADVANCE(510);
+      if (lookahead == ':') ADVANCE(85);
+      if (lookahead == 'y') ADVANCE(312);
       if (lookahead == '-' ||
           ('0' <= lookahead && lookahead <= '9') ||
           ('A' <= lookahead && lookahead <= 'Z') ||
           lookahead == '_' ||
-          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(533);
-      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(646);
+          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(532);
+      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(645);
       END_STATE();
     case 531:
       ACCEPT_TOKEN(sym_identifier);
       if (lookahead == '.') ADVANCE(58);
-      if (lookahead == ':') ADVANCE(86);
-      if (lookahead == 'y') ADVANCE(313);
+      if (lookahead == ':') ADVANCE(85);
+      if (lookahead == 'y') ADVANCE(514);
       if (lookahead == '-' ||
           ('0' <= lookahead && lookahead <= '9') ||
           ('A' <= lookahead && lookahead <= 'Z') ||
           lookahead == '_' ||
-          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(533);
-      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(646);
+          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(532);
+      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(645);
       END_STATE();
     case 532:
       ACCEPT_TOKEN(sym_identifier);
       if (lookahead == '.') ADVANCE(58);
-      if (lookahead == ':') ADVANCE(86);
-      if (lookahead == 'y') ADVANCE(515);
+      if (lookahead == ':') ADVANCE(85);
       if (lookahead == '-' ||
           ('0' <= lookahead && lookahead <= '9') ||
           ('A' <= lookahead && lookahead <= 'Z') ||
           lookahead == '_' ||
-          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(533);
-      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(646);
+          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(532);
+      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(645);
       END_STATE();
     case 533:
       ACCEPT_TOKEN(sym_identifier);
       if (lookahead == '.') ADVANCE(58);
-      if (lookahead == ':') ADVANCE(86);
       if (lookahead == '-' ||
           ('0' <= lookahead && lookahead <= '9') ||
           ('A' <= lookahead && lookahead <= 'Z') ||
           lookahead == '_' ||
           ('a' <= lookahead && lookahead <= 'z')) ADVANCE(533);
-      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(646);
+      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(645);
       END_STATE();
     case 534:
       ACCEPT_TOKEN(sym_identifier);
-      if (lookahead == '.') ADVANCE(58);
+      if (lookahead == '/') ADVANCE(198);
+      if (lookahead == '-' ||
+          lookahead == '_') ADVANCE(534);
+      if (('A' <= lookahead && lookahead <= 'Z') ||
+          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(564);
+      if (('0' <= lookahead && lookahead <= '9') ||
+          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(645);
+      END_STATE();
+    case 535:
+      ACCEPT_TOKEN(sym_identifier);
+      if (lookahead == '/') ADVANCE(199);
+      if (lookahead == 'L') ADVANCE(437);
       if (lookahead == '-' ||
           ('0' <= lookahead && lookahead <= '9') ||
           ('A' <= lookahead && lookahead <= 'Z') ||
           lookahead == '_' ||
-          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(534);
-      if ((0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(646);
-      END_STATE();
-    case 535:
-      ACCEPT_TOKEN(sym_identifier);
-      if (lookahead == '/') ADVANCE(198);
-      if (lookahead == '-' ||
-          lookahead == '_') ADVANCE(535);
-      if (('A' <= lookahead && lookahead <= 'Z') ||
-          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(565);
-      if (('0' <= lookahead && lookahead <= '9') ||
-          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(646);
+          ('a' <= lookahead && lookahead <= 'z') ||
+          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(564);
+      if ((!eof && set_contains(sym_plain_value_character_set_2, 10, lookahead))) ADVANCE(726);
       END_STATE();
     case 536:
       ACCEPT_TOKEN(sym_identifier);
       if (lookahead == '/') ADVANCE(199);
-      if (lookahead == 'L') ADVANCE(438);
+      if (lookahead == 'R') ADVANCE(535);
+      if (lookahead == 'r') ADVANCE(543);
       if (lookahead == '-' ||
           ('0' <= lookahead && lookahead <= '9') ||
           ('A' <= lookahead && lookahead <= 'Z') ||
           lookahead == '_' ||
           ('a' <= lookahead && lookahead <= 'z') ||
-          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(565);
-      if ((!eof && set_contains(sym_plain_value_character_set_2, 10, lookahead))) ADVANCE(727);
+          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(564);
+      if ((!eof && set_contains(sym_plain_value_character_set_2, 10, lookahead))) ADVANCE(726);
       END_STATE();
     case 537:
       ACCEPT_TOKEN(sym_identifier);
       if (lookahead == '/') ADVANCE(199);
-      if (lookahead == 'R') ADVANCE(536);
-      if (lookahead == 'r') ADVANCE(544);
-      if (lookahead == '-' ||
-          ('0' <= lookahead && lookahead <= '9') ||
-          ('A' <= lookahead && lookahead <= 'Z') ||
-          lookahead == '_' ||
-          ('a' <= lookahead && lookahead <= 'z') ||
-          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(565);
-      if ((!eof && set_contains(sym_plain_value_character_set_2, 10, lookahead))) ADVANCE(727);
-      END_STATE();
-    case 538:
-      ACCEPT_TOKEN(sym_identifier);
-      if (lookahead == '/') ADVANCE(199);
-      if (lookahead == 'a') ADVANCE(561);
+      if (lookahead == 'a') ADVANCE(560);
       if (lookahead == '-' ||
           ('0' <= lookahead && lookahead <= '9') ||
           ('A' <= lookahead && lookahead <= 'Z') ||
           lookahead == '_' ||
           ('b' <= lookahead && lookahead <= 'z') ||
-          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(565);
-      if ((!eof && set_contains(sym_plain_value_character_set_2, 10, lookahead))) ADVANCE(727);
+          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(564);
+      if ((!eof && set_contains(sym_plain_value_character_set_2, 10, lookahead))) ADVANCE(726);
+      END_STATE();
+    case 538:
+      ACCEPT_TOKEN(sym_identifier);
+      if (lookahead == '/') ADVANCE(199);
+      if (lookahead == 'c') ADVANCE(555);
+      if (lookahead == 'e') ADVANCE(544);
+      if (lookahead == 't') ADVANCE(562);
+      if (lookahead == '-' ||
+          ('0' <= lookahead && lookahead <= '9') ||
+          ('A' <= lookahead && lookahead <= 'Z') ||
+          lookahead == '_' ||
+          ('a' <= lookahead && lookahead <= 'z') ||
+          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(564);
+      if ((!eof && set_contains(sym_plain_value_character_set_2, 10, lookahead))) ADVANCE(726);
       END_STATE();
     case 539:
       ACCEPT_TOKEN(sym_identifier);
       if (lookahead == '/') ADVANCE(199);
-      if (lookahead == 'c') ADVANCE(556);
-      if (lookahead == 'e') ADVANCE(545);
-      if (lookahead == 't') ADVANCE(563);
+      if (lookahead == 'c') ADVANCE(559);
       if (lookahead == '-' ||
           ('0' <= lookahead && lookahead <= '9') ||
           ('A' <= lookahead && lookahead <= 'Z') ||
           lookahead == '_' ||
           ('a' <= lookahead && lookahead <= 'z') ||
-          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(565);
-      if ((!eof && set_contains(sym_plain_value_character_set_2, 10, lookahead))) ADVANCE(727);
+          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(564);
+      if ((!eof && set_contains(sym_plain_value_character_set_2, 10, lookahead))) ADVANCE(726);
       END_STATE();
     case 540:
       ACCEPT_TOKEN(sym_identifier);
       if (lookahead == '/') ADVANCE(199);
-      if (lookahead == 'c') ADVANCE(560);
+      if (lookahead == 'e') ADVANCE(539);
       if (lookahead == '-' ||
           ('0' <= lookahead && lookahead <= '9') ||
           ('A' <= lookahead && lookahead <= 'Z') ||
           lookahead == '_' ||
           ('a' <= lookahead && lookahead <= 'z') ||
-          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(565);
-      if ((!eof && set_contains(sym_plain_value_character_set_2, 10, lookahead))) ADVANCE(727);
+          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(564);
+      if ((!eof && set_contains(sym_plain_value_character_set_2, 10, lookahead))) ADVANCE(726);
       END_STATE();
     case 541:
       ACCEPT_TOKEN(sym_identifier);
       if (lookahead == '/') ADVANCE(199);
-      if (lookahead == 'e') ADVANCE(540);
+      if (lookahead == 'e') ADVANCE(289);
       if (lookahead == '-' ||
           ('0' <= lookahead && lookahead <= '9') ||
           ('A' <= lookahead && lookahead <= 'Z') ||
           lookahead == '_' ||
           ('a' <= lookahead && lookahead <= 'z') ||
-          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(565);
-      if ((!eof && set_contains(sym_plain_value_character_set_2, 10, lookahead))) ADVANCE(727);
+          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(564);
+      if ((!eof && set_contains(sym_plain_value_character_set_2, 10, lookahead))) ADVANCE(726);
       END_STATE();
     case 542:
       ACCEPT_TOKEN(sym_identifier);
       if (lookahead == '/') ADVANCE(199);
-      if (lookahead == 'e') ADVANCE(290);
+      if (lookahead == 'e') ADVANCE(294);
       if (lookahead == '-' ||
           ('0' <= lookahead && lookahead <= '9') ||
           ('A' <= lookahead && lookahead <= 'Z') ||
           lookahead == '_' ||
           ('a' <= lookahead && lookahead <= 'z') ||
-          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(565);
-      if ((!eof && set_contains(sym_plain_value_character_set_2, 10, lookahead))) ADVANCE(727);
+          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(564);
+      if ((!eof && set_contains(sym_plain_value_character_set_2, 10, lookahead))) ADVANCE(726);
       END_STATE();
     case 543:
       ACCEPT_TOKEN(sym_identifier);
       if (lookahead == '/') ADVANCE(199);
-      if (lookahead == 'e') ADVANCE(295);
+      if (lookahead == 'l') ADVANCE(437);
       if (lookahead == '-' ||
           ('0' <= lookahead && lookahead <= '9') ||
           ('A' <= lookahead && lookahead <= 'Z') ||
           lookahead == '_' ||
           ('a' <= lookahead && lookahead <= 'z') ||
-          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(565);
-      if ((!eof && set_contains(sym_plain_value_character_set_2, 10, lookahead))) ADVANCE(727);
+          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(564);
+      if ((!eof && set_contains(sym_plain_value_character_set_2, 10, lookahead))) ADVANCE(726);
       END_STATE();
     case 544:
       ACCEPT_TOKEN(sym_identifier);
       if (lookahead == '/') ADVANCE(199);
-      if (lookahead == 'l') ADVANCE(438);
+      if (lookahead == 'l') ADVANCE(540);
       if (lookahead == '-' ||
           ('0' <= lookahead && lookahead <= '9') ||
           ('A' <= lookahead && lookahead <= 'Z') ||
           lookahead == '_' ||
           ('a' <= lookahead && lookahead <= 'z') ||
-          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(565);
-      if ((!eof && set_contains(sym_plain_value_character_set_2, 10, lookahead))) ADVANCE(727);
+          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(564);
+      if ((!eof && set_contains(sym_plain_value_character_set_2, 10, lookahead))) ADVANCE(726);
       END_STATE();
     case 545:
+      ACCEPT_TOKEN(sym_identifier);
+      if (lookahead == '/') ADVANCE(199);
+      if (lookahead == 'l') ADVANCE(453);
+      if (lookahead == '-' ||
+          ('0' <= lookahead && lookahead <= '9') ||
+          ('A' <= lookahead && lookahead <= 'Z') ||
+          lookahead == '_' ||
+          ('a' <= lookahead && lookahead <= 'z') ||
+          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(564);
+      if ((!eof && set_contains(sym_plain_value_character_set_2, 10, lookahead))) ADVANCE(726);
+      END_STATE();
+    case 546:
+      ACCEPT_TOKEN(sym_identifier);
+      if (lookahead == '/') ADVANCE(199);
+      if (lookahead == 'l') ADVANCE(561);
+      if (lookahead == '-' ||
+          ('0' <= lookahead && lookahead <= '9') ||
+          ('A' <= lookahead && lookahead <= 'Z') ||
+          lookahead == '_' ||
+          ('a' <= lookahead && lookahead <= 'z') ||
+          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(564);
+      if ((!eof && set_contains(sym_plain_value_character_set_2, 10, lookahead))) ADVANCE(726);
+      END_STATE();
+    case 547:
       ACCEPT_TOKEN(sym_identifier);
       if (lookahead == '/') ADVANCE(199);
       if (lookahead == 'l') ADVANCE(541);
@@ -7023,154 +7071,118 @@ static bool ts_lex(TSLexer *lexer, TSStateId state) {
           ('A' <= lookahead && lookahead <= 'Z') ||
           lookahead == '_' ||
           ('a' <= lookahead && lookahead <= 'z') ||
-          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(565);
-      if ((!eof && set_contains(sym_plain_value_character_set_2, 10, lookahead))) ADVANCE(727);
-      END_STATE();
-    case 546:
-      ACCEPT_TOKEN(sym_identifier);
-      if (lookahead == '/') ADVANCE(199);
-      if (lookahead == 'l') ADVANCE(454);
-      if (lookahead == '-' ||
-          ('0' <= lookahead && lookahead <= '9') ||
-          ('A' <= lookahead && lookahead <= 'Z') ||
-          lookahead == '_' ||
-          ('a' <= lookahead && lookahead <= 'z') ||
-          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(565);
-      if ((!eof && set_contains(sym_plain_value_character_set_2, 10, lookahead))) ADVANCE(727);
-      END_STATE();
-    case 547:
-      ACCEPT_TOKEN(sym_identifier);
-      if (lookahead == '/') ADVANCE(199);
-      if (lookahead == 'l') ADVANCE(562);
-      if (lookahead == '-' ||
-          ('0' <= lookahead && lookahead <= '9') ||
-          ('A' <= lookahead && lookahead <= 'Z') ||
-          lookahead == '_' ||
-          ('a' <= lookahead && lookahead <= 'z') ||
-          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(565);
-      if ((!eof && set_contains(sym_plain_value_character_set_2, 10, lookahead))) ADVANCE(727);
+          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(564);
+      if ((!eof && set_contains(sym_plain_value_character_set_2, 10, lookahead))) ADVANCE(726);
       END_STATE();
     case 548:
       ACCEPT_TOKEN(sym_identifier);
       if (lookahead == '/') ADVANCE(199);
-      if (lookahead == 'l') ADVANCE(542);
+      if (lookahead == 'l') ADVANCE(545);
       if (lookahead == '-' ||
           ('0' <= lookahead && lookahead <= '9') ||
           ('A' <= lookahead && lookahead <= 'Z') ||
           lookahead == '_' ||
           ('a' <= lookahead && lookahead <= 'z') ||
-          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(565);
-      if ((!eof && set_contains(sym_plain_value_character_set_2, 10, lookahead))) ADVANCE(727);
+          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(564);
+      if ((!eof && set_contains(sym_plain_value_character_set_2, 10, lookahead))) ADVANCE(726);
       END_STATE();
     case 549:
       ACCEPT_TOKEN(sym_identifier);
       if (lookahead == '/') ADVANCE(199);
-      if (lookahead == 'l') ADVANCE(546);
+      if (lookahead == 'n') ADVANCE(546);
       if (lookahead == '-' ||
           ('0' <= lookahead && lookahead <= '9') ||
           ('A' <= lookahead && lookahead <= 'Z') ||
           lookahead == '_' ||
           ('a' <= lookahead && lookahead <= 'z') ||
-          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(565);
-      if ((!eof && set_contains(sym_plain_value_character_set_2, 10, lookahead))) ADVANCE(727);
+          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(564);
+      if ((!eof && set_contains(sym_plain_value_character_set_2, 10, lookahead))) ADVANCE(726);
       END_STATE();
     case 550:
       ACCEPT_TOKEN(sym_identifier);
       if (lookahead == '/') ADVANCE(199);
-      if (lookahead == 'n') ADVANCE(547);
+      if (lookahead == 'o') ADVANCE(557);
       if (lookahead == '-' ||
           ('0' <= lookahead && lookahead <= '9') ||
           ('A' <= lookahead && lookahead <= 'Z') ||
           lookahead == '_' ||
           ('a' <= lookahead && lookahead <= 'z') ||
-          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(565);
-      if ((!eof && set_contains(sym_plain_value_character_set_2, 10, lookahead))) ADVANCE(727);
+          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(564);
+      if ((!eof && set_contains(sym_plain_value_character_set_2, 10, lookahead))) ADVANCE(726);
       END_STATE();
     case 551:
       ACCEPT_TOKEN(sym_identifier);
       if (lookahead == '/') ADVANCE(199);
-      if (lookahead == 'o') ADVANCE(558);
+      if (lookahead == 'o') ADVANCE(554);
       if (lookahead == '-' ||
           ('0' <= lookahead && lookahead <= '9') ||
           ('A' <= lookahead && lookahead <= 'Z') ||
           lookahead == '_' ||
           ('a' <= lookahead && lookahead <= 'z') ||
-          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(565);
-      if ((!eof && set_contains(sym_plain_value_character_set_2, 10, lookahead))) ADVANCE(727);
+          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(564);
+      if ((!eof && set_contains(sym_plain_value_character_set_2, 10, lookahead))) ADVANCE(726);
       END_STATE();
     case 552:
       ACCEPT_TOKEN(sym_identifier);
       if (lookahead == '/') ADVANCE(199);
-      if (lookahead == 'o') ADVANCE(555);
+      if (lookahead == 'o') ADVANCE(548);
       if (lookahead == '-' ||
           ('0' <= lookahead && lookahead <= '9') ||
           ('A' <= lookahead && lookahead <= 'Z') ||
           lookahead == '_' ||
           ('a' <= lookahead && lookahead <= 'z') ||
-          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(565);
-      if ((!eof && set_contains(sym_plain_value_character_set_2, 10, lookahead))) ADVANCE(727);
+          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(564);
+      if ((!eof && set_contains(sym_plain_value_character_set_2, 10, lookahead))) ADVANCE(726);
       END_STATE();
     case 553:
       ACCEPT_TOKEN(sym_identifier);
       if (lookahead == '/') ADVANCE(199);
-      if (lookahead == 'o') ADVANCE(549);
+      if (lookahead == 'r') ADVANCE(543);
       if (lookahead == '-' ||
           ('0' <= lookahead && lookahead <= '9') ||
           ('A' <= lookahead && lookahead <= 'Z') ||
           lookahead == '_' ||
           ('a' <= lookahead && lookahead <= 'z') ||
-          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(565);
-      if ((!eof && set_contains(sym_plain_value_character_set_2, 10, lookahead))) ADVANCE(727);
+          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(564);
+      if ((!eof && set_contains(sym_plain_value_character_set_2, 10, lookahead))) ADVANCE(726);
       END_STATE();
     case 554:
       ACCEPT_TOKEN(sym_identifier);
       if (lookahead == '/') ADVANCE(199);
-      if (lookahead == 'r') ADVANCE(544);
+      if (lookahead == 'r') ADVANCE(319);
       if (lookahead == '-' ||
           ('0' <= lookahead && lookahead <= '9') ||
           ('A' <= lookahead && lookahead <= 'Z') ||
           lookahead == '_' ||
           ('a' <= lookahead && lookahead <= 'z') ||
-          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(565);
-      if ((!eof && set_contains(sym_plain_value_character_set_2, 10, lookahead))) ADVANCE(727);
+          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(564);
+      if ((!eof && set_contains(sym_plain_value_character_set_2, 10, lookahead))) ADVANCE(726);
       END_STATE();
     case 555:
       ACCEPT_TOKEN(sym_identifier);
       if (lookahead == '/') ADVANCE(199);
-      if (lookahead == 'r') ADVANCE(320);
+      if (lookahead == 'r') ADVANCE(552);
       if (lookahead == '-' ||
           ('0' <= lookahead && lookahead <= '9') ||
           ('A' <= lookahead && lookahead <= 'Z') ||
           lookahead == '_' ||
           ('a' <= lookahead && lookahead <= 'z') ||
-          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(565);
-      if ((!eof && set_contains(sym_plain_value_character_set_2, 10, lookahead))) ADVANCE(727);
+          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(564);
+      if ((!eof && set_contains(sym_plain_value_character_set_2, 10, lookahead))) ADVANCE(726);
       END_STATE();
     case 556:
       ACCEPT_TOKEN(sym_identifier);
       if (lookahead == '/') ADVANCE(199);
-      if (lookahead == 'r') ADVANCE(553);
+      if (lookahead == 's') ADVANCE(558);
       if (lookahead == '-' ||
           ('0' <= lookahead && lookahead <= '9') ||
           ('A' <= lookahead && lookahead <= 'Z') ||
           lookahead == '_' ||
           ('a' <= lookahead && lookahead <= 'z') ||
-          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(565);
-      if ((!eof && set_contains(sym_plain_value_character_set_2, 10, lookahead))) ADVANCE(727);
+          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(564);
+      if ((!eof && set_contains(sym_plain_value_character_set_2, 10, lookahead))) ADVANCE(726);
       END_STATE();
     case 557:
-      ACCEPT_TOKEN(sym_identifier);
-      if (lookahead == '/') ADVANCE(199);
-      if (lookahead == 's') ADVANCE(559);
-      if (lookahead == '-' ||
-          ('0' <= lookahead && lookahead <= '9') ||
-          ('A' <= lookahead && lookahead <= 'Z') ||
-          lookahead == '_' ||
-          ('a' <= lookahead && lookahead <= 'z') ||
-          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(565);
-      if ((!eof && set_contains(sym_plain_value_character_set_2, 10, lookahead))) ADVANCE(727);
-      END_STATE();
-    case 558:
       ACCEPT_TOKEN(sym_identifier);
       if (lookahead == '/') ADVANCE(199);
       if (lookahead == 't') ADVANCE(244);
@@ -7179,230 +7191,230 @@ static bool ts_lex(TSLexer *lexer, TSStateId state) {
           ('A' <= lookahead && lookahead <= 'Z') ||
           lookahead == '_' ||
           ('a' <= lookahead && lookahead <= 'z') ||
-          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(565);
-      if ((!eof && set_contains(sym_plain_value_character_set_2, 10, lookahead))) ADVANCE(727);
+          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(564);
+      if ((!eof && set_contains(sym_plain_value_character_set_2, 10, lookahead))) ADVANCE(726);
+      END_STATE();
+    case 558:
+      ACCEPT_TOKEN(sym_identifier);
+      if (lookahead == '/') ADVANCE(199);
+      if (lookahead == 't') ADVANCE(537);
+      if (lookahead == '-' ||
+          ('0' <= lookahead && lookahead <= '9') ||
+          ('A' <= lookahead && lookahead <= 'Z') ||
+          lookahead == '_' ||
+          ('a' <= lookahead && lookahead <= 'z') ||
+          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(564);
+      if ((!eof && set_contains(sym_plain_value_character_set_2, 10, lookahead))) ADVANCE(726);
       END_STATE();
     case 559:
       ACCEPT_TOKEN(sym_identifier);
       if (lookahead == '/') ADVANCE(199);
-      if (lookahead == 't') ADVANCE(538);
+      if (lookahead == 't') ADVANCE(551);
       if (lookahead == '-' ||
           ('0' <= lookahead && lookahead <= '9') ||
           ('A' <= lookahead && lookahead <= 'Z') ||
           lookahead == '_' ||
           ('a' <= lookahead && lookahead <= 'z') ||
-          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(565);
-      if ((!eof && set_contains(sym_plain_value_character_set_2, 10, lookahead))) ADVANCE(727);
+          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(564);
+      if ((!eof && set_contains(sym_plain_value_character_set_2, 10, lookahead))) ADVANCE(726);
       END_STATE();
     case 560:
       ACCEPT_TOKEN(sym_identifier);
       if (lookahead == '/') ADVANCE(199);
-      if (lookahead == 't') ADVANCE(552);
+      if (lookahead == 't') ADVANCE(542);
       if (lookahead == '-' ||
           ('0' <= lookahead && lookahead <= '9') ||
           ('A' <= lookahead && lookahead <= 'Z') ||
           lookahead == '_' ||
           ('a' <= lookahead && lookahead <= 'z') ||
-          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(565);
-      if ((!eof && set_contains(sym_plain_value_character_set_2, 10, lookahead))) ADVANCE(727);
+          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(564);
+      if ((!eof && set_contains(sym_plain_value_character_set_2, 10, lookahead))) ADVANCE(726);
       END_STATE();
     case 561:
       ACCEPT_TOKEN(sym_identifier);
       if (lookahead == '/') ADVANCE(199);
-      if (lookahead == 't') ADVANCE(543);
+      if (lookahead == 'y') ADVANCE(313);
       if (lookahead == '-' ||
           ('0' <= lookahead && lookahead <= '9') ||
           ('A' <= lookahead && lookahead <= 'Z') ||
           lookahead == '_' ||
           ('a' <= lookahead && lookahead <= 'z') ||
-          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(565);
-      if ((!eof && set_contains(sym_plain_value_character_set_2, 10, lookahead))) ADVANCE(727);
+          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(564);
+      if ((!eof && set_contains(sym_plain_value_character_set_2, 10, lookahead))) ADVANCE(726);
       END_STATE();
     case 562:
       ACCEPT_TOKEN(sym_identifier);
       if (lookahead == '/') ADVANCE(199);
-      if (lookahead == 'y') ADVANCE(314);
+      if (lookahead == 'y') ADVANCE(547);
       if (lookahead == '-' ||
           ('0' <= lookahead && lookahead <= '9') ||
           ('A' <= lookahead && lookahead <= 'Z') ||
           lookahead == '_' ||
           ('a' <= lookahead && lookahead <= 'z') ||
-          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(565);
-      if ((!eof && set_contains(sym_plain_value_character_set_2, 10, lookahead))) ADVANCE(727);
+          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(564);
+      if ((!eof && set_contains(sym_plain_value_character_set_2, 10, lookahead))) ADVANCE(726);
       END_STATE();
     case 563:
       ACCEPT_TOKEN(sym_identifier);
       if (lookahead == '/') ADVANCE(199);
-      if (lookahead == 'y') ADVANCE(548);
+      if (('0' <= lookahead && lookahead <= '9')) ADVANCE(377);
       if (lookahead == '-' ||
-          ('0' <= lookahead && lookahead <= '9') ||
           ('A' <= lookahead && lookahead <= 'Z') ||
           lookahead == '_' ||
           ('a' <= lookahead && lookahead <= 'z') ||
-          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(565);
-      if ((!eof && set_contains(sym_plain_value_character_set_2, 10, lookahead))) ADVANCE(727);
+          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(564);
+      if ((!eof && set_contains(sym_plain_value_character_set_2, 10, lookahead))) ADVANCE(726);
       END_STATE();
     case 564:
       ACCEPT_TOKEN(sym_identifier);
       if (lookahead == '/') ADVANCE(199);
-      if (('0' <= lookahead && lookahead <= '9')) ADVANCE(378);
       if (lookahead == '-' ||
+          ('0' <= lookahead && lookahead <= '9') ||
           ('A' <= lookahead && lookahead <= 'Z') ||
           lookahead == '_' ||
           ('a' <= lookahead && lookahead <= 'z') ||
-          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(565);
-      if ((!eof && set_contains(sym_plain_value_character_set_2, 10, lookahead))) ADVANCE(727);
+          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(564);
+      if ((!eof && set_contains(sym_plain_value_character_set_2, 10, lookahead))) ADVANCE(726);
       END_STATE();
     case 565:
       ACCEPT_TOKEN(sym_identifier);
-      if (lookahead == '/') ADVANCE(199);
+      if (lookahead == 'L') ADVANCE(438);
       if (lookahead == '-' ||
           ('0' <= lookahead && lookahead <= '9') ||
           ('A' <= lookahead && lookahead <= 'Z') ||
           lookahead == '_' ||
           ('a' <= lookahead && lookahead <= 'z') ||
-          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(565);
-      if ((!eof && set_contains(sym_plain_value_character_set_2, 10, lookahead))) ADVANCE(727);
+          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(645);
       END_STATE();
     case 566:
       ACCEPT_TOKEN(sym_identifier);
-      if (lookahead == 'L') ADVANCE(439);
+      if (lookahead == 'R') ADVANCE(565);
+      if (lookahead == 'r') ADVANCE(593);
       if (lookahead == '-' ||
           ('0' <= lookahead && lookahead <= '9') ||
           ('A' <= lookahead && lookahead <= 'Z') ||
           lookahead == '_' ||
           ('a' <= lookahead && lookahead <= 'z') ||
-          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(646);
+          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(645);
       END_STATE();
     case 567:
       ACCEPT_TOKEN(sym_identifier);
-      if (lookahead == 'R') ADVANCE(566);
-      if (lookahead == 'r') ADVANCE(594);
+      if (lookahead == 'a') ADVANCE(635);
       if (lookahead == '-' ||
           ('0' <= lookahead && lookahead <= '9') ||
           ('A' <= lookahead && lookahead <= 'Z') ||
           lookahead == '_' ||
-          ('a' <= lookahead && lookahead <= 'z') ||
-          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(646);
+          ('b' <= lookahead && lookahead <= 'z') ||
+          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(645);
       END_STATE();
     case 568:
       ACCEPT_TOKEN(sym_identifier);
-      if (lookahead == 'a') ADVANCE(636);
+      if (lookahead == 'a') ADVANCE(621);
+      if (lookahead == 'o') ADVANCE(623);
       if (lookahead == '-' ||
           ('0' <= lookahead && lookahead <= '9') ||
           ('A' <= lookahead && lookahead <= 'Z') ||
           lookahead == '_' ||
           ('b' <= lookahead && lookahead <= 'z') ||
-          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(646);
+          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(645);
       END_STATE();
     case 569:
       ACCEPT_TOKEN(sym_identifier);
-      if (lookahead == 'a') ADVANCE(622);
-      if (lookahead == 'o') ADVANCE(624);
+      if (lookahead == 'a') ADVANCE(631);
       if (lookahead == '-' ||
           ('0' <= lookahead && lookahead <= '9') ||
           ('A' <= lookahead && lookahead <= 'Z') ||
           lookahead == '_' ||
           ('b' <= lookahead && lookahead <= 'z') ||
-          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(646);
+          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(645);
       END_STATE();
     case 570:
       ACCEPT_TOKEN(sym_identifier);
-      if (lookahead == 'a') ADVANCE(632);
+      if (lookahead == 'a') ADVANCE(624);
       if (lookahead == '-' ||
           ('0' <= lookahead && lookahead <= '9') ||
           ('A' <= lookahead && lookahead <= 'Z') ||
           lookahead == '_' ||
           ('b' <= lookahead && lookahead <= 'z') ||
-          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(646);
+          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(645);
       END_STATE();
     case 571:
       ACCEPT_TOKEN(sym_identifier);
-      if (lookahead == 'a') ADVANCE(625);
+      if (lookahead == 'c') ADVANCE(616);
+      if (lookahead == 'e') ADVANCE(595);
+      if (lookahead == 't') ADVANCE(637);
+      if (lookahead == 'u') ADVANCE(611);
       if (lookahead == '-' ||
           ('0' <= lookahead && lookahead <= '9') ||
           ('A' <= lookahead && lookahead <= 'Z') ||
           lookahead == '_' ||
-          ('b' <= lookahead && lookahead <= 'z') ||
-          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(646);
+          ('a' <= lookahead && lookahead <= 'z') ||
+          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(645);
       END_STATE();
     case 572:
       ACCEPT_TOKEN(sym_identifier);
-      if (lookahead == 'c') ADVANCE(617);
-      if (lookahead == 'e') ADVANCE(596);
-      if (lookahead == 't') ADVANCE(638);
-      if (lookahead == 'u') ADVANCE(612);
+      if (lookahead == 'c') ADVANCE(616);
+      if (lookahead == 'e') ADVANCE(595);
+      if (lookahead == 't') ADVANCE(637);
       if (lookahead == '-' ||
           ('0' <= lookahead && lookahead <= '9') ||
           ('A' <= lookahead && lookahead <= 'Z') ||
           lookahead == '_' ||
           ('a' <= lookahead && lookahead <= 'z') ||
-          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(646);
+          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(645);
       END_STATE();
     case 573:
       ACCEPT_TOKEN(sym_identifier);
-      if (lookahead == 'c') ADVANCE(617);
-      if (lookahead == 'e') ADVANCE(596);
-      if (lookahead == 't') ADVANCE(638);
+      if (lookahead == 'c') ADVANCE(633);
       if (lookahead == '-' ||
           ('0' <= lookahead && lookahead <= '9') ||
           ('A' <= lookahead && lookahead <= 'Z') ||
           lookahead == '_' ||
           ('a' <= lookahead && lookahead <= 'z') ||
-          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(646);
+          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(645);
       END_STATE();
     case 574:
       ACCEPT_TOKEN(sym_identifier);
-      if (lookahead == 'c') ADVANCE(634);
+      if (lookahead == 'c') ADVANCE(587);
+      if (lookahead == 'l') ADVANCE(570);
       if (lookahead == '-' ||
           ('0' <= lookahead && lookahead <= '9') ||
           ('A' <= lookahead && lookahead <= 'Z') ||
           lookahead == '_' ||
           ('a' <= lookahead && lookahead <= 'z') ||
-          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(646);
+          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(645);
       END_STATE();
     case 575:
       ACCEPT_TOKEN(sym_identifier);
-      if (lookahead == 'c') ADVANCE(588);
-      if (lookahead == 'l') ADVANCE(571);
+      if (lookahead == 'c') ADVANCE(607);
       if (lookahead == '-' ||
           ('0' <= lookahead && lookahead <= '9') ||
           ('A' <= lookahead && lookahead <= 'Z') ||
           lookahead == '_' ||
           ('a' <= lookahead && lookahead <= 'z') ||
-          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(646);
+          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(645);
       END_STATE();
     case 576:
       ACCEPT_TOKEN(sym_identifier);
-      if (lookahead == 'c') ADVANCE(608);
+      if (lookahead == 'c') ADVANCE(590);
       if (lookahead == '-' ||
           ('0' <= lookahead && lookahead <= '9') ||
           ('A' <= lookahead && lookahead <= 'Z') ||
           lookahead == '_' ||
           ('a' <= lookahead && lookahead <= 'z') ||
-          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(646);
+          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(645);
       END_STATE();
     case 577:
       ACCEPT_TOKEN(sym_identifier);
-      if (lookahead == 'c') ADVANCE(591);
+      if (lookahead == 'd') ADVANCE(304);
       if (lookahead == '-' ||
           ('0' <= lookahead && lookahead <= '9') ||
           ('A' <= lookahead && lookahead <= 'Z') ||
           lookahead == '_' ||
           ('a' <= lookahead && lookahead <= 'z') ||
-          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(646);
+          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(645);
       END_STATE();
     case 578:
-      ACCEPT_TOKEN(sym_identifier);
-      if (lookahead == 'd') ADVANCE(305);
-      if (lookahead == '-' ||
-          ('0' <= lookahead && lookahead <= '9') ||
-          ('A' <= lookahead && lookahead <= 'Z') ||
-          lookahead == '_' ||
-          ('a' <= lookahead && lookahead <= 'z') ||
-          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(646);
-      END_STATE();
-    case 579:
       ACCEPT_TOKEN(sym_identifier);
       if (lookahead == 'd') ADVANCE(255);
       if (lookahead == '-' ||
@@ -7410,9 +7422,9 @@ static bool ts_lex(TSLexer *lexer, TSStateId state) {
           ('A' <= lookahead && lookahead <= 'Z') ||
           lookahead == '_' ||
           ('a' <= lookahead && lookahead <= 'z') ||
-          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(646);
+          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(645);
       END_STATE();
-    case 580:
+    case 579:
       ACCEPT_TOKEN(sym_identifier);
       if (lookahead == 'd') ADVANCE(257);
       if (lookahead == '-' ||
@@ -7420,39 +7432,39 @@ static bool ts_lex(TSLexer *lexer, TSStateId state) {
           ('A' <= lookahead && lookahead <= 'Z') ||
           lookahead == '_' ||
           ('a' <= lookahead && lookahead <= 'z') ||
-          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(646);
+          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(645);
+      END_STATE();
+    case 580:
+      ACCEPT_TOKEN(sym_identifier);
+      if (lookahead == 'e') ADVANCE(573);
+      if (lookahead == '-' ||
+          ('0' <= lookahead && lookahead <= '9') ||
+          ('A' <= lookahead && lookahead <= 'Z') ||
+          lookahead == '_' ||
+          ('a' <= lookahead && lookahead <= 'z') ||
+          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(645);
       END_STATE();
     case 581:
       ACCEPT_TOKEN(sym_identifier);
-      if (lookahead == 'e') ADVANCE(574);
+      if (lookahead == 'e') ADVANCE(290);
       if (lookahead == '-' ||
           ('0' <= lookahead && lookahead <= '9') ||
           ('A' <= lookahead && lookahead <= 'Z') ||
           lookahead == '_' ||
           ('a' <= lookahead && lookahead <= 'z') ||
-          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(646);
+          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(645);
       END_STATE();
     case 582:
       ACCEPT_TOKEN(sym_identifier);
-      if (lookahead == 'e') ADVANCE(291);
+      if (lookahead == 'e') ADVANCE(295);
       if (lookahead == '-' ||
           ('0' <= lookahead && lookahead <= '9') ||
           ('A' <= lookahead && lookahead <= 'Z') ||
           lookahead == '_' ||
           ('a' <= lookahead && lookahead <= 'z') ||
-          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(646);
+          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(645);
       END_STATE();
     case 583:
-      ACCEPT_TOKEN(sym_identifier);
-      if (lookahead == 'e') ADVANCE(296);
-      if (lookahead == '-' ||
-          ('0' <= lookahead && lookahead <= '9') ||
-          ('A' <= lookahead && lookahead <= 'Z') ||
-          lookahead == '_' ||
-          ('a' <= lookahead && lookahead <= 'z') ||
-          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(646);
-      END_STATE();
-    case 584:
       ACCEPT_TOKEN(sym_identifier);
       if (lookahead == 'e') ADVANCE(249);
       if (lookahead == '-' ||
@@ -7460,39 +7472,69 @@ static bool ts_lex(TSLexer *lexer, TSStateId state) {
           ('A' <= lookahead && lookahead <= 'Z') ||
           lookahead == '_' ||
           ('a' <= lookahead && lookahead <= 'z') ||
-          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(646);
+          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(645);
+      END_STATE();
+    case 584:
+      ACCEPT_TOKEN(sym_identifier);
+      if (lookahead == 'e') ADVANCE(634);
+      if (lookahead == '-' ||
+          ('0' <= lookahead && lookahead <= '9') ||
+          ('A' <= lookahead && lookahead <= 'Z') ||
+          lookahead == '_' ||
+          ('a' <= lookahead && lookahead <= 'z') ||
+          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(645);
       END_STATE();
     case 585:
       ACCEPT_TOKEN(sym_identifier);
-      if (lookahead == 'e') ADVANCE(635);
+      if (lookahead == 'e') ADVANCE(614);
       if (lookahead == '-' ||
           ('0' <= lookahead && lookahead <= '9') ||
           ('A' <= lookahead && lookahead <= 'Z') ||
           lookahead == '_' ||
           ('a' <= lookahead && lookahead <= 'z') ||
-          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(646);
+          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(645);
       END_STATE();
     case 586:
       ACCEPT_TOKEN(sym_identifier);
-      if (lookahead == 'e') ADVANCE(615);
+      if (lookahead == 'e') ADVANCE(618);
       if (lookahead == '-' ||
           ('0' <= lookahead && lookahead <= '9') ||
           ('A' <= lookahead && lookahead <= 'Z') ||
           lookahead == '_' ||
           ('a' <= lookahead && lookahead <= 'z') ||
-          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(646);
+          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(645);
       END_STATE();
     case 587:
       ACCEPT_TOKEN(sym_identifier);
-      if (lookahead == 'e') ADVANCE(619);
+      if (lookahead == 'h') ADVANCE(591);
       if (lookahead == '-' ||
           ('0' <= lookahead && lookahead <= '9') ||
           ('A' <= lookahead && lookahead <= 'Z') ||
           lookahead == '_' ||
           ('a' <= lookahead && lookahead <= 'z') ||
-          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(646);
+          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(645);
       END_STATE();
     case 588:
+      ACCEPT_TOKEN(sym_identifier);
+      if (lookahead == 'h') ADVANCE(458);
+      if (lookahead == '-' ||
+          ('0' <= lookahead && lookahead <= '9') ||
+          ('A' <= lookahead && lookahead <= 'Z') ||
+          lookahead == '_' ||
+          ('a' <= lookahead && lookahead <= 'z') ||
+          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(645);
+      END_STATE();
+    case 589:
+      ACCEPT_TOKEN(sym_identifier);
+      if (lookahead == 'h') ADVANCE(586);
+      if (lookahead == '-' ||
+          ('0' <= lookahead && lookahead <= '9') ||
+          ('A' <= lookahead && lookahead <= 'Z') ||
+          lookahead == '_' ||
+          ('a' <= lookahead && lookahead <= 'z') ||
+          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(645);
+      END_STATE();
+    case 590:
       ACCEPT_TOKEN(sym_identifier);
       if (lookahead == 'h') ADVANCE(592);
       if (lookahead == '-' ||
@@ -7500,119 +7542,49 @@ static bool ts_lex(TSLexer *lexer, TSStateId state) {
           ('A' <= lookahead && lookahead <= 'Z') ||
           lookahead == '_' ||
           ('a' <= lookahead && lookahead <= 'z') ||
-          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(646);
-      END_STATE();
-    case 589:
-      ACCEPT_TOKEN(sym_identifier);
-      if (lookahead == 'h') ADVANCE(459);
-      if (lookahead == '-' ||
-          ('0' <= lookahead && lookahead <= '9') ||
-          ('A' <= lookahead && lookahead <= 'Z') ||
-          lookahead == '_' ||
-          ('a' <= lookahead && lookahead <= 'z') ||
-          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(646);
-      END_STATE();
-    case 590:
-      ACCEPT_TOKEN(sym_identifier);
-      if (lookahead == 'h') ADVANCE(587);
-      if (lookahead == '-' ||
-          ('0' <= lookahead && lookahead <= '9') ||
-          ('A' <= lookahead && lookahead <= 'Z') ||
-          lookahead == '_' ||
-          ('a' <= lookahead && lookahead <= 'z') ||
-          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(646);
+          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(645);
       END_STATE();
     case 591:
       ACCEPT_TOKEN(sym_identifier);
-      if (lookahead == 'h') ADVANCE(593);
+      if (lookahead == 'i') ADVANCE(596);
       if (lookahead == '-' ||
           ('0' <= lookahead && lookahead <= '9') ||
           ('A' <= lookahead && lookahead <= 'Z') ||
           lookahead == '_' ||
           ('a' <= lookahead && lookahead <= 'z') ||
-          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(646);
+          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(645);
       END_STATE();
     case 592:
       ACCEPT_TOKEN(sym_identifier);
-      if (lookahead == 'i') ADVANCE(597);
+      if (lookahead == 'i') ADVANCE(599);
       if (lookahead == '-' ||
           ('0' <= lookahead && lookahead <= '9') ||
           ('A' <= lookahead && lookahead <= 'Z') ||
           lookahead == '_' ||
           ('a' <= lookahead && lookahead <= 'z') ||
-          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(646);
+          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(645);
       END_STATE();
     case 593:
       ACCEPT_TOKEN(sym_identifier);
-      if (lookahead == 'i') ADVANCE(600);
+      if (lookahead == 'l') ADVANCE(438);
       if (lookahead == '-' ||
           ('0' <= lookahead && lookahead <= '9') ||
           ('A' <= lookahead && lookahead <= 'Z') ||
           lookahead == '_' ||
           ('a' <= lookahead && lookahead <= 'z') ||
-          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(646);
+          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(645);
       END_STATE();
     case 594:
       ACCEPT_TOKEN(sym_identifier);
-      if (lookahead == 'l') ADVANCE(439);
+      if (lookahead == 'l') ADVANCE(455);
       if (lookahead == '-' ||
           ('0' <= lookahead && lookahead <= '9') ||
           ('A' <= lookahead && lookahead <= 'Z') ||
           lookahead == '_' ||
           ('a' <= lookahead && lookahead <= 'z') ||
-          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(646);
+          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(645);
       END_STATE();
     case 595:
-      ACCEPT_TOKEN(sym_identifier);
-      if (lookahead == 'l') ADVANCE(456);
-      if (lookahead == '-' ||
-          ('0' <= lookahead && lookahead <= '9') ||
-          ('A' <= lookahead && lookahead <= 'Z') ||
-          lookahead == '_' ||
-          ('a' <= lookahead && lookahead <= 'z') ||
-          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(646);
-      END_STATE();
-    case 596:
-      ACCEPT_TOKEN(sym_identifier);
-      if (lookahead == 'l') ADVANCE(581);
-      if (lookahead == '-' ||
-          ('0' <= lookahead && lookahead <= '9') ||
-          ('A' <= lookahead && lookahead <= 'Z') ||
-          lookahead == '_' ||
-          ('a' <= lookahead && lookahead <= 'z') ||
-          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(646);
-      END_STATE();
-    case 597:
-      ACCEPT_TOKEN(sym_identifier);
-      if (lookahead == 'l') ADVANCE(579);
-      if (lookahead == '-' ||
-          ('0' <= lookahead && lookahead <= '9') ||
-          ('A' <= lookahead && lookahead <= 'Z') ||
-          lookahead == '_' ||
-          ('a' <= lookahead && lookahead <= 'z') ||
-          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(646);
-      END_STATE();
-    case 598:
-      ACCEPT_TOKEN(sym_identifier);
-      if (lookahead == 'l') ADVANCE(637);
-      if (lookahead == '-' ||
-          ('0' <= lookahead && lookahead <= '9') ||
-          ('A' <= lookahead && lookahead <= 'Z') ||
-          lookahead == '_' ||
-          ('a' <= lookahead && lookahead <= 'z') ||
-          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(646);
-      END_STATE();
-    case 599:
-      ACCEPT_TOKEN(sym_identifier);
-      if (lookahead == 'l') ADVANCE(582);
-      if (lookahead == '-' ||
-          ('0' <= lookahead && lookahead <= '9') ||
-          ('A' <= lookahead && lookahead <= 'Z') ||
-          lookahead == '_' ||
-          ('a' <= lookahead && lookahead <= 'z') ||
-          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(646);
-      END_STATE();
-    case 600:
       ACCEPT_TOKEN(sym_identifier);
       if (lookahead == 'l') ADVANCE(580);
       if (lookahead == '-' ||
@@ -7620,151 +7592,191 @@ static bool ts_lex(TSLexer *lexer, TSStateId state) {
           ('A' <= lookahead && lookahead <= 'Z') ||
           lookahead == '_' ||
           ('a' <= lookahead && lookahead <= 'z') ||
-          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(646);
+          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(645);
+      END_STATE();
+    case 596:
+      ACCEPT_TOKEN(sym_identifier);
+      if (lookahead == 'l') ADVANCE(578);
+      if (lookahead == '-' ||
+          ('0' <= lookahead && lookahead <= '9') ||
+          ('A' <= lookahead && lookahead <= 'Z') ||
+          lookahead == '_' ||
+          ('a' <= lookahead && lookahead <= 'z') ||
+          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(645);
+      END_STATE();
+    case 597:
+      ACCEPT_TOKEN(sym_identifier);
+      if (lookahead == 'l') ADVANCE(636);
+      if (lookahead == '-' ||
+          ('0' <= lookahead && lookahead <= '9') ||
+          ('A' <= lookahead && lookahead <= 'Z') ||
+          lookahead == '_' ||
+          ('a' <= lookahead && lookahead <= 'z') ||
+          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(645);
+      END_STATE();
+    case 598:
+      ACCEPT_TOKEN(sym_identifier);
+      if (lookahead == 'l') ADVANCE(581);
+      if (lookahead == '-' ||
+          ('0' <= lookahead && lookahead <= '9') ||
+          ('A' <= lookahead && lookahead <= 'Z') ||
+          lookahead == '_' ||
+          ('a' <= lookahead && lookahead <= 'z') ||
+          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(645);
+      END_STATE();
+    case 599:
+      ACCEPT_TOKEN(sym_identifier);
+      if (lookahead == 'l') ADVANCE(579);
+      if (lookahead == '-' ||
+          ('0' <= lookahead && lookahead <= '9') ||
+          ('A' <= lookahead && lookahead <= 'Z') ||
+          lookahead == '_' ||
+          ('a' <= lookahead && lookahead <= 'z') ||
+          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(645);
+      END_STATE();
+    case 600:
+      ACCEPT_TOKEN(sym_identifier);
+      if (lookahead == 'l') ADVANCE(594);
+      if (lookahead == '-' ||
+          ('0' <= lookahead && lookahead <= '9') ||
+          ('A' <= lookahead && lookahead <= 'Z') ||
+          lookahead == '_' ||
+          ('a' <= lookahead && lookahead <= 'z') ||
+          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(645);
       END_STATE();
     case 601:
       ACCEPT_TOKEN(sym_identifier);
-      if (lookahead == 'l') ADVANCE(595);
+      if (lookahead == 'n') ADVANCE(577);
       if (lookahead == '-' ||
           ('0' <= lookahead && lookahead <= '9') ||
           ('A' <= lookahead && lookahead <= 'Z') ||
           lookahead == '_' ||
           ('a' <= lookahead && lookahead <= 'z') ||
-          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(646);
+          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(645);
       END_STATE();
     case 602:
       ACCEPT_TOKEN(sym_identifier);
-      if (lookahead == 'n') ADVANCE(578);
+      if (lookahead == 'n') ADVANCE(597);
+      if (lookahead == 'r') ADVANCE(308);
       if (lookahead == '-' ||
           ('0' <= lookahead && lookahead <= '9') ||
           ('A' <= lookahead && lookahead <= 'Z') ||
           lookahead == '_' ||
           ('a' <= lookahead && lookahead <= 'z') ||
-          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(646);
+          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(645);
       END_STATE();
     case 603:
       ACCEPT_TOKEN(sym_identifier);
-      if (lookahead == 'n') ADVANCE(598);
-      if (lookahead == 'r') ADVANCE(309);
+      if (lookahead == 'n') ADVANCE(597);
       if (lookahead == '-' ||
           ('0' <= lookahead && lookahead <= '9') ||
           ('A' <= lookahead && lookahead <= 'Z') ||
           lookahead == '_' ||
           ('a' <= lookahead && lookahead <= 'z') ||
-          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(646);
+          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(645);
       END_STATE();
     case 604:
       ACCEPT_TOKEN(sym_identifier);
-      if (lookahead == 'n') ADVANCE(598);
+      if (lookahead == 'n') ADVANCE(632);
       if (lookahead == '-' ||
           ('0' <= lookahead && lookahead <= '9') ||
           ('A' <= lookahead && lookahead <= 'Z') ||
           lookahead == '_' ||
           ('a' <= lookahead && lookahead <= 'z') ||
-          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(646);
+          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(645);
       END_STATE();
     case 605:
       ACCEPT_TOKEN(sym_identifier);
-      if (lookahead == 'n') ADVANCE(633);
+      if (lookahead == 'o') ADVANCE(625);
+      if (lookahead == 't') ADVANCE(588);
       if (lookahead == '-' ||
           ('0' <= lookahead && lookahead <= '9') ||
           ('A' <= lookahead && lookahead <= 'Z') ||
           lookahead == '_' ||
           ('a' <= lookahead && lookahead <= 'z') ||
-          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(646);
+          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(645);
       END_STATE();
     case 606:
       ACCEPT_TOKEN(sym_identifier);
-      if (lookahead == 'o') ADVANCE(626);
-      if (lookahead == 't') ADVANCE(589);
+      if (lookahead == 'o') ADVANCE(625);
       if (lookahead == '-' ||
           ('0' <= lookahead && lookahead <= '9') ||
           ('A' <= lookahead && lookahead <= 'Z') ||
           lookahead == '_' ||
           ('a' <= lookahead && lookahead <= 'z') ||
-          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(646);
+          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(645);
       END_STATE();
     case 607:
       ACCEPT_TOKEN(sym_identifier);
-      if (lookahead == 'o') ADVANCE(626);
+      if (lookahead == 'o') ADVANCE(604);
       if (lookahead == '-' ||
           ('0' <= lookahead && lookahead <= '9') ||
           ('A' <= lookahead && lookahead <= 'Z') ||
           lookahead == '_' ||
           ('a' <= lookahead && lookahead <= 'z') ||
-          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(646);
+          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(645);
       END_STATE();
     case 608:
       ACCEPT_TOKEN(sym_identifier);
-      if (lookahead == 'o') ADVANCE(605);
+      if (lookahead == 'o') ADVANCE(617);
       if (lookahead == '-' ||
           ('0' <= lookahead && lookahead <= '9') ||
           ('A' <= lookahead && lookahead <= 'Z') ||
           lookahead == '_' ||
           ('a' <= lookahead && lookahead <= 'z') ||
-          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(646);
+          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(645);
       END_STATE();
     case 609:
       ACCEPT_TOKEN(sym_identifier);
-      if (lookahead == 'o') ADVANCE(618);
+      if (lookahead == 'o') ADVANCE(615);
       if (lookahead == '-' ||
           ('0' <= lookahead && lookahead <= '9') ||
           ('A' <= lookahead && lookahead <= 'Z') ||
           lookahead == '_' ||
           ('a' <= lookahead && lookahead <= 'z') ||
-          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(646);
+          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(645);
       END_STATE();
     case 610:
       ACCEPT_TOKEN(sym_identifier);
-      if (lookahead == 'o') ADVANCE(616);
+      if (lookahead == 'o') ADVANCE(600);
       if (lookahead == '-' ||
           ('0' <= lookahead && lookahead <= '9') ||
           ('A' <= lookahead && lookahead <= 'Z') ||
           lookahead == '_' ||
           ('a' <= lookahead && lookahead <= 'z') ||
-          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(646);
+          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(645);
       END_STATE();
     case 611:
       ACCEPT_TOKEN(sym_identifier);
-      if (lookahead == 'o') ADVANCE(601);
+      if (lookahead == 'p') ADVANCE(612);
       if (lookahead == '-' ||
           ('0' <= lookahead && lookahead <= '9') ||
           ('A' <= lookahead && lookahead <= 'Z') ||
           lookahead == '_' ||
           ('a' <= lookahead && lookahead <= 'z') ||
-          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(646);
+          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(645);
       END_STATE();
     case 612:
       ACCEPT_TOKEN(sym_identifier);
-      if (lookahead == 'p') ADVANCE(613);
+      if (lookahead == 'p') ADVANCE(608);
       if (lookahead == '-' ||
           ('0' <= lookahead && lookahead <= '9') ||
           ('A' <= lookahead && lookahead <= 'Z') ||
           lookahead == '_' ||
           ('a' <= lookahead && lookahead <= 'z') ||
-          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(646);
+          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(645);
       END_STATE();
     case 613:
       ACCEPT_TOKEN(sym_identifier);
-      if (lookahead == 'p') ADVANCE(609);
+      if (lookahead == 'r') ADVANCE(593);
       if (lookahead == '-' ||
           ('0' <= lookahead && lookahead <= '9') ||
           ('A' <= lookahead && lookahead <= 'Z') ||
           lookahead == '_' ||
           ('a' <= lookahead && lookahead <= 'z') ||
-          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(646);
+          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(645);
       END_STATE();
     case 614:
-      ACCEPT_TOKEN(sym_identifier);
-      if (lookahead == 'r') ADVANCE(594);
-      if (lookahead == '-' ||
-          ('0' <= lookahead && lookahead <= '9') ||
-          ('A' <= lookahead && lookahead <= 'Z') ||
-          lookahead == '_' ||
-          ('a' <= lookahead && lookahead <= 'z') ||
-          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(646);
-      END_STATE();
-    case 615:
       ACCEPT_TOKEN(sym_identifier);
       if (lookahead == 'r') ADVANCE(208);
       if (lookahead == '-' ||
@@ -7772,49 +7784,49 @@ static bool ts_lex(TSLexer *lexer, TSStateId state) {
           ('A' <= lookahead && lookahead <= 'Z') ||
           lookahead == '_' ||
           ('a' <= lookahead && lookahead <= 'z') ||
-          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(646);
+          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(645);
+      END_STATE();
+    case 615:
+      ACCEPT_TOKEN(sym_identifier);
+      if (lookahead == 'r') ADVANCE(320);
+      if (lookahead == '-' ||
+          ('0' <= lookahead && lookahead <= '9') ||
+          ('A' <= lookahead && lookahead <= 'Z') ||
+          lookahead == '_' ||
+          ('a' <= lookahead && lookahead <= 'z') ||
+          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(645);
       END_STATE();
     case 616:
       ACCEPT_TOKEN(sym_identifier);
-      if (lookahead == 'r') ADVANCE(321);
+      if (lookahead == 'r') ADVANCE(610);
       if (lookahead == '-' ||
           ('0' <= lookahead && lookahead <= '9') ||
           ('A' <= lookahead && lookahead <= 'Z') ||
           lookahead == '_' ||
           ('a' <= lookahead && lookahead <= 'z') ||
-          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(646);
+          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(645);
       END_STATE();
     case 617:
       ACCEPT_TOKEN(sym_identifier);
-      if (lookahead == 'r') ADVANCE(611);
+      if (lookahead == 'r') ADVANCE(629);
       if (lookahead == '-' ||
           ('0' <= lookahead && lookahead <= '9') ||
           ('A' <= lookahead && lookahead <= 'Z') ||
           lookahead == '_' ||
           ('a' <= lookahead && lookahead <= 'z') ||
-          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(646);
+          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(645);
       END_STATE();
     case 618:
       ACCEPT_TOKEN(sym_identifier);
-      if (lookahead == 'r') ADVANCE(630);
+      if (lookahead == 'r') ADVANCE(583);
       if (lookahead == '-' ||
           ('0' <= lookahead && lookahead <= '9') ||
           ('A' <= lookahead && lookahead <= 'Z') ||
           lookahead == '_' ||
           ('a' <= lookahead && lookahead <= 'z') ||
-          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(646);
+          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(645);
       END_STATE();
     case 619:
-      ACCEPT_TOKEN(sym_identifier);
-      if (lookahead == 'r') ADVANCE(584);
-      if (lookahead == '-' ||
-          ('0' <= lookahead && lookahead <= '9') ||
-          ('A' <= lookahead && lookahead <= 'Z') ||
-          lookahead == '_' ||
-          ('a' <= lookahead && lookahead <= 'z') ||
-          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(646);
-      END_STATE();
-    case 620:
       ACCEPT_TOKEN(sym_identifier);
       if (lookahead == 's') ADVANCE(213);
       if (lookahead == '-' ||
@@ -7822,9 +7834,9 @@ static bool ts_lex(TSLexer *lexer, TSStateId state) {
           ('A' <= lookahead && lookahead <= 'Z') ||
           lookahead == '_' ||
           ('a' <= lookahead && lookahead <= 'z') ||
-          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(646);
+          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(645);
       END_STATE();
-    case 621:
+    case 620:
       ACCEPT_TOKEN(sym_identifier);
       if (lookahead == 's') ADVANCE(247);
       if (lookahead == '-' ||
@@ -7832,9 +7844,9 @@ static bool ts_lex(TSLexer *lexer, TSStateId state) {
           ('A' <= lookahead && lookahead <= 'Z') ||
           lookahead == '_' ||
           ('a' <= lookahead && lookahead <= 'z') ||
-          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(646);
+          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(645);
       END_STATE();
-    case 622:
+    case 621:
       ACCEPT_TOKEN(sym_identifier);
       if (lookahead == 's') ADVANCE(239);
       if (lookahead == '-' ||
@@ -7842,39 +7854,39 @@ static bool ts_lex(TSLexer *lexer, TSStateId state) {
           ('A' <= lookahead && lookahead <= 'Z') ||
           lookahead == '_' ||
           ('a' <= lookahead && lookahead <= 'z') ||
-          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(646);
+          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(645);
+      END_STATE();
+    case 622:
+      ACCEPT_TOKEN(sym_identifier);
+      if (lookahead == 's') ADVANCE(628);
+      if (lookahead == '-' ||
+          ('0' <= lookahead && lookahead <= '9') ||
+          ('A' <= lookahead && lookahead <= 'Z') ||
+          lookahead == '_' ||
+          ('a' <= lookahead && lookahead <= 'z') ||
+          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(645);
       END_STATE();
     case 623:
       ACCEPT_TOKEN(sym_identifier);
-      if (lookahead == 's') ADVANCE(629);
+      if (lookahead == 's') ADVANCE(626);
       if (lookahead == '-' ||
           ('0' <= lookahead && lookahead <= '9') ||
           ('A' <= lookahead && lookahead <= 'Z') ||
           lookahead == '_' ||
           ('a' <= lookahead && lookahead <= 'z') ||
-          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(646);
+          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(645);
       END_STATE();
     case 624:
       ACCEPT_TOKEN(sym_identifier);
-      if (lookahead == 's') ADVANCE(627);
+      if (lookahead == 's') ADVANCE(630);
       if (lookahead == '-' ||
           ('0' <= lookahead && lookahead <= '9') ||
           ('A' <= lookahead && lookahead <= 'Z') ||
           lookahead == '_' ||
           ('a' <= lookahead && lookahead <= 'z') ||
-          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(646);
+          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(645);
       END_STATE();
     case 625:
-      ACCEPT_TOKEN(sym_identifier);
-      if (lookahead == 's') ADVANCE(631);
-      if (lookahead == '-' ||
-          ('0' <= lookahead && lookahead <= '9') ||
-          ('A' <= lookahead && lookahead <= 'Z') ||
-          lookahead == '_' ||
-          ('a' <= lookahead && lookahead <= 'z') ||
-          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(646);
-      END_STATE();
-    case 626:
       ACCEPT_TOKEN(sym_identifier);
       if (lookahead == 't') ADVANCE(245);
       if (lookahead == '-' ||
@@ -7882,9 +7894,9 @@ static bool ts_lex(TSLexer *lexer, TSStateId state) {
           ('A' <= lookahead && lookahead <= 'Z') ||
           lookahead == '_' ||
           ('a' <= lookahead && lookahead <= 'z') ||
-          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(646);
+          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(645);
       END_STATE();
-    case 627:
+    case 626:
       ACCEPT_TOKEN(sym_identifier);
       if (lookahead == 't') ADVANCE(251);
       if (lookahead == '-' ||
@@ -7892,9 +7904,9 @@ static bool ts_lex(TSLexer *lexer, TSStateId state) {
           ('A' <= lookahead && lookahead <= 'Z') ||
           lookahead == '_' ||
           ('a' <= lookahead && lookahead <= 'z') ||
-          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(646);
+          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(645);
       END_STATE();
-    case 628:
+    case 627:
       ACCEPT_TOKEN(sym_identifier);
       if (lookahead == 't') ADVANCE(253);
       if (lookahead == '-' ||
@@ -7902,109 +7914,109 @@ static bool ts_lex(TSLexer *lexer, TSStateId state) {
           ('A' <= lookahead && lookahead <= 'Z') ||
           lookahead == '_' ||
           ('a' <= lookahead && lookahead <= 'z') ||
-          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(646);
+          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(645);
+      END_STATE();
+    case 628:
+      ACCEPT_TOKEN(sym_identifier);
+      if (lookahead == 't') ADVANCE(569);
+      if (lookahead == '-' ||
+          ('0' <= lookahead && lookahead <= '9') ||
+          ('A' <= lookahead && lookahead <= 'Z') ||
+          lookahead == '_' ||
+          ('a' <= lookahead && lookahead <= 'z') ||
+          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(645);
       END_STATE();
     case 629:
       ACCEPT_TOKEN(sym_identifier);
-      if (lookahead == 't') ADVANCE(570);
+      if (lookahead == 't') ADVANCE(619);
       if (lookahead == '-' ||
           ('0' <= lookahead && lookahead <= '9') ||
           ('A' <= lookahead && lookahead <= 'Z') ||
           lookahead == '_' ||
           ('a' <= lookahead && lookahead <= 'z') ||
-          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(646);
+          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(645);
       END_STATE();
     case 630:
       ACCEPT_TOKEN(sym_identifier);
-      if (lookahead == 't') ADVANCE(620);
+      if (lookahead == 't') ADVANCE(459);
       if (lookahead == '-' ||
           ('0' <= lookahead && lookahead <= '9') ||
           ('A' <= lookahead && lookahead <= 'Z') ||
           lookahead == '_' ||
           ('a' <= lookahead && lookahead <= 'z') ||
-          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(646);
+          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(645);
       END_STATE();
     case 631:
       ACCEPT_TOKEN(sym_identifier);
-      if (lookahead == 't') ADVANCE(460);
+      if (lookahead == 't') ADVANCE(582);
       if (lookahead == '-' ||
           ('0' <= lookahead && lookahead <= '9') ||
           ('A' <= lookahead && lookahead <= 'Z') ||
           lookahead == '_' ||
           ('a' <= lookahead && lookahead <= 'z') ||
-          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(646);
+          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(645);
       END_STATE();
     case 632:
       ACCEPT_TOKEN(sym_identifier);
-      if (lookahead == 't') ADVANCE(583);
+      if (lookahead == 't') ADVANCE(584);
       if (lookahead == '-' ||
           ('0' <= lookahead && lookahead <= '9') ||
           ('A' <= lookahead && lookahead <= 'Z') ||
           lookahead == '_' ||
           ('a' <= lookahead && lookahead <= 'z') ||
-          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(646);
+          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(645);
       END_STATE();
     case 633:
       ACCEPT_TOKEN(sym_identifier);
-      if (lookahead == 't') ADVANCE(585);
+      if (lookahead == 't') ADVANCE(609);
       if (lookahead == '-' ||
           ('0' <= lookahead && lookahead <= '9') ||
           ('A' <= lookahead && lookahead <= 'Z') ||
           lookahead == '_' ||
           ('a' <= lookahead && lookahead <= 'z') ||
-          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(646);
+          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(645);
       END_STATE();
     case 634:
       ACCEPT_TOKEN(sym_identifier);
-      if (lookahead == 't') ADVANCE(610);
+      if (lookahead == 'x') ADVANCE(627);
       if (lookahead == '-' ||
           ('0' <= lookahead && lookahead <= '9') ||
           ('A' <= lookahead && lookahead <= 'Z') ||
           lookahead == '_' ||
           ('a' <= lookahead && lookahead <= 'z') ||
-          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(646);
+          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(645);
       END_STATE();
     case 635:
       ACCEPT_TOKEN(sym_identifier);
-      if (lookahead == 'x') ADVANCE(628);
+      if (lookahead == 'y') ADVANCE(585);
       if (lookahead == '-' ||
           ('0' <= lookahead && lookahead <= '9') ||
           ('A' <= lookahead && lookahead <= 'Z') ||
           lookahead == '_' ||
           ('a' <= lookahead && lookahead <= 'z') ||
-          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(646);
+          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(645);
       END_STATE();
     case 636:
       ACCEPT_TOKEN(sym_identifier);
-      if (lookahead == 'y') ADVANCE(586);
+      if (lookahead == 'y') ADVANCE(314);
       if (lookahead == '-' ||
           ('0' <= lookahead && lookahead <= '9') ||
           ('A' <= lookahead && lookahead <= 'Z') ||
           lookahead == '_' ||
           ('a' <= lookahead && lookahead <= 'z') ||
-          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(646);
+          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(645);
       END_STATE();
     case 637:
       ACCEPT_TOKEN(sym_identifier);
-      if (lookahead == 'y') ADVANCE(315);
+      if (lookahead == 'y') ADVANCE(598);
       if (lookahead == '-' ||
           ('0' <= lookahead && lookahead <= '9') ||
           ('A' <= lookahead && lookahead <= 'Z') ||
           lookahead == '_' ||
           ('a' <= lookahead && lookahead <= 'z') ||
-          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(646);
+          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(645);
       END_STATE();
     case 638:
-      ACCEPT_TOKEN(sym_identifier);
-      if (lookahead == 'y') ADVANCE(599);
-      if (lookahead == '-' ||
-          ('0' <= lookahead && lookahead <= '9') ||
-          ('A' <= lookahead && lookahead <= 'Z') ||
-          lookahead == '_' ||
-          ('a' <= lookahead && lookahead <= 'z') ||
-          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(646);
-      END_STATE();
-    case 639:
       ACCEPT_TOKEN(sym_identifier);
       if (lookahead == 'M' ||
           lookahead == 'm') ADVANCE(223);
@@ -8013,9 +8025,9 @@ static bool ts_lex(TSLexer *lexer, TSStateId state) {
           ('A' <= lookahead && lookahead <= 'Z') ||
           lookahead == '_' ||
           ('a' <= lookahead && lookahead <= 'z') ||
-          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(646);
+          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(645);
       END_STATE();
-    case 640:
+    case 639:
       ACCEPT_TOKEN(sym_identifier);
       if (lookahead == 'O' ||
           lookahead == 'o') ADVANCE(224);
@@ -8024,600 +8036,616 @@ static bool ts_lex(TSLexer *lexer, TSStateId state) {
           ('A' <= lookahead && lookahead <= 'Z') ||
           lookahead == '_' ||
           ('a' <= lookahead && lookahead <= 'z') ||
-          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(646);
+          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(645);
+      END_STATE();
+    case 640:
+      ACCEPT_TOKEN(sym_identifier);
+      if (lookahead == 'O' ||
+          lookahead == 'o') ADVANCE(638);
+      if (lookahead == '-' ||
+          ('0' <= lookahead && lookahead <= '9') ||
+          ('A' <= lookahead && lookahead <= 'Z') ||
+          lookahead == '_' ||
+          ('a' <= lookahead && lookahead <= 'z') ||
+          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(645);
       END_STATE();
     case 641:
       ACCEPT_TOKEN(sym_identifier);
-      if (lookahead == 'O' ||
-          lookahead == 'o') ADVANCE(639);
+      if (lookahead == 'R' ||
+          lookahead == 'r') ADVANCE(640);
       if (lookahead == '-' ||
           ('0' <= lookahead && lookahead <= '9') ||
           ('A' <= lookahead && lookahead <= 'Z') ||
           lookahead == '_' ||
           ('a' <= lookahead && lookahead <= 'z') ||
-          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(646);
+          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(645);
       END_STATE();
     case 642:
       ACCEPT_TOKEN(sym_identifier);
-      if (lookahead == 'R' ||
-          lookahead == 'r') ADVANCE(641);
+      if (('0' <= lookahead && lookahead <= '9')) ADVANCE(381);
       if (lookahead == '-' ||
-          ('0' <= lookahead && lookahead <= '9') ||
           ('A' <= lookahead && lookahead <= 'Z') ||
           lookahead == '_' ||
           ('a' <= lookahead && lookahead <= 'z') ||
-          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(646);
+          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(645);
       END_STATE();
     case 643:
       ACCEPT_TOKEN(sym_identifier);
-      if (('0' <= lookahead && lookahead <= '9')) ADVANCE(382);
+      if (('0' <= lookahead && lookahead <= '9') ||
+          ('A' <= lookahead && lookahead <= 'F') ||
+          ('a' <= lookahead && lookahead <= 'f')) ADVANCE(349);
       if (lookahead == '-' ||
-          ('A' <= lookahead && lookahead <= 'Z') ||
+          ('G' <= lookahead && lookahead <= 'Z') ||
           lookahead == '_' ||
-          ('a' <= lookahead && lookahead <= 'z') ||
-          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(646);
+          ('g' <= lookahead && lookahead <= 'z') ||
+          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(645);
       END_STATE();
     case 644:
       ACCEPT_TOKEN(sym_identifier);
       if (('0' <= lookahead && lookahead <= '9') ||
           ('A' <= lookahead && lookahead <= 'F') ||
-          ('a' <= lookahead && lookahead <= 'f')) ADVANCE(350);
+          ('a' <= lookahead && lookahead <= 'f')) ADVANCE(643);
       if (lookahead == '-' ||
           ('G' <= lookahead && lookahead <= 'Z') ||
           lookahead == '_' ||
           ('g' <= lookahead && lookahead <= 'z') ||
-          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(646);
+          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(645);
       END_STATE();
     case 645:
-      ACCEPT_TOKEN(sym_identifier);
-      if (('0' <= lookahead && lookahead <= '9') ||
-          ('A' <= lookahead && lookahead <= 'F') ||
-          ('a' <= lookahead && lookahead <= 'f')) ADVANCE(644);
-      if (lookahead == '-' ||
-          ('G' <= lookahead && lookahead <= 'Z') ||
-          lookahead == '_' ||
-          ('g' <= lookahead && lookahead <= 'z') ||
-          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(646);
-      END_STATE();
-    case 646:
       ACCEPT_TOKEN(sym_identifier);
       if (lookahead == '-' ||
           ('0' <= lookahead && lookahead <= '9') ||
           ('A' <= lookahead && lookahead <= 'Z') ||
           lookahead == '_' ||
           ('a' <= lookahead && lookahead <= 'z') ||
-          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(646);
+          (0xa0 <= lookahead && lookahead <= 0xff)) ADVANCE(645);
+      END_STATE();
+    case 646:
+      ACCEPT_TOKEN(sym_at_keyword);
+      if (lookahead == 'a') ADVANCE(685);
+      if (lookahead == 'k') ADVANCE(665);
+      if (lookahead == '-' ||
+          ('b' <= lookahead && lookahead <= 'z')) ADVANCE(702);
+      if (('A' <= lookahead && lookahead <= 'Z') ||
+          lookahead == '_') ADVANCE(703);
       END_STATE();
     case 647:
       ACCEPT_TOKEN(sym_at_keyword);
-      if (lookahead == 'a') ADVANCE(686);
-      if (lookahead == 'k') ADVANCE(666);
+      if (lookahead == 'a') ADVANCE(216);
+      if (lookahead == 'k') ADVANCE(665);
       if (lookahead == '-' ||
-          ('b' <= lookahead && lookahead <= 'z')) ADVANCE(703);
+          ('b' <= lookahead && lookahead <= 'z')) ADVANCE(702);
       if (('A' <= lookahead && lookahead <= 'Z') ||
-          lookahead == '_') ADVANCE(704);
+          lookahead == '_') ADVANCE(703);
       END_STATE();
     case 648:
       ACCEPT_TOKEN(sym_at_keyword);
-      if (lookahead == 'a') ADVANCE(216);
-      if (lookahead == 'k') ADVANCE(666);
+      if (lookahead == 'a') ADVANCE(654);
+      if (lookahead == 'k') ADVANCE(665);
       if (lookahead == '-' ||
-          ('b' <= lookahead && lookahead <= 'z')) ADVANCE(703);
+          ('b' <= lookahead && lookahead <= 'z')) ADVANCE(702);
       if (('A' <= lookahead && lookahead <= 'Z') ||
-          lookahead == '_') ADVANCE(704);
+          lookahead == '_') ADVANCE(703);
       END_STATE();
     case 649:
       ACCEPT_TOKEN(sym_at_keyword);
-      if (lookahead == 'a') ADVANCE(655);
-      if (lookahead == 'k') ADVANCE(666);
+      if (lookahead == 'a') ADVANCE(672);
+      if (lookahead == 'k') ADVANCE(665);
       if (lookahead == '-' ||
-          ('b' <= lookahead && lookahead <= 'z')) ADVANCE(703);
+          ('b' <= lookahead && lookahead <= 'z')) ADVANCE(702);
       if (('A' <= lookahead && lookahead <= 'Z') ||
-          lookahead == '_') ADVANCE(704);
+          lookahead == '_') ADVANCE(703);
       END_STATE();
     case 650:
       ACCEPT_TOKEN(sym_at_keyword);
-      if (lookahead == 'a') ADVANCE(673);
-      if (lookahead == 'k') ADVANCE(666);
+      if (lookahead == 'a') ADVANCE(669);
+      if (lookahead == 'k') ADVANCE(665);
       if (lookahead == '-' ||
-          ('b' <= lookahead && lookahead <= 'z')) ADVANCE(703);
+          ('b' <= lookahead && lookahead <= 'z')) ADVANCE(702);
       if (('A' <= lookahead && lookahead <= 'Z') ||
-          lookahead == '_') ADVANCE(704);
+          lookahead == '_') ADVANCE(703);
       END_STATE();
     case 651:
       ACCEPT_TOKEN(sym_at_keyword);
-      if (lookahead == 'a') ADVANCE(670);
-      if (lookahead == 'k') ADVANCE(666);
+      if (lookahead == 'a') ADVANCE(673);
+      if (lookahead == 'k') ADVANCE(665);
       if (lookahead == '-' ||
-          ('b' <= lookahead && lookahead <= 'z')) ADVANCE(703);
+          ('b' <= lookahead && lookahead <= 'z')) ADVANCE(702);
       if (('A' <= lookahead && lookahead <= 'Z') ||
-          lookahead == '_') ADVANCE(704);
+          lookahead == '_') ADVANCE(703);
       END_STATE();
     case 652:
       ACCEPT_TOKEN(sym_at_keyword);
       if (lookahead == 'a') ADVANCE(674);
-      if (lookahead == 'k') ADVANCE(666);
+      if (lookahead == 'k') ADVANCE(665);
       if (lookahead == '-' ||
-          ('b' <= lookahead && lookahead <= 'z')) ADVANCE(703);
+          ('b' <= lookahead && lookahead <= 'z')) ADVANCE(702);
       if (('A' <= lookahead && lookahead <= 'Z') ||
-          lookahead == '_') ADVANCE(704);
+          lookahead == '_') ADVANCE(703);
       END_STATE();
     case 653:
       ACCEPT_TOKEN(sym_at_keyword);
-      if (lookahead == 'a') ADVANCE(675);
-      if (lookahead == 'k') ADVANCE(666);
+      if (lookahead == 'c') ADVANCE(678);
+      if (lookahead == 'k') ADVANCE(665);
+      if (lookahead == 'u') ADVANCE(684);
       if (lookahead == '-' ||
-          ('b' <= lookahead && lookahead <= 'z')) ADVANCE(703);
+          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(702);
       if (('A' <= lookahead && lookahead <= 'Z') ||
-          lookahead == '_') ADVANCE(704);
+          lookahead == '_') ADVANCE(703);
       END_STATE();
     case 654:
       ACCEPT_TOKEN(sym_at_keyword);
-      if (lookahead == 'c') ADVANCE(679);
-      if (lookahead == 'k') ADVANCE(666);
-      if (lookahead == 'u') ADVANCE(685);
+      if (lookahead == 'c') ADVANCE(659);
+      if (lookahead == 'k') ADVANCE(665);
       if (lookahead == '-' ||
-          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(703);
+          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(702);
       if (('A' <= lookahead && lookahead <= 'Z') ||
-          lookahead == '_') ADVANCE(704);
+          lookahead == '_') ADVANCE(703);
       END_STATE();
     case 655:
       ACCEPT_TOKEN(sym_at_keyword);
-      if (lookahead == 'c') ADVANCE(660);
-      if (lookahead == 'k') ADVANCE(666);
+      if (lookahead == 'd') ADVANCE(670);
+      if (lookahead == 'k') ADVANCE(665);
       if (lookahead == '-' ||
-          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(703);
+          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(702);
       if (('A' <= lookahead && lookahead <= 'Z') ||
-          lookahead == '_') ADVANCE(704);
+          lookahead == '_') ADVANCE(703);
       END_STATE();
     case 656:
       ACCEPT_TOKEN(sym_at_keyword);
-      if (lookahead == 'd') ADVANCE(671);
-      if (lookahead == 'k') ADVANCE(666);
+      if (lookahead == 'e') ADVANCE(700);
+      if (lookahead == 'k') ADVANCE(665);
       if (lookahead == '-' ||
-          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(703);
+          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(702);
       if (('A' <= lookahead && lookahead <= 'Z') ||
-          lookahead == '_') ADVANCE(704);
+          lookahead == '_') ADVANCE(703);
       END_STATE();
     case 657:
       ACCEPT_TOKEN(sym_at_keyword);
-      if (lookahead == 'e') ADVANCE(701);
-      if (lookahead == 'k') ADVANCE(666);
+      if (lookahead == 'e') ADVANCE(655);
+      if (lookahead == 'k') ADVANCE(665);
       if (lookahead == '-' ||
-          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(703);
+          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(702);
       if (('A' <= lookahead && lookahead <= 'Z') ||
-          lookahead == '_') ADVANCE(704);
+          lookahead == '_') ADVANCE(703);
       END_STATE();
     case 658:
       ACCEPT_TOKEN(sym_at_keyword);
-      if (lookahead == 'e') ADVANCE(656);
-      if (lookahead == 'k') ADVANCE(666);
+      if (lookahead == 'e') ADVANCE(226);
+      if (lookahead == 'k') ADVANCE(665);
       if (lookahead == '-' ||
-          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(703);
+          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(702);
       if (('A' <= lookahead && lookahead <= 'Z') ||
-          lookahead == '_') ADVANCE(704);
+          lookahead == '_') ADVANCE(703);
       END_STATE();
     case 659:
       ACCEPT_TOKEN(sym_at_keyword);
-      if (lookahead == 'e') ADVANCE(226);
-      if (lookahead == 'k') ADVANCE(666);
+      if (lookahead == 'e') ADVANCE(218);
+      if (lookahead == 'k') ADVANCE(665);
       if (lookahead == '-' ||
-          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(703);
+          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(702);
       if (('A' <= lookahead && lookahead <= 'Z') ||
-          lookahead == '_') ADVANCE(704);
+          lookahead == '_') ADVANCE(703);
       END_STATE();
     case 660:
       ACCEPT_TOKEN(sym_at_keyword);
-      if (lookahead == 'e') ADVANCE(218);
-      if (lookahead == 'k') ADVANCE(666);
+      if (lookahead == 'e') ADVANCE(694);
+      if (lookahead == 'k') ADVANCE(665);
       if (lookahead == '-' ||
-          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(703);
+          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(702);
       if (('A' <= lookahead && lookahead <= 'Z') ||
-          lookahead == '_') ADVANCE(704);
+          lookahead == '_') ADVANCE(703);
       END_STATE();
     case 661:
       ACCEPT_TOKEN(sym_at_keyword);
-      if (lookahead == 'e') ADVANCE(695);
-      if (lookahead == 'k') ADVANCE(666);
+      if (lookahead == 'e') ADVANCE(697);
+      if (lookahead == 'k') ADVANCE(665);
       if (lookahead == '-' ||
-          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(703);
+          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(702);
       if (('A' <= lookahead && lookahead <= 'Z') ||
-          lookahead == '_') ADVANCE(704);
+          lookahead == '_') ADVANCE(703);
       END_STATE();
     case 662:
       ACCEPT_TOKEN(sym_at_keyword);
-      if (lookahead == 'e') ADVANCE(698);
-      if (lookahead == 'k') ADVANCE(666);
+      if (lookahead == 'e') ADVANCE(686);
+      if (lookahead == 'k') ADVANCE(665);
       if (lookahead == '-' ||
-          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(703);
+          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(702);
       if (('A' <= lookahead && lookahead <= 'Z') ||
-          lookahead == '_') ADVANCE(704);
+          lookahead == '_') ADVANCE(703);
       END_STATE();
     case 663:
       ACCEPT_TOKEN(sym_at_keyword);
-      if (lookahead == 'e') ADVANCE(687);
-      if (lookahead == 'k') ADVANCE(666);
+      if (lookahead == 'e') ADVANCE(692);
+      if (lookahead == 'k') ADVANCE(665);
       if (lookahead == '-' ||
-          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(703);
+          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(702);
       if (('A' <= lookahead && lookahead <= 'Z') ||
-          lookahead == '_') ADVANCE(704);
+          lookahead == '_') ADVANCE(703);
       END_STATE();
     case 664:
       ACCEPT_TOKEN(sym_at_keyword);
       if (lookahead == 'e') ADVANCE(693);
-      if (lookahead == 'k') ADVANCE(666);
+      if (lookahead == 'k') ADVANCE(665);
       if (lookahead == '-' ||
-          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(703);
+          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(702);
       if (('A' <= lookahead && lookahead <= 'Z') ||
-          lookahead == '_') ADVANCE(704);
+          lookahead == '_') ADVANCE(703);
       END_STATE();
     case 665:
       ACCEPT_TOKEN(sym_at_keyword);
-      if (lookahead == 'e') ADVANCE(694);
-      if (lookahead == 'k') ADVANCE(666);
+      if (lookahead == 'e') ADVANCE(701);
+      if (lookahead == 'k') ADVANCE(665);
       if (lookahead == '-' ||
-          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(703);
+          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(702);
       if (('A' <= lookahead && lookahead <= 'Z') ||
-          lookahead == '_') ADVANCE(704);
+          lookahead == '_') ADVANCE(703);
       END_STATE();
     case 666:
       ACCEPT_TOKEN(sym_at_keyword);
-      if (lookahead == 'e') ADVANCE(702);
-      if (lookahead == 'k') ADVANCE(666);
+      if (lookahead == 'f') ADVANCE(689);
+      if (lookahead == 'k') ADVANCE(665);
       if (lookahead == '-' ||
-          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(703);
+          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(702);
       if (('A' <= lookahead && lookahead <= 'Z') ||
-          lookahead == '_') ADVANCE(704);
+          lookahead == '_') ADVANCE(703);
       END_STATE();
     case 667:
       ACCEPT_TOKEN(sym_at_keyword);
       if (lookahead == 'f') ADVANCE(690);
-      if (lookahead == 'k') ADVANCE(666);
+      if (lookahead == 'k') ADVANCE(665);
       if (lookahead == '-' ||
-          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(703);
+          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(702);
       if (('A' <= lookahead && lookahead <= 'Z') ||
-          lookahead == '_') ADVANCE(704);
+          lookahead == '_') ADVANCE(703);
       END_STATE();
     case 668:
       ACCEPT_TOKEN(sym_at_keyword);
-      if (lookahead == 'f') ADVANCE(691);
-      if (lookahead == 'k') ADVANCE(666);
+      if (lookahead == 'h') ADVANCE(646);
+      if (lookahead == 'k') ADVANCE(665);
+      if (lookahead == 'o') ADVANCE(675);
       if (lookahead == '-' ||
-          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(703);
+          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(702);
       if (('A' <= lookahead && lookahead <= 'Z') ||
-          lookahead == '_') ADVANCE(704);
+          lookahead == '_') ADVANCE(703);
       END_STATE();
     case 669:
       ACCEPT_TOKEN(sym_at_keyword);
-      if (lookahead == 'h') ADVANCE(647);
-      if (lookahead == 'k') ADVANCE(666);
-      if (lookahead == 'o') ADVANCE(676);
+      if (lookahead == 'i') ADVANCE(676);
+      if (lookahead == 'k') ADVANCE(665);
       if (lookahead == '-' ||
-          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(703);
+          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(702);
       if (('A' <= lookahead && lookahead <= 'Z') ||
-          lookahead == '_') ADVANCE(704);
+          lookahead == '_') ADVANCE(703);
       END_STATE();
     case 670:
       ACCEPT_TOKEN(sym_at_keyword);
-      if (lookahead == 'i') ADVANCE(677);
-      if (lookahead == 'k') ADVANCE(666);
+      if (lookahead == 'i') ADVANCE(647);
+      if (lookahead == 'k') ADVANCE(665);
       if (lookahead == '-' ||
-          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(703);
+          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(702);
       if (('A' <= lookahead && lookahead <= 'Z') ||
-          lookahead == '_') ADVANCE(704);
+          lookahead == '_') ADVANCE(703);
       END_STATE();
     case 671:
       ACCEPT_TOKEN(sym_at_keyword);
-      if (lookahead == 'i') ADVANCE(648);
-      if (lookahead == 'k') ADVANCE(666);
+      if (lookahead == 'k') ADVANCE(665);
+      if (lookahead == 'm') ADVANCE(680);
       if (lookahead == '-' ||
-          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(703);
+          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(702);
       if (('A' <= lookahead && lookahead <= 'Z') ||
-          lookahead == '_') ADVANCE(704);
+          lookahead == '_') ADVANCE(703);
       END_STATE();
     case 672:
       ACCEPT_TOKEN(sym_at_keyword);
-      if (lookahead == 'k') ADVANCE(666);
-      if (lookahead == 'm') ADVANCE(681);
+      if (lookahead == 'k') ADVANCE(665);
+      if (lookahead == 'm') ADVANCE(660);
       if (lookahead == '-' ||
-          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(703);
+          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(702);
       if (('A' <= lookahead && lookahead <= 'Z') ||
-          lookahead == '_') ADVANCE(704);
+          lookahead == '_') ADVANCE(703);
       END_STATE();
     case 673:
       ACCEPT_TOKEN(sym_at_keyword);
-      if (lookahead == 'k') ADVANCE(666);
-      if (lookahead == 'm') ADVANCE(661);
+      if (lookahead == 'k') ADVANCE(665);
+      if (lookahead == 'm') ADVANCE(663);
       if (lookahead == '-' ||
-          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(703);
+          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(702);
       if (('A' <= lookahead && lookahead <= 'Z') ||
-          lookahead == '_') ADVANCE(704);
+          lookahead == '_') ADVANCE(703);
       END_STATE();
     case 674:
       ACCEPT_TOKEN(sym_at_keyword);
-      if (lookahead == 'k') ADVANCE(666);
+      if (lookahead == 'k') ADVANCE(665);
       if (lookahead == 'm') ADVANCE(664);
       if (lookahead == '-' ||
-          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(703);
+          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(702);
       if (('A' <= lookahead && lookahead <= 'Z') ||
-          lookahead == '_') ADVANCE(704);
+          lookahead == '_') ADVANCE(703);
       END_STATE();
     case 675:
       ACCEPT_TOKEN(sym_at_keyword);
-      if (lookahead == 'k') ADVANCE(666);
-      if (lookahead == 'm') ADVANCE(665);
+      if (lookahead == 'k') ADVANCE(665);
+      if (lookahead == 'n') ADVANCE(698);
       if (lookahead == '-' ||
-          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(703);
+          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(702);
       if (('A' <= lookahead && lookahead <= 'Z') ||
-          lookahead == '_') ADVANCE(704);
+          lookahead == '_') ADVANCE(703);
       END_STATE();
     case 676:
       ACCEPT_TOKEN(sym_at_keyword);
-      if (lookahead == 'k') ADVANCE(666);
-      if (lookahead == 'n') ADVANCE(699);
+      if (lookahead == 'k') ADVANCE(665);
+      if (lookahead == 'n') ADVANCE(662);
       if (lookahead == '-' ||
-          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(703);
+          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(702);
       if (('A' <= lookahead && lookahead <= 'Z') ||
-          lookahead == '_') ADVANCE(704);
+          lookahead == '_') ADVANCE(703);
       END_STATE();
     case 677:
       ACCEPT_TOKEN(sym_at_keyword);
-      if (lookahead == 'k') ADVANCE(666);
-      if (lookahead == 'n') ADVANCE(663);
+      if (lookahead == 'k') ADVANCE(665);
+      if (lookahead == 'o') ADVANCE(687);
       if (lookahead == '-' ||
-          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(703);
+          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(702);
       if (('A' <= lookahead && lookahead <= 'Z') ||
-          lookahead == '_') ADVANCE(704);
+          lookahead == '_') ADVANCE(703);
       END_STATE();
     case 678:
       ACCEPT_TOKEN(sym_at_keyword);
-      if (lookahead == 'k') ADVANCE(666);
-      if (lookahead == 'o') ADVANCE(688);
+      if (lookahead == 'k') ADVANCE(665);
+      if (lookahead == 'o') ADVANCE(681);
       if (lookahead == '-' ||
-          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(703);
+          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(702);
       if (('A' <= lookahead && lookahead <= 'Z') ||
-          lookahead == '_') ADVANCE(704);
+          lookahead == '_') ADVANCE(703);
       END_STATE();
     case 679:
       ACCEPT_TOKEN(sym_at_keyword);
-      if (lookahead == 'k') ADVANCE(666);
-      if (lookahead == 'o') ADVANCE(682);
+      if (lookahead == 'k') ADVANCE(665);
+      if (lookahead == 'o') ADVANCE(688);
       if (lookahead == '-' ||
-          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(703);
+          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(702);
       if (('A' <= lookahead && lookahead <= 'Z') ||
-          lookahead == '_') ADVANCE(704);
+          lookahead == '_') ADVANCE(703);
       END_STATE();
     case 680:
       ACCEPT_TOKEN(sym_at_keyword);
-      if (lookahead == 'k') ADVANCE(666);
-      if (lookahead == 'o') ADVANCE(689);
+      if (lookahead == 'k') ADVANCE(665);
+      if (lookahead == 'p') ADVANCE(677);
       if (lookahead == '-' ||
-          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(703);
+          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(702);
       if (('A' <= lookahead && lookahead <= 'Z') ||
-          lookahead == '_') ADVANCE(704);
+          lookahead == '_') ADVANCE(703);
       END_STATE();
     case 681:
       ACCEPT_TOKEN(sym_at_keyword);
-      if (lookahead == 'k') ADVANCE(666);
-      if (lookahead == 'p') ADVANCE(678);
+      if (lookahead == 'k') ADVANCE(665);
+      if (lookahead == 'p') ADVANCE(658);
       if (lookahead == '-' ||
-          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(703);
+          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(702);
       if (('A' <= lookahead && lookahead <= 'Z') ||
-          lookahead == '_') ADVANCE(704);
+          lookahead == '_') ADVANCE(703);
       END_STATE();
     case 682:
       ACCEPT_TOKEN(sym_at_keyword);
-      if (lookahead == 'k') ADVANCE(666);
-      if (lookahead == 'p') ADVANCE(659);
+      if (lookahead == 'k') ADVANCE(665);
+      if (lookahead == 'p') ADVANCE(648);
       if (lookahead == '-' ||
-          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(703);
+          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(702);
       if (('A' <= lookahead && lookahead <= 'Z') ||
-          lookahead == '_') ADVANCE(704);
+          lookahead == '_') ADVANCE(703);
       END_STATE();
     case 683:
       ACCEPT_TOKEN(sym_at_keyword);
-      if (lookahead == 'k') ADVANCE(666);
-      if (lookahead == 'p') ADVANCE(649);
+      if (lookahead == 'k') ADVANCE(665);
+      if (lookahead == 'p') ADVANCE(679);
       if (lookahead == '-' ||
-          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(703);
+          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(702);
       if (('A' <= lookahead && lookahead <= 'Z') ||
-          lookahead == '_') ADVANCE(704);
+          lookahead == '_') ADVANCE(703);
       END_STATE();
     case 684:
       ACCEPT_TOKEN(sym_at_keyword);
-      if (lookahead == 'k') ADVANCE(666);
-      if (lookahead == 'p') ADVANCE(680);
+      if (lookahead == 'k') ADVANCE(665);
+      if (lookahead == 'p') ADVANCE(683);
       if (lookahead == '-' ||
-          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(703);
+          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(702);
       if (('A' <= lookahead && lookahead <= 'Z') ||
-          lookahead == '_') ADVANCE(704);
+          lookahead == '_') ADVANCE(703);
       END_STATE();
     case 685:
       ACCEPT_TOKEN(sym_at_keyword);
-      if (lookahead == 'k') ADVANCE(666);
-      if (lookahead == 'p') ADVANCE(684);
+      if (lookahead == 'k') ADVANCE(665);
+      if (lookahead == 'r') ADVANCE(695);
       if (lookahead == '-' ||
-          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(703);
+          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(702);
       if (('A' <= lookahead && lookahead <= 'Z') ||
-          lookahead == '_') ADVANCE(704);
+          lookahead == '_') ADVANCE(703);
       END_STATE();
     case 686:
       ACCEPT_TOKEN(sym_at_keyword);
-      if (lookahead == 'k') ADVANCE(666);
-      if (lookahead == 'r') ADVANCE(696);
+      if (lookahead == 'k') ADVANCE(665);
+      if (lookahead == 'r') ADVANCE(229);
       if (lookahead == '-' ||
-          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(703);
+          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(702);
       if (('A' <= lookahead && lookahead <= 'Z') ||
-          lookahead == '_') ADVANCE(704);
+          lookahead == '_') ADVANCE(703);
       END_STATE();
     case 687:
       ACCEPT_TOKEN(sym_at_keyword);
-      if (lookahead == 'k') ADVANCE(666);
-      if (lookahead == 'r') ADVANCE(229);
+      if (lookahead == 'k') ADVANCE(665);
+      if (lookahead == 'r') ADVANCE(696);
       if (lookahead == '-' ||
-          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(703);
+          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(702);
       if (('A' <= lookahead && lookahead <= 'Z') ||
-          lookahead == '_') ADVANCE(704);
+          lookahead == '_') ADVANCE(703);
       END_STATE();
     case 688:
       ACCEPT_TOKEN(sym_at_keyword);
-      if (lookahead == 'k') ADVANCE(666);
-      if (lookahead == 'r') ADVANCE(697);
+      if (lookahead == 'k') ADVANCE(665);
+      if (lookahead == 'r') ADVANCE(699);
       if (lookahead == '-' ||
-          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(703);
+          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(702);
       if (('A' <= lookahead && lookahead <= 'Z') ||
-          lookahead == '_') ADVANCE(704);
+          lookahead == '_') ADVANCE(703);
       END_STATE();
     case 689:
       ACCEPT_TOKEN(sym_at_keyword);
-      if (lookahead == 'k') ADVANCE(666);
-      if (lookahead == 'r') ADVANCE(700);
+      if (lookahead == 'k') ADVANCE(665);
+      if (lookahead == 'r') ADVANCE(651);
       if (lookahead == '-' ||
-          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(703);
+          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(702);
       if (('A' <= lookahead && lookahead <= 'Z') ||
-          lookahead == '_') ADVANCE(704);
+          lookahead == '_') ADVANCE(703);
       END_STATE();
     case 690:
       ACCEPT_TOKEN(sym_at_keyword);
-      if (lookahead == 'k') ADVANCE(666);
+      if (lookahead == 'k') ADVANCE(665);
       if (lookahead == 'r') ADVANCE(652);
       if (lookahead == '-' ||
-          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(703);
+          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(702);
       if (('A' <= lookahead && lookahead <= 'Z') ||
-          lookahead == '_') ADVANCE(704);
+          lookahead == '_') ADVANCE(703);
       END_STATE();
     case 691:
       ACCEPT_TOKEN(sym_at_keyword);
-      if (lookahead == 'k') ADVANCE(666);
-      if (lookahead == 'r') ADVANCE(653);
+      if (lookahead == 'k') ADVANCE(665);
+      if (lookahead == 's') ADVANCE(225);
       if (lookahead == '-' ||
-          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(703);
+          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(702);
       if (('A' <= lookahead && lookahead <= 'Z') ||
-          lookahead == '_') ADVANCE(704);
+          lookahead == '_') ADVANCE(703);
       END_STATE();
     case 692:
       ACCEPT_TOKEN(sym_at_keyword);
-      if (lookahead == 'k') ADVANCE(666);
-      if (lookahead == 's') ADVANCE(225);
+      if (lookahead == 'k') ADVANCE(665);
+      if (lookahead == 's') ADVANCE(219);
       if (lookahead == '-' ||
-          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(703);
+          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(702);
       if (('A' <= lookahead && lookahead <= 'Z') ||
-          lookahead == '_') ADVANCE(704);
+          lookahead == '_') ADVANCE(703);
       END_STATE();
     case 693:
       ACCEPT_TOKEN(sym_at_keyword);
-      if (lookahead == 'k') ADVANCE(666);
-      if (lookahead == 's') ADVANCE(219);
+      if (lookahead == 'k') ADVANCE(665);
+      if (lookahead == 's') ADVANCE(220);
       if (lookahead == '-' ||
-          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(703);
+          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(702);
       if (('A' <= lookahead && lookahead <= 'Z') ||
-          lookahead == '_') ADVANCE(704);
+          lookahead == '_') ADVANCE(703);
       END_STATE();
     case 694:
       ACCEPT_TOKEN(sym_at_keyword);
-      if (lookahead == 'k') ADVANCE(666);
-      if (lookahead == 's') ADVANCE(220);
+      if (lookahead == 'k') ADVANCE(665);
+      if (lookahead == 's') ADVANCE(682);
       if (lookahead == '-' ||
-          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(703);
+          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(702);
       if (('A' <= lookahead && lookahead <= 'Z') ||
-          lookahead == '_') ADVANCE(704);
+          lookahead == '_') ADVANCE(703);
       END_STATE();
     case 695:
       ACCEPT_TOKEN(sym_at_keyword);
-      if (lookahead == 'k') ADVANCE(666);
-      if (lookahead == 's') ADVANCE(683);
+      if (lookahead == 'k') ADVANCE(665);
+      if (lookahead == 's') ADVANCE(661);
       if (lookahead == '-' ||
-          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(703);
+          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(702);
       if (('A' <= lookahead && lookahead <= 'Z') ||
-          lookahead == '_') ADVANCE(704);
+          lookahead == '_') ADVANCE(703);
       END_STATE();
     case 696:
       ACCEPT_TOKEN(sym_at_keyword);
-      if (lookahead == 'k') ADVANCE(666);
-      if (lookahead == 's') ADVANCE(662);
+      if (lookahead == 'k') ADVANCE(665);
+      if (lookahead == 't') ADVANCE(205);
       if (lookahead == '-' ||
-          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(703);
+          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(702);
       if (('A' <= lookahead && lookahead <= 'Z') ||
-          lookahead == '_') ADVANCE(704);
+          lookahead == '_') ADVANCE(703);
       END_STATE();
     case 697:
       ACCEPT_TOKEN(sym_at_keyword);
-      if (lookahead == 'k') ADVANCE(666);
-      if (lookahead == 't') ADVANCE(205);
+      if (lookahead == 'k') ADVANCE(665);
+      if (lookahead == 't') ADVANCE(217);
       if (lookahead == '-' ||
-          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(703);
+          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(702);
       if (('A' <= lookahead && lookahead <= 'Z') ||
-          lookahead == '_') ADVANCE(704);
+          lookahead == '_') ADVANCE(703);
       END_STATE();
     case 698:
       ACCEPT_TOKEN(sym_at_keyword);
-      if (lookahead == 'k') ADVANCE(666);
-      if (lookahead == 't') ADVANCE(217);
+      if (lookahead == 'k') ADVANCE(665);
+      if (lookahead == 't') ADVANCE(650);
       if (lookahead == '-' ||
-          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(703);
+          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(702);
       if (('A' <= lookahead && lookahead <= 'Z') ||
-          lookahead == '_') ADVANCE(704);
+          lookahead == '_') ADVANCE(703);
       END_STATE();
     case 699:
       ACCEPT_TOKEN(sym_at_keyword);
-      if (lookahead == 'k') ADVANCE(666);
-      if (lookahead == 't') ADVANCE(651);
+      if (lookahead == 'k') ADVANCE(665);
+      if (lookahead == 't') ADVANCE(691);
       if (lookahead == '-' ||
-          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(703);
+          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(702);
       if (('A' <= lookahead && lookahead <= 'Z') ||
-          lookahead == '_') ADVANCE(704);
+          lookahead == '_') ADVANCE(703);
       END_STATE();
     case 700:
       ACCEPT_TOKEN(sym_at_keyword);
-      if (lookahead == 'k') ADVANCE(666);
-      if (lookahead == 't') ADVANCE(692);
+      if (lookahead == 'k') ADVANCE(665);
+      if (lookahead == 'y') ADVANCE(666);
       if (lookahead == '-' ||
-          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(703);
+          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(702);
       if (('A' <= lookahead && lookahead <= 'Z') ||
-          lookahead == '_') ADVANCE(704);
+          lookahead == '_') ADVANCE(703);
       END_STATE();
     case 701:
       ACCEPT_TOKEN(sym_at_keyword);
-      if (lookahead == 'k') ADVANCE(666);
+      if (lookahead == 'k') ADVANCE(665);
       if (lookahead == 'y') ADVANCE(667);
       if (lookahead == '-' ||
-          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(703);
+          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(702);
       if (('A' <= lookahead && lookahead <= 'Z') ||
-          lookahead == '_') ADVANCE(704);
+          lookahead == '_') ADVANCE(703);
       END_STATE();
     case 702:
       ACCEPT_TOKEN(sym_at_keyword);
-      if (lookahead == 'k') ADVANCE(666);
-      if (lookahead == 'y') ADVANCE(668);
+      if (lookahead == 'k') ADVANCE(665);
       if (lookahead == '-' ||
-          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(703);
+          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(702);
       if (('A' <= lookahead && lookahead <= 'Z') ||
-          lookahead == '_') ADVANCE(704);
+          lookahead == '_') ADVANCE(703);
       END_STATE();
     case 703:
-      ACCEPT_TOKEN(sym_at_keyword);
-      if (lookahead == 'k') ADVANCE(666);
-      if (lookahead == '-' ||
-          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(703);
-      if (('A' <= lookahead && lookahead <= 'Z') ||
-          lookahead == '_') ADVANCE(704);
-      END_STATE();
-    case 704:
       ACCEPT_TOKEN(sym_at_keyword);
       if (lookahead == '-' ||
           ('A' <= lookahead && lookahead <= 'Z') ||
           lookahead == '_' ||
-          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(704);
+          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(703);
+      END_STATE();
+    case 704:
+      ACCEPT_TOKEN(sym_js_comment);
+      if (lookahead == '/') ADVANCE(705);
+      if (lookahead == '-' ||
+          lookahead == '_') ADVANCE(704);
+      if (('A' <= lookahead && lookahead <= 'Z') ||
+          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(727);
+      if (lookahead != 0 &&
+          lookahead != '\n') ADVANCE(707);
       END_STATE();
     case 705:
       ACCEPT_TOKEN(sym_js_comment);
-      if (lookahead == '/') ADVANCE(706);
-      if (lookahead == '-' ||
-          lookahead == '_') ADVANCE(705);
-      if (('A' <= lookahead && lookahead <= 'Z') ||
-          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(728);
+      if (lookahead == '\t' ||
+          (0x0b <= lookahead && lookahead <= '\r') ||
+          lookahead == ' ' ||
+          lookahead == '!' ||
+          ('(' <= lookahead && lookahead <= '*') ||
+          lookahead == ',' ||
+          lookahead == ';' ||
+          lookahead == '[' ||
+          lookahead == ']' ||
+          lookahead == '{' ||
+          lookahead == '}') ADVANCE(707);
       if (lookahead != 0 &&
-          lookahead != '\n') ADVANCE(708);
+          (lookahead < '\t' || '\r' < lookahead)) ADVANCE(704);
       END_STATE();
     case 706:
       ACCEPT_TOKEN(sym_js_comment);
@@ -8631,232 +8659,224 @@ static bool ts_lex(TSLexer *lexer, TSStateId state) {
           lookahead == '[' ||
           lookahead == ']' ||
           lookahead == '{' ||
-          lookahead == '}') ADVANCE(708);
+          lookahead == '}') ADVANCE(707);
       if (lookahead != 0 &&
-          (lookahead < '\t' || '\r' < lookahead)) ADVANCE(705);
+          (lookahead < '\t' || '\r' < lookahead)) ADVANCE(727);
       END_STATE();
     case 707:
       ACCEPT_TOKEN(sym_js_comment);
-      if (lookahead == '\t' ||
-          (0x0b <= lookahead && lookahead <= '\r') ||
-          lookahead == ' ' ||
-          lookahead == '!' ||
-          ('(' <= lookahead && lookahead <= '*') ||
-          lookahead == ',' ||
-          lookahead == ';' ||
-          lookahead == '[' ||
-          lookahead == ']' ||
-          lookahead == '{' ||
-          lookahead == '}') ADVANCE(708);
       if (lookahead != 0 &&
-          (lookahead < '\t' || '\r' < lookahead)) ADVANCE(728);
+          lookahead != '\n') ADVANCE(707);
       END_STATE();
     case 708:
       ACCEPT_TOKEN(sym_js_comment);
       if (lookahead != 0 &&
-          lookahead != '\n') ADVANCE(708);
+          lookahead != '\n') ADVANCE(443);
       END_STATE();
     case 709:
-      ACCEPT_TOKEN(sym_js_comment);
-      if (lookahead != 0 &&
-          lookahead != '\n') ADVANCE(444);
-      END_STATE();
-    case 710:
       ACCEPT_TOKEN(sym_comment);
       END_STATE();
-    case 711:
+    case 710:
       ACCEPT_TOKEN(sym_plain_value);
-      if (lookahead == '-') ADVANCE(726);
+      if (lookahead == '-') ADVANCE(725);
       if (lookahead == '/') ADVANCE(199);
       if (('A' <= lookahead && lookahead <= 'Z') ||
           lookahead == '_' ||
           ('a' <= lookahead && lookahead <= 'z')) ADVANCE(230);
-      if ((!eof && set_contains(sym_plain_value_character_set_2, 10, lookahead))) ADVANCE(727);
+      if ((!eof && set_contains(sym_plain_value_character_set_2, 10, lookahead))) ADVANCE(726);
+      END_STATE();
+    case 711:
+      ACCEPT_TOKEN(sym_plain_value);
+      if (lookahead == '/') ADVANCE(199);
+      if (lookahead == 'a') ADVANCE(721);
+      if ((!eof && set_contains(sym_plain_value_character_set_2, 10, lookahead))) ADVANCE(726);
       END_STATE();
     case 712:
       ACCEPT_TOKEN(sym_plain_value);
       if (lookahead == '/') ADVANCE(199);
-      if (lookahead == 'a') ADVANCE(722);
-      if ((!eof && set_contains(sym_plain_value_character_set_2, 10, lookahead))) ADVANCE(727);
+      if (lookahead == 'b') ADVANCE(720);
+      if (lookahead == 'f') ADVANCE(717);
+      if (lookahead == 'l') ADVANCE(713);
+      if (lookahead == 'r') ADVANCE(718);
+      if ((!eof && set_contains(sym_plain_value_character_set_2, 10, lookahead))) ADVANCE(726);
       END_STATE();
     case 713:
       ACCEPT_TOKEN(sym_plain_value);
       if (lookahead == '/') ADVANCE(199);
-      if (lookahead == 'b') ADVANCE(721);
-      if (lookahead == 'f') ADVANCE(718);
-      if (lookahead == 'l') ADVANCE(714);
-      if (lookahead == 'r') ADVANCE(719);
-      if ((!eof && set_contains(sym_plain_value_character_set_2, 10, lookahead))) ADVANCE(727);
+      if (lookahead == 'e') ADVANCE(714);
+      if ((!eof && set_contains(sym_plain_value_character_set_2, 10, lookahead))) ADVANCE(726);
       END_STATE();
     case 714:
       ACCEPT_TOKEN(sym_plain_value);
       if (lookahead == '/') ADVANCE(199);
-      if (lookahead == 'e') ADVANCE(715);
-      if ((!eof && set_contains(sym_plain_value_character_set_2, 10, lookahead))) ADVANCE(727);
+      if (lookahead == 'f') ADVANCE(724);
+      if ((!eof && set_contains(sym_plain_value_character_set_2, 10, lookahead))) ADVANCE(726);
       END_STATE();
     case 715:
       ACCEPT_TOKEN(sym_plain_value);
       if (lookahead == '/') ADVANCE(199);
-      if (lookahead == 'f') ADVANCE(725);
-      if ((!eof && set_contains(sym_plain_value_character_set_2, 10, lookahead))) ADVANCE(727);
+      if (lookahead == 'g') ADVANCE(716);
+      if ((!eof && set_contains(sym_plain_value_character_set_2, 10, lookahead))) ADVANCE(726);
       END_STATE();
     case 716:
       ACCEPT_TOKEN(sym_plain_value);
       if (lookahead == '/') ADVANCE(199);
-      if (lookahead == 'g') ADVANCE(717);
-      if ((!eof && set_contains(sym_plain_value_character_set_2, 10, lookahead))) ADVANCE(727);
+      if (lookahead == 'h') ADVANCE(724);
+      if ((!eof && set_contains(sym_plain_value_character_set_2, 10, lookahead))) ADVANCE(726);
       END_STATE();
     case 717:
       ACCEPT_TOKEN(sym_plain_value);
       if (lookahead == '/') ADVANCE(199);
-      if (lookahead == 'h') ADVANCE(725);
-      if ((!eof && set_contains(sym_plain_value_character_set_2, 10, lookahead))) ADVANCE(727);
+      if (lookahead == 'i') ADVANCE(722);
+      if ((!eof && set_contains(sym_plain_value_character_set_2, 10, lookahead))) ADVANCE(726);
       END_STATE();
     case 718:
       ACCEPT_TOKEN(sym_plain_value);
       if (lookahead == '/') ADVANCE(199);
-      if (lookahead == 'i') ADVANCE(723);
-      if ((!eof && set_contains(sym_plain_value_character_set_2, 10, lookahead))) ADVANCE(727);
+      if (lookahead == 'i') ADVANCE(715);
+      if ((!eof && set_contains(sym_plain_value_character_set_2, 10, lookahead))) ADVANCE(726);
       END_STATE();
     case 719:
       ACCEPT_TOKEN(sym_plain_value);
       if (lookahead == '/') ADVANCE(199);
-      if (lookahead == 'i') ADVANCE(716);
-      if ((!eof && set_contains(sym_plain_value_character_set_2, 10, lookahead))) ADVANCE(727);
+      if (lookahead == 'k') ADVANCE(233);
+      if ((!eof && set_contains(sym_plain_value_character_set_2, 10, lookahead))) ADVANCE(726);
       END_STATE();
     case 720:
       ACCEPT_TOKEN(sym_plain_value);
       if (lookahead == '/') ADVANCE(199);
-      if (lookahead == 'k') ADVANCE(233);
-      if ((!eof && set_contains(sym_plain_value_character_set_2, 10, lookahead))) ADVANCE(727);
+      if (lookahead == 'l') ADVANCE(711);
+      if ((!eof && set_contains(sym_plain_value_character_set_2, 10, lookahead))) ADVANCE(726);
       END_STATE();
     case 721:
       ACCEPT_TOKEN(sym_plain_value);
       if (lookahead == '/') ADVANCE(199);
-      if (lookahead == 'l') ADVANCE(712);
-      if ((!eof && set_contains(sym_plain_value_character_set_2, 10, lookahead))) ADVANCE(727);
+      if (lookahead == 'n') ADVANCE(719);
+      if ((!eof && set_contains(sym_plain_value_character_set_2, 10, lookahead))) ADVANCE(726);
       END_STATE();
     case 722:
       ACCEPT_TOKEN(sym_plain_value);
       if (lookahead == '/') ADVANCE(199);
-      if (lookahead == 'n') ADVANCE(720);
-      if ((!eof && set_contains(sym_plain_value_character_set_2, 10, lookahead))) ADVANCE(727);
+      if (lookahead == 'r') ADVANCE(723);
+      if ((!eof && set_contains(sym_plain_value_character_set_2, 10, lookahead))) ADVANCE(726);
       END_STATE();
     case 723:
       ACCEPT_TOKEN(sym_plain_value);
       if (lookahead == '/') ADVANCE(199);
-      if (lookahead == 'r') ADVANCE(724);
-      if ((!eof && set_contains(sym_plain_value_character_set_2, 10, lookahead))) ADVANCE(727);
+      if (lookahead == 's') ADVANCE(724);
+      if ((!eof && set_contains(sym_plain_value_character_set_2, 10, lookahead))) ADVANCE(726);
       END_STATE();
     case 724:
       ACCEPT_TOKEN(sym_plain_value);
       if (lookahead == '/') ADVANCE(199);
-      if (lookahead == 's') ADVANCE(725);
-      if ((!eof && set_contains(sym_plain_value_character_set_2, 10, lookahead))) ADVANCE(727);
+      if (lookahead == 't') ADVANCE(233);
+      if ((!eof && set_contains(sym_plain_value_character_set_2, 10, lookahead))) ADVANCE(726);
       END_STATE();
     case 725:
-      ACCEPT_TOKEN(sym_plain_value);
-      if (lookahead == '/') ADVANCE(199);
-      if (lookahead == 't') ADVANCE(233);
-      if ((!eof && set_contains(sym_plain_value_character_set_2, 10, lookahead))) ADVANCE(727);
-      END_STATE();
-    case 726:
       ACCEPT_TOKEN(sym_plain_value);
       if (lookahead == '/') ADVANCE(199);
       if (('A' <= lookahead && lookahead <= 'Z') ||
           lookahead == '_' ||
           ('a' <= lookahead && lookahead <= 'z')) ADVANCE(230);
-      if ((!eof && set_contains(sym_plain_value_character_set_2, 10, lookahead))) ADVANCE(727);
+      if ((!eof && set_contains(sym_plain_value_character_set_2, 10, lookahead))) ADVANCE(726);
+      END_STATE();
+    case 726:
+      ACCEPT_TOKEN(sym_plain_value);
+      if (lookahead == '/') ADVANCE(199);
+      if ((!eof && set_contains(sym_plain_value_character_set_2, 10, lookahead))) ADVANCE(726);
       END_STATE();
     case 727:
       ACCEPT_TOKEN(sym_plain_value);
-      if (lookahead == '/') ADVANCE(199);
+      if (lookahead == '/') ADVANCE(706);
       if ((!eof && set_contains(sym_plain_value_character_set_2, 10, lookahead))) ADVANCE(727);
       END_STATE();
     case 728:
-      ACCEPT_TOKEN(sym_plain_value);
-      if (lookahead == '/') ADVANCE(707);
-      if ((!eof && set_contains(sym_plain_value_character_set_2, 10, lookahead))) ADVANCE(728);
+      ACCEPT_TOKEN(sym_important_value);
+      if (lookahead == 'A' ||
+          lookahead == 'a') ADVANCE(730);
+      if (lookahead == '-' ||
+          ('0' <= lookahead && lookahead <= '9') ||
+          ('B' <= lookahead && lookahead <= 'Z') ||
+          lookahead == '_' ||
+          ('b' <= lookahead && lookahead <= 'z')) ADVANCE(736);
       END_STATE();
     case 729:
       ACCEPT_TOKEN(sym_important_value);
-      if (lookahead == 'a') ADVANCE(731);
+      if (lookahead == 'M' ||
+          lookahead == 'm') ADVANCE(732);
       if (lookahead == '-' ||
           ('0' <= lookahead && lookahead <= '9') ||
           ('A' <= lookahead && lookahead <= 'Z') ||
           lookahead == '_' ||
-          ('b' <= lookahead && lookahead <= 'z')) ADVANCE(737);
+          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(736);
       END_STATE();
     case 730:
       ACCEPT_TOKEN(sym_important_value);
-      if (lookahead == 'm') ADVANCE(733);
+      if (lookahead == 'N' ||
+          lookahead == 'n') ADVANCE(735);
       if (lookahead == '-' ||
           ('0' <= lookahead && lookahead <= '9') ||
           ('A' <= lookahead && lookahead <= 'Z') ||
           lookahead == '_' ||
-          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(737);
+          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(736);
       END_STATE();
     case 731:
       ACCEPT_TOKEN(sym_important_value);
-      if (lookahead == 'n') ADVANCE(736);
+      if (lookahead == 'O' ||
+          lookahead == 'o') ADVANCE(733);
       if (lookahead == '-' ||
           ('0' <= lookahead && lookahead <= '9') ||
           ('A' <= lookahead && lookahead <= 'Z') ||
           lookahead == '_' ||
-          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(737);
+          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(736);
       END_STATE();
     case 732:
       ACCEPT_TOKEN(sym_important_value);
-      if (lookahead == 'o') ADVANCE(734);
+      if (lookahead == 'P' ||
+          lookahead == 'p') ADVANCE(731);
       if (lookahead == '-' ||
           ('0' <= lookahead && lookahead <= '9') ||
           ('A' <= lookahead && lookahead <= 'Z') ||
           lookahead == '_' ||
-          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(737);
+          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(736);
       END_STATE();
     case 733:
       ACCEPT_TOKEN(sym_important_value);
-      if (lookahead == 'p') ADVANCE(732);
+      if (lookahead == 'R' ||
+          lookahead == 'r') ADVANCE(734);
       if (lookahead == '-' ||
           ('0' <= lookahead && lookahead <= '9') ||
           ('A' <= lookahead && lookahead <= 'Z') ||
           lookahead == '_' ||
-          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(737);
+          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(736);
       END_STATE();
     case 734:
       ACCEPT_TOKEN(sym_important_value);
-      if (lookahead == 'r') ADVANCE(735);
+      if (lookahead == 'T' ||
+          lookahead == 't') ADVANCE(728);
       if (lookahead == '-' ||
           ('0' <= lookahead && lookahead <= '9') ||
           ('A' <= lookahead && lookahead <= 'Z') ||
           lookahead == '_' ||
-          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(737);
+          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(736);
       END_STATE();
     case 735:
       ACCEPT_TOKEN(sym_important_value);
-      if (lookahead == 't') ADVANCE(729);
+      if (lookahead == 'T' ||
+          lookahead == 't') ADVANCE(284);
       if (lookahead == '-' ||
           ('0' <= lookahead && lookahead <= '9') ||
           ('A' <= lookahead && lookahead <= 'Z') ||
           lookahead == '_' ||
-          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(737);
+          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(736);
       END_STATE();
     case 736:
       ACCEPT_TOKEN(sym_important_value);
-      if (lookahead == 't') ADVANCE(285);
       if (lookahead == '-' ||
           ('0' <= lookahead && lookahead <= '9') ||
           ('A' <= lookahead && lookahead <= 'Z') ||
           lookahead == '_' ||
-          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(737);
-      END_STATE();
-    case 737:
-      ACCEPT_TOKEN(sym_important_value);
-      if (lookahead == '-' ||
-          ('0' <= lookahead && lookahead <= '9') ||
-          ('A' <= lookahead && lookahead <= 'Z') ||
-          lookahead == '_' ||
-          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(737);
+          ('a' <= lookahead && lookahead <= 'z')) ADVANCE(736);
       END_STATE();
     default:
       return false;
@@ -10639,7 +10659,7 @@ static const uint16_t ts_small_parse_table[] = {
       sym_sibling_selector,
       sym_adjacent_sibling_selector,
       sym_namespace_selector,
-  [1324] = 26,
+  [1324] = 27,
     ACTIONS(3), 1,
       sym_js_comment,
     ACTIONS(5), 1,
@@ -10656,6 +10676,8 @@ static const uint16_t ts_small_parse_table[] = {
       sym_page_selector,
     ACTIONS(279), 1,
       anon_sym_POUND,
+    ACTIONS(281), 1,
+      sym_important,
     ACTIONS(285), 1,
       anon_sym_selector,
     ACTIONS(287), 1,
@@ -10673,6 +10695,8 @@ static const uint16_t ts_small_parse_table[] = {
     ACTIONS(299), 1,
       sym_identifier,
     ACTIONS(301), 1,
+      sym_plain_value,
+    ACTIONS(303), 1,
       sym_important_value,
     STATE(66), 1,
       sym_block,
@@ -10681,9 +10705,6 @@ static const uint16_t ts_small_parse_table[] = {
     ACTIONS(277), 2,
       anon_sym_not,
       anon_sym_only,
-    ACTIONS(281), 2,
-      sym_important,
-      sym_plain_value,
     ACTIONS(283), 2,
       anon_sym_style,
       anon_sym_scroll_DASHstate,
@@ -10711,34 +10732,34 @@ static const uint16_t ts_small_parse_table[] = {
       sym_binary_query,
       sym_unary_query,
       sym_selector_query,
-  [1422] = 25,
+  [1424] = 25,
     ACTIONS(3), 1,
       sym_js_comment,
     ACTIONS(5), 1,
       sym_comment,
     ACTIONS(285), 1,
       anon_sym_selector,
-    ACTIONS(303), 1,
-      anon_sym_LPAREN2,
     ACTIONS(305), 1,
-      anon_sym_POUND,
+      anon_sym_LPAREN2,
     ACTIONS(307), 1,
-      sym_important,
+      anon_sym_POUND,
     ACTIONS(309), 1,
-      anon_sym_SQUOTE,
+      sym_important,
     ACTIONS(311), 1,
-      anon_sym_DQUOTE,
+      anon_sym_SQUOTE,
     ACTIONS(313), 1,
-      aux_sym_integer_value_token1,
+      anon_sym_DQUOTE,
     ACTIONS(315), 1,
-      aux_sym_float_value_token1,
+      aux_sym_integer_value_token1,
     ACTIONS(317), 1,
-      anon_sym_LBRACK2,
+      aux_sym_float_value_token1,
     ACTIONS(319), 1,
-      sym__url_keyword,
+      anon_sym_LBRACK2,
     ACTIONS(321), 1,
-      sym_identifier,
+      sym__url_keyword,
     ACTIONS(323), 1,
+      sym_identifier,
+    ACTIONS(325), 1,
       sym_plain_value,
     STATE(386), 1,
       sym_call_expression,
@@ -10778,34 +10799,34 @@ static const uint16_t ts_small_parse_table[] = {
       sym_binary_query,
       sym_unary_query,
       sym_selector_query,
-  [1514] = 25,
+  [1516] = 25,
     ACTIONS(3), 1,
       sym_js_comment,
     ACTIONS(5), 1,
       sym_comment,
     ACTIONS(285), 1,
       anon_sym_selector,
-    ACTIONS(303), 1,
-      anon_sym_LPAREN2,
     ACTIONS(305), 1,
+      anon_sym_LPAREN2,
+    ACTIONS(307), 1,
       anon_sym_POUND,
-    ACTIONS(309), 1,
-      anon_sym_SQUOTE,
     ACTIONS(311), 1,
-      anon_sym_DQUOTE,
+      anon_sym_SQUOTE,
     ACTIONS(313), 1,
-      aux_sym_integer_value_token1,
+      anon_sym_DQUOTE,
     ACTIONS(315), 1,
-      aux_sym_float_value_token1,
+      aux_sym_integer_value_token1,
     ACTIONS(317), 1,
-      anon_sym_LBRACK2,
+      aux_sym_float_value_token1,
     ACTIONS(319), 1,
-      sym__url_keyword,
+      anon_sym_LBRACK2,
     ACTIONS(321), 1,
+      sym__url_keyword,
+    ACTIONS(323), 1,
       sym_identifier,
-    ACTIONS(325), 1,
-      sym_important,
     ACTIONS(327), 1,
+      sym_important,
+    ACTIONS(329), 1,
       sym_plain_value,
     STATE(386), 1,
       sym_call_expression,
@@ -10845,24 +10866,24 @@ static const uint16_t ts_small_parse_table[] = {
       sym_binary_query,
       sym_unary_query,
       sym_selector_query,
-  [1606] = 17,
-    ACTIONS(329), 1,
-      anon_sym_COMMA,
+  [1608] = 17,
     ACTIONS(331), 1,
-      anon_sym_SEMI,
+      anon_sym_COMMA,
     ACTIONS(333), 1,
-      anon_sym_LBRACE,
+      anon_sym_SEMI,
     ACTIONS(335), 1,
+      anon_sym_LBRACE,
+    ACTIONS(337), 1,
       anon_sym_LPAREN2,
-    ACTIONS(343), 1,
-      anon_sym_selector,
     ACTIONS(345), 1,
-      anon_sym_SQUOTE,
+      anon_sym_selector,
     ACTIONS(347), 1,
-      anon_sym_DQUOTE,
+      anon_sym_SQUOTE,
     ACTIONS(349), 1,
-      sym__url_keyword,
+      anon_sym_DQUOTE,
     ACTIONS(351), 1,
+      sym__url_keyword,
+    ACTIONS(353), 1,
       sym_identifier,
     STATE(135), 1,
       sym_block,
@@ -10871,13 +10892,13 @@ static const uint16_t ts_small_parse_table[] = {
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-    ACTIONS(337), 2,
+    ACTIONS(339), 2,
       sym__dotted_name,
       sym_page_selector,
-    ACTIONS(339), 2,
+    ACTIONS(341), 2,
       anon_sym_not,
       anon_sym_only,
-    ACTIONS(341), 2,
+    ACTIONS(343), 2,
       anon_sym_style,
       anon_sym_scroll_DASHstate,
     STATE(24), 3,
@@ -10895,7 +10916,7 @@ static const uint16_t ts_small_parse_table[] = {
       sym_selector_query,
       sym_call_expression,
       sym__url,
-  [1673] = 20,
+  [1675] = 20,
     ACTIONS(3), 1,
       sym_js_comment,
     ACTIONS(5), 1,
@@ -10908,31 +10929,31 @@ static const uint16_t ts_small_parse_table[] = {
       aux_sym_float_value_token1,
     ACTIONS(255), 1,
       sym__url_keyword,
-    ACTIONS(353), 1,
-      anon_sym_COMMA,
     ACTIONS(355), 1,
-      anon_sym_SEMI,
+      anon_sym_COMMA,
     ACTIONS(357), 1,
-      anon_sym_RBRACE,
+      anon_sym_SEMI,
     ACTIONS(359), 1,
-      anon_sym_STAR,
+      anon_sym_RBRACE,
     ACTIONS(361), 1,
+      anon_sym_STAR,
+    ACTIONS(363), 1,
       anon_sym_POUND,
-    ACTIONS(365), 1,
-      sym_important,
     ACTIONS(367), 1,
-      anon_sym_SQUOTE,
+      sym_important,
     ACTIONS(369), 1,
-      anon_sym_DQUOTE,
+      anon_sym_SQUOTE,
     ACTIONS(371), 1,
-      anon_sym_LBRACK2,
+      anon_sym_DQUOTE,
     ACTIONS(373), 1,
-      sym_identifier,
+      anon_sym_LBRACK2,
     ACTIONS(375), 1,
+      sym_identifier,
+    ACTIONS(377), 1,
       sym_plain_value,
     STATE(87), 1,
       aux_sym_declaration_repeat1,
-    ACTIONS(363), 3,
+    ACTIONS(365), 3,
       anon_sym_PLUS,
       anon_sym_SLASH,
       anon_sym_DASH,
@@ -10947,7 +10968,7 @@ static const uint16_t ts_small_parse_table[] = {
       sym_call_expression,
       sym__url,
       sym_binary_expression,
-  [1745] = 17,
+  [1747] = 17,
     ACTIONS(27), 1,
       anon_sym_STAR,
     ACTIONS(29), 1,
@@ -10972,11 +10993,11 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_DQUOTE,
     ACTIONS(53), 1,
       sym__pseudo_class_selector_colon,
-    ACTIONS(377), 1,
-      anon_sym_RPAREN,
     ACTIONS(379), 1,
-      sym_nesting_selector,
+      anon_sym_RPAREN,
     ACTIONS(381), 1,
+      sym_nesting_selector,
+    ACTIONS(383), 1,
       sym_identifier,
     ACTIONS(5), 2,
       sym_js_comment,
@@ -10995,35 +11016,35 @@ static const uint16_t ts_small_parse_table[] = {
       sym_adjacent_sibling_selector,
       sym_namespace_selector,
       sym_string_value,
-  [1810] = 15,
-    ACTIONS(333), 1,
-      anon_sym_LBRACE,
+  [1812] = 15,
     ACTIONS(335), 1,
+      anon_sym_LBRACE,
+    ACTIONS(337), 1,
       anon_sym_LPAREN2,
-    ACTIONS(343), 1,
-      anon_sym_selector,
     ACTIONS(345), 1,
-      anon_sym_SQUOTE,
+      anon_sym_selector,
     ACTIONS(347), 1,
-      anon_sym_DQUOTE,
+      anon_sym_SQUOTE,
     ACTIONS(349), 1,
-      sym__url_keyword,
+      anon_sym_DQUOTE,
     ACTIONS(351), 1,
+      sym__url_keyword,
+    ACTIONS(353), 1,
       sym_identifier,
-    ACTIONS(383), 1,
+    ACTIONS(385), 1,
       anon_sym_SEMI,
     STATE(131), 1,
       sym_block,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-    ACTIONS(339), 2,
+    ACTIONS(341), 2,
       anon_sym_not,
       anon_sym_only,
-    ACTIONS(341), 2,
+    ACTIONS(343), 2,
       anon_sym_style,
       anon_sym_scroll_DASHstate,
-    ACTIONS(385), 2,
+    ACTIONS(387), 2,
       sym__dotted_name,
       sym_page_selector,
     STATE(17), 3,
@@ -11041,7 +11062,7 @@ static const uint16_t ts_small_parse_table[] = {
       sym_selector_query,
       sym_call_expression,
       sym__url,
-  [1871] = 19,
+  [1873] = 19,
     ACTIONS(3), 1,
       sym_js_comment,
     ACTIONS(5), 1,
@@ -11054,29 +11075,29 @@ static const uint16_t ts_small_parse_table[] = {
       aux_sym_float_value_token1,
     ACTIONS(255), 1,
       sym__url_keyword,
-    ACTIONS(353), 1,
+    ACTIONS(355), 1,
       anon_sym_COMMA,
-    ACTIONS(359), 1,
-      anon_sym_STAR,
     ACTIONS(361), 1,
+      anon_sym_STAR,
+    ACTIONS(363), 1,
       anon_sym_POUND,
-    ACTIONS(367), 1,
-      anon_sym_SQUOTE,
     ACTIONS(369), 1,
-      anon_sym_DQUOTE,
+      anon_sym_SQUOTE,
     ACTIONS(371), 1,
-      anon_sym_LBRACK2,
+      anon_sym_DQUOTE,
     ACTIONS(373), 1,
-      sym_identifier,
+      anon_sym_LBRACK2,
     ACTIONS(375), 1,
+      sym_identifier,
+    ACTIONS(377), 1,
       sym_plain_value,
-    ACTIONS(387), 1,
-      anon_sym_SEMI,
     ACTIONS(389), 1,
+      anon_sym_SEMI,
+    ACTIONS(391), 1,
       sym_important,
     STATE(147), 1,
       aux_sym_declaration_repeat1,
-    ACTIONS(363), 3,
+    ACTIONS(365), 3,
       anon_sym_PLUS,
       anon_sym_SLASH,
       anon_sym_DASH,
@@ -11091,7 +11112,7 @@ static const uint16_t ts_small_parse_table[] = {
       sym_call_expression,
       sym__url,
       sym_binary_expression,
-  [1940] = 19,
+  [1942] = 19,
     ACTIONS(3), 1,
       sym_js_comment,
     ACTIONS(5), 1,
@@ -11104,29 +11125,29 @@ static const uint16_t ts_small_parse_table[] = {
       aux_sym_float_value_token1,
     ACTIONS(255), 1,
       sym__url_keyword,
-    ACTIONS(353), 1,
-      anon_sym_COMMA,
     ACTIONS(355), 1,
+      anon_sym_COMMA,
+    ACTIONS(357), 1,
       anon_sym_SEMI,
-    ACTIONS(359), 1,
-      anon_sym_STAR,
     ACTIONS(361), 1,
+      anon_sym_STAR,
+    ACTIONS(363), 1,
       anon_sym_POUND,
-    ACTIONS(367), 1,
-      anon_sym_SQUOTE,
     ACTIONS(369), 1,
-      anon_sym_DQUOTE,
+      anon_sym_SQUOTE,
     ACTIONS(371), 1,
-      anon_sym_LBRACK2,
+      anon_sym_DQUOTE,
     ACTIONS(373), 1,
-      sym_identifier,
+      anon_sym_LBRACK2,
     ACTIONS(375), 1,
+      sym_identifier,
+    ACTIONS(377), 1,
       sym_plain_value,
-    ACTIONS(391), 1,
+    ACTIONS(393), 1,
       sym_important,
     STATE(143), 1,
       aux_sym_declaration_repeat1,
-    ACTIONS(363), 3,
+    ACTIONS(365), 3,
       anon_sym_PLUS,
       anon_sym_SLASH,
       anon_sym_DASH,
@@ -11141,73 +11162,29 @@ static const uint16_t ts_small_parse_table[] = {
       sym_call_expression,
       sym__url,
       sym_binary_expression,
-  [2009] = 13,
-    ACTIONS(335), 1,
+  [2011] = 13,
+    ACTIONS(337), 1,
       anon_sym_LPAREN2,
-    ACTIONS(343), 1,
-      anon_sym_selector,
     ACTIONS(345), 1,
-      anon_sym_SQUOTE,
-    ACTIONS(347), 1,
-      anon_sym_DQUOTE,
-    ACTIONS(349), 1,
-      sym__url_keyword,
-    ACTIONS(351), 1,
-      sym_identifier,
-    ACTIONS(5), 2,
-      sym_js_comment,
-      sym_comment,
-    ACTIONS(337), 2,
-      sym__dotted_name,
-      sym_page_selector,
-    ACTIONS(339), 2,
-      anon_sym_not,
-      anon_sym_only,
-    ACTIONS(341), 2,
-      anon_sym_style,
-      anon_sym_scroll_DASHstate,
-    ACTIONS(393), 3,
-      anon_sym_COMMA,
-      anon_sym_SEMI,
-      anon_sym_LBRACE,
-    STATE(24), 3,
-      sym__at_rule_query,
-      sym_string_value,
-      aux_sym_at_rule_repeat1,
-    STATE(335), 10,
-      sym__query,
-      sym_feature_query,
-      sym_style_query,
-      sym_range_query,
-      sym_parenthesized_query,
-      sym_binary_query,
-      sym_unary_query,
-      sym_selector_query,
-      sym_call_expression,
-      sym__url,
-  [2066] = 13,
-    ACTIONS(397), 1,
-      anon_sym_LPAREN2,
-    ACTIONS(409), 1,
       anon_sym_selector,
-    ACTIONS(412), 1,
+    ACTIONS(347), 1,
       anon_sym_SQUOTE,
-    ACTIONS(415), 1,
+    ACTIONS(349), 1,
       anon_sym_DQUOTE,
-    ACTIONS(418), 1,
+    ACTIONS(351), 1,
       sym__url_keyword,
-    ACTIONS(421), 1,
+    ACTIONS(353), 1,
       sym_identifier,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-    ACTIONS(400), 2,
+    ACTIONS(339), 2,
       sym__dotted_name,
       sym_page_selector,
-    ACTIONS(403), 2,
+    ACTIONS(341), 2,
       anon_sym_not,
       anon_sym_only,
-    ACTIONS(406), 2,
+    ACTIONS(343), 2,
       anon_sym_style,
       anon_sym_scroll_DASHstate,
     ACTIONS(395), 3,
@@ -11229,7 +11206,51 @@ static const uint16_t ts_small_parse_table[] = {
       sym_selector_query,
       sym_call_expression,
       sym__url,
-  [2123] = 16,
+  [2068] = 13,
+    ACTIONS(399), 1,
+      anon_sym_LPAREN2,
+    ACTIONS(411), 1,
+      anon_sym_selector,
+    ACTIONS(414), 1,
+      anon_sym_SQUOTE,
+    ACTIONS(417), 1,
+      anon_sym_DQUOTE,
+    ACTIONS(420), 1,
+      sym__url_keyword,
+    ACTIONS(423), 1,
+      sym_identifier,
+    ACTIONS(5), 2,
+      sym_js_comment,
+      sym_comment,
+    ACTIONS(402), 2,
+      sym__dotted_name,
+      sym_page_selector,
+    ACTIONS(405), 2,
+      anon_sym_not,
+      anon_sym_only,
+    ACTIONS(408), 2,
+      anon_sym_style,
+      anon_sym_scroll_DASHstate,
+    ACTIONS(397), 3,
+      anon_sym_COMMA,
+      anon_sym_SEMI,
+      anon_sym_LBRACE,
+    STATE(24), 3,
+      sym__at_rule_query,
+      sym_string_value,
+      aux_sym_at_rule_repeat1,
+    STATE(335), 10,
+      sym__query,
+      sym_feature_query,
+      sym_style_query,
+      sym_range_query,
+      sym_parenthesized_query,
+      sym_binary_query,
+      sym_unary_query,
+      sym_selector_query,
+      sym_call_expression,
+      sym__url,
+  [2125] = 16,
     ACTIONS(27), 1,
       anon_sym_STAR,
     ACTIONS(29), 1,
@@ -11254,9 +11275,9 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_DQUOTE,
     ACTIONS(53), 1,
       sym__pseudo_class_selector_colon,
-    ACTIONS(381), 1,
+    ACTIONS(383), 1,
       sym_identifier,
-    ACTIONS(424), 1,
+    ACTIONS(426), 1,
       sym_nesting_selector,
     ACTIONS(5), 2,
       sym_js_comment,
@@ -11275,7 +11296,7 @@ static const uint16_t ts_small_parse_table[] = {
       sym_adjacent_sibling_selector,
       sym_namespace_selector,
       sym_string_value,
-  [2185] = 16,
+  [2187] = 16,
     ACTIONS(27), 1,
       anon_sym_STAR,
     ACTIONS(29), 1,
@@ -11300,9 +11321,9 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_DQUOTE,
     ACTIONS(53), 1,
       sym__pseudo_class_selector_colon,
-    ACTIONS(381), 1,
+    ACTIONS(383), 1,
       sym_identifier,
-    ACTIONS(426), 1,
+    ACTIONS(428), 1,
       sym_nesting_selector,
     ACTIONS(5), 2,
       sym_js_comment,
@@ -11321,7 +11342,7 @@ static const uint16_t ts_small_parse_table[] = {
       sym_adjacent_sibling_selector,
       sym_namespace_selector,
       sym_string_value,
-  [2247] = 16,
+  [2249] = 16,
     ACTIONS(27), 1,
       anon_sym_STAR,
     ACTIONS(29), 1,
@@ -11346,9 +11367,9 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_DQUOTE,
     ACTIONS(53), 1,
       sym__pseudo_class_selector_colon,
-    ACTIONS(381), 1,
+    ACTIONS(383), 1,
       sym_identifier,
-    ACTIONS(428), 1,
+    ACTIONS(430), 1,
       sym_nesting_selector,
     ACTIONS(5), 2,
       sym_js_comment,
@@ -11367,7 +11388,7 @@ static const uint16_t ts_small_parse_table[] = {
       sym_adjacent_sibling_selector,
       sym_namespace_selector,
       sym_string_value,
-  [2309] = 16,
+  [2311] = 16,
     ACTIONS(27), 1,
       anon_sym_STAR,
     ACTIONS(29), 1,
@@ -11392,9 +11413,9 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_DQUOTE,
     ACTIONS(53), 1,
       sym__pseudo_class_selector_colon,
-    ACTIONS(381), 1,
+    ACTIONS(383), 1,
       sym_identifier,
-    ACTIONS(430), 1,
+    ACTIONS(432), 1,
       sym_nesting_selector,
     ACTIONS(5), 2,
       sym_js_comment,
@@ -11413,24 +11434,24 @@ static const uint16_t ts_small_parse_table[] = {
       sym_adjacent_sibling_selector,
       sym_namespace_selector,
       sym_string_value,
-  [2371] = 8,
+  [2373] = 8,
     ACTIONS(3), 1,
       sym_js_comment,
     ACTIONS(5), 1,
       sym_comment,
-    ACTIONS(434), 1,
+    ACTIONS(436), 1,
       anon_sym_LPAREN,
     STATE(276), 1,
       sym_arguments,
-    ACTIONS(440), 2,
+    ACTIONS(442), 2,
       anon_sym_DOT,
       anon_sym_PLUS,
-    ACTIONS(438), 4,
+    ACTIONS(440), 4,
       anon_sym_STAR,
       sym_important,
       anon_sym_SQUOTE,
       anon_sym_DQUOTE,
-    ACTIONS(436), 9,
+    ACTIONS(438), 9,
       anon_sym_LPAREN2,
       anon_sym_SLASH,
       aux_sym_integer_value_token1,
@@ -11440,7 +11461,7 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_DASH,
       sym_identifier,
       sym_plain_value,
-    ACTIONS(432), 10,
+    ACTIONS(434), 10,
       sym__descendant_operator,
       sym__pseudo_class_selector_colon,
       anon_sym_COMMA,
@@ -11451,7 +11472,7 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_GT,
       anon_sym_TILDE,
       anon_sym_PIPE,
-  [2417] = 17,
+  [2419] = 17,
     ACTIONS(27), 1,
       anon_sym_STAR,
     ACTIONS(29), 1,
@@ -11476,9 +11497,9 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_DQUOTE,
     ACTIONS(53), 1,
       sym__pseudo_class_selector_colon,
-    ACTIONS(442), 1,
-      sym_nesting_selector,
     ACTIONS(444), 1,
+      sym_nesting_selector,
+    ACTIONS(446), 1,
       sym_identifier,
     STATE(315), 1,
       sym_namespace_selector,
@@ -11498,7 +11519,7 @@ static const uint16_t ts_small_parse_table[] = {
       sym_sibling_selector,
       sym_adjacent_sibling_selector,
       sym_string_value,
-  [2481] = 16,
+  [2483] = 16,
     ACTIONS(27), 1,
       anon_sym_STAR,
     ACTIONS(29), 1,
@@ -11523,9 +11544,9 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_DQUOTE,
     ACTIONS(53), 1,
       sym__pseudo_class_selector_colon,
-    ACTIONS(381), 1,
+    ACTIONS(383), 1,
       sym_identifier,
-    ACTIONS(446), 1,
+    ACTIONS(448), 1,
       sym_nesting_selector,
     ACTIONS(5), 2,
       sym_js_comment,
@@ -11544,7 +11565,7 @@ static const uint16_t ts_small_parse_table[] = {
       sym_adjacent_sibling_selector,
       sym_namespace_selector,
       sym_string_value,
-  [2543] = 16,
+  [2545] = 16,
     ACTIONS(27), 1,
       anon_sym_STAR,
     ACTIONS(29), 1,
@@ -11569,9 +11590,9 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_DQUOTE,
     ACTIONS(53), 1,
       sym__pseudo_class_selector_colon,
-    ACTIONS(381), 1,
+    ACTIONS(383), 1,
       sym_identifier,
-    ACTIONS(448), 1,
+    ACTIONS(450), 1,
       sym_nesting_selector,
     ACTIONS(5), 2,
       sym_js_comment,
@@ -11590,7 +11611,7 @@ static const uint16_t ts_small_parse_table[] = {
       sym_adjacent_sibling_selector,
       sym_namespace_selector,
       sym_string_value,
-  [2605] = 17,
+  [2607] = 17,
     ACTIONS(27), 1,
       anon_sym_STAR,
     ACTIONS(29), 1,
@@ -11615,9 +11636,9 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_DQUOTE,
     ACTIONS(53), 1,
       sym__pseudo_class_selector_colon,
-    ACTIONS(442), 1,
+    ACTIONS(444), 1,
       sym_nesting_selector,
-    ACTIONS(450), 1,
+    ACTIONS(452), 1,
       sym_identifier,
     STATE(332), 1,
       sym_namespace_selector,
@@ -11637,7 +11658,7 @@ static const uint16_t ts_small_parse_table[] = {
       sym_sibling_selector,
       sym_adjacent_sibling_selector,
       sym_string_value,
-  [2669] = 16,
+  [2671] = 16,
     ACTIONS(27), 1,
       anon_sym_STAR,
     ACTIONS(29), 1,
@@ -11662,9 +11683,9 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_DQUOTE,
     ACTIONS(53), 1,
       sym__pseudo_class_selector_colon,
-    ACTIONS(381), 1,
+    ACTIONS(383), 1,
       sym_identifier,
-    ACTIONS(452), 1,
+    ACTIONS(454), 1,
       sym_nesting_selector,
     ACTIONS(5), 2,
       sym_js_comment,
@@ -11683,7 +11704,7 @@ static const uint16_t ts_small_parse_table[] = {
       sym_adjacent_sibling_selector,
       sym_namespace_selector,
       sym_string_value,
-  [2731] = 16,
+  [2733] = 16,
     ACTIONS(27), 1,
       anon_sym_STAR,
     ACTIONS(29), 1,
@@ -11708,9 +11729,9 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_DQUOTE,
     ACTIONS(53), 1,
       sym__pseudo_class_selector_colon,
-    ACTIONS(381), 1,
+    ACTIONS(383), 1,
       sym_identifier,
-    ACTIONS(454), 1,
+    ACTIONS(456), 1,
       sym_nesting_selector,
     ACTIONS(5), 2,
       sym_js_comment,
@@ -11729,7 +11750,7 @@ static const uint16_t ts_small_parse_table[] = {
       sym_adjacent_sibling_selector,
       sym_namespace_selector,
       sym_string_value,
-  [2793] = 16,
+  [2795] = 16,
     ACTIONS(27), 1,
       anon_sym_STAR,
     ACTIONS(29), 1,
@@ -11754,9 +11775,9 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_DQUOTE,
     ACTIONS(53), 1,
       sym__pseudo_class_selector_colon,
-    ACTIONS(381), 1,
+    ACTIONS(383), 1,
       sym_identifier,
-    ACTIONS(456), 1,
+    ACTIONS(458), 1,
       sym_nesting_selector,
     ACTIONS(5), 2,
       sym_js_comment,
@@ -11775,7 +11796,7 @@ static const uint16_t ts_small_parse_table[] = {
       sym_adjacent_sibling_selector,
       sym_namespace_selector,
       sym_string_value,
-  [2855] = 16,
+  [2857] = 16,
     ACTIONS(27), 1,
       anon_sym_STAR,
     ACTIONS(29), 1,
@@ -11800,9 +11821,9 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_DQUOTE,
     ACTIONS(53), 1,
       sym__pseudo_class_selector_colon,
-    ACTIONS(381), 1,
+    ACTIONS(383), 1,
       sym_identifier,
-    ACTIONS(458), 1,
+    ACTIONS(460), 1,
       sym_nesting_selector,
     ACTIONS(5), 2,
       sym_js_comment,
@@ -11821,7 +11842,7 @@ static const uint16_t ts_small_parse_table[] = {
       sym_adjacent_sibling_selector,
       sym_namespace_selector,
       sym_string_value,
-  [2917] = 16,
+  [2919] = 16,
     ACTIONS(27), 1,
       anon_sym_STAR,
     ACTIONS(29), 1,
@@ -11846,9 +11867,9 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_DQUOTE,
     ACTIONS(53), 1,
       sym__pseudo_class_selector_colon,
-    ACTIONS(381), 1,
+    ACTIONS(383), 1,
       sym_identifier,
-    ACTIONS(460), 1,
+    ACTIONS(462), 1,
       sym_nesting_selector,
     ACTIONS(5), 2,
       sym_js_comment,
@@ -11867,7 +11888,7 @@ static const uint16_t ts_small_parse_table[] = {
       sym_adjacent_sibling_selector,
       sym_namespace_selector,
       sym_string_value,
-  [2979] = 16,
+  [2981] = 16,
     ACTIONS(27), 1,
       anon_sym_STAR,
     ACTIONS(29), 1,
@@ -11892,9 +11913,9 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_DQUOTE,
     ACTIONS(53), 1,
       sym__pseudo_class_selector_colon,
-    ACTIONS(381), 1,
+    ACTIONS(383), 1,
       sym_identifier,
-    ACTIONS(462), 1,
+    ACTIONS(464), 1,
       sym_nesting_selector,
     ACTIONS(5), 2,
       sym_js_comment,
@@ -11913,24 +11934,24 @@ static const uint16_t ts_small_parse_table[] = {
       sym_adjacent_sibling_selector,
       sym_namespace_selector,
       sym_string_value,
-  [3041] = 16,
+  [3043] = 16,
     ACTIONS(3), 1,
       sym_js_comment,
     ACTIONS(5), 1,
       sym_comment,
     ACTIONS(285), 1,
       anon_sym_selector,
-    ACTIONS(464), 1,
-      anon_sym_layer,
     ACTIONS(466), 1,
-      anon_sym_SEMI,
+      anon_sym_layer,
     ACTIONS(468), 1,
-      anon_sym_supports,
+      anon_sym_SEMI,
     ACTIONS(470), 1,
+      anon_sym_supports,
+    ACTIONS(472), 1,
       anon_sym_LPAREN2,
-    ACTIONS(476), 1,
-      sym__url_keyword,
     ACTIONS(478), 1,
+      sym__url_keyword,
+    ACTIONS(480), 1,
       sym_identifier,
     STATE(194), 1,
       sym__import_layer,
@@ -11942,10 +11963,10 @@ static const uint16_t ts_small_parse_table[] = {
     ACTIONS(283), 2,
       anon_sym_style,
       anon_sym_scroll_DASHstate,
-    ACTIONS(472), 2,
+    ACTIONS(474), 2,
       anon_sym_STAR,
       anon_sym_PLUS,
-    ACTIONS(474), 2,
+    ACTIONS(476), 2,
       anon_sym_SLASH,
       anon_sym_DASH,
     STATE(456), 10,
@@ -11959,24 +11980,24 @@ static const uint16_t ts_small_parse_table[] = {
       sym_selector_query,
       sym_call_expression,
       sym__url,
-  [3103] = 16,
+  [3105] = 16,
     ACTIONS(3), 1,
       sym_js_comment,
     ACTIONS(5), 1,
       sym_comment,
     ACTIONS(285), 1,
       anon_sym_selector,
-    ACTIONS(468), 1,
-      anon_sym_supports,
     ACTIONS(470), 1,
+      anon_sym_supports,
+    ACTIONS(472), 1,
       anon_sym_LPAREN2,
-    ACTIONS(476), 1,
-      sym__url_keyword,
     ACTIONS(478), 1,
-      sym_identifier,
+      sym__url_keyword,
     ACTIONS(480), 1,
-      anon_sym_layer,
+      sym_identifier,
     ACTIONS(482), 1,
+      anon_sym_layer,
+    ACTIONS(484), 1,
       anon_sym_SEMI,
     STATE(203), 1,
       sym__import_layer,
@@ -11988,10 +12009,10 @@ static const uint16_t ts_small_parse_table[] = {
     ACTIONS(283), 2,
       anon_sym_style,
       anon_sym_scroll_DASHstate,
-    ACTIONS(472), 2,
+    ACTIONS(474), 2,
       anon_sym_STAR,
       anon_sym_PLUS,
-    ACTIONS(474), 2,
+    ACTIONS(476), 2,
       anon_sym_SLASH,
       anon_sym_DASH,
     STATE(471), 10,
@@ -12005,18 +12026,18 @@ static const uint16_t ts_small_parse_table[] = {
       sym_selector_query,
       sym_call_expression,
       sym__url,
-  [3165] = 15,
+  [3167] = 15,
     ACTIONS(285), 1,
       anon_sym_selector,
-    ACTIONS(470), 1,
+    ACTIONS(472), 1,
       anon_sym_LPAREN2,
-    ACTIONS(476), 1,
+    ACTIONS(478), 1,
       sym__url_keyword,
-    ACTIONS(484), 1,
-      aux_sym_integer_value_token1,
     ACTIONS(486), 1,
-      aux_sym_float_value_token1,
+      aux_sym_integer_value_token1,
     ACTIONS(488), 1,
+      aux_sym_float_value_token1,
+    ACTIONS(490), 1,
       sym_identifier,
     STATE(420), 1,
       sym_call_expression,
@@ -12050,18 +12071,18 @@ static const uint16_t ts_small_parse_table[] = {
       sym_unary_query,
       sym_selector_query,
       sym__url,
-  [3225] = 14,
+  [3227] = 14,
     ACTIONS(285), 1,
       anon_sym_selector,
-    ACTIONS(470), 1,
+    ACTIONS(472), 1,
       anon_sym_LPAREN2,
-    ACTIONS(476), 1,
+    ACTIONS(478), 1,
       sym__url_keyword,
-    ACTIONS(484), 1,
-      aux_sym_integer_value_token1,
     ACTIONS(486), 1,
-      aux_sym_float_value_token1,
+      aux_sym_integer_value_token1,
     ACTIONS(488), 1,
+      aux_sym_float_value_token1,
+    ACTIONS(490), 1,
       sym_identifier,
     STATE(420), 1,
       sym_call_expression,
@@ -12094,7 +12115,7 @@ static const uint16_t ts_small_parse_table[] = {
       sym_unary_query,
       sym_selector_query,
       sym__url,
-  [3283] = 16,
+  [3285] = 16,
     ACTIONS(27), 1,
       anon_sym_STAR,
     ACTIONS(29), 1,
@@ -12119,9 +12140,9 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_DQUOTE,
     ACTIONS(53), 1,
       sym__pseudo_class_selector_colon,
-    ACTIONS(381), 1,
+    ACTIONS(383), 1,
       sym_identifier,
-    ACTIONS(490), 1,
+    ACTIONS(492), 1,
       sym_nesting_selector,
     ACTIONS(5), 2,
       sym_js_comment,
@@ -12140,7 +12161,7 @@ static const uint16_t ts_small_parse_table[] = {
       sym_adjacent_sibling_selector,
       sym_namespace_selector,
       sym_string_value,
-  [3345] = 16,
+  [3347] = 16,
     ACTIONS(27), 1,
       anon_sym_STAR,
     ACTIONS(29), 1,
@@ -12165,9 +12186,9 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_DQUOTE,
     ACTIONS(53), 1,
       sym__pseudo_class_selector_colon,
-    ACTIONS(381), 1,
+    ACTIONS(383), 1,
       sym_identifier,
-    ACTIONS(492), 1,
+    ACTIONS(494), 1,
       sym_nesting_selector,
     ACTIONS(5), 2,
       sym_js_comment,
@@ -12186,18 +12207,18 @@ static const uint16_t ts_small_parse_table[] = {
       sym_adjacent_sibling_selector,
       sym_namespace_selector,
       sym_string_value,
-  [3407] = 15,
+  [3409] = 15,
     ACTIONS(285), 1,
       anon_sym_selector,
-    ACTIONS(470), 1,
+    ACTIONS(472), 1,
       anon_sym_LPAREN2,
-    ACTIONS(476), 1,
+    ACTIONS(478), 1,
       sym__url_keyword,
-    ACTIONS(484), 1,
-      aux_sym_integer_value_token1,
     ACTIONS(486), 1,
-      aux_sym_float_value_token1,
+      aux_sym_integer_value_token1,
     ACTIONS(488), 1,
+      aux_sym_float_value_token1,
+    ACTIONS(490), 1,
       sym_identifier,
     STATE(420), 1,
       sym_call_expression,
@@ -12231,7 +12252,7 @@ static const uint16_t ts_small_parse_table[] = {
       sym_unary_query,
       sym_selector_query,
       sym__url,
-  [3467] = 16,
+  [3469] = 16,
     ACTIONS(27), 1,
       anon_sym_STAR,
     ACTIONS(29), 1,
@@ -12256,9 +12277,9 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_DQUOTE,
     ACTIONS(53), 1,
       sym__pseudo_class_selector_colon,
-    ACTIONS(381), 1,
+    ACTIONS(383), 1,
       sym_identifier,
-    ACTIONS(494), 1,
+    ACTIONS(496), 1,
       sym_nesting_selector,
     ACTIONS(5), 2,
       sym_js_comment,
@@ -12277,18 +12298,18 @@ static const uint16_t ts_small_parse_table[] = {
       sym_adjacent_sibling_selector,
       sym_namespace_selector,
       sym_string_value,
-  [3529] = 14,
+  [3531] = 14,
     ACTIONS(285), 1,
       anon_sym_selector,
-    ACTIONS(470), 1,
+    ACTIONS(472), 1,
       anon_sym_LPAREN2,
-    ACTIONS(476), 1,
+    ACTIONS(478), 1,
       sym__url_keyword,
-    ACTIONS(484), 1,
-      aux_sym_integer_value_token1,
     ACTIONS(486), 1,
-      aux_sym_float_value_token1,
+      aux_sym_integer_value_token1,
     ACTIONS(488), 1,
+      aux_sym_float_value_token1,
+    ACTIONS(490), 1,
       sym_identifier,
     STATE(420), 1,
       sym_call_expression,
@@ -12321,7 +12342,7 @@ static const uint16_t ts_small_parse_table[] = {
       sym_unary_query,
       sym_selector_query,
       sym__url,
-  [3587] = 16,
+  [3589] = 16,
     ACTIONS(27), 1,
       anon_sym_STAR,
     ACTIONS(29), 1,
@@ -12346,9 +12367,9 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_DQUOTE,
     ACTIONS(53), 1,
       sym__pseudo_class_selector_colon,
-    ACTIONS(381), 1,
+    ACTIONS(383), 1,
       sym_identifier,
-    ACTIONS(496), 1,
+    ACTIONS(498), 1,
       sym_nesting_selector,
     ACTIONS(5), 2,
       sym_js_comment,
@@ -12367,7 +12388,7 @@ static const uint16_t ts_small_parse_table[] = {
       sym_adjacent_sibling_selector,
       sym_namespace_selector,
       sym_string_value,
-  [3649] = 16,
+  [3651] = 16,
     ACTIONS(27), 1,
       anon_sym_STAR,
     ACTIONS(29), 1,
@@ -12392,9 +12413,9 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_DQUOTE,
     ACTIONS(53), 1,
       sym__pseudo_class_selector_colon,
-    ACTIONS(381), 1,
+    ACTIONS(383), 1,
       sym_identifier,
-    ACTIONS(498), 1,
+    ACTIONS(500), 1,
       sym_nesting_selector,
     ACTIONS(5), 2,
       sym_js_comment,
@@ -12413,7 +12434,7 @@ static const uint16_t ts_small_parse_table[] = {
       sym_adjacent_sibling_selector,
       sym_namespace_selector,
       sym_string_value,
-  [3711] = 16,
+  [3713] = 16,
     ACTIONS(27), 1,
       anon_sym_STAR,
     ACTIONS(29), 1,
@@ -12438,9 +12459,9 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_DQUOTE,
     ACTIONS(53), 1,
       sym__pseudo_class_selector_colon,
-    ACTIONS(381), 1,
+    ACTIONS(383), 1,
       sym_identifier,
-    ACTIONS(500), 1,
+    ACTIONS(502), 1,
       sym_nesting_selector,
     ACTIONS(5), 2,
       sym_js_comment,
@@ -12459,7 +12480,7 @@ static const uint16_t ts_small_parse_table[] = {
       sym_adjacent_sibling_selector,
       sym_namespace_selector,
       sym_string_value,
-  [3773] = 16,
+  [3775] = 16,
     ACTIONS(27), 1,
       anon_sym_STAR,
     ACTIONS(29), 1,
@@ -12484,9 +12505,9 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_DQUOTE,
     ACTIONS(53), 1,
       sym__pseudo_class_selector_colon,
-    ACTIONS(381), 1,
+    ACTIONS(383), 1,
       sym_identifier,
-    ACTIONS(502), 1,
+    ACTIONS(504), 1,
       sym_nesting_selector,
     ACTIONS(5), 2,
       sym_js_comment,
@@ -12505,7 +12526,7 @@ static const uint16_t ts_small_parse_table[] = {
       sym_adjacent_sibling_selector,
       sym_namespace_selector,
       sym_string_value,
-  [3835] = 16,
+  [3837] = 16,
     ACTIONS(27), 1,
       anon_sym_STAR,
     ACTIONS(29), 1,
@@ -12530,9 +12551,9 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_DQUOTE,
     ACTIONS(53), 1,
       sym__pseudo_class_selector_colon,
-    ACTIONS(381), 1,
+    ACTIONS(383), 1,
       sym_identifier,
-    ACTIONS(504), 1,
+    ACTIONS(506), 1,
       sym_nesting_selector,
     ACTIONS(5), 2,
       sym_js_comment,
@@ -12551,7 +12572,7 @@ static const uint16_t ts_small_parse_table[] = {
       sym_adjacent_sibling_selector,
       sym_namespace_selector,
       sym_string_value,
-  [3897] = 16,
+  [3899] = 16,
     ACTIONS(27), 1,
       anon_sym_STAR,
     ACTIONS(29), 1,
@@ -12576,9 +12597,9 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_DQUOTE,
     ACTIONS(53), 1,
       sym__pseudo_class_selector_colon,
-    ACTIONS(381), 1,
+    ACTIONS(383), 1,
       sym_identifier,
-    ACTIONS(506), 1,
+    ACTIONS(508), 1,
       sym_nesting_selector,
     ACTIONS(5), 2,
       sym_js_comment,
@@ -12597,7 +12618,7 @@ static const uint16_t ts_small_parse_table[] = {
       sym_adjacent_sibling_selector,
       sym_namespace_selector,
       sym_string_value,
-  [3959] = 18,
+  [3961] = 18,
     ACTIONS(3), 1,
       sym_js_comment,
     ACTIONS(5), 1,
@@ -12614,70 +12635,23 @@ static const uint16_t ts_small_parse_table[] = {
       sym__url_keyword,
     ACTIONS(259), 1,
       sym_plain_value,
-    ACTIONS(361), 1,
+    ACTIONS(363), 1,
       anon_sym_POUND,
-    ACTIONS(367), 1,
-      anon_sym_SQUOTE,
     ACTIONS(369), 1,
-      anon_sym_DQUOTE,
-    ACTIONS(371), 1,
-      anon_sym_LBRACK2,
-    ACTIONS(373), 1,
-      sym_identifier,
-    ACTIONS(510), 1,
-      anon_sym_RPAREN,
-    STATE(74), 1,
-      aux_sym_pseudo_class_arguments_repeat1,
-    STATE(526), 1,
-      aux_sym_arguments_repeat1,
-    ACTIONS(508), 2,
-      anon_sym_COMMA,
-      anon_sym_SEMI,
-    STATE(291), 10,
-      sym__value,
-      sym_parenthesized_value,
-      sym_color_value,
-      sym_string_value,
-      sym_integer_value,
-      sym_float_value,
-      sym_grid_value,
-      sym_call_expression,
-      sym__url,
-      sym_binary_expression,
-  [4024] = 18,
-    ACTIONS(3), 1,
-      sym_js_comment,
-    ACTIONS(5), 1,
-      sym_comment,
-    ACTIONS(233), 1,
-      anon_sym_LPAREN2,
-    ACTIONS(243), 1,
-      sym_important,
-    ACTIONS(249), 1,
-      aux_sym_integer_value_token1,
-    ACTIONS(251), 1,
-      aux_sym_float_value_token1,
-    ACTIONS(255), 1,
-      sym__url_keyword,
-    ACTIONS(259), 1,
-      sym_plain_value,
-    ACTIONS(361), 1,
-      anon_sym_POUND,
-    ACTIONS(367), 1,
       anon_sym_SQUOTE,
-    ACTIONS(369), 1,
-      anon_sym_DQUOTE,
     ACTIONS(371), 1,
-      anon_sym_LBRACK2,
+      anon_sym_DQUOTE,
     ACTIONS(373), 1,
+      anon_sym_LBRACK2,
+    ACTIONS(375), 1,
       sym_identifier,
     ACTIONS(512), 1,
       anon_sym_RPAREN,
     STATE(74), 1,
       aux_sym_pseudo_class_arguments_repeat1,
-    STATE(492), 1,
+    STATE(526), 1,
       aux_sym_arguments_repeat1,
-    ACTIONS(508), 2,
+    ACTIONS(510), 2,
       anon_sym_COMMA,
       anon_sym_SEMI,
     STATE(291), 10,
@@ -12691,7 +12665,7 @@ static const uint16_t ts_small_parse_table[] = {
       sym_call_expression,
       sym__url,
       sym_binary_expression,
-  [4089] = 18,
+  [4026] = 18,
     ACTIONS(3), 1,
       sym_js_comment,
     ACTIONS(5), 1,
@@ -12708,23 +12682,23 @@ static const uint16_t ts_small_parse_table[] = {
       sym__url_keyword,
     ACTIONS(259), 1,
       sym_plain_value,
-    ACTIONS(361), 1,
+    ACTIONS(363), 1,
       anon_sym_POUND,
-    ACTIONS(367), 1,
-      anon_sym_SQUOTE,
     ACTIONS(369), 1,
-      anon_sym_DQUOTE,
+      anon_sym_SQUOTE,
     ACTIONS(371), 1,
-      anon_sym_LBRACK2,
+      anon_sym_DQUOTE,
     ACTIONS(373), 1,
+      anon_sym_LBRACK2,
+    ACTIONS(375), 1,
       sym_identifier,
     ACTIONS(514), 1,
       anon_sym_RPAREN,
     STATE(74), 1,
       aux_sym_pseudo_class_arguments_repeat1,
-    STATE(498), 1,
+    STATE(492), 1,
       aux_sym_arguments_repeat1,
-    ACTIONS(508), 2,
+    ACTIONS(510), 2,
       anon_sym_COMMA,
       anon_sym_SEMI,
     STATE(291), 10,
@@ -12738,38 +12712,86 @@ static const uint16_t ts_small_parse_table[] = {
       sym_call_expression,
       sym__url,
       sym_binary_expression,
-  [4154] = 17,
+  [4091] = 18,
     ACTIONS(3), 1,
       sym_js_comment,
     ACTIONS(5), 1,
       sym_comment,
-    ACTIONS(516), 1,
-      anon_sym_SEMI,
-    ACTIONS(518), 1,
+    ACTIONS(233), 1,
       anon_sym_LPAREN2,
-    ACTIONS(521), 1,
-      sym__dotted_name,
-    ACTIONS(524), 1,
-      anon_sym_POUND,
-    ACTIONS(530), 1,
-      anon_sym_SQUOTE,
-    ACTIONS(533), 1,
-      anon_sym_DQUOTE,
-    ACTIONS(536), 1,
-      aux_sym_integer_value_token1,
-    ACTIONS(539), 1,
-      aux_sym_float_value_token1,
-    ACTIONS(542), 1,
-      anon_sym_LBRACK2,
-    ACTIONS(545), 1,
-      sym__url_keyword,
-    ACTIONS(548), 1,
-      sym_identifier,
-    ACTIONS(551), 1,
-      sym_important_value,
-    ACTIONS(527), 2,
+    ACTIONS(243), 1,
       sym_important,
+    ACTIONS(249), 1,
+      aux_sym_integer_value_token1,
+    ACTIONS(251), 1,
+      aux_sym_float_value_token1,
+    ACTIONS(255), 1,
+      sym__url_keyword,
+    ACTIONS(259), 1,
       sym_plain_value,
+    ACTIONS(363), 1,
+      anon_sym_POUND,
+    ACTIONS(369), 1,
+      anon_sym_SQUOTE,
+    ACTIONS(371), 1,
+      anon_sym_DQUOTE,
+    ACTIONS(373), 1,
+      anon_sym_LBRACK2,
+    ACTIONS(375), 1,
+      sym_identifier,
+    ACTIONS(516), 1,
+      anon_sym_RPAREN,
+    STATE(74), 1,
+      aux_sym_pseudo_class_arguments_repeat1,
+    STATE(498), 1,
+      aux_sym_arguments_repeat1,
+    ACTIONS(510), 2,
+      anon_sym_COMMA,
+      anon_sym_SEMI,
+    STATE(291), 10,
+      sym__value,
+      sym_parenthesized_value,
+      sym_color_value,
+      sym_string_value,
+      sym_integer_value,
+      sym_float_value,
+      sym_grid_value,
+      sym_call_expression,
+      sym__url,
+      sym_binary_expression,
+  [4156] = 18,
+    ACTIONS(3), 1,
+      sym_js_comment,
+    ACTIONS(5), 1,
+      sym_comment,
+    ACTIONS(518), 1,
+      anon_sym_SEMI,
+    ACTIONS(520), 1,
+      anon_sym_LPAREN2,
+    ACTIONS(523), 1,
+      sym__dotted_name,
+    ACTIONS(526), 1,
+      anon_sym_POUND,
+    ACTIONS(529), 1,
+      sym_important,
+    ACTIONS(532), 1,
+      anon_sym_SQUOTE,
+    ACTIONS(535), 1,
+      anon_sym_DQUOTE,
+    ACTIONS(538), 1,
+      aux_sym_integer_value_token1,
+    ACTIONS(541), 1,
+      aux_sym_float_value_token1,
+    ACTIONS(544), 1,
+      anon_sym_LBRACK2,
+    ACTIONS(547), 1,
+      sym__url_keyword,
+    ACTIONS(550), 1,
+      sym_identifier,
+    ACTIONS(553), 1,
+      sym_plain_value,
+    ACTIONS(556), 1,
+      sym_important_value,
     STATE(58), 2,
       sym__dotted_value,
       aux_sym_postcss_statement_repeat1,
@@ -12784,13 +12806,15 @@ static const uint16_t ts_small_parse_table[] = {
       sym_call_expression,
       sym__url,
       sym_binary_expression,
-  [4217] = 17,
+  [4221] = 18,
     ACTIONS(3), 1,
       sym_js_comment,
     ACTIONS(5), 1,
       sym_comment,
     ACTIONS(279), 1,
       anon_sym_POUND,
+    ACTIONS(281), 1,
+      sym_important,
     ACTIONS(287), 1,
       anon_sym_SQUOTE,
     ACTIONS(289), 1,
@@ -12801,21 +12825,20 @@ static const uint16_t ts_small_parse_table[] = {
       aux_sym_float_value_token1,
     ACTIONS(295), 1,
       anon_sym_LBRACK2,
-    ACTIONS(554), 1,
-      anon_sym_SEMI,
-    ACTIONS(556), 1,
-      anon_sym_LPAREN2,
-    ACTIONS(558), 1,
-      sym__dotted_name,
-    ACTIONS(560), 1,
-      sym__url_keyword,
-    ACTIONS(562), 1,
-      sym_identifier,
-    ACTIONS(564), 1,
-      sym_important_value,
-    ACTIONS(281), 2,
-      sym_important,
+    ACTIONS(301), 1,
       sym_plain_value,
+    ACTIONS(559), 1,
+      anon_sym_SEMI,
+    ACTIONS(561), 1,
+      anon_sym_LPAREN2,
+    ACTIONS(563), 1,
+      sym__dotted_name,
+    ACTIONS(565), 1,
+      sym__url_keyword,
+    ACTIONS(567), 1,
+      sym_identifier,
+    ACTIONS(569), 1,
+      sym_important_value,
     STATE(58), 2,
       sym__dotted_value,
       aux_sym_postcss_statement_repeat1,
@@ -12830,7 +12853,7 @@ static const uint16_t ts_small_parse_table[] = {
       sym_call_expression,
       sym__url,
       sym_binary_expression,
-  [4280] = 18,
+  [4286] = 18,
     ACTIONS(3), 1,
       sym_js_comment,
     ACTIONS(5), 1,
@@ -12847,23 +12870,23 @@ static const uint16_t ts_small_parse_table[] = {
       sym__url_keyword,
     ACTIONS(259), 1,
       sym_plain_value,
-    ACTIONS(361), 1,
+    ACTIONS(363), 1,
       anon_sym_POUND,
-    ACTIONS(367), 1,
-      anon_sym_SQUOTE,
     ACTIONS(369), 1,
-      anon_sym_DQUOTE,
+      anon_sym_SQUOTE,
     ACTIONS(371), 1,
-      anon_sym_LBRACK2,
+      anon_sym_DQUOTE,
     ACTIONS(373), 1,
+      anon_sym_LBRACK2,
+    ACTIONS(375), 1,
       sym_identifier,
-    ACTIONS(566), 1,
+    ACTIONS(571), 1,
       anon_sym_RPAREN,
     STATE(74), 1,
       aux_sym_pseudo_class_arguments_repeat1,
     STATE(504), 1,
       aux_sym_arguments_repeat1,
-    ACTIONS(508), 2,
+    ACTIONS(510), 2,
       anon_sym_COMMA,
       anon_sym_SEMI,
     STATE(291), 10,
@@ -12877,7 +12900,7 @@ static const uint16_t ts_small_parse_table[] = {
       sym_call_expression,
       sym__url,
       sym_binary_expression,
-  [4345] = 18,
+  [4351] = 18,
     ACTIONS(3), 1,
       sym_js_comment,
     ACTIONS(5), 1,
@@ -12894,23 +12917,23 @@ static const uint16_t ts_small_parse_table[] = {
       sym__url_keyword,
     ACTIONS(259), 1,
       sym_plain_value,
-    ACTIONS(361), 1,
+    ACTIONS(363), 1,
       anon_sym_POUND,
-    ACTIONS(367), 1,
-      anon_sym_SQUOTE,
     ACTIONS(369), 1,
-      anon_sym_DQUOTE,
+      anon_sym_SQUOTE,
     ACTIONS(371), 1,
-      anon_sym_LBRACK2,
+      anon_sym_DQUOTE,
     ACTIONS(373), 1,
+      anon_sym_LBRACK2,
+    ACTIONS(375), 1,
       sym_identifier,
-    ACTIONS(568), 1,
+    ACTIONS(573), 1,
       anon_sym_RPAREN,
     STATE(74), 1,
       aux_sym_pseudo_class_arguments_repeat1,
     STATE(510), 1,
       aux_sym_arguments_repeat1,
-    ACTIONS(508), 2,
+    ACTIONS(510), 2,
       anon_sym_COMMA,
       anon_sym_SEMI,
     STATE(291), 10,
@@ -12924,7 +12947,7 @@ static const uint16_t ts_small_parse_table[] = {
       sym_call_expression,
       sym__url,
       sym_binary_expression,
-  [4410] = 18,
+  [4416] = 18,
     ACTIONS(3), 1,
       sym_js_comment,
     ACTIONS(5), 1,
@@ -12941,23 +12964,23 @@ static const uint16_t ts_small_parse_table[] = {
       sym__url_keyword,
     ACTIONS(259), 1,
       sym_plain_value,
-    ACTIONS(361), 1,
+    ACTIONS(363), 1,
       anon_sym_POUND,
-    ACTIONS(367), 1,
-      anon_sym_SQUOTE,
     ACTIONS(369), 1,
-      anon_sym_DQUOTE,
+      anon_sym_SQUOTE,
     ACTIONS(371), 1,
-      anon_sym_LBRACK2,
+      anon_sym_DQUOTE,
     ACTIONS(373), 1,
+      anon_sym_LBRACK2,
+    ACTIONS(375), 1,
       sym_identifier,
-    ACTIONS(570), 1,
+    ACTIONS(575), 1,
       anon_sym_RPAREN,
     STATE(74), 1,
       aux_sym_pseudo_class_arguments_repeat1,
     STATE(516), 1,
       aux_sym_arguments_repeat1,
-    ACTIONS(508), 2,
+    ACTIONS(510), 2,
       anon_sym_COMMA,
       anon_sym_SEMI,
     STATE(291), 10,
@@ -12971,7 +12994,7 @@ static const uint16_t ts_small_parse_table[] = {
       sym_call_expression,
       sym__url,
       sym_binary_expression,
-  [4475] = 18,
+  [4481] = 18,
     ACTIONS(3), 1,
       sym_js_comment,
     ACTIONS(5), 1,
@@ -12988,23 +13011,23 @@ static const uint16_t ts_small_parse_table[] = {
       sym__url_keyword,
     ACTIONS(259), 1,
       sym_plain_value,
-    ACTIONS(361), 1,
+    ACTIONS(363), 1,
       anon_sym_POUND,
-    ACTIONS(367), 1,
-      anon_sym_SQUOTE,
     ACTIONS(369), 1,
-      anon_sym_DQUOTE,
+      anon_sym_SQUOTE,
     ACTIONS(371), 1,
-      anon_sym_LBRACK2,
+      anon_sym_DQUOTE,
     ACTIONS(373), 1,
+      anon_sym_LBRACK2,
+    ACTIONS(375), 1,
       sym_identifier,
-    ACTIONS(572), 1,
+    ACTIONS(577), 1,
       anon_sym_RPAREN,
     STATE(74), 1,
       aux_sym_pseudo_class_arguments_repeat1,
     STATE(521), 1,
       aux_sym_arguments_repeat1,
-    ACTIONS(508), 2,
+    ACTIONS(510), 2,
       anon_sym_COMMA,
       anon_sym_SEMI,
     STATE(291), 10,
@@ -13018,11 +13041,11 @@ static const uint16_t ts_small_parse_table[] = {
       sym_call_expression,
       sym__url,
       sym_binary_expression,
-  [4540] = 3,
+  [4546] = 3,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-    ACTIONS(576), 10,
+    ACTIONS(581), 10,
       anon_sym_ATimport,
       anon_sym_ATmedia,
       anon_sym_ATcharset,
@@ -13033,7 +13056,7 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_ATscope,
       anon_sym_ATcontainer,
       sym_at_keyword,
-    ACTIONS(574), 15,
+    ACTIONS(579), 15,
       sym__pseudo_class_selector_colon,
       ts_builtin_sym_end,
       sym_nesting_selector,
@@ -13049,11 +13072,11 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_SQUOTE,
       anon_sym_DQUOTE,
       sym_identifier,
-  [4574] = 3,
+  [4580] = 3,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-    ACTIONS(578), 10,
+    ACTIONS(583), 10,
       anon_sym_ATimport,
       anon_sym_ATmedia,
       anon_sym_ATcharset,
@@ -13064,7 +13087,7 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_ATscope,
       anon_sym_ATcontainer,
       sym_at_keyword,
-    ACTIONS(580), 15,
+    ACTIONS(585), 15,
       sym__pseudo_class_selector_colon,
       anon_sym_RBRACE,
       sym_nesting_selector,
@@ -13080,11 +13103,11 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_SQUOTE,
       anon_sym_DQUOTE,
       sym_identifier,
-  [4608] = 3,
+  [4614] = 3,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-    ACTIONS(578), 10,
+    ACTIONS(583), 10,
       anon_sym_ATimport,
       anon_sym_ATmedia,
       anon_sym_ATcharset,
@@ -13095,7 +13118,7 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_ATscope,
       anon_sym_ATcontainer,
       sym_at_keyword,
-    ACTIONS(580), 15,
+    ACTIONS(585), 15,
       sym__pseudo_class_selector_colon,
       anon_sym_RBRACE,
       sym_nesting_selector,
@@ -13111,11 +13134,11 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_SQUOTE,
       anon_sym_DQUOTE,
       sym_identifier,
-  [4642] = 3,
+  [4648] = 3,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-    ACTIONS(584), 10,
+    ACTIONS(589), 10,
       anon_sym_ATimport,
       anon_sym_ATmedia,
       anon_sym_ATcharset,
@@ -13126,7 +13149,7 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_ATscope,
       anon_sym_ATcontainer,
       sym_at_keyword,
-    ACTIONS(582), 15,
+    ACTIONS(587), 15,
       sym__pseudo_class_selector_colon,
       ts_builtin_sym_end,
       sym_nesting_selector,
@@ -13142,11 +13165,11 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_SQUOTE,
       anon_sym_DQUOTE,
       sym_identifier,
-  [4676] = 3,
+  [4682] = 3,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-    ACTIONS(588), 10,
+    ACTIONS(593), 10,
       anon_sym_ATimport,
       anon_sym_ATmedia,
       anon_sym_ATcharset,
@@ -13157,7 +13180,7 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_ATscope,
       anon_sym_ATcontainer,
       sym_at_keyword,
-    ACTIONS(586), 15,
+    ACTIONS(591), 15,
       sym__pseudo_class_selector_colon,
       ts_builtin_sym_end,
       sym_nesting_selector,
@@ -13173,7 +13196,7 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_SQUOTE,
       anon_sym_DQUOTE,
       sym_identifier,
-  [4710] = 18,
+  [4716] = 18,
     ACTIONS(3), 1,
       sym_js_comment,
     ACTIONS(5), 1,
@@ -13190,19 +13213,19 @@ static const uint16_t ts_small_parse_table[] = {
       sym__url_keyword,
     ACTIONS(259), 1,
       sym_plain_value,
-    ACTIONS(361), 1,
+    ACTIONS(363), 1,
       anon_sym_POUND,
-    ACTIONS(367), 1,
-      anon_sym_SQUOTE,
     ACTIONS(369), 1,
-      anon_sym_DQUOTE,
+      anon_sym_SQUOTE,
     ACTIONS(371), 1,
-      anon_sym_LBRACK2,
+      anon_sym_DQUOTE,
     ACTIONS(373), 1,
+      anon_sym_LBRACK2,
+    ACTIONS(375), 1,
       sym_identifier,
-    ACTIONS(590), 1,
+    ACTIONS(595), 1,
       anon_sym_COMMA,
-    ACTIONS(592), 1,
+    ACTIONS(597), 1,
       anon_sym_RPAREN,
     STATE(74), 1,
       aux_sym_pseudo_class_arguments_repeat1,
@@ -13219,11 +13242,11 @@ static const uint16_t ts_small_parse_table[] = {
       sym_call_expression,
       sym__url,
       sym_binary_expression,
-  [4774] = 3,
+  [4780] = 3,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-    ACTIONS(596), 10,
+    ACTIONS(601), 10,
       anon_sym_ATimport,
       anon_sym_ATmedia,
       anon_sym_ATcharset,
@@ -13234,7 +13257,7 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_ATscope,
       anon_sym_ATcontainer,
       sym_at_keyword,
-    ACTIONS(594), 15,
+    ACTIONS(599), 15,
       sym__pseudo_class_selector_colon,
       ts_builtin_sym_end,
       sym_nesting_selector,
@@ -13250,11 +13273,11 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_SQUOTE,
       anon_sym_DQUOTE,
       sym_identifier,
-  [4808] = 3,
+  [4814] = 3,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-    ACTIONS(600), 10,
+    ACTIONS(605), 10,
       anon_sym_ATimport,
       anon_sym_ATmedia,
       anon_sym_ATcharset,
@@ -13265,7 +13288,7 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_ATscope,
       anon_sym_ATcontainer,
       sym_at_keyword,
-    ACTIONS(598), 15,
+    ACTIONS(603), 15,
       sym__pseudo_class_selector_colon,
       ts_builtin_sym_end,
       sym_nesting_selector,
@@ -13281,11 +13304,11 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_SQUOTE,
       anon_sym_DQUOTE,
       sym_identifier,
-  [4842] = 3,
+  [4848] = 3,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-    ACTIONS(604), 10,
+    ACTIONS(609), 10,
       anon_sym_ATimport,
       anon_sym_ATmedia,
       anon_sym_ATcharset,
@@ -13296,7 +13319,7 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_ATscope,
       anon_sym_ATcontainer,
       sym_at_keyword,
-    ACTIONS(602), 15,
+    ACTIONS(607), 15,
       sym__pseudo_class_selector_colon,
       ts_builtin_sym_end,
       sym_nesting_selector,
@@ -13312,11 +13335,11 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_SQUOTE,
       anon_sym_DQUOTE,
       sym_identifier,
-  [4876] = 3,
+  [4882] = 3,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-    ACTIONS(608), 10,
+    ACTIONS(613), 10,
       anon_sym_ATimport,
       anon_sym_ATmedia,
       anon_sym_ATcharset,
@@ -13327,7 +13350,7 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_ATscope,
       anon_sym_ATcontainer,
       sym_at_keyword,
-    ACTIONS(606), 15,
+    ACTIONS(611), 15,
       sym__pseudo_class_selector_colon,
       ts_builtin_sym_end,
       sym_nesting_selector,
@@ -13343,36 +13366,36 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_SQUOTE,
       anon_sym_DQUOTE,
       sym_identifier,
-  [4910] = 16,
+  [4916] = 16,
     ACTIONS(3), 1,
       sym_js_comment,
     ACTIONS(5), 1,
       sym_comment,
-    ACTIONS(612), 1,
+    ACTIONS(617), 1,
       anon_sym_LPAREN2,
-    ACTIONS(615), 1,
+    ACTIONS(620), 1,
       anon_sym_POUND,
-    ACTIONS(618), 1,
+    ACTIONS(623), 1,
       sym_important,
-    ACTIONS(621), 1,
+    ACTIONS(626), 1,
       anon_sym_SQUOTE,
-    ACTIONS(624), 1,
+    ACTIONS(629), 1,
       anon_sym_DQUOTE,
-    ACTIONS(627), 1,
+    ACTIONS(632), 1,
       aux_sym_integer_value_token1,
-    ACTIONS(630), 1,
+    ACTIONS(635), 1,
       aux_sym_float_value_token1,
-    ACTIONS(633), 1,
+    ACTIONS(638), 1,
       anon_sym_LBRACK2,
-    ACTIONS(636), 1,
+    ACTIONS(641), 1,
       sym__url_keyword,
-    ACTIONS(639), 1,
+    ACTIONS(644), 1,
       sym_identifier,
-    ACTIONS(642), 1,
+    ACTIONS(647), 1,
       sym_plain_value,
     STATE(74), 1,
       aux_sym_pseudo_class_arguments_repeat1,
-    ACTIONS(610), 3,
+    ACTIONS(615), 3,
       anon_sym_COMMA,
       anon_sym_SEMI,
       anon_sym_RPAREN,
@@ -13387,11 +13410,11 @@ static const uint16_t ts_small_parse_table[] = {
       sym_call_expression,
       sym__url,
       sym_binary_expression,
-  [4970] = 3,
+  [4976] = 3,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-    ACTIONS(647), 10,
+    ACTIONS(652), 10,
       anon_sym_ATimport,
       anon_sym_ATmedia,
       anon_sym_ATcharset,
@@ -13402,7 +13425,7 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_ATscope,
       anon_sym_ATcontainer,
       sym_at_keyword,
-    ACTIONS(645), 15,
+    ACTIONS(650), 15,
       sym__pseudo_class_selector_colon,
       ts_builtin_sym_end,
       sym_nesting_selector,
@@ -13418,11 +13441,11 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_SQUOTE,
       anon_sym_DQUOTE,
       sym_identifier,
-  [5004] = 3,
+  [5010] = 3,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-    ACTIONS(651), 10,
+    ACTIONS(656), 10,
       anon_sym_ATimport,
       anon_sym_ATmedia,
       anon_sym_ATcharset,
@@ -13433,7 +13456,7 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_ATscope,
       anon_sym_ATcontainer,
       sym_at_keyword,
-    ACTIONS(649), 15,
+    ACTIONS(654), 15,
       sym__pseudo_class_selector_colon,
       ts_builtin_sym_end,
       sym_nesting_selector,
@@ -13449,11 +13472,11 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_SQUOTE,
       anon_sym_DQUOTE,
       sym_identifier,
-  [5038] = 3,
+  [5044] = 3,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-    ACTIONS(655), 10,
+    ACTIONS(660), 10,
       anon_sym_ATimport,
       anon_sym_ATmedia,
       anon_sym_ATcharset,
@@ -13464,7 +13487,7 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_ATscope,
       anon_sym_ATcontainer,
       sym_at_keyword,
-    ACTIONS(653), 15,
+    ACTIONS(658), 15,
       sym__pseudo_class_selector_colon,
       ts_builtin_sym_end,
       sym_nesting_selector,
@@ -13480,11 +13503,11 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_SQUOTE,
       anon_sym_DQUOTE,
       sym_identifier,
-  [5072] = 3,
+  [5078] = 3,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-    ACTIONS(657), 10,
+    ACTIONS(662), 10,
       anon_sym_ATimport,
       anon_sym_ATmedia,
       anon_sym_ATcharset,
@@ -13495,7 +13518,7 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_ATscope,
       anon_sym_ATcontainer,
       sym_at_keyword,
-    ACTIONS(659), 15,
+    ACTIONS(664), 15,
       sym__pseudo_class_selector_colon,
       anon_sym_RBRACE,
       sym_nesting_selector,
@@ -13511,11 +13534,11 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_SQUOTE,
       anon_sym_DQUOTE,
       sym_identifier,
-  [5106] = 3,
+  [5112] = 3,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-    ACTIONS(661), 10,
+    ACTIONS(666), 10,
       anon_sym_ATimport,
       anon_sym_ATmedia,
       anon_sym_ATcharset,
@@ -13526,7 +13549,7 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_ATscope,
       anon_sym_ATcontainer,
       sym_at_keyword,
-    ACTIONS(663), 15,
+    ACTIONS(668), 15,
       sym__pseudo_class_selector_colon,
       anon_sym_RBRACE,
       sym_nesting_selector,
@@ -13542,11 +13565,11 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_SQUOTE,
       anon_sym_DQUOTE,
       sym_identifier,
-  [5140] = 3,
+  [5146] = 3,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-    ACTIONS(667), 10,
+    ACTIONS(672), 10,
       anon_sym_ATimport,
       anon_sym_ATmedia,
       anon_sym_ATcharset,
@@ -13557,7 +13580,7 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_ATscope,
       anon_sym_ATcontainer,
       sym_at_keyword,
-    ACTIONS(665), 15,
+    ACTIONS(670), 15,
       sym__pseudo_class_selector_colon,
       ts_builtin_sym_end,
       sym_nesting_selector,
@@ -13573,11 +13596,11 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_SQUOTE,
       anon_sym_DQUOTE,
       sym_identifier,
-  [5174] = 3,
+  [5180] = 3,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-    ACTIONS(671), 10,
+    ACTIONS(676), 10,
       anon_sym_ATimport,
       anon_sym_ATmedia,
       anon_sym_ATcharset,
@@ -13588,7 +13611,7 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_ATscope,
       anon_sym_ATcontainer,
       sym_at_keyword,
-    ACTIONS(669), 15,
+    ACTIONS(674), 15,
       sym__pseudo_class_selector_colon,
       ts_builtin_sym_end,
       sym_nesting_selector,
@@ -13604,11 +13627,11 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_SQUOTE,
       anon_sym_DQUOTE,
       sym_identifier,
-  [5208] = 3,
+  [5214] = 3,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-    ACTIONS(675), 10,
+    ACTIONS(680), 10,
       anon_sym_ATimport,
       anon_sym_ATmedia,
       anon_sym_ATcharset,
@@ -13619,7 +13642,7 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_ATscope,
       anon_sym_ATcontainer,
       sym_at_keyword,
-    ACTIONS(673), 15,
+    ACTIONS(678), 15,
       sym__pseudo_class_selector_colon,
       ts_builtin_sym_end,
       sym_nesting_selector,
@@ -13635,11 +13658,11 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_SQUOTE,
       anon_sym_DQUOTE,
       sym_identifier,
-  [5242] = 3,
+  [5248] = 3,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-    ACTIONS(679), 10,
+    ACTIONS(684), 10,
       anon_sym_ATimport,
       anon_sym_ATmedia,
       anon_sym_ATcharset,
@@ -13650,7 +13673,7 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_ATscope,
       anon_sym_ATcontainer,
       sym_at_keyword,
-    ACTIONS(677), 15,
+    ACTIONS(682), 15,
       sym__pseudo_class_selector_colon,
       ts_builtin_sym_end,
       sym_nesting_selector,
@@ -13666,38 +13689,38 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_SQUOTE,
       anon_sym_DQUOTE,
       sym_identifier,
-  [5276] = 17,
+  [5282] = 17,
     ACTIONS(3), 1,
       sym_js_comment,
     ACTIONS(5), 1,
       sym_comment,
-    ACTIONS(681), 1,
-      anon_sym_COMMA,
     ACTIONS(686), 1,
+      anon_sym_COMMA,
+    ACTIONS(691), 1,
       anon_sym_LPAREN2,
-    ACTIONS(689), 1,
+    ACTIONS(694), 1,
       anon_sym_POUND,
-    ACTIONS(692), 1,
+    ACTIONS(697), 1,
       sym_important,
-    ACTIONS(695), 1,
+    ACTIONS(700), 1,
       anon_sym_SQUOTE,
-    ACTIONS(698), 1,
+    ACTIONS(703), 1,
       anon_sym_DQUOTE,
-    ACTIONS(701), 1,
+    ACTIONS(706), 1,
       aux_sym_integer_value_token1,
-    ACTIONS(704), 1,
+    ACTIONS(709), 1,
       aux_sym_float_value_token1,
-    ACTIONS(707), 1,
+    ACTIONS(712), 1,
       anon_sym_LBRACK2,
-    ACTIONS(710), 1,
+    ACTIONS(715), 1,
       sym__url_keyword,
-    ACTIONS(713), 1,
+    ACTIONS(718), 1,
       sym_identifier,
-    ACTIONS(716), 1,
+    ACTIONS(721), 1,
       sym_plain_value,
     STATE(84), 1,
       aux_sym_declaration_repeat1,
-    ACTIONS(684), 2,
+    ACTIONS(689), 2,
       anon_sym_SEMI,
       anon_sym_RBRACE,
     STATE(300), 10,
@@ -13711,7 +13734,7 @@ static const uint16_t ts_small_parse_table[] = {
       sym_call_expression,
       sym__url,
       sym_binary_expression,
-  [5338] = 16,
+  [5344] = 16,
     ACTIONS(3), 1,
       sym_js_comment,
     ACTIONS(5), 1,
@@ -13728,19 +13751,19 @@ static const uint16_t ts_small_parse_table[] = {
       sym__url_keyword,
     ACTIONS(259), 1,
       sym_plain_value,
-    ACTIONS(361), 1,
+    ACTIONS(363), 1,
       anon_sym_POUND,
-    ACTIONS(367), 1,
-      anon_sym_SQUOTE,
     ACTIONS(369), 1,
-      anon_sym_DQUOTE,
+      anon_sym_SQUOTE,
     ACTIONS(371), 1,
-      anon_sym_LBRACK2,
+      anon_sym_DQUOTE,
     ACTIONS(373), 1,
+      anon_sym_LBRACK2,
+    ACTIONS(375), 1,
       sym_identifier,
     STATE(74), 1,
       aux_sym_pseudo_class_arguments_repeat1,
-    ACTIONS(719), 3,
+    ACTIONS(724), 3,
       anon_sym_COMMA,
       anon_sym_SEMI,
       anon_sym_RPAREN,
@@ -13755,11 +13778,11 @@ static const uint16_t ts_small_parse_table[] = {
       sym_call_expression,
       sym__url,
       sym_binary_expression,
-  [5398] = 3,
+  [5404] = 3,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-    ACTIONS(723), 10,
+    ACTIONS(728), 10,
       anon_sym_ATimport,
       anon_sym_ATmedia,
       anon_sym_ATcharset,
@@ -13770,7 +13793,7 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_ATscope,
       anon_sym_ATcontainer,
       sym_at_keyword,
-    ACTIONS(721), 15,
+    ACTIONS(726), 15,
       sym__pseudo_class_selector_colon,
       ts_builtin_sym_end,
       sym_nesting_selector,
@@ -13786,7 +13809,7 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_SQUOTE,
       anon_sym_DQUOTE,
       sym_identifier,
-  [5432] = 18,
+  [5438] = 18,
     ACTIONS(3), 1,
       sym_js_comment,
     ACTIONS(5), 1,
@@ -13799,25 +13822,25 @@ static const uint16_t ts_small_parse_table[] = {
       aux_sym_float_value_token1,
     ACTIONS(255), 1,
       sym__url_keyword,
-    ACTIONS(353), 1,
+    ACTIONS(355), 1,
       anon_sym_COMMA,
-    ACTIONS(361), 1,
+    ACTIONS(363), 1,
       anon_sym_POUND,
-    ACTIONS(367), 1,
-      anon_sym_SQUOTE,
     ACTIONS(369), 1,
-      anon_sym_DQUOTE,
+      anon_sym_SQUOTE,
     ACTIONS(371), 1,
-      anon_sym_LBRACK2,
+      anon_sym_DQUOTE,
     ACTIONS(373), 1,
-      sym_identifier,
+      anon_sym_LBRACK2,
     ACTIONS(375), 1,
+      sym_identifier,
+    ACTIONS(377), 1,
       sym_plain_value,
-    ACTIONS(725), 1,
+    ACTIONS(730), 1,
       anon_sym_SEMI,
-    ACTIONS(727), 1,
+    ACTIONS(732), 1,
       anon_sym_RBRACE,
-    ACTIONS(729), 1,
+    ACTIONS(734), 1,
       sym_important,
     STATE(84), 1,
       aux_sym_declaration_repeat1,
@@ -13832,11 +13855,11 @@ static const uint16_t ts_small_parse_table[] = {
       sym_call_expression,
       sym__url,
       sym_binary_expression,
-  [5496] = 3,
+  [5502] = 3,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-    ACTIONS(731), 10,
+    ACTIONS(736), 10,
       anon_sym_ATimport,
       anon_sym_ATmedia,
       anon_sym_ATcharset,
@@ -13847,7 +13870,7 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_ATscope,
       anon_sym_ATcontainer,
       sym_at_keyword,
-    ACTIONS(733), 15,
+    ACTIONS(738), 15,
       sym__pseudo_class_selector_colon,
       anon_sym_RBRACE,
       sym_nesting_selector,
@@ -13863,11 +13886,11 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_SQUOTE,
       anon_sym_DQUOTE,
       sym_identifier,
-  [5530] = 3,
+  [5536] = 3,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-    ACTIONS(737), 10,
+    ACTIONS(742), 10,
       anon_sym_ATimport,
       anon_sym_ATmedia,
       anon_sym_ATcharset,
@@ -13878,7 +13901,7 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_ATscope,
       anon_sym_ATcontainer,
       sym_at_keyword,
-    ACTIONS(735), 15,
+    ACTIONS(740), 15,
       sym__pseudo_class_selector_colon,
       ts_builtin_sym_end,
       sym_nesting_selector,
@@ -13894,11 +13917,11 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_SQUOTE,
       anon_sym_DQUOTE,
       sym_identifier,
-  [5564] = 3,
+  [5570] = 3,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-    ACTIONS(741), 10,
+    ACTIONS(746), 10,
       anon_sym_ATimport,
       anon_sym_ATmedia,
       anon_sym_ATcharset,
@@ -13909,7 +13932,7 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_ATscope,
       anon_sym_ATcontainer,
       sym_at_keyword,
-    ACTIONS(739), 15,
+    ACTIONS(744), 15,
       sym__pseudo_class_selector_colon,
       ts_builtin_sym_end,
       sym_nesting_selector,
@@ -13925,11 +13948,11 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_SQUOTE,
       anon_sym_DQUOTE,
       sym_identifier,
-  [5598] = 3,
+  [5604] = 3,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-    ACTIONS(745), 10,
+    ACTIONS(750), 10,
       anon_sym_ATimport,
       anon_sym_ATmedia,
       anon_sym_ATcharset,
@@ -13940,7 +13963,7 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_ATscope,
       anon_sym_ATcontainer,
       sym_at_keyword,
-    ACTIONS(743), 15,
+    ACTIONS(748), 15,
       sym__pseudo_class_selector_colon,
       ts_builtin_sym_end,
       sym_nesting_selector,
@@ -13956,11 +13979,11 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_SQUOTE,
       anon_sym_DQUOTE,
       sym_identifier,
-  [5632] = 3,
+  [5638] = 3,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-    ACTIONS(749), 10,
+    ACTIONS(754), 10,
       anon_sym_ATimport,
       anon_sym_ATmedia,
       anon_sym_ATcharset,
@@ -13971,7 +13994,7 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_ATscope,
       anon_sym_ATcontainer,
       sym_at_keyword,
-    ACTIONS(747), 15,
+    ACTIONS(752), 15,
       sym__pseudo_class_selector_colon,
       ts_builtin_sym_end,
       sym_nesting_selector,
@@ -13987,11 +14010,11 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_SQUOTE,
       anon_sym_DQUOTE,
       sym_identifier,
-  [5666] = 3,
+  [5672] = 3,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-    ACTIONS(753), 10,
+    ACTIONS(758), 10,
       anon_sym_ATimport,
       anon_sym_ATmedia,
       anon_sym_ATcharset,
@@ -14002,7 +14025,7 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_ATscope,
       anon_sym_ATcontainer,
       sym_at_keyword,
-    ACTIONS(751), 15,
+    ACTIONS(756), 15,
       sym__pseudo_class_selector_colon,
       ts_builtin_sym_end,
       sym_nesting_selector,
@@ -14018,11 +14041,11 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_SQUOTE,
       anon_sym_DQUOTE,
       sym_identifier,
-  [5700] = 3,
+  [5706] = 3,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-    ACTIONS(757), 10,
+    ACTIONS(762), 10,
       anon_sym_ATimport,
       anon_sym_ATmedia,
       anon_sym_ATcharset,
@@ -14033,7 +14056,7 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_ATscope,
       anon_sym_ATcontainer,
       sym_at_keyword,
-    ACTIONS(755), 15,
+    ACTIONS(760), 15,
       sym__pseudo_class_selector_colon,
       ts_builtin_sym_end,
       sym_nesting_selector,
@@ -14049,11 +14072,11 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_SQUOTE,
       anon_sym_DQUOTE,
       sym_identifier,
-  [5734] = 3,
+  [5740] = 3,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-    ACTIONS(761), 10,
+    ACTIONS(766), 10,
       anon_sym_ATimport,
       anon_sym_ATmedia,
       anon_sym_ATcharset,
@@ -14064,7 +14087,7 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_ATscope,
       anon_sym_ATcontainer,
       sym_at_keyword,
-    ACTIONS(759), 15,
+    ACTIONS(764), 15,
       sym__pseudo_class_selector_colon,
       ts_builtin_sym_end,
       sym_nesting_selector,
@@ -14080,11 +14103,11 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_SQUOTE,
       anon_sym_DQUOTE,
       sym_identifier,
-  [5768] = 3,
+  [5774] = 3,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-    ACTIONS(765), 10,
+    ACTIONS(770), 10,
       anon_sym_ATimport,
       anon_sym_ATmedia,
       anon_sym_ATcharset,
@@ -14095,7 +14118,7 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_ATscope,
       anon_sym_ATcontainer,
       sym_at_keyword,
-    ACTIONS(763), 15,
+    ACTIONS(768), 15,
       sym__pseudo_class_selector_colon,
       ts_builtin_sym_end,
       sym_nesting_selector,
@@ -14111,11 +14134,11 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_SQUOTE,
       anon_sym_DQUOTE,
       sym_identifier,
-  [5802] = 3,
+  [5808] = 3,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-    ACTIONS(769), 10,
+    ACTIONS(774), 10,
       anon_sym_ATimport,
       anon_sym_ATmedia,
       anon_sym_ATcharset,
@@ -14126,7 +14149,7 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_ATscope,
       anon_sym_ATcontainer,
       sym_at_keyword,
-    ACTIONS(767), 15,
+    ACTIONS(772), 15,
       sym__pseudo_class_selector_colon,
       ts_builtin_sym_end,
       sym_nesting_selector,
@@ -14142,11 +14165,11 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_SQUOTE,
       anon_sym_DQUOTE,
       sym_identifier,
-  [5836] = 3,
+  [5842] = 3,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-    ACTIONS(608), 10,
+    ACTIONS(613), 10,
       anon_sym_ATimport,
       anon_sym_ATmedia,
       anon_sym_ATcharset,
@@ -14157,7 +14180,7 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_ATscope,
       anon_sym_ATcontainer,
       sym_at_keyword,
-    ACTIONS(606), 15,
+    ACTIONS(611), 15,
       sym__pseudo_class_selector_colon,
       anon_sym_RBRACE,
       sym_nesting_selector,
@@ -14173,11 +14196,11 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_SQUOTE,
       anon_sym_DQUOTE,
       sym_identifier,
-  [5870] = 3,
+  [5876] = 3,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-    ACTIONS(771), 10,
+    ACTIONS(776), 10,
       anon_sym_ATimport,
       anon_sym_ATmedia,
       anon_sym_ATcharset,
@@ -14188,7 +14211,7 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_ATscope,
       anon_sym_ATcontainer,
       sym_at_keyword,
-    ACTIONS(773), 15,
+    ACTIONS(778), 15,
       sym__pseudo_class_selector_colon,
       anon_sym_RBRACE,
       sym_nesting_selector,
@@ -14204,11 +14227,11 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_SQUOTE,
       anon_sym_DQUOTE,
       sym_identifier,
-  [5904] = 3,
+  [5910] = 3,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-    ACTIONS(600), 10,
+    ACTIONS(605), 10,
       anon_sym_ATimport,
       anon_sym_ATmedia,
       anon_sym_ATcharset,
@@ -14219,7 +14242,7 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_ATscope,
       anon_sym_ATcontainer,
       sym_at_keyword,
-    ACTIONS(598), 15,
+    ACTIONS(603), 15,
       sym__pseudo_class_selector_colon,
       anon_sym_RBRACE,
       sym_nesting_selector,
@@ -14235,11 +14258,11 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_SQUOTE,
       anon_sym_DQUOTE,
       sym_identifier,
-  [5938] = 3,
+  [5944] = 3,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-    ACTIONS(655), 10,
+    ACTIONS(660), 10,
       anon_sym_ATimport,
       anon_sym_ATmedia,
       anon_sym_ATcharset,
@@ -14250,7 +14273,7 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_ATscope,
       anon_sym_ATcontainer,
       sym_at_keyword,
-    ACTIONS(653), 15,
+    ACTIONS(658), 15,
       sym__pseudo_class_selector_colon,
       anon_sym_RBRACE,
       sym_nesting_selector,
@@ -14266,11 +14289,11 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_SQUOTE,
       anon_sym_DQUOTE,
       sym_identifier,
-  [5972] = 3,
+  [5978] = 3,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-    ACTIONS(667), 10,
+    ACTIONS(672), 10,
       anon_sym_ATimport,
       anon_sym_ATmedia,
       anon_sym_ATcharset,
@@ -14281,7 +14304,7 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_ATscope,
       anon_sym_ATcontainer,
       sym_at_keyword,
-    ACTIONS(665), 15,
+    ACTIONS(670), 15,
       sym__pseudo_class_selector_colon,
       anon_sym_RBRACE,
       sym_nesting_selector,
@@ -14297,11 +14320,11 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_SQUOTE,
       anon_sym_DQUOTE,
       sym_identifier,
-  [6006] = 3,
+  [6012] = 3,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-    ACTIONS(737), 10,
+    ACTIONS(742), 10,
       anon_sym_ATimport,
       anon_sym_ATmedia,
       anon_sym_ATcharset,
@@ -14312,7 +14335,7 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_ATscope,
       anon_sym_ATcontainer,
       sym_at_keyword,
-    ACTIONS(735), 15,
+    ACTIONS(740), 15,
       sym__pseudo_class_selector_colon,
       anon_sym_RBRACE,
       sym_nesting_selector,
@@ -14328,11 +14351,11 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_SQUOTE,
       anon_sym_DQUOTE,
       sym_identifier,
-  [6040] = 3,
+  [6046] = 3,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-    ACTIONS(777), 10,
+    ACTIONS(782), 10,
       anon_sym_ATimport,
       anon_sym_ATmedia,
       anon_sym_ATcharset,
@@ -14343,7 +14366,7 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_ATscope,
       anon_sym_ATcontainer,
       sym_at_keyword,
-    ACTIONS(775), 15,
+    ACTIONS(780), 15,
       sym__pseudo_class_selector_colon,
       ts_builtin_sym_end,
       sym_nesting_selector,
@@ -14359,11 +14382,11 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_SQUOTE,
       anon_sym_DQUOTE,
       sym_identifier,
-  [6074] = 3,
+  [6080] = 3,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-    ACTIONS(753), 10,
+    ACTIONS(758), 10,
       anon_sym_ATimport,
       anon_sym_ATmedia,
       anon_sym_ATcharset,
@@ -14374,7 +14397,7 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_ATscope,
       anon_sym_ATcontainer,
       sym_at_keyword,
-    ACTIONS(751), 15,
+    ACTIONS(756), 15,
       sym__pseudo_class_selector_colon,
       anon_sym_RBRACE,
       sym_nesting_selector,
@@ -14390,11 +14413,11 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_SQUOTE,
       anon_sym_DQUOTE,
       sym_identifier,
-  [6108] = 3,
+  [6114] = 3,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-    ACTIONS(779), 10,
+    ACTIONS(784), 10,
       anon_sym_ATimport,
       anon_sym_ATmedia,
       anon_sym_ATcharset,
@@ -14405,7 +14428,7 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_ATscope,
       anon_sym_ATcontainer,
       sym_at_keyword,
-    ACTIONS(781), 15,
+    ACTIONS(786), 15,
       sym__pseudo_class_selector_colon,
       anon_sym_RBRACE,
       sym_nesting_selector,
@@ -14421,11 +14444,11 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_SQUOTE,
       anon_sym_DQUOTE,
       sym_identifier,
-  [6142] = 3,
+  [6148] = 3,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-    ACTIONS(783), 10,
+    ACTIONS(788), 10,
       anon_sym_ATimport,
       anon_sym_ATmedia,
       anon_sym_ATcharset,
@@ -14436,7 +14459,7 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_ATscope,
       anon_sym_ATcontainer,
       sym_at_keyword,
-    ACTIONS(785), 15,
+    ACTIONS(790), 15,
       sym__pseudo_class_selector_colon,
       anon_sym_RBRACE,
       sym_nesting_selector,
@@ -14452,11 +14475,11 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_SQUOTE,
       anon_sym_DQUOTE,
       sym_identifier,
-  [6176] = 3,
+  [6182] = 3,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-    ACTIONS(787), 10,
+    ACTIONS(792), 10,
       anon_sym_ATimport,
       anon_sym_ATmedia,
       anon_sym_ATcharset,
@@ -14467,7 +14490,7 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_ATscope,
       anon_sym_ATcontainer,
       sym_at_keyword,
-    ACTIONS(789), 15,
+    ACTIONS(794), 15,
       sym__pseudo_class_selector_colon,
       anon_sym_RBRACE,
       sym_nesting_selector,
@@ -14483,11 +14506,11 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_SQUOTE,
       anon_sym_DQUOTE,
       sym_identifier,
-  [6210] = 3,
+  [6216] = 3,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-    ACTIONS(779), 10,
+    ACTIONS(784), 10,
       anon_sym_ATimport,
       anon_sym_ATmedia,
       anon_sym_ATcharset,
@@ -14498,7 +14521,7 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_ATscope,
       anon_sym_ATcontainer,
       sym_at_keyword,
-    ACTIONS(781), 15,
+    ACTIONS(786), 15,
       sym__pseudo_class_selector_colon,
       ts_builtin_sym_end,
       sym_nesting_selector,
@@ -14514,11 +14537,11 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_SQUOTE,
       anon_sym_DQUOTE,
       sym_identifier,
-  [6244] = 3,
+  [6250] = 3,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-    ACTIONS(791), 10,
+    ACTIONS(796), 10,
       anon_sym_ATimport,
       anon_sym_ATmedia,
       anon_sym_ATcharset,
@@ -14529,7 +14552,7 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_ATscope,
       anon_sym_ATcontainer,
       sym_at_keyword,
-    ACTIONS(793), 15,
+    ACTIONS(798), 15,
       sym__pseudo_class_selector_colon,
       anon_sym_RBRACE,
       sym_nesting_selector,
@@ -14545,11 +14568,11 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_SQUOTE,
       anon_sym_DQUOTE,
       sym_identifier,
-  [6278] = 3,
+  [6284] = 3,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-    ACTIONS(795), 10,
+    ACTIONS(800), 10,
       anon_sym_ATimport,
       anon_sym_ATmedia,
       anon_sym_ATcharset,
@@ -14560,7 +14583,7 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_ATscope,
       anon_sym_ATcontainer,
       sym_at_keyword,
-    ACTIONS(797), 15,
+    ACTIONS(802), 15,
       sym__pseudo_class_selector_colon,
       anon_sym_RBRACE,
       sym_nesting_selector,
@@ -14576,11 +14599,11 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_SQUOTE,
       anon_sym_DQUOTE,
       sym_identifier,
-  [6312] = 3,
+  [6318] = 3,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-    ACTIONS(777), 10,
+    ACTIONS(782), 10,
       anon_sym_ATimport,
       anon_sym_ATmedia,
       anon_sym_ATcharset,
@@ -14591,7 +14614,7 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_ATscope,
       anon_sym_ATcontainer,
       sym_at_keyword,
-    ACTIONS(775), 15,
+    ACTIONS(780), 15,
       sym__pseudo_class_selector_colon,
       anon_sym_RBRACE,
       sym_nesting_selector,
@@ -14607,11 +14630,11 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_SQUOTE,
       anon_sym_DQUOTE,
       sym_identifier,
-  [6346] = 3,
+  [6352] = 3,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-    ACTIONS(584), 10,
+    ACTIONS(589), 10,
       anon_sym_ATimport,
       anon_sym_ATmedia,
       anon_sym_ATcharset,
@@ -14622,7 +14645,7 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_ATscope,
       anon_sym_ATcontainer,
       sym_at_keyword,
-    ACTIONS(582), 15,
+    ACTIONS(587), 15,
       sym__pseudo_class_selector_colon,
       anon_sym_RBRACE,
       sym_nesting_selector,
@@ -14638,11 +14661,11 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_SQUOTE,
       anon_sym_DQUOTE,
       sym_identifier,
-  [6380] = 3,
+  [6386] = 3,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-    ACTIONS(588), 10,
+    ACTIONS(593), 10,
       anon_sym_ATimport,
       anon_sym_ATmedia,
       anon_sym_ATcharset,
@@ -14653,7 +14676,7 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_ATscope,
       anon_sym_ATcontainer,
       sym_at_keyword,
-    ACTIONS(586), 15,
+    ACTIONS(591), 15,
       sym__pseudo_class_selector_colon,
       anon_sym_RBRACE,
       sym_nesting_selector,
@@ -14669,11 +14692,11 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_SQUOTE,
       anon_sym_DQUOTE,
       sym_identifier,
-  [6414] = 3,
+  [6420] = 3,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-    ACTIONS(596), 10,
+    ACTIONS(601), 10,
       anon_sym_ATimport,
       anon_sym_ATmedia,
       anon_sym_ATcharset,
@@ -14684,7 +14707,7 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_ATscope,
       anon_sym_ATcontainer,
       sym_at_keyword,
-    ACTIONS(594), 15,
+    ACTIONS(599), 15,
       sym__pseudo_class_selector_colon,
       anon_sym_RBRACE,
       sym_nesting_selector,
@@ -14700,11 +14723,11 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_SQUOTE,
       anon_sym_DQUOTE,
       sym_identifier,
-  [6448] = 3,
+  [6454] = 3,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-    ACTIONS(647), 10,
+    ACTIONS(652), 10,
       anon_sym_ATimport,
       anon_sym_ATmedia,
       anon_sym_ATcharset,
@@ -14715,7 +14738,7 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_ATscope,
       anon_sym_ATcontainer,
       sym_at_keyword,
-    ACTIONS(645), 15,
+    ACTIONS(650), 15,
       sym__pseudo_class_selector_colon,
       anon_sym_RBRACE,
       sym_nesting_selector,
@@ -14731,11 +14754,11 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_SQUOTE,
       anon_sym_DQUOTE,
       sym_identifier,
-  [6482] = 3,
+  [6488] = 3,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-    ACTIONS(651), 10,
+    ACTIONS(656), 10,
       anon_sym_ATimport,
       anon_sym_ATmedia,
       anon_sym_ATcharset,
@@ -14746,7 +14769,7 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_ATscope,
       anon_sym_ATcontainer,
       sym_at_keyword,
-    ACTIONS(649), 15,
+    ACTIONS(654), 15,
       sym__pseudo_class_selector_colon,
       anon_sym_RBRACE,
       sym_nesting_selector,
@@ -14762,11 +14785,11 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_SQUOTE,
       anon_sym_DQUOTE,
       sym_identifier,
-  [6516] = 3,
+  [6522] = 3,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-    ACTIONS(671), 10,
+    ACTIONS(676), 10,
       anon_sym_ATimport,
       anon_sym_ATmedia,
       anon_sym_ATcharset,
@@ -14777,7 +14800,7 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_ATscope,
       anon_sym_ATcontainer,
       sym_at_keyword,
-    ACTIONS(669), 15,
+    ACTIONS(674), 15,
       sym__pseudo_class_selector_colon,
       anon_sym_RBRACE,
       sym_nesting_selector,
@@ -14793,11 +14816,11 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_SQUOTE,
       anon_sym_DQUOTE,
       sym_identifier,
-  [6550] = 3,
+  [6556] = 3,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-    ACTIONS(675), 10,
+    ACTIONS(680), 10,
       anon_sym_ATimport,
       anon_sym_ATmedia,
       anon_sym_ATcharset,
@@ -14808,7 +14831,7 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_ATscope,
       anon_sym_ATcontainer,
       sym_at_keyword,
-    ACTIONS(673), 15,
+    ACTIONS(678), 15,
       sym__pseudo_class_selector_colon,
       anon_sym_RBRACE,
       sym_nesting_selector,
@@ -14824,11 +14847,11 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_SQUOTE,
       anon_sym_DQUOTE,
       sym_identifier,
-  [6584] = 3,
+  [6590] = 3,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-    ACTIONS(679), 10,
+    ACTIONS(684), 10,
       anon_sym_ATimport,
       anon_sym_ATmedia,
       anon_sym_ATcharset,
@@ -14839,7 +14862,7 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_ATscope,
       anon_sym_ATcontainer,
       sym_at_keyword,
-    ACTIONS(677), 15,
+    ACTIONS(682), 15,
       sym__pseudo_class_selector_colon,
       anon_sym_RBRACE,
       sym_nesting_selector,
@@ -14855,11 +14878,11 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_SQUOTE,
       anon_sym_DQUOTE,
       sym_identifier,
-  [6618] = 3,
+  [6624] = 3,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-    ACTIONS(723), 10,
+    ACTIONS(728), 10,
       anon_sym_ATimport,
       anon_sym_ATmedia,
       anon_sym_ATcharset,
@@ -14870,7 +14893,7 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_ATscope,
       anon_sym_ATcontainer,
       sym_at_keyword,
-    ACTIONS(721), 15,
+    ACTIONS(726), 15,
       sym__pseudo_class_selector_colon,
       anon_sym_RBRACE,
       sym_nesting_selector,
@@ -14886,11 +14909,11 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_SQUOTE,
       anon_sym_DQUOTE,
       sym_identifier,
-  [6652] = 3,
+  [6658] = 3,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-    ACTIONS(576), 10,
+    ACTIONS(581), 10,
       anon_sym_ATimport,
       anon_sym_ATmedia,
       anon_sym_ATcharset,
@@ -14901,7 +14924,7 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_ATscope,
       anon_sym_ATcontainer,
       sym_at_keyword,
-    ACTIONS(574), 15,
+    ACTIONS(579), 15,
       sym__pseudo_class_selector_colon,
       anon_sym_RBRACE,
       sym_nesting_selector,
@@ -14917,11 +14940,11 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_SQUOTE,
       anon_sym_DQUOTE,
       sym_identifier,
-  [6686] = 3,
+  [6692] = 3,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-    ACTIONS(745), 10,
+    ACTIONS(750), 10,
       anon_sym_ATimport,
       anon_sym_ATmedia,
       anon_sym_ATcharset,
@@ -14932,7 +14955,7 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_ATscope,
       anon_sym_ATcontainer,
       sym_at_keyword,
-    ACTIONS(743), 15,
+    ACTIONS(748), 15,
       sym__pseudo_class_selector_colon,
       anon_sym_RBRACE,
       sym_nesting_selector,
@@ -14948,11 +14971,11 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_SQUOTE,
       anon_sym_DQUOTE,
       sym_identifier,
-  [6720] = 3,
+  [6726] = 3,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-    ACTIONS(749), 10,
+    ACTIONS(754), 10,
       anon_sym_ATimport,
       anon_sym_ATmedia,
       anon_sym_ATcharset,
@@ -14963,7 +14986,7 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_ATscope,
       anon_sym_ATcontainer,
       sym_at_keyword,
-    ACTIONS(747), 15,
+    ACTIONS(752), 15,
       sym__pseudo_class_selector_colon,
       anon_sym_RBRACE,
       sym_nesting_selector,
@@ -14979,11 +15002,11 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_SQUOTE,
       anon_sym_DQUOTE,
       sym_identifier,
-  [6754] = 3,
+  [6760] = 3,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-    ACTIONS(757), 10,
+    ACTIONS(762), 10,
       anon_sym_ATimport,
       anon_sym_ATmedia,
       anon_sym_ATcharset,
@@ -14994,7 +15017,7 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_ATscope,
       anon_sym_ATcontainer,
       sym_at_keyword,
-    ACTIONS(755), 15,
+    ACTIONS(760), 15,
       sym__pseudo_class_selector_colon,
       anon_sym_RBRACE,
       sym_nesting_selector,
@@ -15010,11 +15033,11 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_SQUOTE,
       anon_sym_DQUOTE,
       sym_identifier,
-  [6788] = 3,
+  [6794] = 3,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-    ACTIONS(761), 10,
+    ACTIONS(766), 10,
       anon_sym_ATimport,
       anon_sym_ATmedia,
       anon_sym_ATcharset,
@@ -15025,7 +15048,7 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_ATscope,
       anon_sym_ATcontainer,
       sym_at_keyword,
-    ACTIONS(759), 15,
+    ACTIONS(764), 15,
       sym__pseudo_class_selector_colon,
       anon_sym_RBRACE,
       sym_nesting_selector,
@@ -15041,11 +15064,11 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_SQUOTE,
       anon_sym_DQUOTE,
       sym_identifier,
-  [6822] = 3,
+  [6828] = 3,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-    ACTIONS(765), 10,
+    ACTIONS(770), 10,
       anon_sym_ATimport,
       anon_sym_ATmedia,
       anon_sym_ATcharset,
@@ -15056,7 +15079,7 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_ATscope,
       anon_sym_ATcontainer,
       sym_at_keyword,
-    ACTIONS(763), 15,
+    ACTIONS(768), 15,
       sym__pseudo_class_selector_colon,
       anon_sym_RBRACE,
       sym_nesting_selector,
@@ -15072,11 +15095,11 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_SQUOTE,
       anon_sym_DQUOTE,
       sym_identifier,
-  [6856] = 3,
+  [6862] = 3,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-    ACTIONS(769), 10,
+    ACTIONS(774), 10,
       anon_sym_ATimport,
       anon_sym_ATmedia,
       anon_sym_ATcharset,
@@ -15087,7 +15110,7 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_ATscope,
       anon_sym_ATcontainer,
       sym_at_keyword,
-    ACTIONS(767), 15,
+    ACTIONS(772), 15,
       sym__pseudo_class_selector_colon,
       anon_sym_RBRACE,
       sym_nesting_selector,
@@ -15103,12 +15126,12 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_SQUOTE,
       anon_sym_DQUOTE,
       sym_identifier,
-  [6890] = 4,
+  [6896] = 4,
     ACTIONS(3), 1,
       sym_js_comment,
     ACTIONS(5), 1,
       sym_comment,
-    ACTIONS(801), 10,
+    ACTIONS(806), 10,
       anon_sym_DOT,
       anon_sym_PLUS,
       anon_sym_SLASH,
@@ -15119,7 +15142,7 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_DASH,
       sym_identifier,
       sym_plain_value,
-    ACTIONS(799), 15,
+    ACTIONS(804), 15,
       sym__descendant_operator,
       sym__pseudo_class_selector_colon,
       anon_sym_COMMA,
@@ -15135,12 +15158,12 @@ static const uint16_t ts_small_parse_table[] = {
       sym_important,
       anon_sym_SQUOTE,
       anon_sym_DQUOTE,
-  [6926] = 4,
+  [6932] = 4,
     ACTIONS(3), 1,
       sym_js_comment,
     ACTIONS(5), 1,
       sym_comment,
-    ACTIONS(805), 10,
+    ACTIONS(810), 10,
       anon_sym_DOT,
       anon_sym_PLUS,
       anon_sym_SLASH,
@@ -15151,7 +15174,7 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_DASH,
       sym_identifier,
       sym_plain_value,
-    ACTIONS(803), 15,
+    ACTIONS(808), 15,
       sym__descendant_operator,
       sym__pseudo_class_selector_colon,
       anon_sym_COMMA,
@@ -15167,11 +15190,11 @@ static const uint16_t ts_small_parse_table[] = {
       sym_important,
       anon_sym_SQUOTE,
       anon_sym_DQUOTE,
-  [6962] = 3,
+  [6968] = 3,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-    ACTIONS(809), 10,
+    ACTIONS(814), 10,
       anon_sym_ATimport,
       anon_sym_ATmedia,
       anon_sym_ATcharset,
@@ -15182,7 +15205,7 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_ATscope,
       anon_sym_ATcontainer,
       sym_at_keyword,
-    ACTIONS(807), 15,
+    ACTIONS(812), 15,
       sym__pseudo_class_selector_colon,
       ts_builtin_sym_end,
       sym_nesting_selector,
@@ -15198,11 +15221,11 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_SQUOTE,
       anon_sym_DQUOTE,
       sym_identifier,
-  [6996] = 3,
+  [7002] = 3,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-    ACTIONS(783), 10,
+    ACTIONS(788), 10,
       anon_sym_ATimport,
       anon_sym_ATmedia,
       anon_sym_ATcharset,
@@ -15213,7 +15236,7 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_ATscope,
       anon_sym_ATcontainer,
       sym_at_keyword,
-    ACTIONS(785), 15,
+    ACTIONS(790), 15,
       sym__pseudo_class_selector_colon,
       ts_builtin_sym_end,
       sym_nesting_selector,
@@ -15229,11 +15252,11 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_SQUOTE,
       anon_sym_DQUOTE,
       sym_identifier,
-  [7030] = 3,
+  [7036] = 3,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-    ACTIONS(771), 10,
+    ACTIONS(776), 10,
       anon_sym_ATimport,
       anon_sym_ATmedia,
       anon_sym_ATcharset,
@@ -15244,7 +15267,7 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_ATscope,
       anon_sym_ATcontainer,
       sym_at_keyword,
-    ACTIONS(773), 15,
+    ACTIONS(778), 15,
       sym__pseudo_class_selector_colon,
       ts_builtin_sym_end,
       sym_nesting_selector,
@@ -15260,29 +15283,29 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_SQUOTE,
       anon_sym_DQUOTE,
       sym_identifier,
-  [7064] = 12,
-    ACTIONS(335), 1,
+  [7070] = 12,
+    ACTIONS(337), 1,
       anon_sym_LPAREN2,
-    ACTIONS(343), 1,
-      anon_sym_selector,
     ACTIONS(345), 1,
-      anon_sym_SQUOTE,
+      anon_sym_selector,
     ACTIONS(347), 1,
-      anon_sym_DQUOTE,
+      anon_sym_SQUOTE,
     ACTIONS(349), 1,
-      sym__url_keyword,
+      anon_sym_DQUOTE,
     ACTIONS(351), 1,
+      sym__url_keyword,
+    ACTIONS(353), 1,
       sym_identifier,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-    ACTIONS(339), 2,
+    ACTIONS(341), 2,
       anon_sym_not,
       anon_sym_only,
-    ACTIONS(341), 2,
+    ACTIONS(343), 2,
       anon_sym_style,
       anon_sym_scroll_DASHstate,
-    ACTIONS(811), 2,
+    ACTIONS(816), 2,
       sym__dotted_name,
       sym_page_selector,
     STATE(23), 3,
@@ -15300,11 +15323,11 @@ static const uint16_t ts_small_parse_table[] = {
       sym_selector_query,
       sym_call_expression,
       sym__url,
-  [7116] = 3,
+  [7122] = 3,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-    ACTIONS(815), 10,
+    ACTIONS(820), 10,
       anon_sym_ATimport,
       anon_sym_ATmedia,
       anon_sym_ATcharset,
@@ -15315,7 +15338,7 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_ATscope,
       anon_sym_ATcontainer,
       sym_at_keyword,
-    ACTIONS(813), 15,
+    ACTIONS(818), 15,
       sym__pseudo_class_selector_colon,
       ts_builtin_sym_end,
       sym_nesting_selector,
@@ -15331,11 +15354,11 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_SQUOTE,
       anon_sym_DQUOTE,
       sym_identifier,
-  [7150] = 3,
+  [7156] = 3,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-    ACTIONS(795), 10,
+    ACTIONS(800), 10,
       anon_sym_ATimport,
       anon_sym_ATmedia,
       anon_sym_ATcharset,
@@ -15346,7 +15369,7 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_ATscope,
       anon_sym_ATcontainer,
       sym_at_keyword,
-    ACTIONS(797), 15,
+    ACTIONS(802), 15,
       sym__pseudo_class_selector_colon,
       ts_builtin_sym_end,
       sym_nesting_selector,
@@ -15362,21 +15385,21 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_SQUOTE,
       anon_sym_DQUOTE,
       sym_identifier,
-  [7184] = 6,
+  [7190] = 6,
     ACTIONS(3), 1,
       sym_js_comment,
     ACTIONS(5), 1,
       sym_comment,
-    ACTIONS(821), 2,
+    ACTIONS(826), 2,
       anon_sym_DOT,
       anon_sym_PLUS,
-    ACTIONS(819), 5,
+    ACTIONS(824), 5,
       anon_sym_LPAREN2,
       anon_sym_STAR,
       sym_important,
       anon_sym_SQUOTE,
       anon_sym_DQUOTE,
-    ACTIONS(823), 8,
+    ACTIONS(828), 8,
       anon_sym_SLASH,
       aux_sym_integer_value_token1,
       aux_sym_float_value_token1,
@@ -15385,7 +15408,7 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_DASH,
       sym_identifier,
       sym_plain_value,
-    ACTIONS(817), 10,
+    ACTIONS(822), 10,
       sym__descendant_operator,
       sym__pseudo_class_selector_colon,
       anon_sym_COMMA,
@@ -15396,7 +15419,7 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_GT,
       anon_sym_TILDE,
       anon_sym_PIPE,
-  [7224] = 18,
+  [7230] = 18,
     ACTIONS(3), 1,
       sym_js_comment,
     ACTIONS(5), 1,
@@ -15413,19 +15436,19 @@ static const uint16_t ts_small_parse_table[] = {
       sym__url_keyword,
     ACTIONS(259), 1,
       sym_plain_value,
-    ACTIONS(361), 1,
+    ACTIONS(363), 1,
       anon_sym_POUND,
-    ACTIONS(367), 1,
-      anon_sym_SQUOTE,
     ACTIONS(369), 1,
-      anon_sym_DQUOTE,
+      anon_sym_SQUOTE,
     ACTIONS(371), 1,
-      anon_sym_LBRACK2,
+      anon_sym_DQUOTE,
     ACTIONS(373), 1,
+      anon_sym_LBRACK2,
+    ACTIONS(375), 1,
       sym_identifier,
-    ACTIONS(590), 1,
+    ACTIONS(595), 1,
       anon_sym_COMMA,
-    ACTIONS(825), 1,
+    ACTIONS(830), 1,
       anon_sym_RPAREN,
     STATE(74), 1,
       aux_sym_pseudo_class_arguments_repeat1,
@@ -15442,11 +15465,11 @@ static const uint16_t ts_small_parse_table[] = {
       sym_call_expression,
       sym__url,
       sym_binary_expression,
-  [7288] = 3,
+  [7294] = 3,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-    ACTIONS(787), 10,
+    ACTIONS(792), 10,
       anon_sym_ATimport,
       anon_sym_ATmedia,
       anon_sym_ATcharset,
@@ -15457,7 +15480,7 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_ATscope,
       anon_sym_ATcontainer,
       sym_at_keyword,
-    ACTIONS(789), 15,
+    ACTIONS(794), 15,
       sym__pseudo_class_selector_colon,
       ts_builtin_sym_end,
       sym_nesting_selector,
@@ -15473,11 +15496,11 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_SQUOTE,
       anon_sym_DQUOTE,
       sym_identifier,
-  [7322] = 3,
+  [7328] = 3,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-    ACTIONS(791), 10,
+    ACTIONS(796), 10,
       anon_sym_ATimport,
       anon_sym_ATmedia,
       anon_sym_ATcharset,
@@ -15488,7 +15511,7 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_ATscope,
       anon_sym_ATcontainer,
       sym_at_keyword,
-    ACTIONS(793), 15,
+    ACTIONS(798), 15,
       sym__pseudo_class_selector_colon,
       ts_builtin_sym_end,
       sym_nesting_selector,
@@ -15504,11 +15527,11 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_SQUOTE,
       anon_sym_DQUOTE,
       sym_identifier,
-  [7356] = 3,
+  [7362] = 3,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-    ACTIONS(741), 10,
+    ACTIONS(746), 10,
       anon_sym_ATimport,
       anon_sym_ATmedia,
       anon_sym_ATcharset,
@@ -15519,7 +15542,7 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_ATscope,
       anon_sym_ATcontainer,
       sym_at_keyword,
-    ACTIONS(739), 15,
+    ACTIONS(744), 15,
       sym__pseudo_class_selector_colon,
       anon_sym_RBRACE,
       sym_nesting_selector,
@@ -15535,19 +15558,19 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_SQUOTE,
       anon_sym_DQUOTE,
       sym_identifier,
-  [7390] = 5,
+  [7396] = 5,
     STATE(149), 1,
       aux_sym_class_name_repeat1,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-    ACTIONS(829), 2,
+    ACTIONS(834), 2,
       anon_sym_TILDE,
       anon_sym_PIPE,
-    ACTIONS(831), 2,
+    ACTIONS(836), 2,
       sym_escape_sequence,
       aux_sym_class_name_token1,
-    ACTIONS(827), 19,
+    ACTIONS(832), 19,
       sym__descendant_operator,
       sym__pseudo_class_selector_colon,
       anon_sym_COMMA,
@@ -15567,7 +15590,7 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_RBRACK,
       anon_sym_GT,
       anon_sym_PLUS,
-  [7427] = 17,
+  [7433] = 17,
     ACTIONS(3), 1,
       sym_js_comment,
     ACTIONS(5), 1,
@@ -15580,23 +15603,23 @@ static const uint16_t ts_small_parse_table[] = {
       aux_sym_float_value_token1,
     ACTIONS(255), 1,
       sym__url_keyword,
-    ACTIONS(353), 1,
+    ACTIONS(355), 1,
       anon_sym_COMMA,
-    ACTIONS(361), 1,
+    ACTIONS(363), 1,
       anon_sym_POUND,
-    ACTIONS(367), 1,
-      anon_sym_SQUOTE,
     ACTIONS(369), 1,
-      anon_sym_DQUOTE,
+      anon_sym_SQUOTE,
     ACTIONS(371), 1,
-      anon_sym_LBRACK2,
+      anon_sym_DQUOTE,
     ACTIONS(373), 1,
-      sym_identifier,
+      anon_sym_LBRACK2,
     ACTIONS(375), 1,
+      sym_identifier,
+    ACTIONS(377), 1,
       sym_plain_value,
-    ACTIONS(725), 1,
+    ACTIONS(730), 1,
       anon_sym_SEMI,
-    ACTIONS(833), 1,
+    ACTIONS(838), 1,
       sym_important,
     STATE(84), 1,
       aux_sym_declaration_repeat1,
@@ -15611,16 +15634,16 @@ static const uint16_t ts_small_parse_table[] = {
       sym_call_expression,
       sym__url,
       sym_binary_expression,
-  [7488] = 12,
+  [7494] = 12,
     ACTIONS(285), 1,
       anon_sym_selector,
-    ACTIONS(476), 1,
-      sym__url_keyword,
     ACTIONS(478), 1,
+      sym__url_keyword,
+    ACTIONS(480), 1,
       sym_identifier,
-    ACTIONS(837), 1,
+    ACTIONS(842), 1,
       anon_sym_LPAREN,
-    ACTIONS(839), 1,
+    ACTIONS(844), 1,
       anon_sym_LPAREN2,
     STATE(346), 1,
       sym_arguments,
@@ -15633,10 +15656,10 @@ static const uint16_t ts_small_parse_table[] = {
     ACTIONS(283), 2,
       anon_sym_style,
       anon_sym_scroll_DASHstate,
-    ACTIONS(835), 2,
+    ACTIONS(840), 2,
       anon_sym_COMMA,
       anon_sym_LBRACE,
-    ACTIONS(841), 2,
+    ACTIONS(846), 2,
       anon_sym_and,
       anon_sym_or,
     STATE(481), 10,
@@ -15650,19 +15673,19 @@ static const uint16_t ts_small_parse_table[] = {
       sym_selector_query,
       sym_call_expression,
       sym__url,
-  [7539] = 5,
+  [7545] = 5,
     STATE(142), 1,
       aux_sym_class_name_repeat1,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-    ACTIONS(845), 2,
+    ACTIONS(850), 2,
       anon_sym_TILDE,
       anon_sym_PIPE,
-    ACTIONS(847), 2,
+    ACTIONS(852), 2,
       sym_escape_sequence,
       aux_sym_class_name_token1,
-    ACTIONS(843), 19,
+    ACTIONS(848), 19,
       sym__descendant_operator,
       sym__pseudo_class_selector_colon,
       anon_sym_COMMA,
@@ -15682,7 +15705,7 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_RBRACK,
       anon_sym_GT,
       anon_sym_PLUS,
-  [7576] = 16,
+  [7582] = 16,
     ACTIONS(3), 1,
       sym_js_comment,
     ACTIONS(5), 1,
@@ -15699,19 +15722,19 @@ static const uint16_t ts_small_parse_table[] = {
       sym__url_keyword,
     ACTIONS(259), 1,
       sym_plain_value,
-    ACTIONS(361), 1,
+    ACTIONS(363), 1,
       anon_sym_POUND,
-    ACTIONS(367), 1,
-      anon_sym_SQUOTE,
     ACTIONS(369), 1,
-      anon_sym_DQUOTE,
+      anon_sym_SQUOTE,
     ACTIONS(371), 1,
-      anon_sym_LBRACK2,
+      anon_sym_DQUOTE,
     ACTIONS(373), 1,
+      anon_sym_LBRACK2,
+    ACTIONS(375), 1,
       sym_identifier,
     STATE(74), 1,
       aux_sym_pseudo_class_arguments_repeat1,
-    ACTIONS(849), 2,
+    ACTIONS(854), 2,
       anon_sym_COMMA,
       anon_sym_RPAREN,
     STATE(291), 10,
@@ -15725,7 +15748,7 @@ static const uint16_t ts_small_parse_table[] = {
       sym_call_expression,
       sym__url,
       sym_binary_expression,
-  [7635] = 17,
+  [7641] = 17,
     ACTIONS(3), 1,
       sym_js_comment,
     ACTIONS(5), 1,
@@ -15738,23 +15761,23 @@ static const uint16_t ts_small_parse_table[] = {
       aux_sym_float_value_token1,
     ACTIONS(255), 1,
       sym__url_keyword,
-    ACTIONS(353), 1,
+    ACTIONS(355), 1,
       anon_sym_COMMA,
-    ACTIONS(361), 1,
+    ACTIONS(363), 1,
       anon_sym_POUND,
-    ACTIONS(367), 1,
-      anon_sym_SQUOTE,
     ACTIONS(369), 1,
-      anon_sym_DQUOTE,
+      anon_sym_SQUOTE,
     ACTIONS(371), 1,
-      anon_sym_LBRACK2,
+      anon_sym_DQUOTE,
     ACTIONS(373), 1,
-      sym_identifier,
+      anon_sym_LBRACK2,
     ACTIONS(375), 1,
+      sym_identifier,
+    ACTIONS(377), 1,
       sym_plain_value,
-    ACTIONS(851), 1,
+    ACTIONS(856), 1,
       anon_sym_SEMI,
-    ACTIONS(853), 1,
+    ACTIONS(858), 1,
       sym_important,
     STATE(84), 1,
       aux_sym_declaration_repeat1,
@@ -15769,33 +15792,33 @@ static const uint16_t ts_small_parse_table[] = {
       sym_call_expression,
       sym__url,
       sym_binary_expression,
-  [7696] = 8,
+  [7702] = 8,
     ACTIONS(3), 1,
       sym_js_comment,
     ACTIONS(5), 1,
       sym_comment,
-    ACTIONS(857), 1,
+    ACTIONS(862), 1,
       anon_sym_LPAREN,
     STATE(177), 1,
       sym_arguments,
-    ACTIONS(841), 2,
+    ACTIONS(846), 2,
       anon_sym_and,
       anon_sym_or,
-    ACTIONS(855), 3,
+    ACTIONS(860), 3,
       anon_sym_COMMA,
       anon_sym_SEMI,
       anon_sym_LBRACE,
-    ACTIONS(438), 6,
+    ACTIONS(440), 7,
       sym__dotted_name,
       anon_sym_STAR,
       anon_sym_POUND,
+      sym_important,
       anon_sym_SQUOTE,
       anon_sym_DQUOTE,
       anon_sym_LBRACK2,
-    ACTIONS(436), 11,
+    ACTIONS(438), 10,
       anon_sym_LPAREN2,
       anon_sym_PLUS,
-      sym_important,
       anon_sym_SLASH,
       aux_sym_integer_value_token1,
       aux_sym_float_value_token1,
@@ -15804,19 +15827,19 @@ static const uint16_t ts_small_parse_table[] = {
       sym_identifier,
       sym_plain_value,
       sym_important_value,
-  [7739] = 5,
+  [7745] = 5,
     STATE(149), 1,
       aux_sym_class_name_repeat1,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-    ACTIONS(861), 2,
+    ACTIONS(866), 2,
       anon_sym_TILDE,
       anon_sym_PIPE,
-    ACTIONS(863), 2,
+    ACTIONS(868), 2,
       sym_escape_sequence,
       aux_sym_class_name_token1,
-    ACTIONS(859), 19,
+    ACTIONS(864), 19,
       sym__descendant_operator,
       sym__pseudo_class_selector_colon,
       anon_sym_COMMA,
@@ -15836,20 +15859,20 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_RBRACK,
       anon_sym_GT,
       anon_sym_PLUS,
-  [7776] = 13,
+  [7782] = 13,
     ACTIONS(285), 1,
       anon_sym_selector,
-    ACTIONS(468), 1,
+    ACTIONS(470), 1,
       anon_sym_supports,
-    ACTIONS(476), 1,
-      sym__url_keyword,
     ACTIONS(478), 1,
+      sym__url_keyword,
+    ACTIONS(480), 1,
       sym_identifier,
-    ACTIONS(839), 1,
+    ACTIONS(844), 1,
       anon_sym_LPAREN2,
-    ACTIONS(866), 1,
+    ACTIONS(871), 1,
       anon_sym_SEMI,
-    ACTIONS(868), 1,
+    ACTIONS(873), 1,
       anon_sym_LPAREN,
     STATE(257), 1,
       sym_supports_query,
@@ -15875,7 +15898,7 @@ static const uint16_t ts_small_parse_table[] = {
       sym_selector_query,
       sym_call_expression,
       sym__url,
-  [7828] = 16,
+  [7834] = 16,
     ACTIONS(3), 1,
       sym_js_comment,
     ACTIONS(5), 1,
@@ -15892,17 +15915,17 @@ static const uint16_t ts_small_parse_table[] = {
       sym__url_keyword,
     ACTIONS(259), 1,
       sym_plain_value,
-    ACTIONS(361), 1,
+    ACTIONS(363), 1,
       anon_sym_POUND,
-    ACTIONS(367), 1,
-      anon_sym_SQUOTE,
     ACTIONS(369), 1,
-      anon_sym_DQUOTE,
+      anon_sym_SQUOTE,
     ACTIONS(371), 1,
-      anon_sym_LBRACK2,
+      anon_sym_DQUOTE,
     ACTIONS(373), 1,
+      anon_sym_LBRACK2,
+    ACTIONS(375), 1,
       sym_identifier,
-    ACTIONS(870), 1,
+    ACTIONS(875), 1,
       anon_sym_RPAREN,
     STATE(57), 1,
       aux_sym_pseudo_class_arguments_repeat1,
@@ -15917,7 +15940,7 @@ static const uint16_t ts_small_parse_table[] = {
       sym_call_expression,
       sym__url,
       sym_binary_expression,
-  [7886] = 16,
+  [7892] = 16,
     ACTIONS(3), 1,
       sym_js_comment,
     ACTIONS(5), 1,
@@ -15934,17 +15957,17 @@ static const uint16_t ts_small_parse_table[] = {
       sym__url_keyword,
     ACTIONS(259), 1,
       sym_plain_value,
-    ACTIONS(361), 1,
+    ACTIONS(363), 1,
       anon_sym_POUND,
-    ACTIONS(367), 1,
-      anon_sym_SQUOTE,
     ACTIONS(369), 1,
-      anon_sym_DQUOTE,
+      anon_sym_SQUOTE,
     ACTIONS(371), 1,
-      anon_sym_LBRACK2,
+      anon_sym_DQUOTE,
     ACTIONS(373), 1,
+      anon_sym_LBRACK2,
+    ACTIONS(375), 1,
       sym_identifier,
-    ACTIONS(872), 1,
+    ACTIONS(877), 1,
       anon_sym_RPAREN,
     STATE(56), 1,
       aux_sym_pseudo_class_arguments_repeat1,
@@ -15959,7 +15982,7 @@ static const uint16_t ts_small_parse_table[] = {
       sym_call_expression,
       sym__url,
       sym_binary_expression,
-  [7944] = 16,
+  [7950] = 16,
     ACTIONS(3), 1,
       sym_js_comment,
     ACTIONS(5), 1,
@@ -15976,17 +15999,17 @@ static const uint16_t ts_small_parse_table[] = {
       sym__url_keyword,
     ACTIONS(259), 1,
       sym_plain_value,
-    ACTIONS(361), 1,
+    ACTIONS(363), 1,
       anon_sym_POUND,
-    ACTIONS(367), 1,
-      anon_sym_SQUOTE,
     ACTIONS(369), 1,
-      anon_sym_DQUOTE,
+      anon_sym_SQUOTE,
     ACTIONS(371), 1,
-      anon_sym_LBRACK2,
+      anon_sym_DQUOTE,
     ACTIONS(373), 1,
+      anon_sym_LBRACK2,
+    ACTIONS(375), 1,
       sym_identifier,
-    ACTIONS(874), 1,
+    ACTIONS(879), 1,
       anon_sym_RPAREN,
     STATE(74), 1,
       aux_sym_pseudo_class_arguments_repeat1,
@@ -16001,12 +16024,12 @@ static const uint16_t ts_small_parse_table[] = {
       sym_call_expression,
       sym__url,
       sym_binary_expression,
-  [8002] = 4,
+  [8008] = 4,
     ACTIONS(3), 1,
       sym_js_comment,
     ACTIONS(5), 1,
       sym_comment,
-    ACTIONS(878), 10,
+    ACTIONS(883), 10,
       anon_sym_COMMA,
       anon_sym_SEMI,
       anon_sym_RPAREN,
@@ -16017,7 +16040,7 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_PLUS,
       anon_sym_LT_EQ,
       anon_sym_GT_EQ,
-    ACTIONS(876), 13,
+    ACTIONS(881), 13,
       anon_sym_layer,
       anon_sym_supports,
       anon_sym_not,
@@ -16031,7 +16054,7 @@ static const uint16_t ts_small_parse_table[] = {
       sym__url_keyword,
       anon_sym_DASH,
       sym_identifier,
-  [8036] = 16,
+  [8042] = 16,
     ACTIONS(3), 1,
       sym_js_comment,
     ACTIONS(5), 1,
@@ -16048,17 +16071,17 @@ static const uint16_t ts_small_parse_table[] = {
       sym__url_keyword,
     ACTIONS(259), 1,
       sym_plain_value,
-    ACTIONS(361), 1,
+    ACTIONS(363), 1,
       anon_sym_POUND,
-    ACTIONS(367), 1,
-      anon_sym_SQUOTE,
     ACTIONS(369), 1,
-      anon_sym_DQUOTE,
+      anon_sym_SQUOTE,
     ACTIONS(371), 1,
-      anon_sym_LBRACK2,
+      anon_sym_DQUOTE,
     ACTIONS(373), 1,
+      anon_sym_LBRACK2,
+    ACTIONS(375), 1,
       sym_identifier,
-    ACTIONS(880), 1,
+    ACTIONS(885), 1,
       anon_sym_RPAREN,
     STATE(60), 1,
       aux_sym_pseudo_class_arguments_repeat1,
@@ -16073,7 +16096,7 @@ static const uint16_t ts_small_parse_table[] = {
       sym_call_expression,
       sym__url,
       sym_binary_expression,
-  [8094] = 16,
+  [8100] = 16,
     ACTIONS(3), 1,
       sym_js_comment,
     ACTIONS(5), 1,
@@ -16090,17 +16113,17 @@ static const uint16_t ts_small_parse_table[] = {
       sym__url_keyword,
     ACTIONS(259), 1,
       sym_plain_value,
-    ACTIONS(361), 1,
+    ACTIONS(363), 1,
       anon_sym_POUND,
-    ACTIONS(367), 1,
-      anon_sym_SQUOTE,
     ACTIONS(369), 1,
-      anon_sym_DQUOTE,
+      anon_sym_SQUOTE,
     ACTIONS(371), 1,
-      anon_sym_LBRACK2,
+      anon_sym_DQUOTE,
     ACTIONS(373), 1,
+      anon_sym_LBRACK2,
+    ACTIONS(375), 1,
       sym_identifier,
-    ACTIONS(882), 1,
+    ACTIONS(887), 1,
       anon_sym_RPAREN,
     STATE(61), 1,
       aux_sym_pseudo_class_arguments_repeat1,
@@ -16115,7 +16138,7 @@ static const uint16_t ts_small_parse_table[] = {
       sym_call_expression,
       sym__url,
       sym_binary_expression,
-  [8152] = 16,
+  [8158] = 16,
     ACTIONS(3), 1,
       sym_js_comment,
     ACTIONS(5), 1,
@@ -16132,17 +16155,17 @@ static const uint16_t ts_small_parse_table[] = {
       sym__url_keyword,
     ACTIONS(259), 1,
       sym_plain_value,
-    ACTIONS(361), 1,
+    ACTIONS(363), 1,
       anon_sym_POUND,
-    ACTIONS(367), 1,
-      anon_sym_SQUOTE,
     ACTIONS(369), 1,
-      anon_sym_DQUOTE,
+      anon_sym_SQUOTE,
     ACTIONS(371), 1,
-      anon_sym_LBRACK2,
+      anon_sym_DQUOTE,
     ACTIONS(373), 1,
+      anon_sym_LBRACK2,
+    ACTIONS(375), 1,
       sym_identifier,
-    ACTIONS(884), 1,
+    ACTIONS(889), 1,
       anon_sym_RPAREN,
     STATE(62), 1,
       aux_sym_pseudo_class_arguments_repeat1,
@@ -16157,7 +16180,7 @@ static const uint16_t ts_small_parse_table[] = {
       sym_call_expression,
       sym__url,
       sym_binary_expression,
-  [8210] = 16,
+  [8216] = 16,
     ACTIONS(3), 1,
       sym_js_comment,
     ACTIONS(5), 1,
@@ -16174,17 +16197,17 @@ static const uint16_t ts_small_parse_table[] = {
       sym__url_keyword,
     ACTIONS(259), 1,
       sym_plain_value,
-    ACTIONS(361), 1,
+    ACTIONS(363), 1,
       anon_sym_POUND,
-    ACTIONS(367), 1,
-      anon_sym_SQUOTE,
     ACTIONS(369), 1,
-      anon_sym_DQUOTE,
+      anon_sym_SQUOTE,
     ACTIONS(371), 1,
-      anon_sym_LBRACK2,
+      anon_sym_DQUOTE,
     ACTIONS(373), 1,
+      anon_sym_LBRACK2,
+    ACTIONS(375), 1,
       sym_identifier,
-    ACTIONS(886), 1,
+    ACTIONS(891), 1,
       anon_sym_RPAREN,
     STATE(55), 1,
       aux_sym_pseudo_class_arguments_repeat1,
@@ -16199,7 +16222,7 @@ static const uint16_t ts_small_parse_table[] = {
       sym_call_expression,
       sym__url,
       sym_binary_expression,
-  [8268] = 16,
+  [8274] = 16,
     ACTIONS(3), 1,
       sym_js_comment,
     ACTIONS(5), 1,
@@ -16216,17 +16239,17 @@ static const uint16_t ts_small_parse_table[] = {
       sym__url_keyword,
     ACTIONS(259), 1,
       sym_plain_value,
-    ACTIONS(361), 1,
+    ACTIONS(363), 1,
       anon_sym_POUND,
-    ACTIONS(367), 1,
-      anon_sym_SQUOTE,
     ACTIONS(369), 1,
-      anon_sym_DQUOTE,
+      anon_sym_SQUOTE,
     ACTIONS(371), 1,
-      anon_sym_LBRACK2,
+      anon_sym_DQUOTE,
     ACTIONS(373), 1,
+      anon_sym_LBRACK2,
+    ACTIONS(375), 1,
       sym_identifier,
-    ACTIONS(888), 1,
+    ACTIONS(893), 1,
       anon_sym_RPAREN,
     STATE(63), 1,
       aux_sym_pseudo_class_arguments_repeat1,
@@ -16241,20 +16264,20 @@ static const uint16_t ts_small_parse_table[] = {
       sym_call_expression,
       sym__url,
       sym_binary_expression,
-  [8326] = 13,
+  [8332] = 13,
     ACTIONS(285), 1,
       anon_sym_selector,
-    ACTIONS(468), 1,
+    ACTIONS(470), 1,
       anon_sym_supports,
-    ACTIONS(476), 1,
-      sym__url_keyword,
     ACTIONS(478), 1,
+      sym__url_keyword,
+    ACTIONS(480), 1,
       sym_identifier,
-    ACTIONS(839), 1,
+    ACTIONS(844), 1,
       anon_sym_LPAREN2,
-    ACTIONS(868), 1,
+    ACTIONS(873), 1,
       anon_sym_LPAREN,
-    ACTIONS(890), 1,
+    ACTIONS(895), 1,
       anon_sym_SEMI,
     STATE(271), 1,
       sym_supports_query,
@@ -16280,12 +16303,12 @@ static const uint16_t ts_small_parse_table[] = {
       sym_selector_query,
       sym_call_expression,
       sym__url,
-  [8378] = 4,
+  [8384] = 4,
     ACTIONS(3), 1,
       sym_js_comment,
     ACTIONS(5), 1,
       sym_comment,
-    ACTIONS(894), 10,
+    ACTIONS(899), 10,
       anon_sym_COMMA,
       anon_sym_SEMI,
       anon_sym_RPAREN,
@@ -16296,7 +16319,7 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_PLUS,
       anon_sym_LT_EQ,
       anon_sym_GT_EQ,
-    ACTIONS(892), 13,
+    ACTIONS(897), 13,
       anon_sym_layer,
       anon_sym_supports,
       anon_sym_not,
@@ -16310,18 +16333,18 @@ static const uint16_t ts_small_parse_table[] = {
       sym__url_keyword,
       anon_sym_DASH,
       sym_identifier,
-  [8412] = 5,
-    ACTIONS(898), 1,
+  [8418] = 5,
+    ACTIONS(903), 1,
       anon_sym_LPAREN,
     STATE(244), 1,
       sym_pseudo_class_with_selector_arguments,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-    ACTIONS(900), 2,
+    ACTIONS(905), 2,
       anon_sym_TILDE,
       anon_sym_PIPE,
-    ACTIONS(896), 18,
+    ACTIONS(901), 18,
       sym__descendant_operator,
       sym__pseudo_class_selector_colon,
       anon_sym_COMMA,
@@ -16340,12 +16363,12 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_RBRACK,
       anon_sym_GT,
       anon_sym_PLUS,
-  [8447] = 4,
+  [8453] = 4,
     ACTIONS(3), 1,
       sym_js_comment,
     ACTIONS(5), 1,
       sym_comment,
-    ACTIONS(902), 10,
+    ACTIONS(907), 11,
       anon_sym_COMMA,
       anon_sym_SEMI,
       anon_sym_LBRACE,
@@ -16353,12 +16376,12 @@ static const uint16_t ts_small_parse_table[] = {
       sym__dotted_name,
       anon_sym_STAR,
       anon_sym_POUND,
+      sym_important,
       anon_sym_SQUOTE,
       anon_sym_DQUOTE,
       anon_sym_LBRACK2,
-    ACTIONS(904), 12,
+    ACTIONS(909), 11,
       anon_sym_PLUS,
-      sym_important,
       anon_sym_SLASH,
       anon_sym_and,
       anon_sym_or,
@@ -16369,7 +16392,7 @@ static const uint16_t ts_small_parse_table[] = {
       sym_identifier,
       sym_plain_value,
       sym_important_value,
-  [8480] = 15,
+  [8486] = 15,
     ACTIONS(3), 1,
       sym_js_comment,
     ACTIONS(5), 1,
@@ -16386,15 +16409,15 @@ static const uint16_t ts_small_parse_table[] = {
       sym__url_keyword,
     ACTIONS(259), 1,
       sym_plain_value,
-    ACTIONS(361), 1,
+    ACTIONS(363), 1,
       anon_sym_POUND,
-    ACTIONS(367), 1,
-      anon_sym_SQUOTE,
     ACTIONS(369), 1,
-      anon_sym_DQUOTE,
+      anon_sym_SQUOTE,
     ACTIONS(371), 1,
-      anon_sym_LBRACK2,
+      anon_sym_DQUOTE,
     ACTIONS(373), 1,
+      anon_sym_LBRACK2,
+    ACTIONS(375), 1,
       sym_identifier,
     STATE(85), 1,
       aux_sym_pseudo_class_arguments_repeat1,
@@ -16409,18 +16432,18 @@ static const uint16_t ts_small_parse_table[] = {
       sym_call_expression,
       sym__url,
       sym_binary_expression,
-  [8535] = 5,
-    ACTIONS(898), 1,
+  [8541] = 5,
+    ACTIONS(903), 1,
       anon_sym_LPAREN,
     STATE(251), 1,
       sym_pseudo_class_with_selector_arguments,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-    ACTIONS(908), 2,
+    ACTIONS(913), 2,
       anon_sym_TILDE,
       anon_sym_PIPE,
-    ACTIONS(906), 18,
+    ACTIONS(911), 18,
       sym__descendant_operator,
       sym__pseudo_class_selector_colon,
       anon_sym_COMMA,
@@ -16439,18 +16462,18 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_RBRACK,
       anon_sym_GT,
       anon_sym_PLUS,
-  [8570] = 5,
-    ACTIONS(912), 1,
+  [8576] = 5,
+    ACTIONS(917), 1,
       anon_sym_LPAREN,
     STATE(221), 1,
       sym_pseudo_class_arguments,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-    ACTIONS(914), 2,
+    ACTIONS(919), 2,
       anon_sym_TILDE,
       anon_sym_PIPE,
-    ACTIONS(910), 18,
+    ACTIONS(915), 18,
       sym__descendant_operator,
       sym__pseudo_class_selector_colon,
       anon_sym_COMMA,
@@ -16469,18 +16492,18 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_RBRACK,
       anon_sym_GT,
       anon_sym_PLUS,
-  [8605] = 5,
-    ACTIONS(912), 1,
+  [8611] = 5,
+    ACTIONS(917), 1,
       anon_sym_LPAREN,
     STATE(252), 1,
       sym_pseudo_class_arguments,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-    ACTIONS(918), 2,
+    ACTIONS(923), 2,
       anon_sym_TILDE,
       anon_sym_PIPE,
-    ACTIONS(916), 18,
+    ACTIONS(921), 18,
       sym__descendant_operator,
       sym__pseudo_class_selector_colon,
       anon_sym_COMMA,
@@ -16499,29 +16522,29 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_RBRACK,
       anon_sym_GT,
       anon_sym_PLUS,
-  [8640] = 6,
+  [8646] = 6,
     ACTIONS(3), 1,
       sym_js_comment,
     ACTIONS(5), 1,
       sym_comment,
-    ACTIONS(922), 2,
+    ACTIONS(927), 2,
       anon_sym_and,
       anon_sym_or,
-    ACTIONS(920), 3,
+    ACTIONS(925), 3,
       anon_sym_COMMA,
       anon_sym_SEMI,
       anon_sym_LBRACE,
-    ACTIONS(819), 7,
+    ACTIONS(824), 8,
       anon_sym_LPAREN2,
       sym__dotted_name,
       anon_sym_STAR,
       anon_sym_POUND,
+      sym_important,
       anon_sym_SQUOTE,
       anon_sym_DQUOTE,
       anon_sym_LBRACK2,
-    ACTIONS(823), 10,
+    ACTIONS(828), 9,
       anon_sym_PLUS,
-      sym_important,
       anon_sym_SLASH,
       aux_sym_integer_value_token1,
       aux_sym_float_value_token1,
@@ -16530,18 +16553,18 @@ static const uint16_t ts_small_parse_table[] = {
       sym_identifier,
       sym_plain_value,
       sym_important_value,
-  [8677] = 5,
-    ACTIONS(926), 1,
+  [8683] = 5,
+    ACTIONS(931), 1,
       anon_sym_LPAREN,
     STATE(253), 1,
       sym_pseudo_element_arguments,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-    ACTIONS(928), 2,
+    ACTIONS(933), 2,
       anon_sym_TILDE,
       anon_sym_PIPE,
-    ACTIONS(924), 18,
+    ACTIONS(929), 18,
       sym__descendant_operator,
       sym__pseudo_class_selector_colon,
       anon_sym_COMMA,
@@ -16560,12 +16583,12 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_RBRACK,
       anon_sym_GT,
       anon_sym_PLUS,
-  [8712] = 4,
+  [8718] = 4,
     ACTIONS(3), 1,
       sym_js_comment,
     ACTIONS(5), 1,
       sym_comment,
-    ACTIONS(930), 10,
+    ACTIONS(935), 11,
       anon_sym_COMMA,
       anon_sym_SEMI,
       anon_sym_LBRACE,
@@ -16573,12 +16596,12 @@ static const uint16_t ts_small_parse_table[] = {
       sym__dotted_name,
       anon_sym_STAR,
       anon_sym_POUND,
+      sym_important,
       anon_sym_SQUOTE,
       anon_sym_DQUOTE,
       anon_sym_LBRACK2,
-    ACTIONS(932), 12,
+    ACTIONS(937), 11,
       anon_sym_PLUS,
-      sym_important,
       anon_sym_SLASH,
       anon_sym_and,
       anon_sym_or,
@@ -16589,12 +16612,12 @@ static const uint16_t ts_small_parse_table[] = {
       sym_identifier,
       sym_plain_value,
       sym_important_value,
-  [8745] = 4,
+  [8751] = 4,
     ACTIONS(3), 1,
       sym_js_comment,
     ACTIONS(5), 1,
       sym_comment,
-    ACTIONS(934), 10,
+    ACTIONS(939), 11,
       anon_sym_COMMA,
       anon_sym_SEMI,
       anon_sym_LBRACE,
@@ -16602,12 +16625,12 @@ static const uint16_t ts_small_parse_table[] = {
       sym__dotted_name,
       anon_sym_STAR,
       anon_sym_POUND,
+      sym_important,
       anon_sym_SQUOTE,
       anon_sym_DQUOTE,
       anon_sym_LBRACK2,
-    ACTIONS(936), 12,
+    ACTIONS(941), 11,
       anon_sym_PLUS,
-      sym_important,
       anon_sym_SLASH,
       anon_sym_and,
       anon_sym_or,
@@ -16618,12 +16641,12 @@ static const uint16_t ts_small_parse_table[] = {
       sym_identifier,
       sym_plain_value,
       sym_important_value,
-  [8778] = 4,
+  [8784] = 4,
     ACTIONS(3), 1,
       sym_js_comment,
     ACTIONS(5), 1,
       sym_comment,
-    ACTIONS(938), 10,
+    ACTIONS(943), 11,
       anon_sym_COMMA,
       anon_sym_SEMI,
       anon_sym_LBRACE,
@@ -16631,12 +16654,12 @@ static const uint16_t ts_small_parse_table[] = {
       sym__dotted_name,
       anon_sym_STAR,
       anon_sym_POUND,
+      sym_important,
       anon_sym_SQUOTE,
       anon_sym_DQUOTE,
       anon_sym_LBRACK2,
-    ACTIONS(940), 12,
+    ACTIONS(945), 11,
       anon_sym_PLUS,
-      sym_important,
       anon_sym_SLASH,
       anon_sym_and,
       anon_sym_or,
@@ -16647,12 +16670,12 @@ static const uint16_t ts_small_parse_table[] = {
       sym_identifier,
       sym_plain_value,
       sym_important_value,
-  [8811] = 4,
+  [8817] = 4,
     ACTIONS(3), 1,
       sym_js_comment,
     ACTIONS(5), 1,
       sym_comment,
-    ACTIONS(942), 10,
+    ACTIONS(947), 11,
       anon_sym_COMMA,
       anon_sym_SEMI,
       anon_sym_LBRACE,
@@ -16660,12 +16683,12 @@ static const uint16_t ts_small_parse_table[] = {
       sym__dotted_name,
       anon_sym_STAR,
       anon_sym_POUND,
+      sym_important,
       anon_sym_SQUOTE,
       anon_sym_DQUOTE,
       anon_sym_LBRACK2,
-    ACTIONS(944), 12,
+    ACTIONS(949), 11,
       anon_sym_PLUS,
-      sym_important,
       anon_sym_SLASH,
       anon_sym_and,
       anon_sym_or,
@@ -16676,18 +16699,18 @@ static const uint16_t ts_small_parse_table[] = {
       sym_identifier,
       sym_plain_value,
       sym_important_value,
-  [8844] = 5,
-    ACTIONS(926), 1,
+  [8850] = 5,
+    ACTIONS(931), 1,
       anon_sym_LPAREN,
     STATE(247), 1,
       sym_pseudo_element_arguments,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-    ACTIONS(948), 2,
+    ACTIONS(953), 2,
       anon_sym_TILDE,
       anon_sym_PIPE,
-    ACTIONS(946), 18,
+    ACTIONS(951), 18,
       sym__descendant_operator,
       sym__pseudo_class_selector_colon,
       anon_sym_COMMA,
@@ -16706,12 +16729,12 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_RBRACK,
       anon_sym_GT,
       anon_sym_PLUS,
-  [8879] = 4,
+  [8885] = 4,
     ACTIONS(3), 1,
       sym_js_comment,
     ACTIONS(5), 1,
       sym_comment,
-    ACTIONS(950), 10,
+    ACTIONS(955), 11,
       anon_sym_COMMA,
       anon_sym_SEMI,
       anon_sym_LBRACE,
@@ -16719,12 +16742,12 @@ static const uint16_t ts_small_parse_table[] = {
       sym__dotted_name,
       anon_sym_STAR,
       anon_sym_POUND,
+      sym_important,
       anon_sym_SQUOTE,
       anon_sym_DQUOTE,
       anon_sym_LBRACK2,
-    ACTIONS(952), 12,
+    ACTIONS(957), 11,
       anon_sym_PLUS,
-      sym_important,
       anon_sym_SLASH,
       anon_sym_and,
       anon_sym_or,
@@ -16735,7 +16758,7 @@ static const uint16_t ts_small_parse_table[] = {
       sym_identifier,
       sym_plain_value,
       sym_important_value,
-  [8912] = 15,
+  [8918] = 15,
     ACTIONS(3), 1,
       sym_js_comment,
     ACTIONS(5), 1,
@@ -16752,15 +16775,15 @@ static const uint16_t ts_small_parse_table[] = {
       sym__url_keyword,
     ACTIONS(259), 1,
       sym_plain_value,
-    ACTIONS(361), 1,
+    ACTIONS(363), 1,
       anon_sym_POUND,
-    ACTIONS(367), 1,
-      anon_sym_SQUOTE,
     ACTIONS(369), 1,
-      anon_sym_DQUOTE,
+      anon_sym_SQUOTE,
     ACTIONS(371), 1,
-      anon_sym_LBRACK2,
+      anon_sym_DQUOTE,
     ACTIONS(373), 1,
+      anon_sym_LBRACK2,
+    ACTIONS(375), 1,
       sym_identifier,
     STATE(153), 1,
       aux_sym_pseudo_class_arguments_repeat1,
@@ -16775,12 +16798,12 @@ static const uint16_t ts_small_parse_table[] = {
       sym_call_expression,
       sym__url,
       sym_binary_expression,
-  [8967] = 4,
+  [8973] = 4,
     ACTIONS(3), 1,
       sym_js_comment,
     ACTIONS(5), 1,
       sym_comment,
-    ACTIONS(954), 10,
+    ACTIONS(959), 11,
       anon_sym_COMMA,
       anon_sym_SEMI,
       anon_sym_LBRACE,
@@ -16788,12 +16811,12 @@ static const uint16_t ts_small_parse_table[] = {
       sym__dotted_name,
       anon_sym_STAR,
       anon_sym_POUND,
+      sym_important,
       anon_sym_SQUOTE,
       anon_sym_DQUOTE,
       anon_sym_LBRACK2,
-    ACTIONS(956), 12,
+    ACTIONS(961), 11,
       anon_sym_PLUS,
-      sym_important,
       anon_sym_SLASH,
       anon_sym_and,
       anon_sym_or,
@@ -16804,7 +16827,7 @@ static const uint16_t ts_small_parse_table[] = {
       sym_identifier,
       sym_plain_value,
       sym_important_value,
-  [9000] = 14,
+  [9006] = 14,
     ACTIONS(3), 1,
       sym_js_comment,
     ACTIONS(5), 1,
@@ -16817,19 +16840,19 @@ static const uint16_t ts_small_parse_table[] = {
       aux_sym_float_value_token1,
     ACTIONS(255), 1,
       sym__url_keyword,
-    ACTIONS(361), 1,
+    ACTIONS(363), 1,
       anon_sym_POUND,
-    ACTIONS(367), 1,
-      anon_sym_SQUOTE,
     ACTIONS(369), 1,
-      anon_sym_DQUOTE,
+      anon_sym_SQUOTE,
     ACTIONS(371), 1,
-      anon_sym_LBRACK2,
+      anon_sym_DQUOTE,
     ACTIONS(373), 1,
+      anon_sym_LBRACK2,
+    ACTIONS(375), 1,
       sym_identifier,
-    ACTIONS(958), 1,
+    ACTIONS(963), 1,
       sym_important,
-    ACTIONS(960), 1,
+    ACTIONS(965), 1,
       sym_plain_value,
     STATE(22), 10,
       sym__value,
@@ -16842,12 +16865,12 @@ static const uint16_t ts_small_parse_table[] = {
       sym_call_expression,
       sym__url,
       sym_binary_expression,
-  [9052] = 4,
+  [9058] = 4,
     ACTIONS(3), 1,
       sym_js_comment,
     ACTIONS(5), 1,
       sym_comment,
-    ACTIONS(930), 8,
+    ACTIONS(935), 8,
       anon_sym_SEMI,
       anon_sym_RPAREN,
       anon_sym_LPAREN2,
@@ -16856,7 +16879,7 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_PLUS,
       anon_sym_LT_EQ,
       anon_sym_GT_EQ,
-    ACTIONS(932), 13,
+    ACTIONS(937), 13,
       anon_sym_layer,
       anon_sym_supports,
       anon_sym_not,
@@ -16870,32 +16893,32 @@ static const uint16_t ts_small_parse_table[] = {
       sym__url_keyword,
       anon_sym_DASH,
       sym_identifier,
-  [9084] = 14,
+  [9090] = 14,
     ACTIONS(3), 1,
       sym_js_comment,
     ACTIONS(5), 1,
       sym_comment,
-    ACTIONS(305), 1,
+    ACTIONS(307), 1,
       anon_sym_POUND,
-    ACTIONS(309), 1,
-      anon_sym_SQUOTE,
     ACTIONS(311), 1,
-      anon_sym_DQUOTE,
+      anon_sym_SQUOTE,
     ACTIONS(313), 1,
-      aux_sym_integer_value_token1,
+      anon_sym_DQUOTE,
     ACTIONS(315), 1,
-      aux_sym_float_value_token1,
+      aux_sym_integer_value_token1,
     ACTIONS(317), 1,
-      anon_sym_LBRACK2,
+      aux_sym_float_value_token1,
     ACTIONS(319), 1,
+      anon_sym_LBRACK2,
+    ACTIONS(321), 1,
       sym__url_keyword,
-    ACTIONS(962), 1,
+    ACTIONS(967), 1,
       anon_sym_LPAREN2,
-    ACTIONS(964), 1,
+    ACTIONS(969), 1,
       sym_important,
-    ACTIONS(966), 1,
+    ACTIONS(971), 1,
       sym_identifier,
-    ACTIONS(968), 1,
+    ACTIONS(973), 1,
       sym_plain_value,
     STATE(454), 10,
       sym__value,
@@ -16908,32 +16931,32 @@ static const uint16_t ts_small_parse_table[] = {
       sym_call_expression,
       sym__url,
       sym_binary_expression,
-  [9136] = 14,
+  [9142] = 14,
     ACTIONS(3), 1,
       sym_js_comment,
     ACTIONS(5), 1,
       sym_comment,
-    ACTIONS(305), 1,
+    ACTIONS(307), 1,
       anon_sym_POUND,
-    ACTIONS(309), 1,
-      anon_sym_SQUOTE,
     ACTIONS(311), 1,
-      anon_sym_DQUOTE,
+      anon_sym_SQUOTE,
     ACTIONS(313), 1,
-      aux_sym_integer_value_token1,
+      anon_sym_DQUOTE,
     ACTIONS(315), 1,
-      aux_sym_float_value_token1,
+      aux_sym_integer_value_token1,
     ACTIONS(317), 1,
-      anon_sym_LBRACK2,
+      aux_sym_float_value_token1,
     ACTIONS(319), 1,
+      anon_sym_LBRACK2,
+    ACTIONS(321), 1,
       sym__url_keyword,
-    ACTIONS(962), 1,
+    ACTIONS(967), 1,
       anon_sym_LPAREN2,
-    ACTIONS(966), 1,
+    ACTIONS(971), 1,
       sym_identifier,
-    ACTIONS(970), 1,
+    ACTIONS(975), 1,
       sym_important,
-    ACTIONS(972), 1,
+    ACTIONS(977), 1,
       sym_plain_value,
     STATE(416), 10,
       sym__value,
@@ -16946,7 +16969,7 @@ static const uint16_t ts_small_parse_table[] = {
       sym_call_expression,
       sym__url,
       sym_binary_expression,
-  [9188] = 14,
+  [9194] = 14,
     ACTIONS(3), 1,
       sym_js_comment,
     ACTIONS(5), 1,
@@ -16959,19 +16982,19 @@ static const uint16_t ts_small_parse_table[] = {
       aux_sym_float_value_token1,
     ACTIONS(255), 1,
       sym__url_keyword,
-    ACTIONS(361), 1,
+    ACTIONS(363), 1,
       anon_sym_POUND,
-    ACTIONS(367), 1,
-      anon_sym_SQUOTE,
     ACTIONS(369), 1,
-      anon_sym_DQUOTE,
+      anon_sym_SQUOTE,
     ACTIONS(371), 1,
-      anon_sym_LBRACK2,
+      anon_sym_DQUOTE,
     ACTIONS(373), 1,
+      anon_sym_LBRACK2,
+    ACTIONS(375), 1,
       sym_identifier,
-    ACTIONS(974), 1,
+    ACTIONS(979), 1,
       sym_important,
-    ACTIONS(976), 1,
+    ACTIONS(981), 1,
       sym_plain_value,
     STATE(18), 10,
       sym__value,
@@ -16984,32 +17007,32 @@ static const uint16_t ts_small_parse_table[] = {
       sym_call_expression,
       sym__url,
       sym_binary_expression,
-  [9240] = 14,
+  [9246] = 14,
     ACTIONS(3), 1,
       sym_js_comment,
     ACTIONS(5), 1,
       sym_comment,
-    ACTIONS(305), 1,
+    ACTIONS(307), 1,
       anon_sym_POUND,
-    ACTIONS(309), 1,
-      anon_sym_SQUOTE,
     ACTIONS(311), 1,
-      anon_sym_DQUOTE,
+      anon_sym_SQUOTE,
     ACTIONS(313), 1,
-      aux_sym_integer_value_token1,
+      anon_sym_DQUOTE,
     ACTIONS(315), 1,
-      aux_sym_float_value_token1,
+      aux_sym_integer_value_token1,
     ACTIONS(317), 1,
-      anon_sym_LBRACK2,
+      aux_sym_float_value_token1,
     ACTIONS(319), 1,
+      anon_sym_LBRACK2,
+    ACTIONS(321), 1,
       sym__url_keyword,
-    ACTIONS(962), 1,
+    ACTIONS(967), 1,
       anon_sym_LPAREN2,
-    ACTIONS(966), 1,
+    ACTIONS(971), 1,
       sym_identifier,
-    ACTIONS(978), 1,
+    ACTIONS(983), 1,
       sym_important,
-    ACTIONS(980), 1,
+    ACTIONS(985), 1,
       sym_plain_value,
     STATE(472), 10,
       sym__value,
@@ -17022,7 +17045,7 @@ static const uint16_t ts_small_parse_table[] = {
       sym_call_expression,
       sym__url,
       sym_binary_expression,
-  [9292] = 14,
+  [9298] = 14,
     ACTIONS(3), 1,
       sym_js_comment,
     ACTIONS(5), 1,
@@ -17035,19 +17058,19 @@ static const uint16_t ts_small_parse_table[] = {
       aux_sym_float_value_token1,
     ACTIONS(255), 1,
       sym__url_keyword,
-    ACTIONS(361), 1,
+    ACTIONS(363), 1,
       anon_sym_POUND,
-    ACTIONS(367), 1,
-      anon_sym_SQUOTE,
     ACTIONS(369), 1,
-      anon_sym_DQUOTE,
+      anon_sym_SQUOTE,
     ACTIONS(371), 1,
-      anon_sym_LBRACK2,
+      anon_sym_DQUOTE,
     ACTIONS(373), 1,
+      anon_sym_LBRACK2,
+    ACTIONS(375), 1,
       sym_identifier,
-    ACTIONS(982), 1,
+    ACTIONS(987), 1,
       sym_important,
-    ACTIONS(984), 1,
+    ACTIONS(989), 1,
       sym_plain_value,
     STATE(307), 10,
       sym__value,
@@ -17060,32 +17083,32 @@ static const uint16_t ts_small_parse_table[] = {
       sym_call_expression,
       sym__url,
       sym_binary_expression,
-  [9344] = 14,
+  [9350] = 14,
     ACTIONS(3), 1,
       sym_js_comment,
     ACTIONS(5), 1,
       sym_comment,
-    ACTIONS(305), 1,
+    ACTIONS(307), 1,
       anon_sym_POUND,
-    ACTIONS(309), 1,
-      anon_sym_SQUOTE,
     ACTIONS(311), 1,
-      anon_sym_DQUOTE,
+      anon_sym_SQUOTE,
     ACTIONS(313), 1,
-      aux_sym_integer_value_token1,
+      anon_sym_DQUOTE,
     ACTIONS(315), 1,
-      aux_sym_float_value_token1,
+      aux_sym_integer_value_token1,
     ACTIONS(317), 1,
-      anon_sym_LBRACK2,
+      aux_sym_float_value_token1,
     ACTIONS(319), 1,
+      anon_sym_LBRACK2,
+    ACTIONS(321), 1,
       sym__url_keyword,
-    ACTIONS(962), 1,
+    ACTIONS(967), 1,
       anon_sym_LPAREN2,
-    ACTIONS(966), 1,
+    ACTIONS(971), 1,
       sym_identifier,
-    ACTIONS(986), 1,
+    ACTIONS(991), 1,
       sym_important,
-    ACTIONS(988), 1,
+    ACTIONS(993), 1,
       sym_plain_value,
     STATE(458), 10,
       sym__value,
@@ -17098,32 +17121,32 @@ static const uint16_t ts_small_parse_table[] = {
       sym_call_expression,
       sym__url,
       sym_binary_expression,
-  [9396] = 14,
+  [9402] = 14,
     ACTIONS(3), 1,
       sym_js_comment,
     ACTIONS(5), 1,
       sym_comment,
-    ACTIONS(305), 1,
+    ACTIONS(307), 1,
       anon_sym_POUND,
-    ACTIONS(309), 1,
-      anon_sym_SQUOTE,
     ACTIONS(311), 1,
-      anon_sym_DQUOTE,
+      anon_sym_SQUOTE,
     ACTIONS(313), 1,
-      aux_sym_integer_value_token1,
+      anon_sym_DQUOTE,
     ACTIONS(315), 1,
-      aux_sym_float_value_token1,
+      aux_sym_integer_value_token1,
     ACTIONS(317), 1,
-      anon_sym_LBRACK2,
+      aux_sym_float_value_token1,
     ACTIONS(319), 1,
+      anon_sym_LBRACK2,
+    ACTIONS(321), 1,
       sym__url_keyword,
-    ACTIONS(962), 1,
+    ACTIONS(967), 1,
       anon_sym_LPAREN2,
-    ACTIONS(966), 1,
+    ACTIONS(971), 1,
       sym_identifier,
-    ACTIONS(990), 1,
+    ACTIONS(995), 1,
       sym_important,
-    ACTIONS(992), 1,
+    ACTIONS(997), 1,
       sym_plain_value,
     STATE(460), 10,
       sym__value,
@@ -17136,16 +17159,16 @@ static const uint16_t ts_small_parse_table[] = {
       sym_call_expression,
       sym__url,
       sym_binary_expression,
-  [9448] = 6,
+  [9454] = 6,
     ACTIONS(3), 1,
       sym_js_comment,
     ACTIONS(5), 1,
       sym_comment,
-    ACTIONS(994), 1,
+    ACTIONS(999), 1,
       anon_sym_LPAREN,
     STATE(275), 1,
       sym__url_arguments,
-    ACTIONS(436), 9,
+    ACTIONS(438), 9,
       anon_sym_LPAREN2,
       anon_sym_PLUS,
       anon_sym_SLASH,
@@ -17155,7 +17178,7 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_DASH,
       sym_identifier,
       sym_plain_value,
-    ACTIONS(438), 10,
+    ACTIONS(440), 10,
       anon_sym_COMMA,
       anon_sym_SEMI,
       anon_sym_RPAREN,
@@ -17166,16 +17189,16 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_SQUOTE,
       anon_sym_DQUOTE,
       anon_sym_LBRACK2,
-  [9484] = 6,
+  [9490] = 6,
     ACTIONS(3), 1,
       sym_js_comment,
     ACTIONS(5), 1,
       sym_comment,
-    ACTIONS(434), 1,
+    ACTIONS(436), 1,
       anon_sym_LPAREN,
     STATE(276), 1,
       sym_arguments,
-    ACTIONS(436), 9,
+    ACTIONS(438), 9,
       anon_sym_LPAREN2,
       anon_sym_PLUS,
       anon_sym_SLASH,
@@ -17185,7 +17208,7 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_DASH,
       sym_identifier,
       sym_plain_value,
-    ACTIONS(438), 10,
+    ACTIONS(440), 10,
       anon_sym_COMMA,
       anon_sym_SEMI,
       anon_sym_RPAREN,
@@ -17196,7 +17219,7 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_SQUOTE,
       anon_sym_DQUOTE,
       anon_sym_LBRACK2,
-  [9520] = 14,
+  [9526] = 14,
     ACTIONS(3), 1,
       sym_js_comment,
     ACTIONS(5), 1,
@@ -17209,19 +17232,19 @@ static const uint16_t ts_small_parse_table[] = {
       aux_sym_float_value_token1,
     ACTIONS(255), 1,
       sym__url_keyword,
-    ACTIONS(361), 1,
+    ACTIONS(363), 1,
       anon_sym_POUND,
-    ACTIONS(367), 1,
-      anon_sym_SQUOTE,
     ACTIONS(369), 1,
-      anon_sym_DQUOTE,
+      anon_sym_SQUOTE,
     ACTIONS(371), 1,
-      anon_sym_LBRACK2,
+      anon_sym_DQUOTE,
     ACTIONS(373), 1,
+      anon_sym_LBRACK2,
+    ACTIONS(375), 1,
       sym_identifier,
-    ACTIONS(996), 1,
+    ACTIONS(1001), 1,
       sym_important,
-    ACTIONS(998), 1,
+    ACTIONS(1003), 1,
       sym_plain_value,
     STATE(261), 10,
       sym__value,
@@ -17234,7 +17257,7 @@ static const uint16_t ts_small_parse_table[] = {
       sym_call_expression,
       sym__url,
       sym_binary_expression,
-  [9572] = 14,
+  [9578] = 14,
     ACTIONS(3), 1,
       sym_js_comment,
     ACTIONS(5), 1,
@@ -17251,15 +17274,15 @@ static const uint16_t ts_small_parse_table[] = {
       aux_sym_float_value_token1,
     ACTIONS(295), 1,
       anon_sym_LBRACK2,
-    ACTIONS(556), 1,
+    ACTIONS(561), 1,
       anon_sym_LPAREN2,
-    ACTIONS(560), 1,
+    ACTIONS(565), 1,
       sym__url_keyword,
-    ACTIONS(562), 1,
+    ACTIONS(567), 1,
       sym_identifier,
-    ACTIONS(1000), 1,
+    ACTIONS(1005), 1,
       sym_important,
-    ACTIONS(1002), 1,
+    ACTIONS(1007), 1,
       sym_plain_value,
     STATE(283), 10,
       sym__value,
@@ -17272,12 +17295,12 @@ static const uint16_t ts_small_parse_table[] = {
       sym_call_expression,
       sym__url,
       sym_binary_expression,
-  [9624] = 4,
+  [9630] = 4,
     ACTIONS(3), 1,
       sym_js_comment,
     ACTIONS(5), 1,
       sym_comment,
-    ACTIONS(938), 8,
+    ACTIONS(943), 8,
       anon_sym_SEMI,
       anon_sym_RPAREN,
       anon_sym_LPAREN2,
@@ -17286,7 +17309,7 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_PLUS,
       anon_sym_LT_EQ,
       anon_sym_GT_EQ,
-    ACTIONS(940), 13,
+    ACTIONS(945), 13,
       anon_sym_layer,
       anon_sym_supports,
       anon_sym_not,
@@ -17300,14 +17323,14 @@ static const uint16_t ts_small_parse_table[] = {
       sym__url_keyword,
       anon_sym_DASH,
       sym_identifier,
-  [9656] = 10,
+  [9662] = 10,
     ACTIONS(285), 1,
       anon_sym_selector,
-    ACTIONS(470), 1,
+    ACTIONS(472), 1,
       anon_sym_LPAREN2,
-    ACTIONS(476), 1,
-      sym__url_keyword,
     ACTIONS(478), 1,
+      sym__url_keyword,
+    ACTIONS(480), 1,
       sym_identifier,
     STATE(554), 1,
       sym__at_rule_query,
@@ -17320,7 +17343,7 @@ static const uint16_t ts_small_parse_table[] = {
     ACTIONS(283), 2,
       anon_sym_style,
       anon_sym_scroll_DASHstate,
-    ACTIONS(1004), 2,
+    ACTIONS(1009), 2,
       sym__dotted_name,
       sym_page_selector,
     STATE(470), 10,
@@ -17334,12 +17357,12 @@ static const uint16_t ts_small_parse_table[] = {
       sym_selector_query,
       sym_call_expression,
       sym__url,
-  [9700] = 4,
+  [9706] = 4,
     ACTIONS(3), 1,
       sym_js_comment,
     ACTIONS(5), 1,
       sym_comment,
-    ACTIONS(954), 8,
+    ACTIONS(959), 8,
       anon_sym_SEMI,
       anon_sym_RPAREN,
       anon_sym_LPAREN2,
@@ -17348,7 +17371,7 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_PLUS,
       anon_sym_LT_EQ,
       anon_sym_GT_EQ,
-    ACTIONS(956), 13,
+    ACTIONS(961), 13,
       anon_sym_layer,
       anon_sym_supports,
       anon_sym_not,
@@ -17362,18 +17385,18 @@ static const uint16_t ts_small_parse_table[] = {
       sym__url_keyword,
       anon_sym_DASH,
       sym_identifier,
-  [9732] = 11,
+  [9738] = 11,
     ACTIONS(285), 1,
       anon_sym_selector,
-    ACTIONS(468), 1,
-      anon_sym_supports,
     ACTIONS(470), 1,
+      anon_sym_supports,
+    ACTIONS(472), 1,
       anon_sym_LPAREN2,
-    ACTIONS(476), 1,
-      sym__url_keyword,
     ACTIONS(478), 1,
+      sym__url_keyword,
+    ACTIONS(480), 1,
       sym_identifier,
-    ACTIONS(866), 1,
+    ACTIONS(871), 1,
       anon_sym_SEMI,
     STATE(257), 1,
       sym_supports_query,
@@ -17397,7 +17420,7 @@ static const uint16_t ts_small_parse_table[] = {
       sym_selector_query,
       sym_call_expression,
       sym__url,
-  [9778] = 14,
+  [9784] = 14,
     ACTIONS(3), 1,
       sym_js_comment,
     ACTIONS(5), 1,
@@ -17410,19 +17433,19 @@ static const uint16_t ts_small_parse_table[] = {
       aux_sym_float_value_token1,
     ACTIONS(255), 1,
       sym__url_keyword,
-    ACTIONS(361), 1,
+    ACTIONS(363), 1,
       anon_sym_POUND,
-    ACTIONS(367), 1,
-      anon_sym_SQUOTE,
     ACTIONS(369), 1,
-      anon_sym_DQUOTE,
+      anon_sym_SQUOTE,
     ACTIONS(371), 1,
-      anon_sym_LBRACK2,
+      anon_sym_DQUOTE,
     ACTIONS(373), 1,
+      anon_sym_LBRACK2,
+    ACTIONS(375), 1,
       sym_identifier,
-    ACTIONS(1006), 1,
+    ACTIONS(1011), 1,
       sym_important,
-    ACTIONS(1008), 1,
+    ACTIONS(1013), 1,
       sym_plain_value,
     STATE(21), 10,
       sym__value,
@@ -17435,12 +17458,12 @@ static const uint16_t ts_small_parse_table[] = {
       sym_call_expression,
       sym__url,
       sym_binary_expression,
-  [9830] = 4,
+  [9836] = 4,
     ACTIONS(3), 1,
       sym_js_comment,
     ACTIONS(5), 1,
       sym_comment,
-    ACTIONS(942), 8,
+    ACTIONS(947), 8,
       anon_sym_SEMI,
       anon_sym_RPAREN,
       anon_sym_LPAREN2,
@@ -17449,7 +17472,7 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_PLUS,
       anon_sym_LT_EQ,
       anon_sym_GT_EQ,
-    ACTIONS(944), 13,
+    ACTIONS(949), 13,
       anon_sym_layer,
       anon_sym_supports,
       anon_sym_not,
@@ -17463,32 +17486,32 @@ static const uint16_t ts_small_parse_table[] = {
       sym__url_keyword,
       anon_sym_DASH,
       sym_identifier,
-  [9862] = 14,
+  [9868] = 14,
     ACTIONS(3), 1,
       sym_js_comment,
     ACTIONS(5), 1,
       sym_comment,
-    ACTIONS(305), 1,
+    ACTIONS(307), 1,
       anon_sym_POUND,
-    ACTIONS(309), 1,
-      anon_sym_SQUOTE,
     ACTIONS(311), 1,
-      anon_sym_DQUOTE,
+      anon_sym_SQUOTE,
     ACTIONS(313), 1,
-      aux_sym_integer_value_token1,
+      anon_sym_DQUOTE,
     ACTIONS(315), 1,
-      aux_sym_float_value_token1,
+      aux_sym_integer_value_token1,
     ACTIONS(317), 1,
-      anon_sym_LBRACK2,
+      aux_sym_float_value_token1,
     ACTIONS(319), 1,
+      anon_sym_LBRACK2,
+    ACTIONS(321), 1,
       sym__url_keyword,
-    ACTIONS(962), 1,
+    ACTIONS(967), 1,
       anon_sym_LPAREN2,
-    ACTIONS(966), 1,
+    ACTIONS(971), 1,
       sym_identifier,
-    ACTIONS(1010), 1,
+    ACTIONS(1015), 1,
       sym_important,
-    ACTIONS(1012), 1,
+    ACTIONS(1017), 1,
       sym_plain_value,
     STATE(421), 10,
       sym__value,
@@ -17501,32 +17524,32 @@ static const uint16_t ts_small_parse_table[] = {
       sym_call_expression,
       sym__url,
       sym_binary_expression,
-  [9914] = 14,
+  [9920] = 14,
     ACTIONS(3), 1,
       sym_js_comment,
     ACTIONS(5), 1,
       sym_comment,
-    ACTIONS(1014), 1,
+    ACTIONS(1019), 1,
       anon_sym_LPAREN2,
-    ACTIONS(1016), 1,
+    ACTIONS(1021), 1,
       anon_sym_POUND,
-    ACTIONS(1018), 1,
+    ACTIONS(1023), 1,
       sym_important,
-    ACTIONS(1020), 1,
+    ACTIONS(1025), 1,
       anon_sym_SQUOTE,
-    ACTIONS(1022), 1,
+    ACTIONS(1027), 1,
       anon_sym_DQUOTE,
-    ACTIONS(1024), 1,
+    ACTIONS(1029), 1,
       aux_sym_integer_value_token1,
-    ACTIONS(1026), 1,
+    ACTIONS(1031), 1,
       aux_sym_float_value_token1,
-    ACTIONS(1028), 1,
+    ACTIONS(1033), 1,
       anon_sym_LBRACK2,
-    ACTIONS(1030), 1,
+    ACTIONS(1035), 1,
       sym__url_keyword,
-    ACTIONS(1032), 1,
+    ACTIONS(1037), 1,
       sym_identifier,
-    ACTIONS(1034), 1,
+    ACTIONS(1039), 1,
       sym_plain_value,
     STATE(354), 10,
       sym__value,
@@ -17539,32 +17562,32 @@ static const uint16_t ts_small_parse_table[] = {
       sym_call_expression,
       sym__url,
       sym_binary_expression,
-  [9966] = 14,
+  [9972] = 14,
     ACTIONS(3), 1,
       sym_js_comment,
     ACTIONS(5), 1,
       sym_comment,
-    ACTIONS(1014), 1,
+    ACTIONS(1019), 1,
       anon_sym_LPAREN2,
-    ACTIONS(1016), 1,
+    ACTIONS(1021), 1,
       anon_sym_POUND,
-    ACTIONS(1020), 1,
+    ACTIONS(1025), 1,
       anon_sym_SQUOTE,
-    ACTIONS(1022), 1,
+    ACTIONS(1027), 1,
       anon_sym_DQUOTE,
-    ACTIONS(1024), 1,
+    ACTIONS(1029), 1,
       aux_sym_integer_value_token1,
-    ACTIONS(1026), 1,
+    ACTIONS(1031), 1,
       aux_sym_float_value_token1,
-    ACTIONS(1028), 1,
+    ACTIONS(1033), 1,
       anon_sym_LBRACK2,
-    ACTIONS(1030), 1,
+    ACTIONS(1035), 1,
       sym__url_keyword,
-    ACTIONS(1032), 1,
+    ACTIONS(1037), 1,
       sym_identifier,
-    ACTIONS(1036), 1,
+    ACTIONS(1041), 1,
       sym_important,
-    ACTIONS(1038), 1,
+    ACTIONS(1043), 1,
       sym_plain_value,
     STATE(40), 10,
       sym__value,
@@ -17577,32 +17600,32 @@ static const uint16_t ts_small_parse_table[] = {
       sym_call_expression,
       sym__url,
       sym_binary_expression,
-  [10018] = 14,
+  [10024] = 14,
     ACTIONS(3), 1,
       sym_js_comment,
     ACTIONS(5), 1,
       sym_comment,
-    ACTIONS(305), 1,
+    ACTIONS(307), 1,
       anon_sym_POUND,
-    ACTIONS(309), 1,
-      anon_sym_SQUOTE,
     ACTIONS(311), 1,
-      anon_sym_DQUOTE,
+      anon_sym_SQUOTE,
     ACTIONS(313), 1,
-      aux_sym_integer_value_token1,
+      anon_sym_DQUOTE,
     ACTIONS(315), 1,
-      aux_sym_float_value_token1,
+      aux_sym_integer_value_token1,
     ACTIONS(317), 1,
-      anon_sym_LBRACK2,
+      aux_sym_float_value_token1,
     ACTIONS(319), 1,
+      anon_sym_LBRACK2,
+    ACTIONS(321), 1,
       sym__url_keyword,
-    ACTIONS(962), 1,
+    ACTIONS(967), 1,
       anon_sym_LPAREN2,
-    ACTIONS(966), 1,
+    ACTIONS(971), 1,
       sym_identifier,
-    ACTIONS(1040), 1,
+    ACTIONS(1045), 1,
       sym_important,
-    ACTIONS(1042), 1,
+    ACTIONS(1047), 1,
       sym_plain_value,
     STATE(463), 10,
       sym__value,
@@ -17615,32 +17638,32 @@ static const uint16_t ts_small_parse_table[] = {
       sym_call_expression,
       sym__url,
       sym_binary_expression,
-  [10070] = 14,
+  [10076] = 14,
     ACTIONS(3), 1,
       sym_js_comment,
     ACTIONS(5), 1,
       sym_comment,
-    ACTIONS(305), 1,
-      anon_sym_POUND,
     ACTIONS(307), 1,
-      sym_important,
+      anon_sym_POUND,
     ACTIONS(309), 1,
-      anon_sym_SQUOTE,
+      sym_important,
     ACTIONS(311), 1,
-      anon_sym_DQUOTE,
+      anon_sym_SQUOTE,
     ACTIONS(313), 1,
-      aux_sym_integer_value_token1,
+      anon_sym_DQUOTE,
     ACTIONS(315), 1,
-      aux_sym_float_value_token1,
+      aux_sym_integer_value_token1,
     ACTIONS(317), 1,
-      anon_sym_LBRACK2,
+      aux_sym_float_value_token1,
     ACTIONS(319), 1,
+      anon_sym_LBRACK2,
+    ACTIONS(321), 1,
       sym__url_keyword,
-    ACTIONS(323), 1,
+    ACTIONS(325), 1,
       sym_plain_value,
-    ACTIONS(962), 1,
+    ACTIONS(967), 1,
       anon_sym_LPAREN2,
-    ACTIONS(966), 1,
+    ACTIONS(971), 1,
       sym_identifier,
     STATE(469), 10,
       sym__value,
@@ -17653,32 +17676,32 @@ static const uint16_t ts_small_parse_table[] = {
       sym_call_expression,
       sym__url,
       sym_binary_expression,
-  [10122] = 14,
+  [10128] = 14,
     ACTIONS(3), 1,
       sym_js_comment,
     ACTIONS(5), 1,
       sym_comment,
-    ACTIONS(305), 1,
+    ACTIONS(307), 1,
       anon_sym_POUND,
-    ACTIONS(309), 1,
-      anon_sym_SQUOTE,
     ACTIONS(311), 1,
-      anon_sym_DQUOTE,
+      anon_sym_SQUOTE,
     ACTIONS(313), 1,
-      aux_sym_integer_value_token1,
+      anon_sym_DQUOTE,
     ACTIONS(315), 1,
-      aux_sym_float_value_token1,
+      aux_sym_integer_value_token1,
     ACTIONS(317), 1,
-      anon_sym_LBRACK2,
+      aux_sym_float_value_token1,
     ACTIONS(319), 1,
+      anon_sym_LBRACK2,
+    ACTIONS(321), 1,
       sym__url_keyword,
-    ACTIONS(962), 1,
+    ACTIONS(967), 1,
       anon_sym_LPAREN2,
-    ACTIONS(966), 1,
+    ACTIONS(971), 1,
       sym_identifier,
-    ACTIONS(1044), 1,
+    ACTIONS(1049), 1,
       sym_important,
-    ACTIONS(1046), 1,
+    ACTIONS(1051), 1,
       sym_plain_value,
     STATE(423), 10,
       sym__value,
@@ -17691,18 +17714,18 @@ static const uint16_t ts_small_parse_table[] = {
       sym_call_expression,
       sym__url,
       sym_binary_expression,
-  [10174] = 11,
+  [10180] = 11,
     ACTIONS(285), 1,
       anon_sym_selector,
-    ACTIONS(468), 1,
-      anon_sym_supports,
     ACTIONS(470), 1,
+      anon_sym_supports,
+    ACTIONS(472), 1,
       anon_sym_LPAREN2,
-    ACTIONS(476), 1,
-      sym__url_keyword,
     ACTIONS(478), 1,
+      sym__url_keyword,
+    ACTIONS(480), 1,
       sym_identifier,
-    ACTIONS(890), 1,
+    ACTIONS(895), 1,
       anon_sym_SEMI,
     STATE(271), 1,
       sym_supports_query,
@@ -17726,32 +17749,32 @@ static const uint16_t ts_small_parse_table[] = {
       sym_selector_query,
       sym_call_expression,
       sym__url,
-  [10220] = 14,
+  [10226] = 14,
     ACTIONS(3), 1,
       sym_js_comment,
     ACTIONS(5), 1,
       sym_comment,
-    ACTIONS(305), 1,
+    ACTIONS(307), 1,
       anon_sym_POUND,
-    ACTIONS(309), 1,
-      anon_sym_SQUOTE,
     ACTIONS(311), 1,
-      anon_sym_DQUOTE,
+      anon_sym_SQUOTE,
     ACTIONS(313), 1,
-      aux_sym_integer_value_token1,
+      anon_sym_DQUOTE,
     ACTIONS(315), 1,
-      aux_sym_float_value_token1,
+      aux_sym_integer_value_token1,
     ACTIONS(317), 1,
-      anon_sym_LBRACK2,
+      aux_sym_float_value_token1,
     ACTIONS(319), 1,
+      anon_sym_LBRACK2,
+    ACTIONS(321), 1,
       sym__url_keyword,
-    ACTIONS(962), 1,
+    ACTIONS(967), 1,
       anon_sym_LPAREN2,
-    ACTIONS(966), 1,
+    ACTIONS(971), 1,
       sym_identifier,
-    ACTIONS(1048), 1,
+    ACTIONS(1053), 1,
       sym_important,
-    ACTIONS(1050), 1,
+    ACTIONS(1055), 1,
       sym_plain_value,
     STATE(436), 10,
       sym__value,
@@ -17764,32 +17787,32 @@ static const uint16_t ts_small_parse_table[] = {
       sym_call_expression,
       sym__url,
       sym_binary_expression,
-  [10272] = 14,
+  [10278] = 14,
     ACTIONS(3), 1,
       sym_js_comment,
     ACTIONS(5), 1,
       sym_comment,
-    ACTIONS(305), 1,
+    ACTIONS(307), 1,
       anon_sym_POUND,
-    ACTIONS(309), 1,
-      anon_sym_SQUOTE,
     ACTIONS(311), 1,
-      anon_sym_DQUOTE,
+      anon_sym_SQUOTE,
     ACTIONS(313), 1,
-      aux_sym_integer_value_token1,
+      anon_sym_DQUOTE,
     ACTIONS(315), 1,
-      aux_sym_float_value_token1,
+      aux_sym_integer_value_token1,
     ACTIONS(317), 1,
-      anon_sym_LBRACK2,
+      aux_sym_float_value_token1,
     ACTIONS(319), 1,
+      anon_sym_LBRACK2,
+    ACTIONS(321), 1,
       sym__url_keyword,
-    ACTIONS(962), 1,
+    ACTIONS(967), 1,
       anon_sym_LPAREN2,
-    ACTIONS(966), 1,
+    ACTIONS(971), 1,
       sym_identifier,
-    ACTIONS(1052), 1,
+    ACTIONS(1057), 1,
       sym_important,
-    ACTIONS(1054), 1,
+    ACTIONS(1059), 1,
       sym_plain_value,
     STATE(457), 10,
       sym__value,
@@ -17802,32 +17825,32 @@ static const uint16_t ts_small_parse_table[] = {
       sym_call_expression,
       sym__url,
       sym_binary_expression,
-  [10324] = 14,
+  [10330] = 14,
     ACTIONS(3), 1,
       sym_js_comment,
     ACTIONS(5), 1,
       sym_comment,
-    ACTIONS(305), 1,
+    ACTIONS(307), 1,
       anon_sym_POUND,
-    ACTIONS(309), 1,
-      anon_sym_SQUOTE,
     ACTIONS(311), 1,
-      anon_sym_DQUOTE,
+      anon_sym_SQUOTE,
     ACTIONS(313), 1,
-      aux_sym_integer_value_token1,
+      anon_sym_DQUOTE,
     ACTIONS(315), 1,
-      aux_sym_float_value_token1,
+      aux_sym_integer_value_token1,
     ACTIONS(317), 1,
-      anon_sym_LBRACK2,
+      aux_sym_float_value_token1,
     ACTIONS(319), 1,
+      anon_sym_LBRACK2,
+    ACTIONS(321), 1,
       sym__url_keyword,
-    ACTIONS(962), 1,
+    ACTIONS(967), 1,
       anon_sym_LPAREN2,
-    ACTIONS(966), 1,
+    ACTIONS(971), 1,
       sym_identifier,
-    ACTIONS(1056), 1,
+    ACTIONS(1061), 1,
       sym_important,
-    ACTIONS(1058), 1,
+    ACTIONS(1063), 1,
       sym_plain_value,
     STATE(426), 10,
       sym__value,
@@ -17840,32 +17863,32 @@ static const uint16_t ts_small_parse_table[] = {
       sym_call_expression,
       sym__url,
       sym_binary_expression,
-  [10376] = 14,
+  [10382] = 14,
     ACTIONS(3), 1,
       sym_js_comment,
     ACTIONS(5), 1,
       sym_comment,
-    ACTIONS(305), 1,
+    ACTIONS(307), 1,
       anon_sym_POUND,
-    ACTIONS(309), 1,
-      anon_sym_SQUOTE,
     ACTIONS(311), 1,
-      anon_sym_DQUOTE,
+      anon_sym_SQUOTE,
     ACTIONS(313), 1,
-      aux_sym_integer_value_token1,
+      anon_sym_DQUOTE,
     ACTIONS(315), 1,
-      aux_sym_float_value_token1,
+      aux_sym_integer_value_token1,
     ACTIONS(317), 1,
-      anon_sym_LBRACK2,
+      aux_sym_float_value_token1,
     ACTIONS(319), 1,
+      anon_sym_LBRACK2,
+    ACTIONS(321), 1,
       sym__url_keyword,
-    ACTIONS(325), 1,
-      sym_important,
     ACTIONS(327), 1,
+      sym_important,
+    ACTIONS(329), 1,
       sym_plain_value,
-    ACTIONS(962), 1,
+    ACTIONS(967), 1,
       anon_sym_LPAREN2,
-    ACTIONS(966), 1,
+    ACTIONS(971), 1,
       sym_identifier,
     STATE(468), 10,
       sym__value,
@@ -17878,32 +17901,32 @@ static const uint16_t ts_small_parse_table[] = {
       sym_call_expression,
       sym__url,
       sym_binary_expression,
-  [10428] = 14,
+  [10434] = 14,
     ACTIONS(3), 1,
       sym_js_comment,
     ACTIONS(5), 1,
       sym_comment,
-    ACTIONS(305), 1,
+    ACTIONS(307), 1,
       anon_sym_POUND,
-    ACTIONS(309), 1,
-      anon_sym_SQUOTE,
     ACTIONS(311), 1,
-      anon_sym_DQUOTE,
+      anon_sym_SQUOTE,
     ACTIONS(313), 1,
-      aux_sym_integer_value_token1,
+      anon_sym_DQUOTE,
     ACTIONS(315), 1,
-      aux_sym_float_value_token1,
+      aux_sym_integer_value_token1,
     ACTIONS(317), 1,
-      anon_sym_LBRACK2,
+      aux_sym_float_value_token1,
     ACTIONS(319), 1,
+      anon_sym_LBRACK2,
+    ACTIONS(321), 1,
       sym__url_keyword,
-    ACTIONS(962), 1,
+    ACTIONS(967), 1,
       anon_sym_LPAREN2,
-    ACTIONS(966), 1,
+    ACTIONS(971), 1,
       sym_identifier,
-    ACTIONS(1060), 1,
+    ACTIONS(1065), 1,
       sym_important,
-    ACTIONS(1062), 1,
+    ACTIONS(1067), 1,
       sym_plain_value,
     STATE(425), 10,
       sym__value,
@@ -17916,32 +17939,32 @@ static const uint16_t ts_small_parse_table[] = {
       sym_call_expression,
       sym__url,
       sym_binary_expression,
-  [10480] = 14,
+  [10486] = 14,
     ACTIONS(3), 1,
       sym_js_comment,
     ACTIONS(5), 1,
       sym_comment,
-    ACTIONS(1014), 1,
+    ACTIONS(1019), 1,
       anon_sym_LPAREN2,
-    ACTIONS(1016), 1,
+    ACTIONS(1021), 1,
       anon_sym_POUND,
-    ACTIONS(1020), 1,
+    ACTIONS(1025), 1,
       anon_sym_SQUOTE,
-    ACTIONS(1022), 1,
+    ACTIONS(1027), 1,
       anon_sym_DQUOTE,
-    ACTIONS(1024), 1,
+    ACTIONS(1029), 1,
       aux_sym_integer_value_token1,
-    ACTIONS(1026), 1,
+    ACTIONS(1031), 1,
       aux_sym_float_value_token1,
-    ACTIONS(1028), 1,
+    ACTIONS(1033), 1,
       anon_sym_LBRACK2,
-    ACTIONS(1030), 1,
+    ACTIONS(1035), 1,
       sym__url_keyword,
-    ACTIONS(1032), 1,
+    ACTIONS(1037), 1,
       sym_identifier,
-    ACTIONS(1064), 1,
+    ACTIONS(1069), 1,
       sym_important,
-    ACTIONS(1066), 1,
+    ACTIONS(1071), 1,
       sym_plain_value,
     STATE(41), 10,
       sym__value,
@@ -17954,16 +17977,16 @@ static const uint16_t ts_small_parse_table[] = {
       sym_call_expression,
       sym__url,
       sym_binary_expression,
-  [10532] = 4,
-    ACTIONS(1070), 1,
+  [10538] = 4,
+    ACTIONS(1075), 1,
       anon_sym_DOT,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-    ACTIONS(1072), 2,
+    ACTIONS(1077), 2,
       anon_sym_TILDE,
       anon_sym_PIPE,
-    ACTIONS(1068), 17,
+    ACTIONS(1073), 17,
       sym__descendant_operator,
       sym__pseudo_class_selector_colon,
       anon_sym_COMMA,
@@ -17981,40 +18004,14 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_RBRACK,
       anon_sym_GT,
       anon_sym_PLUS,
-  [10563] = 3,
+  [10569] = 3,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-    ACTIONS(1076), 2,
+    ACTIONS(1081), 2,
       anon_sym_TILDE,
       anon_sym_PIPE,
-    ACTIONS(1074), 18,
-      sym__descendant_operator,
-      sym__pseudo_class_selector_colon,
-      anon_sym_COMMA,
-      anon_sym_RPAREN,
-      anon_sym_LBRACE,
-      anon_sym_DOT,
-      anon_sym_COLON_COLON,
-      anon_sym_POUND,
-      anon_sym_LBRACK,
-      anon_sym_EQ,
-      anon_sym_TILDE_EQ,
-      anon_sym_CARET_EQ,
-      anon_sym_PIPE_EQ,
-      anon_sym_STAR_EQ,
-      anon_sym_DOLLAR_EQ,
-      anon_sym_RBRACK,
-      anon_sym_GT,
-      anon_sym_PLUS,
-  [10592] = 3,
-    ACTIONS(5), 2,
-      sym_js_comment,
-      sym_comment,
-    ACTIONS(1080), 2,
-      anon_sym_TILDE,
-      anon_sym_PIPE,
-    ACTIONS(1078), 18,
+    ACTIONS(1079), 18,
       sym__descendant_operator,
       sym__pseudo_class_selector_colon,
       anon_sym_COMMA,
@@ -18033,14 +18030,14 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_RBRACK,
       anon_sym_GT,
       anon_sym_PLUS,
-  [10621] = 3,
+  [10598] = 3,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-    ACTIONS(805), 2,
+    ACTIONS(1085), 2,
       anon_sym_TILDE,
       anon_sym_PIPE,
-    ACTIONS(803), 18,
+    ACTIONS(1083), 18,
       sym__descendant_operator,
       sym__pseudo_class_selector_colon,
       anon_sym_COMMA,
@@ -18059,16 +18056,42 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_RBRACK,
       anon_sym_GT,
       anon_sym_PLUS,
-  [10650] = 4,
-    ACTIONS(1070), 1,
+  [10627] = 3,
+    ACTIONS(5), 2,
+      sym_js_comment,
+      sym_comment,
+    ACTIONS(810), 2,
+      anon_sym_TILDE,
+      anon_sym_PIPE,
+    ACTIONS(808), 18,
+      sym__descendant_operator,
+      sym__pseudo_class_selector_colon,
+      anon_sym_COMMA,
+      anon_sym_RPAREN,
+      anon_sym_LBRACE,
+      anon_sym_DOT,
+      anon_sym_COLON_COLON,
+      anon_sym_POUND,
+      anon_sym_LBRACK,
+      anon_sym_EQ,
+      anon_sym_TILDE_EQ,
+      anon_sym_CARET_EQ,
+      anon_sym_PIPE_EQ,
+      anon_sym_STAR_EQ,
+      anon_sym_DOLLAR_EQ,
+      anon_sym_RBRACK,
+      anon_sym_GT,
+      anon_sym_PLUS,
+  [10656] = 4,
+    ACTIONS(1075), 1,
       anon_sym_DOT,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-    ACTIONS(1084), 2,
+    ACTIONS(1089), 2,
       anon_sym_TILDE,
       anon_sym_PIPE,
-    ACTIONS(1082), 17,
+    ACTIONS(1087), 17,
       sym__descendant_operator,
       sym__pseudo_class_selector_colon,
       anon_sym_COMMA,
@@ -18086,14 +18109,14 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_RBRACK,
       anon_sym_GT,
       anon_sym_PLUS,
-  [10681] = 5,
+  [10687] = 5,
     ACTIONS(3), 1,
       sym_js_comment,
     ACTIONS(5), 1,
       sym_comment,
-    ACTIONS(1090), 1,
+    ACTIONS(1095), 1,
       sym_unit,
-    ACTIONS(1088), 8,
+    ACTIONS(1093), 8,
       anon_sym_PLUS,
       anon_sym_SLASH,
       aux_sym_integer_value_token1,
@@ -18102,7 +18125,7 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_DASH,
       sym_identifier,
       sym_plain_value,
-    ACTIONS(1086), 11,
+    ACTIONS(1091), 11,
       anon_sym_COMMA,
       anon_sym_SEMI,
       anon_sym_RPAREN,
@@ -18114,14 +18137,14 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_SQUOTE,
       anon_sym_DQUOTE,
       anon_sym_LBRACK2,
-  [10714] = 5,
+  [10720] = 5,
     ACTIONS(3), 1,
       sym_js_comment,
     ACTIONS(5), 1,
       sym_comment,
-    ACTIONS(1096), 1,
+    ACTIONS(1101), 1,
       sym_unit,
-    ACTIONS(1094), 8,
+    ACTIONS(1099), 8,
       anon_sym_PLUS,
       anon_sym_SLASH,
       aux_sym_integer_value_token1,
@@ -18130,7 +18153,7 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_DASH,
       sym_identifier,
       sym_plain_value,
-    ACTIONS(1092), 11,
+    ACTIONS(1097), 11,
       anon_sym_COMMA,
       anon_sym_SEMI,
       anon_sym_RPAREN,
@@ -18142,27 +18165,27 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_SQUOTE,
       anon_sym_DQUOTE,
       anon_sym_LBRACK2,
-  [10747] = 6,
+  [10753] = 6,
     ACTIONS(3), 1,
       sym_js_comment,
     ACTIONS(5), 1,
       sym_comment,
-    ACTIONS(1098), 1,
+    ACTIONS(1103), 1,
       anon_sym_LPAREN,
     STATE(175), 1,
       sym__url_arguments,
-    ACTIONS(438), 7,
+    ACTIONS(440), 8,
       anon_sym_SEMI,
       sym__dotted_name,
       anon_sym_STAR,
       anon_sym_POUND,
+      sym_important,
       anon_sym_SQUOTE,
       anon_sym_DQUOTE,
       anon_sym_LBRACK2,
-    ACTIONS(436), 11,
+    ACTIONS(438), 10,
       anon_sym_LPAREN2,
       anon_sym_PLUS,
-      sym_important,
       anon_sym_SLASH,
       aux_sym_integer_value_token1,
       aux_sym_float_value_token1,
@@ -18171,27 +18194,27 @@ static const uint16_t ts_small_parse_table[] = {
       sym_identifier,
       sym_plain_value,
       sym_important_value,
-  [10782] = 6,
+  [10788] = 6,
     ACTIONS(3), 1,
       sym_js_comment,
     ACTIONS(5), 1,
       sym_comment,
-    ACTIONS(1100), 1,
+    ACTIONS(1105), 1,
       anon_sym_LPAREN,
     STATE(303), 1,
       sym_arguments,
-    ACTIONS(438), 7,
+    ACTIONS(440), 8,
       anon_sym_SEMI,
       sym__dotted_name,
       anon_sym_STAR,
       anon_sym_POUND,
+      sym_important,
       anon_sym_SQUOTE,
       anon_sym_DQUOTE,
       anon_sym_LBRACK2,
-    ACTIONS(436), 11,
+    ACTIONS(438), 10,
       anon_sym_LPAREN2,
       anon_sym_PLUS,
-      sym_important,
       anon_sym_SLASH,
       aux_sym_integer_value_token1,
       aux_sym_float_value_token1,
@@ -18200,14 +18223,14 @@ static const uint16_t ts_small_parse_table[] = {
       sym_identifier,
       sym_plain_value,
       sym_important_value,
-  [10817] = 3,
+  [10823] = 3,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-    ACTIONS(1104), 2,
+    ACTIONS(1109), 2,
       anon_sym_TILDE,
       anon_sym_PIPE,
-    ACTIONS(1102), 18,
+    ACTIONS(1107), 18,
       sym__descendant_operator,
       sym__pseudo_class_selector_colon,
       anon_sym_COMMA,
@@ -18226,16 +18249,16 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_RBRACK,
       anon_sym_GT,
       anon_sym_PLUS,
-  [10846] = 4,
-    ACTIONS(1070), 1,
+  [10852] = 4,
+    ACTIONS(1075), 1,
       anon_sym_DOT,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-    ACTIONS(1108), 2,
+    ACTIONS(1113), 2,
       anon_sym_TILDE,
       anon_sym_PIPE,
-    ACTIONS(1106), 17,
+    ACTIONS(1111), 17,
       sym__descendant_operator,
       sym__pseudo_class_selector_colon,
       anon_sym_COMMA,
@@ -18253,40 +18276,14 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_RBRACK,
       anon_sym_GT,
       anon_sym_PLUS,
-  [10877] = 3,
+  [10883] = 3,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-    ACTIONS(918), 2,
+    ACTIONS(923), 2,
       anon_sym_TILDE,
       anon_sym_PIPE,
-    ACTIONS(916), 18,
-      sym__descendant_operator,
-      sym__pseudo_class_selector_colon,
-      anon_sym_COMMA,
-      anon_sym_RPAREN,
-      anon_sym_LBRACE,
-      anon_sym_DOT,
-      anon_sym_COLON_COLON,
-      anon_sym_POUND,
-      anon_sym_LBRACK,
-      anon_sym_EQ,
-      anon_sym_TILDE_EQ,
-      anon_sym_CARET_EQ,
-      anon_sym_PIPE_EQ,
-      anon_sym_STAR_EQ,
-      anon_sym_DOLLAR_EQ,
-      anon_sym_RBRACK,
-      anon_sym_GT,
-      anon_sym_PLUS,
-  [10906] = 3,
-    ACTIONS(5), 2,
-      sym_js_comment,
-      sym_comment,
-    ACTIONS(914), 2,
-      anon_sym_TILDE,
-      anon_sym_PIPE,
-    ACTIONS(910), 18,
+    ACTIONS(921), 18,
       sym__descendant_operator,
       sym__pseudo_class_selector_colon,
       anon_sym_COMMA,
@@ -18305,68 +18302,14 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_RBRACK,
       anon_sym_GT,
       anon_sym_PLUS,
-  [10935] = 4,
-    ACTIONS(1070), 1,
-      anon_sym_DOT,
+  [10912] = 3,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-    ACTIONS(1112), 2,
+    ACTIONS(919), 2,
       anon_sym_TILDE,
       anon_sym_PIPE,
-    ACTIONS(1110), 17,
-      sym__descendant_operator,
-      sym__pseudo_class_selector_colon,
-      anon_sym_COMMA,
-      anon_sym_RPAREN,
-      anon_sym_LBRACE,
-      anon_sym_COLON_COLON,
-      anon_sym_POUND,
-      anon_sym_LBRACK,
-      anon_sym_EQ,
-      anon_sym_TILDE_EQ,
-      anon_sym_CARET_EQ,
-      anon_sym_PIPE_EQ,
-      anon_sym_STAR_EQ,
-      anon_sym_DOLLAR_EQ,
-      anon_sym_RBRACK,
-      anon_sym_GT,
-      anon_sym_PLUS,
-  [10966] = 4,
-    ACTIONS(1070), 1,
-      anon_sym_DOT,
-    ACTIONS(5), 2,
-      sym_js_comment,
-      sym_comment,
-    ACTIONS(1116), 2,
-      anon_sym_TILDE,
-      anon_sym_PIPE,
-    ACTIONS(1114), 17,
-      sym__descendant_operator,
-      sym__pseudo_class_selector_colon,
-      anon_sym_COMMA,
-      anon_sym_RPAREN,
-      anon_sym_LBRACE,
-      anon_sym_COLON_COLON,
-      anon_sym_POUND,
-      anon_sym_LBRACK,
-      anon_sym_EQ,
-      anon_sym_TILDE_EQ,
-      anon_sym_CARET_EQ,
-      anon_sym_PIPE_EQ,
-      anon_sym_STAR_EQ,
-      anon_sym_DOLLAR_EQ,
-      anon_sym_RBRACK,
-      anon_sym_GT,
-      anon_sym_PLUS,
-  [10997] = 3,
-    ACTIONS(5), 2,
-      sym_js_comment,
-      sym_comment,
-    ACTIONS(801), 2,
-      anon_sym_TILDE,
-      anon_sym_PIPE,
-    ACTIONS(799), 18,
+    ACTIONS(915), 18,
       sym__descendant_operator,
       sym__pseudo_class_selector_colon,
       anon_sym_COMMA,
@@ -18385,14 +18328,68 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_RBRACK,
       anon_sym_GT,
       anon_sym_PLUS,
-  [11026] = 3,
+  [10941] = 4,
+    ACTIONS(1075), 1,
+      anon_sym_DOT,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-    ACTIONS(1120), 2,
+    ACTIONS(1117), 2,
       anon_sym_TILDE,
       anon_sym_PIPE,
-    ACTIONS(1118), 18,
+    ACTIONS(1115), 17,
+      sym__descendant_operator,
+      sym__pseudo_class_selector_colon,
+      anon_sym_COMMA,
+      anon_sym_RPAREN,
+      anon_sym_LBRACE,
+      anon_sym_COLON_COLON,
+      anon_sym_POUND,
+      anon_sym_LBRACK,
+      anon_sym_EQ,
+      anon_sym_TILDE_EQ,
+      anon_sym_CARET_EQ,
+      anon_sym_PIPE_EQ,
+      anon_sym_STAR_EQ,
+      anon_sym_DOLLAR_EQ,
+      anon_sym_RBRACK,
+      anon_sym_GT,
+      anon_sym_PLUS,
+  [10972] = 4,
+    ACTIONS(1075), 1,
+      anon_sym_DOT,
+    ACTIONS(5), 2,
+      sym_js_comment,
+      sym_comment,
+    ACTIONS(1121), 2,
+      anon_sym_TILDE,
+      anon_sym_PIPE,
+    ACTIONS(1119), 17,
+      sym__descendant_operator,
+      sym__pseudo_class_selector_colon,
+      anon_sym_COMMA,
+      anon_sym_RPAREN,
+      anon_sym_LBRACE,
+      anon_sym_COLON_COLON,
+      anon_sym_POUND,
+      anon_sym_LBRACK,
+      anon_sym_EQ,
+      anon_sym_TILDE_EQ,
+      anon_sym_CARET_EQ,
+      anon_sym_PIPE_EQ,
+      anon_sym_STAR_EQ,
+      anon_sym_DOLLAR_EQ,
+      anon_sym_RBRACK,
+      anon_sym_GT,
+      anon_sym_PLUS,
+  [11003] = 3,
+    ACTIONS(5), 2,
+      sym_js_comment,
+      sym_comment,
+    ACTIONS(806), 2,
+      anon_sym_TILDE,
+      anon_sym_PIPE,
+    ACTIONS(804), 18,
       sym__descendant_operator,
       sym__pseudo_class_selector_colon,
       anon_sym_COMMA,
@@ -18411,14 +18408,14 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_RBRACK,
       anon_sym_GT,
       anon_sym_PLUS,
-  [11055] = 3,
+  [11032] = 3,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-    ACTIONS(1124), 2,
+    ACTIONS(1125), 2,
       anon_sym_TILDE,
       anon_sym_PIPE,
-    ACTIONS(1122), 18,
+    ACTIONS(1123), 18,
       sym__descendant_operator,
       sym__pseudo_class_selector_colon,
       anon_sym_COMMA,
@@ -18437,14 +18434,14 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_RBRACK,
       anon_sym_GT,
       anon_sym_PLUS,
-  [11084] = 3,
+  [11061] = 3,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-    ACTIONS(1128), 2,
+    ACTIONS(1129), 2,
       anon_sym_TILDE,
       anon_sym_PIPE,
-    ACTIONS(1126), 18,
+    ACTIONS(1127), 18,
       sym__descendant_operator,
       sym__pseudo_class_selector_colon,
       anon_sym_COMMA,
@@ -18463,41 +18460,14 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_RBRACK,
       anon_sym_GT,
       anon_sym_PLUS,
-  [11113] = 4,
-    ACTIONS(1070), 1,
-      anon_sym_DOT,
+  [11090] = 3,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-    ACTIONS(1132), 2,
+    ACTIONS(1133), 2,
       anon_sym_TILDE,
       anon_sym_PIPE,
-    ACTIONS(1130), 17,
-      sym__descendant_operator,
-      sym__pseudo_class_selector_colon,
-      anon_sym_COMMA,
-      anon_sym_RPAREN,
-      anon_sym_LBRACE,
-      anon_sym_COLON_COLON,
-      anon_sym_POUND,
-      anon_sym_LBRACK,
-      anon_sym_EQ,
-      anon_sym_TILDE_EQ,
-      anon_sym_CARET_EQ,
-      anon_sym_PIPE_EQ,
-      anon_sym_STAR_EQ,
-      anon_sym_DOLLAR_EQ,
-      anon_sym_RBRACK,
-      anon_sym_GT,
-      anon_sym_PLUS,
-  [11144] = 3,
-    ACTIONS(5), 2,
-      sym_js_comment,
-      sym_comment,
-    ACTIONS(1136), 2,
-      anon_sym_TILDE,
-      anon_sym_PIPE,
-    ACTIONS(1134), 18,
+    ACTIONS(1131), 18,
       sym__descendant_operator,
       sym__pseudo_class_selector_colon,
       anon_sym_COMMA,
@@ -18516,16 +18486,16 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_RBRACK,
       anon_sym_GT,
       anon_sym_PLUS,
-  [11173] = 4,
-    ACTIONS(1070), 1,
+  [11119] = 4,
+    ACTIONS(1075), 1,
       anon_sym_DOT,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-    ACTIONS(1140), 2,
+    ACTIONS(1137), 2,
       anon_sym_TILDE,
       anon_sym_PIPE,
-    ACTIONS(1138), 17,
+    ACTIONS(1135), 17,
       sym__descendant_operator,
       sym__pseudo_class_selector_colon,
       anon_sym_COMMA,
@@ -18543,40 +18513,14 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_RBRACK,
       anon_sym_GT,
       anon_sym_PLUS,
-  [11204] = 3,
+  [11150] = 3,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-    ACTIONS(1144), 2,
+    ACTIONS(1141), 2,
       anon_sym_TILDE,
       anon_sym_PIPE,
-    ACTIONS(1142), 18,
-      sym__descendant_operator,
-      sym__pseudo_class_selector_colon,
-      anon_sym_COMMA,
-      anon_sym_RPAREN,
-      anon_sym_LBRACE,
-      anon_sym_DOT,
-      anon_sym_COLON_COLON,
-      anon_sym_POUND,
-      anon_sym_LBRACK,
-      anon_sym_EQ,
-      anon_sym_TILDE_EQ,
-      anon_sym_CARET_EQ,
-      anon_sym_PIPE_EQ,
-      anon_sym_STAR_EQ,
-      anon_sym_DOLLAR_EQ,
-      anon_sym_RBRACK,
-      anon_sym_GT,
-      anon_sym_PLUS,
-  [11233] = 3,
-    ACTIONS(5), 2,
-      sym_js_comment,
-      sym_comment,
-    ACTIONS(1148), 2,
-      anon_sym_TILDE,
-      anon_sym_PIPE,
-    ACTIONS(1146), 18,
+    ACTIONS(1139), 18,
       sym__descendant_operator,
       sym__pseudo_class_selector_colon,
       anon_sym_COMMA,
@@ -18595,27 +18539,106 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_RBRACK,
       anon_sym_GT,
       anon_sym_PLUS,
-  [11262] = 6,
+  [11179] = 4,
+    ACTIONS(1075), 1,
+      anon_sym_DOT,
+    ACTIONS(5), 2,
+      sym_js_comment,
+      sym_comment,
+    ACTIONS(1145), 2,
+      anon_sym_TILDE,
+      anon_sym_PIPE,
+    ACTIONS(1143), 17,
+      sym__descendant_operator,
+      sym__pseudo_class_selector_colon,
+      anon_sym_COMMA,
+      anon_sym_RPAREN,
+      anon_sym_LBRACE,
+      anon_sym_COLON_COLON,
+      anon_sym_POUND,
+      anon_sym_LBRACK,
+      anon_sym_EQ,
+      anon_sym_TILDE_EQ,
+      anon_sym_CARET_EQ,
+      anon_sym_PIPE_EQ,
+      anon_sym_STAR_EQ,
+      anon_sym_DOLLAR_EQ,
+      anon_sym_RBRACK,
+      anon_sym_GT,
+      anon_sym_PLUS,
+  [11210] = 3,
+    ACTIONS(5), 2,
+      sym_js_comment,
+      sym_comment,
+    ACTIONS(1149), 2,
+      anon_sym_TILDE,
+      anon_sym_PIPE,
+    ACTIONS(1147), 18,
+      sym__descendant_operator,
+      sym__pseudo_class_selector_colon,
+      anon_sym_COMMA,
+      anon_sym_RPAREN,
+      anon_sym_LBRACE,
+      anon_sym_DOT,
+      anon_sym_COLON_COLON,
+      anon_sym_POUND,
+      anon_sym_LBRACK,
+      anon_sym_EQ,
+      anon_sym_TILDE_EQ,
+      anon_sym_CARET_EQ,
+      anon_sym_PIPE_EQ,
+      anon_sym_STAR_EQ,
+      anon_sym_DOLLAR_EQ,
+      anon_sym_RBRACK,
+      anon_sym_GT,
+      anon_sym_PLUS,
+  [11239] = 3,
+    ACTIONS(5), 2,
+      sym_js_comment,
+      sym_comment,
+    ACTIONS(1153), 2,
+      anon_sym_TILDE,
+      anon_sym_PIPE,
+    ACTIONS(1151), 18,
+      sym__descendant_operator,
+      sym__pseudo_class_selector_colon,
+      anon_sym_COMMA,
+      anon_sym_RPAREN,
+      anon_sym_LBRACE,
+      anon_sym_DOT,
+      anon_sym_COLON_COLON,
+      anon_sym_POUND,
+      anon_sym_LBRACK,
+      anon_sym_EQ,
+      anon_sym_TILDE_EQ,
+      anon_sym_CARET_EQ,
+      anon_sym_PIPE_EQ,
+      anon_sym_STAR_EQ,
+      anon_sym_DOLLAR_EQ,
+      anon_sym_RBRACK,
+      anon_sym_GT,
+      anon_sym_PLUS,
+  [11268] = 6,
     ACTIONS(3), 1,
       sym_js_comment,
     ACTIONS(5), 1,
       sym_comment,
-    ACTIONS(1150), 1,
+    ACTIONS(1155), 1,
       anon_sym_LPAREN,
     STATE(302), 1,
       sym__url_arguments,
-    ACTIONS(438), 7,
+    ACTIONS(440), 8,
       anon_sym_SEMI,
       sym__dotted_name,
       anon_sym_STAR,
       anon_sym_POUND,
+      sym_important,
       anon_sym_SQUOTE,
       anon_sym_DQUOTE,
       anon_sym_LBRACK2,
-    ACTIONS(436), 11,
+    ACTIONS(438), 10,
       anon_sym_LPAREN2,
       anon_sym_PLUS,
-      sym_important,
       anon_sym_SLASH,
       aux_sym_integer_value_token1,
       aux_sym_float_value_token1,
@@ -18624,16 +18647,16 @@ static const uint16_t ts_small_parse_table[] = {
       sym_identifier,
       sym_plain_value,
       sym_important_value,
-  [11297] = 4,
-    ACTIONS(1070), 1,
+  [11303] = 4,
+    ACTIONS(1075), 1,
       anon_sym_DOT,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-    ACTIONS(1154), 2,
+    ACTIONS(1159), 2,
       anon_sym_TILDE,
       anon_sym_PIPE,
-    ACTIONS(1152), 17,
+    ACTIONS(1157), 17,
       sym__descendant_operator,
       sym__pseudo_class_selector_colon,
       anon_sym_COMMA,
@@ -18651,16 +18674,16 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_RBRACK,
       anon_sym_GT,
       anon_sym_PLUS,
-  [11328] = 4,
-    ACTIONS(1070), 1,
+  [11334] = 4,
+    ACTIONS(1075), 1,
       anon_sym_DOT,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-    ACTIONS(1158), 2,
+    ACTIONS(1163), 2,
       anon_sym_TILDE,
       anon_sym_PIPE,
-    ACTIONS(1156), 17,
+    ACTIONS(1161), 17,
       sym__descendant_operator,
       sym__pseudo_class_selector_colon,
       anon_sym_COMMA,
@@ -18678,40 +18701,14 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_RBRACK,
       anon_sym_GT,
       anon_sym_PLUS,
-  [11359] = 3,
+  [11365] = 3,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-    ACTIONS(1162), 2,
+    ACTIONS(1167), 2,
       anon_sym_TILDE,
       anon_sym_PIPE,
-    ACTIONS(1160), 18,
-      sym__descendant_operator,
-      sym__pseudo_class_selector_colon,
-      anon_sym_COMMA,
-      anon_sym_RPAREN,
-      anon_sym_LBRACE,
-      anon_sym_DOT,
-      anon_sym_COLON_COLON,
-      anon_sym_POUND,
-      anon_sym_LBRACK,
-      anon_sym_EQ,
-      anon_sym_TILDE_EQ,
-      anon_sym_CARET_EQ,
-      anon_sym_PIPE_EQ,
-      anon_sym_STAR_EQ,
-      anon_sym_DOLLAR_EQ,
-      anon_sym_RBRACK,
-      anon_sym_GT,
-      anon_sym_PLUS,
-  [11388] = 3,
-    ACTIONS(5), 2,
-      sym_js_comment,
-      sym_comment,
-    ACTIONS(1166), 2,
-      anon_sym_TILDE,
-      anon_sym_PIPE,
-    ACTIONS(1164), 18,
+    ACTIONS(1165), 18,
       sym__descendant_operator,
       sym__pseudo_class_selector_colon,
       anon_sym_COMMA,
@@ -18730,14 +18727,14 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_RBRACK,
       anon_sym_GT,
       anon_sym_PLUS,
-  [11417] = 3,
+  [11394] = 3,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-    ACTIONS(1170), 2,
+    ACTIONS(1171), 2,
       anon_sym_TILDE,
       anon_sym_PIPE,
-    ACTIONS(1168), 18,
+    ACTIONS(1169), 18,
       sym__descendant_operator,
       sym__pseudo_class_selector_colon,
       anon_sym_COMMA,
@@ -18756,14 +18753,14 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_RBRACK,
       anon_sym_GT,
       anon_sym_PLUS,
-  [11446] = 3,
+  [11423] = 3,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-    ACTIONS(1174), 2,
+    ACTIONS(1175), 2,
       anon_sym_TILDE,
       anon_sym_PIPE,
-    ACTIONS(1172), 18,
+    ACTIONS(1173), 18,
       sym__descendant_operator,
       sym__pseudo_class_selector_colon,
       anon_sym_COMMA,
@@ -18782,14 +18779,14 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_RBRACK,
       anon_sym_GT,
       anon_sym_PLUS,
-  [11475] = 3,
+  [11452] = 3,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-    ACTIONS(1178), 2,
+    ACTIONS(1179), 2,
       anon_sym_TILDE,
       anon_sym_PIPE,
-    ACTIONS(1176), 18,
+    ACTIONS(1177), 18,
       sym__descendant_operator,
       sym__pseudo_class_selector_colon,
       anon_sym_COMMA,
@@ -18808,14 +18805,14 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_RBRACK,
       anon_sym_GT,
       anon_sym_PLUS,
-  [11504] = 3,
+  [11481] = 3,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-    ACTIONS(440), 2,
+    ACTIONS(1183), 2,
       anon_sym_TILDE,
       anon_sym_PIPE,
-    ACTIONS(432), 18,
+    ACTIONS(1181), 18,
       sym__descendant_operator,
       sym__pseudo_class_selector_colon,
       anon_sym_COMMA,
@@ -18834,14 +18831,14 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_RBRACK,
       anon_sym_GT,
       anon_sym_PLUS,
-  [11533] = 3,
+  [11510] = 3,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-    ACTIONS(1182), 2,
+    ACTIONS(442), 2,
       anon_sym_TILDE,
       anon_sym_PIPE,
-    ACTIONS(1180), 18,
+    ACTIONS(434), 18,
       sym__descendant_operator,
       sym__pseudo_class_selector_colon,
       anon_sym_COMMA,
@@ -18860,14 +18857,14 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_RBRACK,
       anon_sym_GT,
       anon_sym_PLUS,
-  [11562] = 3,
+  [11539] = 3,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-    ACTIONS(1186), 2,
+    ACTIONS(1187), 2,
       anon_sym_TILDE,
       anon_sym_PIPE,
-    ACTIONS(1184), 18,
+    ACTIONS(1185), 18,
       sym__descendant_operator,
       sym__pseudo_class_selector_colon,
       anon_sym_COMMA,
@@ -18886,14 +18883,14 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_RBRACK,
       anon_sym_GT,
       anon_sym_PLUS,
-  [11591] = 3,
+  [11568] = 3,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-    ACTIONS(1190), 2,
+    ACTIONS(1191), 2,
       anon_sym_TILDE,
       anon_sym_PIPE,
-    ACTIONS(1188), 18,
+    ACTIONS(1189), 18,
       sym__descendant_operator,
       sym__pseudo_class_selector_colon,
       anon_sym_COMMA,
@@ -18912,14 +18909,14 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_RBRACK,
       anon_sym_GT,
       anon_sym_PLUS,
-  [11620] = 3,
+  [11597] = 3,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-    ACTIONS(1194), 2,
+    ACTIONS(1195), 2,
       anon_sym_TILDE,
       anon_sym_PIPE,
-    ACTIONS(1192), 18,
+    ACTIONS(1193), 18,
       sym__descendant_operator,
       sym__pseudo_class_selector_colon,
       anon_sym_COMMA,
@@ -18938,14 +18935,14 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_RBRACK,
       anon_sym_GT,
       anon_sym_PLUS,
-  [11649] = 3,
+  [11626] = 3,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-    ACTIONS(1198), 2,
+    ACTIONS(1199), 2,
       anon_sym_TILDE,
       anon_sym_PIPE,
-    ACTIONS(1196), 18,
+    ACTIONS(1197), 18,
       sym__descendant_operator,
       sym__pseudo_class_selector_colon,
       anon_sym_COMMA,
@@ -18964,14 +18961,14 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_RBRACK,
       anon_sym_GT,
       anon_sym_PLUS,
-  [11678] = 3,
+  [11655] = 3,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-    ACTIONS(1202), 2,
+    ACTIONS(1203), 2,
       anon_sym_TILDE,
       anon_sym_PIPE,
-    ACTIONS(1200), 18,
+    ACTIONS(1201), 18,
       sym__descendant_operator,
       sym__pseudo_class_selector_colon,
       anon_sym_COMMA,
@@ -18990,14 +18987,14 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_RBRACK,
       anon_sym_GT,
       anon_sym_PLUS,
-  [11707] = 3,
+  [11684] = 3,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-    ACTIONS(1206), 2,
+    ACTIONS(1207), 2,
       anon_sym_TILDE,
       anon_sym_PIPE,
-    ACTIONS(1204), 18,
+    ACTIONS(1205), 18,
       sym__descendant_operator,
       sym__pseudo_class_selector_colon,
       anon_sym_COMMA,
@@ -19016,14 +19013,14 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_RBRACK,
       anon_sym_GT,
       anon_sym_PLUS,
-  [11736] = 3,
+  [11713] = 3,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-    ACTIONS(1210), 2,
+    ACTIONS(1211), 2,
       anon_sym_TILDE,
       anon_sym_PIPE,
-    ACTIONS(1208), 18,
+    ACTIONS(1209), 18,
       sym__descendant_operator,
       sym__pseudo_class_selector_colon,
       anon_sym_COMMA,
@@ -19042,14 +19039,14 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_RBRACK,
       anon_sym_GT,
       anon_sym_PLUS,
-  [11765] = 3,
+  [11742] = 3,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-    ACTIONS(1214), 2,
+    ACTIONS(1215), 2,
       anon_sym_TILDE,
       anon_sym_PIPE,
-    ACTIONS(1212), 18,
+    ACTIONS(1213), 18,
       sym__descendant_operator,
       sym__pseudo_class_selector_colon,
       anon_sym_COMMA,
@@ -19068,14 +19065,14 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_RBRACK,
       anon_sym_GT,
       anon_sym_PLUS,
-  [11794] = 3,
+  [11771] = 3,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-    ACTIONS(1218), 2,
+    ACTIONS(1219), 2,
       anon_sym_TILDE,
       anon_sym_PIPE,
-    ACTIONS(1216), 18,
+    ACTIONS(1217), 18,
       sym__descendant_operator,
       sym__pseudo_class_selector_colon,
       anon_sym_COMMA,
@@ -19094,14 +19091,14 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_RBRACK,
       anon_sym_GT,
       anon_sym_PLUS,
-  [11823] = 3,
+  [11800] = 3,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-    ACTIONS(1222), 2,
+    ACTIONS(1223), 2,
       anon_sym_TILDE,
       anon_sym_PIPE,
-    ACTIONS(1220), 18,
+    ACTIONS(1221), 18,
       sym__descendant_operator,
       sym__pseudo_class_selector_colon,
       anon_sym_COMMA,
@@ -19120,14 +19117,14 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_RBRACK,
       anon_sym_GT,
       anon_sym_PLUS,
-  [11852] = 3,
+  [11829] = 3,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-    ACTIONS(1226), 2,
+    ACTIONS(1227), 2,
       anon_sym_TILDE,
       anon_sym_PIPE,
-    ACTIONS(1224), 18,
+    ACTIONS(1225), 18,
       sym__descendant_operator,
       sym__pseudo_class_selector_colon,
       anon_sym_COMMA,
@@ -19146,25 +19143,51 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_RBRACK,
       anon_sym_GT,
       anon_sym_PLUS,
-  [11881] = 5,
+  [11858] = 3,
+    ACTIONS(5), 2,
+      sym_js_comment,
+      sym_comment,
+    ACTIONS(1231), 2,
+      anon_sym_TILDE,
+      anon_sym_PIPE,
+    ACTIONS(1229), 18,
+      sym__descendant_operator,
+      sym__pseudo_class_selector_colon,
+      anon_sym_COMMA,
+      anon_sym_RPAREN,
+      anon_sym_LBRACE,
+      anon_sym_DOT,
+      anon_sym_COLON_COLON,
+      anon_sym_POUND,
+      anon_sym_LBRACK,
+      anon_sym_EQ,
+      anon_sym_TILDE_EQ,
+      anon_sym_CARET_EQ,
+      anon_sym_PIPE_EQ,
+      anon_sym_STAR_EQ,
+      anon_sym_DOLLAR_EQ,
+      anon_sym_RBRACK,
+      anon_sym_GT,
+      anon_sym_PLUS,
+  [11887] = 5,
     ACTIONS(3), 1,
       sym_js_comment,
     ACTIONS(5), 1,
       sym_comment,
-    ACTIONS(1228), 1,
+    ACTIONS(1233), 1,
       sym_unit,
-    ACTIONS(1092), 8,
+    ACTIONS(1097), 9,
       anon_sym_SEMI,
       anon_sym_LPAREN2,
       sym__dotted_name,
       anon_sym_STAR,
       anon_sym_POUND,
+      sym_important,
       anon_sym_SQUOTE,
       anon_sym_DQUOTE,
       anon_sym_LBRACK2,
-    ACTIONS(1094), 10,
+    ACTIONS(1099), 9,
       anon_sym_PLUS,
-      sym_important,
       anon_sym_SLASH,
       aux_sym_integer_value_token1,
       aux_sym_float_value_token1,
@@ -19173,12 +19196,12 @@ static const uint16_t ts_small_parse_table[] = {
       sym_identifier,
       sym_plain_value,
       sym_important_value,
-  [11913] = 4,
+  [11919] = 4,
     ACTIONS(3), 1,
       sym_js_comment,
     ACTIONS(5), 1,
       sym_comment,
-    ACTIONS(801), 8,
+    ACTIONS(806), 8,
       anon_sym_PLUS,
       anon_sym_SLASH,
       aux_sym_integer_value_token1,
@@ -19187,7 +19210,7 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_DASH,
       sym_identifier,
       sym_plain_value,
-    ACTIONS(799), 11,
+    ACTIONS(804), 11,
       anon_sym_COMMA,
       anon_sym_SEMI,
       anon_sym_RPAREN,
@@ -19199,16 +19222,16 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_SQUOTE,
       anon_sym_DQUOTE,
       anon_sym_LBRACK2,
-  [11943] = 9,
+  [11949] = 9,
     ACTIONS(285), 1,
       anon_sym_selector,
-    ACTIONS(470), 1,
+    ACTIONS(472), 1,
       anon_sym_LPAREN2,
-    ACTIONS(476), 1,
-      sym__url_keyword,
     ACTIONS(478), 1,
+      sym__url_keyword,
+    ACTIONS(480), 1,
       sym_identifier,
-    ACTIONS(1230), 1,
+    ACTIONS(1235), 1,
       anon_sym_SEMI,
     ACTIONS(5), 2,
       sym_js_comment,
@@ -19230,12 +19253,12 @@ static const uint16_t ts_small_parse_table[] = {
       sym_selector_query,
       sym_call_expression,
       sym__url,
-  [11983] = 4,
+  [11989] = 4,
     ACTIONS(3), 1,
       sym_js_comment,
     ACTIONS(5), 1,
       sym_comment,
-    ACTIONS(1234), 8,
+    ACTIONS(1239), 8,
       anon_sym_PLUS,
       anon_sym_SLASH,
       aux_sym_integer_value_token1,
@@ -19244,7 +19267,7 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_DASH,
       sym_identifier,
       sym_plain_value,
-    ACTIONS(1232), 11,
+    ACTIONS(1237), 11,
       anon_sym_COMMA,
       anon_sym_SEMI,
       anon_sym_RPAREN,
@@ -19256,12 +19279,12 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_SQUOTE,
       anon_sym_DQUOTE,
       anon_sym_LBRACK2,
-  [12013] = 4,
+  [12019] = 4,
     ACTIONS(3), 1,
       sym_js_comment,
     ACTIONS(5), 1,
       sym_comment,
-    ACTIONS(1238), 8,
+    ACTIONS(1243), 8,
       anon_sym_PLUS,
       anon_sym_SLASH,
       aux_sym_integer_value_token1,
@@ -19270,7 +19293,7 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_DASH,
       sym_identifier,
       sym_plain_value,
-    ACTIONS(1236), 11,
+    ACTIONS(1241), 11,
       anon_sym_COMMA,
       anon_sym_SEMI,
       anon_sym_RPAREN,
@@ -19282,12 +19305,12 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_SQUOTE,
       anon_sym_DQUOTE,
       anon_sym_LBRACK2,
-  [12043] = 4,
+  [12049] = 4,
     ACTIONS(3), 1,
       sym_js_comment,
     ACTIONS(5), 1,
       sym_comment,
-    ACTIONS(805), 8,
+    ACTIONS(810), 8,
       anon_sym_PLUS,
       anon_sym_SLASH,
       aux_sym_integer_value_token1,
@@ -19296,7 +19319,7 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_DASH,
       sym_identifier,
       sym_plain_value,
-    ACTIONS(803), 11,
+    ACTIONS(808), 11,
       anon_sym_COMMA,
       anon_sym_SEMI,
       anon_sym_RPAREN,
@@ -19308,12 +19331,12 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_SQUOTE,
       anon_sym_DQUOTE,
       anon_sym_LBRACK2,
-  [12073] = 4,
+  [12079] = 4,
     ACTIONS(3), 1,
       sym_js_comment,
     ACTIONS(5), 1,
       sym_comment,
-    ACTIONS(1242), 8,
+    ACTIONS(1247), 8,
       anon_sym_PLUS,
       anon_sym_SLASH,
       aux_sym_integer_value_token1,
@@ -19322,7 +19345,7 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_DASH,
       sym_identifier,
       sym_plain_value,
-    ACTIONS(1240), 11,
+    ACTIONS(1245), 11,
       anon_sym_COMMA,
       anon_sym_SEMI,
       anon_sym_RPAREN,
@@ -19334,12 +19357,12 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_SQUOTE,
       anon_sym_DQUOTE,
       anon_sym_LBRACK2,
-  [12103] = 4,
+  [12109] = 4,
     ACTIONS(3), 1,
       sym_js_comment,
     ACTIONS(5), 1,
       sym_comment,
-    ACTIONS(932), 8,
+    ACTIONS(937), 8,
       anon_sym_PLUS,
       anon_sym_SLASH,
       aux_sym_integer_value_token1,
@@ -19348,7 +19371,7 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_DASH,
       sym_identifier,
       sym_plain_value,
-    ACTIONS(930), 11,
+    ACTIONS(935), 11,
       anon_sym_COMMA,
       anon_sym_SEMI,
       anon_sym_RPAREN,
@@ -19360,12 +19383,12 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_SQUOTE,
       anon_sym_DQUOTE,
       anon_sym_LBRACK2,
-  [12133] = 4,
+  [12139] = 4,
     ACTIONS(3), 1,
       sym_js_comment,
     ACTIONS(5), 1,
       sym_comment,
-    ACTIONS(1246), 8,
+    ACTIONS(1251), 8,
       anon_sym_PLUS,
       anon_sym_SLASH,
       aux_sym_integer_value_token1,
@@ -19374,7 +19397,7 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_DASH,
       sym_identifier,
       sym_plain_value,
-    ACTIONS(1244), 11,
+    ACTIONS(1249), 11,
       anon_sym_COMMA,
       anon_sym_SEMI,
       anon_sym_RPAREN,
@@ -19386,12 +19409,12 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_SQUOTE,
       anon_sym_DQUOTE,
       anon_sym_LBRACK2,
-  [12163] = 4,
+  [12169] = 4,
     ACTIONS(3), 1,
       sym_js_comment,
     ACTIONS(5), 1,
       sym_comment,
-    ACTIONS(940), 8,
+    ACTIONS(945), 8,
       anon_sym_PLUS,
       anon_sym_SLASH,
       aux_sym_integer_value_token1,
@@ -19400,7 +19423,7 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_DASH,
       sym_identifier,
       sym_plain_value,
-    ACTIONS(938), 11,
+    ACTIONS(943), 11,
       anon_sym_COMMA,
       anon_sym_SEMI,
       anon_sym_RPAREN,
@@ -19412,12 +19435,12 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_SQUOTE,
       anon_sym_DQUOTE,
       anon_sym_LBRACK2,
-  [12193] = 4,
+  [12199] = 4,
     ACTIONS(3), 1,
       sym_js_comment,
     ACTIONS(5), 1,
       sym_comment,
-    ACTIONS(944), 8,
+    ACTIONS(949), 8,
       anon_sym_PLUS,
       anon_sym_SLASH,
       aux_sym_integer_value_token1,
@@ -19426,7 +19449,7 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_DASH,
       sym_identifier,
       sym_plain_value,
-    ACTIONS(942), 11,
+    ACTIONS(947), 11,
       anon_sym_COMMA,
       anon_sym_SEMI,
       anon_sym_RPAREN,
@@ -19438,25 +19461,25 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_SQUOTE,
       anon_sym_DQUOTE,
       anon_sym_LBRACK2,
-  [12223] = 5,
+  [12229] = 5,
     ACTIONS(3), 1,
       sym_js_comment,
     ACTIONS(5), 1,
       sym_comment,
-    ACTIONS(1248), 1,
+    ACTIONS(1253), 1,
       sym_unit,
-    ACTIONS(1086), 8,
+    ACTIONS(1091), 9,
       anon_sym_SEMI,
       anon_sym_LPAREN2,
       sym__dotted_name,
       anon_sym_STAR,
       anon_sym_POUND,
+      sym_important,
       anon_sym_SQUOTE,
       anon_sym_DQUOTE,
       anon_sym_LBRACK2,
-    ACTIONS(1088), 10,
+    ACTIONS(1093), 9,
       anon_sym_PLUS,
-      sym_important,
       anon_sym_SLASH,
       aux_sym_integer_value_token1,
       aux_sym_float_value_token1,
@@ -19465,14 +19488,14 @@ static const uint16_t ts_small_parse_table[] = {
       sym_identifier,
       sym_plain_value,
       sym_important_value,
-  [12255] = 9,
+  [12261] = 9,
     ACTIONS(285), 1,
       anon_sym_selector,
-    ACTIONS(470), 1,
+    ACTIONS(472), 1,
       anon_sym_LPAREN2,
-    ACTIONS(476), 1,
+    ACTIONS(478), 1,
       sym__url_keyword,
-    ACTIONS(1250), 1,
+    ACTIONS(1255), 1,
       sym_identifier,
     STATE(603), 1,
       sym__container_condition,
@@ -19496,15 +19519,15 @@ static const uint16_t ts_small_parse_table[] = {
       sym_selector_query,
       sym_call_expression,
       sym__url,
-  [12295] = 5,
-    ACTIONS(1252), 1,
+  [12301] = 5,
+    ACTIONS(1257), 1,
       anon_sym_LPAREN,
     STATE(325), 1,
       sym_arguments,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-    ACTIONS(855), 7,
+    ACTIONS(860), 7,
       anon_sym_COMMA,
       anon_sym_SEMI,
       anon_sym_LBRACE,
@@ -19512,7 +19535,7 @@ static const uint16_t ts_small_parse_table[] = {
       sym_page_selector,
       anon_sym_SQUOTE,
       anon_sym_DQUOTE,
-    ACTIONS(841), 10,
+    ACTIONS(846), 10,
       anon_sym_LPAREN2,
       anon_sym_not,
       anon_sym_style,
@@ -19523,12 +19546,12 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_selector,
       sym__url_keyword,
       sym_identifier,
-  [12327] = 4,
+  [12333] = 4,
     ACTIONS(3), 1,
       sym_js_comment,
     ACTIONS(5), 1,
       sym_comment,
-    ACTIONS(1256), 8,
+    ACTIONS(1261), 8,
       anon_sym_PLUS,
       anon_sym_SLASH,
       aux_sym_integer_value_token1,
@@ -19537,7 +19560,7 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_DASH,
       sym_identifier,
       sym_plain_value,
-    ACTIONS(1254), 11,
+    ACTIONS(1259), 11,
       anon_sym_COMMA,
       anon_sym_SEMI,
       anon_sym_RPAREN,
@@ -19549,14 +19572,14 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_SQUOTE,
       anon_sym_DQUOTE,
       anon_sym_LBRACK2,
-  [12357] = 9,
+  [12363] = 9,
     ACTIONS(285), 1,
       anon_sym_selector,
-    ACTIONS(470), 1,
+    ACTIONS(472), 1,
       anon_sym_LPAREN2,
-    ACTIONS(476), 1,
+    ACTIONS(478), 1,
       sym__url_keyword,
-    ACTIONS(1250), 1,
+    ACTIONS(1255), 1,
       sym_identifier,
     STATE(488), 1,
       sym__container_condition,
@@ -19580,16 +19603,16 @@ static const uint16_t ts_small_parse_table[] = {
       sym_selector_query,
       sym_call_expression,
       sym__url,
-  [12397] = 9,
+  [12403] = 9,
     ACTIONS(285), 1,
       anon_sym_selector,
-    ACTIONS(470), 1,
+    ACTIONS(472), 1,
       anon_sym_LPAREN2,
-    ACTIONS(476), 1,
-      sym__url_keyword,
     ACTIONS(478), 1,
+      sym__url_keyword,
+    ACTIONS(480), 1,
       sym_identifier,
-    ACTIONS(1258), 1,
+    ACTIONS(1263), 1,
       anon_sym_SEMI,
     ACTIONS(5), 2,
       sym_js_comment,
@@ -19611,14 +19634,14 @@ static const uint16_t ts_small_parse_table[] = {
       sym_selector_query,
       sym_call_expression,
       sym__url,
-  [12437] = 9,
+  [12443] = 9,
     ACTIONS(285), 1,
       anon_sym_selector,
-    ACTIONS(470), 1,
+    ACTIONS(472), 1,
       anon_sym_LPAREN2,
-    ACTIONS(476), 1,
+    ACTIONS(478), 1,
       sym__url_keyword,
-    ACTIONS(1260), 1,
+    ACTIONS(1265), 1,
       sym_identifier,
     STATE(619), 1,
       sym__feature,
@@ -19642,12 +19665,12 @@ static const uint16_t ts_small_parse_table[] = {
       sym_selector_query,
       sym_call_expression,
       sym__url,
-  [12477] = 4,
+  [12483] = 4,
     ACTIONS(3), 1,
       sym_js_comment,
     ACTIONS(5), 1,
       sym_comment,
-    ACTIONS(876), 8,
+    ACTIONS(881), 8,
       anon_sym_PLUS,
       anon_sym_SLASH,
       aux_sym_integer_value_token1,
@@ -19656,7 +19679,7 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_DASH,
       sym_identifier,
       sym_plain_value,
-    ACTIONS(878), 11,
+    ACTIONS(883), 11,
       anon_sym_COMMA,
       anon_sym_SEMI,
       anon_sym_RPAREN,
@@ -19668,12 +19691,12 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_SQUOTE,
       anon_sym_DQUOTE,
       anon_sym_LBRACK2,
-  [12507] = 4,
+  [12513] = 4,
     ACTIONS(3), 1,
       sym_js_comment,
     ACTIONS(5), 1,
       sym_comment,
-    ACTIONS(892), 8,
+    ACTIONS(897), 8,
       anon_sym_PLUS,
       anon_sym_SLASH,
       aux_sym_integer_value_token1,
@@ -19682,7 +19705,7 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_DASH,
       sym_identifier,
       sym_plain_value,
-    ACTIONS(894), 11,
+    ACTIONS(899), 11,
       anon_sym_COMMA,
       anon_sym_SEMI,
       anon_sym_RPAREN,
@@ -19694,12 +19717,12 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_SQUOTE,
       anon_sym_DQUOTE,
       anon_sym_LBRACK2,
-  [12537] = 4,
+  [12543] = 4,
     ACTIONS(3), 1,
       sym_js_comment,
     ACTIONS(5), 1,
       sym_comment,
-    ACTIONS(952), 8,
+    ACTIONS(957), 8,
       anon_sym_PLUS,
       anon_sym_SLASH,
       aux_sym_integer_value_token1,
@@ -19708,7 +19731,7 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_DASH,
       sym_identifier,
       sym_plain_value,
-    ACTIONS(950), 11,
+    ACTIONS(955), 11,
       anon_sym_COMMA,
       anon_sym_SEMI,
       anon_sym_RPAREN,
@@ -19720,12 +19743,12 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_SQUOTE,
       anon_sym_DQUOTE,
       anon_sym_LBRACK2,
-  [12567] = 4,
+  [12573] = 4,
     ACTIONS(3), 1,
       sym_js_comment,
     ACTIONS(5), 1,
       sym_comment,
-    ACTIONS(956), 8,
+    ACTIONS(961), 8,
       anon_sym_PLUS,
       anon_sym_SLASH,
       aux_sym_integer_value_token1,
@@ -19734,7 +19757,7 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_DASH,
       sym_identifier,
       sym_plain_value,
-    ACTIONS(954), 11,
+    ACTIONS(959), 11,
       anon_sym_COMMA,
       anon_sym_SEMI,
       anon_sym_RPAREN,
@@ -19746,14 +19769,14 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_SQUOTE,
       anon_sym_DQUOTE,
       anon_sym_LBRACK2,
-  [12597] = 9,
+  [12603] = 9,
     ACTIONS(285), 1,
       anon_sym_selector,
-    ACTIONS(470), 1,
+    ACTIONS(472), 1,
       anon_sym_LPAREN2,
-    ACTIONS(476), 1,
+    ACTIONS(478), 1,
       sym__url_keyword,
-    ACTIONS(1250), 1,
+    ACTIONS(1255), 1,
       sym_identifier,
     STATE(479), 1,
       sym__container_condition,
@@ -19777,12 +19800,12 @@ static const uint16_t ts_small_parse_table[] = {
       sym_selector_query,
       sym_call_expression,
       sym__url,
-  [12637] = 4,
+  [12643] = 4,
     ACTIONS(3), 1,
       sym_js_comment,
     ACTIONS(5), 1,
       sym_comment,
-    ACTIONS(936), 8,
+    ACTIONS(941), 8,
       anon_sym_PLUS,
       anon_sym_SLASH,
       aux_sym_integer_value_token1,
@@ -19791,7 +19814,7 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_DASH,
       sym_identifier,
       sym_plain_value,
-    ACTIONS(934), 11,
+    ACTIONS(939), 11,
       anon_sym_COMMA,
       anon_sym_SEMI,
       anon_sym_RPAREN,
@@ -19803,16 +19826,16 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_SQUOTE,
       anon_sym_DQUOTE,
       anon_sym_LBRACK2,
-  [12667] = 9,
+  [12673] = 9,
     ACTIONS(285), 1,
       anon_sym_selector,
-    ACTIONS(470), 1,
+    ACTIONS(472), 1,
       anon_sym_LPAREN2,
-    ACTIONS(476), 1,
-      sym__url_keyword,
     ACTIONS(478), 1,
+      sym__url_keyword,
+    ACTIONS(480), 1,
       sym_identifier,
-    ACTIONS(866), 1,
+    ACTIONS(871), 1,
       anon_sym_SEMI,
     ACTIONS(5), 2,
       sym_js_comment,
@@ -19834,12 +19857,12 @@ static const uint16_t ts_small_parse_table[] = {
       sym_selector_query,
       sym_call_expression,
       sym__url,
-  [12707] = 4,
+  [12713] = 4,
     ACTIONS(3), 1,
       sym_js_comment,
     ACTIONS(5), 1,
       sym_comment,
-    ACTIONS(904), 8,
+    ACTIONS(909), 8,
       anon_sym_PLUS,
       anon_sym_SLASH,
       aux_sym_integer_value_token1,
@@ -19848,7 +19871,7 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_DASH,
       sym_identifier,
       sym_plain_value,
-    ACTIONS(902), 11,
+    ACTIONS(907), 11,
       anon_sym_COMMA,
       anon_sym_SEMI,
       anon_sym_RPAREN,
@@ -19860,16 +19883,16 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_SQUOTE,
       anon_sym_DQUOTE,
       anon_sym_LBRACK2,
-  [12737] = 9,
+  [12743] = 9,
     ACTIONS(285), 1,
       anon_sym_selector,
-    ACTIONS(470), 1,
+    ACTIONS(472), 1,
       anon_sym_LPAREN2,
-    ACTIONS(476), 1,
-      sym__url_keyword,
     ACTIONS(478), 1,
+      sym__url_keyword,
+    ACTIONS(480), 1,
       sym_identifier,
-    ACTIONS(890), 1,
+    ACTIONS(895), 1,
       anon_sym_SEMI,
     ACTIONS(5), 2,
       sym_js_comment,
@@ -19891,14 +19914,14 @@ static const uint16_t ts_small_parse_table[] = {
       sym_selector_query,
       sym_call_expression,
       sym__url,
-  [12777] = 8,
+  [12783] = 8,
     ACTIONS(285), 1,
       anon_sym_selector,
-    ACTIONS(470), 1,
+    ACTIONS(472), 1,
       anon_sym_LPAREN2,
-    ACTIONS(476), 1,
-      sym__url_keyword,
     ACTIONS(478), 1,
+      sym__url_keyword,
+    ACTIONS(480), 1,
       sym_identifier,
     ACTIONS(5), 2,
       sym_js_comment,
@@ -19920,23 +19943,23 @@ static const uint16_t ts_small_parse_table[] = {
       sym_selector_query,
       sym_call_expression,
       sym__url,
-  [12814] = 4,
+  [12820] = 4,
     ACTIONS(3), 1,
       sym_js_comment,
     ACTIONS(5), 1,
       sym_comment,
-    ACTIONS(1240), 8,
+    ACTIONS(1245), 9,
       anon_sym_SEMI,
       anon_sym_LPAREN2,
       sym__dotted_name,
       anon_sym_STAR,
       anon_sym_POUND,
+      sym_important,
       anon_sym_SQUOTE,
       anon_sym_DQUOTE,
       anon_sym_LBRACK2,
-    ACTIONS(1242), 10,
+    ACTIONS(1247), 9,
       anon_sym_PLUS,
-      sym_important,
       anon_sym_SLASH,
       aux_sym_integer_value_token1,
       aux_sym_float_value_token1,
@@ -19945,23 +19968,23 @@ static const uint16_t ts_small_parse_table[] = {
       sym_identifier,
       sym_plain_value,
       sym_important_value,
-  [12843] = 4,
+  [12849] = 4,
     ACTIONS(3), 1,
       sym_js_comment,
     ACTIONS(5), 1,
       sym_comment,
-    ACTIONS(799), 8,
+    ACTIONS(804), 9,
       anon_sym_SEMI,
       anon_sym_LPAREN2,
       sym__dotted_name,
       anon_sym_STAR,
       anon_sym_POUND,
+      sym_important,
       anon_sym_SQUOTE,
       anon_sym_DQUOTE,
       anon_sym_LBRACK2,
-    ACTIONS(801), 10,
+    ACTIONS(806), 9,
       anon_sym_PLUS,
-      sym_important,
       anon_sym_SLASH,
       aux_sym_integer_value_token1,
       aux_sym_float_value_token1,
@@ -19970,23 +19993,23 @@ static const uint16_t ts_small_parse_table[] = {
       sym_identifier,
       sym_plain_value,
       sym_important_value,
-  [12872] = 4,
+  [12878] = 4,
     ACTIONS(3), 1,
       sym_js_comment,
     ACTIONS(5), 1,
       sym_comment,
-    ACTIONS(803), 8,
+    ACTIONS(808), 9,
       anon_sym_SEMI,
       anon_sym_LPAREN2,
       sym__dotted_name,
       anon_sym_STAR,
       anon_sym_POUND,
+      sym_important,
       anon_sym_SQUOTE,
       anon_sym_DQUOTE,
       anon_sym_LBRACK2,
-    ACTIONS(805), 10,
+    ACTIONS(810), 9,
       anon_sym_PLUS,
-      sym_important,
       anon_sym_SLASH,
       aux_sym_integer_value_token1,
       aux_sym_float_value_token1,
@@ -19995,14 +20018,14 @@ static const uint16_t ts_small_parse_table[] = {
       sym_identifier,
       sym_plain_value,
       sym_important_value,
-  [12901] = 8,
+  [12907] = 8,
     ACTIONS(285), 1,
       anon_sym_selector,
-    ACTIONS(470), 1,
+    ACTIONS(472), 1,
       anon_sym_LPAREN2,
-    ACTIONS(476), 1,
-      sym__url_keyword,
     ACTIONS(478), 1,
+      sym__url_keyword,
+    ACTIONS(480), 1,
       sym_identifier,
     ACTIONS(5), 2,
       sym_js_comment,
@@ -20024,23 +20047,23 @@ static const uint16_t ts_small_parse_table[] = {
       sym_selector_query,
       sym_call_expression,
       sym__url,
-  [12938] = 4,
+  [12944] = 4,
     ACTIONS(3), 1,
       sym_js_comment,
     ACTIONS(5), 1,
       sym_comment,
-    ACTIONS(930), 8,
+    ACTIONS(935), 9,
       anon_sym_SEMI,
       anon_sym_LPAREN2,
       sym__dotted_name,
       anon_sym_STAR,
       anon_sym_POUND,
+      sym_important,
       anon_sym_SQUOTE,
       anon_sym_DQUOTE,
       anon_sym_LBRACK2,
-    ACTIONS(932), 10,
+    ACTIONS(937), 9,
       anon_sym_PLUS,
-      sym_important,
       anon_sym_SLASH,
       aux_sym_integer_value_token1,
       aux_sym_float_value_token1,
@@ -20049,23 +20072,23 @@ static const uint16_t ts_small_parse_table[] = {
       sym_identifier,
       sym_plain_value,
       sym_important_value,
-  [12967] = 4,
+  [12973] = 4,
     ACTIONS(3), 1,
       sym_js_comment,
     ACTIONS(5), 1,
       sym_comment,
-    ACTIONS(938), 8,
+    ACTIONS(943), 9,
       anon_sym_SEMI,
       anon_sym_LPAREN2,
       sym__dotted_name,
       anon_sym_STAR,
       anon_sym_POUND,
+      sym_important,
       anon_sym_SQUOTE,
       anon_sym_DQUOTE,
       anon_sym_LBRACK2,
-    ACTIONS(940), 10,
+    ACTIONS(945), 9,
       anon_sym_PLUS,
-      sym_important,
       anon_sym_SLASH,
       aux_sym_integer_value_token1,
       aux_sym_float_value_token1,
@@ -20074,16 +20097,16 @@ static const uint16_t ts_small_parse_table[] = {
       sym_identifier,
       sym_plain_value,
       sym_important_value,
-  [12996] = 6,
+  [13002] = 6,
     ACTIONS(3), 1,
       sym_js_comment,
     ACTIONS(5), 1,
       sym_comment,
-    ACTIONS(725), 1,
+    ACTIONS(730), 1,
       anon_sym_SEMI,
-    ACTIONS(727), 1,
+    ACTIONS(732), 1,
       anon_sym_RBRACE,
-    ACTIONS(819), 8,
+    ACTIONS(824), 8,
       anon_sym_COMMA,
       anon_sym_LPAREN2,
       anon_sym_STAR,
@@ -20092,7 +20115,7 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_SQUOTE,
       anon_sym_DQUOTE,
       anon_sym_LBRACK2,
-    ACTIONS(823), 8,
+    ACTIONS(828), 8,
       anon_sym_PLUS,
       anon_sym_SLASH,
       aux_sym_integer_value_token1,
@@ -20101,23 +20124,23 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_DASH,
       sym_identifier,
       sym_plain_value,
-  [13029] = 4,
+  [13035] = 4,
     ACTIONS(3), 1,
       sym_js_comment,
     ACTIONS(5), 1,
       sym_comment,
-    ACTIONS(942), 8,
+    ACTIONS(947), 9,
       anon_sym_SEMI,
       anon_sym_LPAREN2,
       sym__dotted_name,
       anon_sym_STAR,
       anon_sym_POUND,
+      sym_important,
       anon_sym_SQUOTE,
       anon_sym_DQUOTE,
       anon_sym_LBRACK2,
-    ACTIONS(944), 10,
+    ACTIONS(949), 9,
       anon_sym_PLUS,
-      sym_important,
       anon_sym_SLASH,
       aux_sym_integer_value_token1,
       aux_sym_float_value_token1,
@@ -20126,24 +20149,24 @@ static const uint16_t ts_small_parse_table[] = {
       sym_identifier,
       sym_plain_value,
       sym_important_value,
-  [13058] = 6,
+  [13064] = 6,
     ACTIONS(3), 1,
       sym_js_comment,
     ACTIONS(5), 1,
       sym_comment,
-    ACTIONS(359), 1,
+    ACTIONS(361), 1,
       anon_sym_STAR,
-    ACTIONS(363), 3,
+    ACTIONS(365), 3,
       anon_sym_PLUS,
       anon_sym_SLASH,
       anon_sym_DASH,
-    ACTIONS(1264), 5,
+    ACTIONS(1269), 5,
       aux_sym_integer_value_token1,
       aux_sym_float_value_token1,
       sym__url_keyword,
       sym_identifier,
       sym_plain_value,
-    ACTIONS(1262), 9,
+    ACTIONS(1267), 9,
       anon_sym_COMMA,
       anon_sym_SEMI,
       anon_sym_RPAREN,
@@ -20153,23 +20176,23 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_SQUOTE,
       anon_sym_DQUOTE,
       anon_sym_LBRACK2,
-  [13091] = 4,
+  [13097] = 4,
     ACTIONS(3), 1,
       sym_js_comment,
     ACTIONS(5), 1,
       sym_comment,
-    ACTIONS(1244), 8,
+    ACTIONS(1249), 9,
       anon_sym_SEMI,
       anon_sym_LPAREN2,
       sym__dotted_name,
       anon_sym_STAR,
       anon_sym_POUND,
+      sym_important,
       anon_sym_SQUOTE,
       anon_sym_DQUOTE,
       anon_sym_LBRACK2,
-    ACTIONS(1246), 10,
+    ACTIONS(1251), 9,
       anon_sym_PLUS,
-      sym_important,
       anon_sym_SLASH,
       aux_sym_integer_value_token1,
       aux_sym_float_value_token1,
@@ -20178,22 +20201,22 @@ static const uint16_t ts_small_parse_table[] = {
       sym_identifier,
       sym_plain_value,
       sym_important_value,
-  [13120] = 8,
-    ACTIONS(335), 1,
+  [13126] = 8,
+    ACTIONS(337), 1,
       anon_sym_LPAREN2,
-    ACTIONS(343), 1,
+    ACTIONS(345), 1,
       anon_sym_selector,
-    ACTIONS(349), 1,
-      sym__url_keyword,
     ACTIONS(351), 1,
+      sym__url_keyword,
+    ACTIONS(353), 1,
       sym_identifier,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-    ACTIONS(339), 2,
+    ACTIONS(341), 2,
       anon_sym_not,
       anon_sym_only,
-    ACTIONS(341), 2,
+    ACTIONS(343), 2,
       anon_sym_style,
       anon_sym_scroll_DASHstate,
     STATE(317), 10,
@@ -20207,14 +20230,14 @@ static const uint16_t ts_small_parse_table[] = {
       sym_selector_query,
       sym_call_expression,
       sym__url,
-  [13157] = 8,
+  [13163] = 8,
     ACTIONS(285), 1,
       anon_sym_selector,
-    ACTIONS(470), 1,
+    ACTIONS(472), 1,
       anon_sym_LPAREN2,
-    ACTIONS(476), 1,
-      sym__url_keyword,
     ACTIONS(478), 1,
+      sym__url_keyword,
+    ACTIONS(480), 1,
       sym_identifier,
     ACTIONS(5), 2,
       sym_js_comment,
@@ -20236,41 +20259,41 @@ static const uint16_t ts_small_parse_table[] = {
       sym_selector_query,
       sym_call_expression,
       sym__url,
-  [13194] = 6,
+  [13200] = 6,
     ACTIONS(3), 1,
       sym_js_comment,
     ACTIONS(5), 1,
       sym_comment,
-    ACTIONS(1268), 1,
+    ACTIONS(1273), 1,
       anon_sym_STAR,
-    ACTIONS(1270), 3,
+    ACTIONS(1275), 3,
       anon_sym_PLUS,
       anon_sym_SLASH,
       anon_sym_DASH,
-    ACTIONS(1266), 7,
-      anon_sym_SEMI,
-      anon_sym_LPAREN2,
-      sym__dotted_name,
-      anon_sym_POUND,
-      anon_sym_SQUOTE,
-      anon_sym_DQUOTE,
-      anon_sym_LBRACK2,
-    ACTIONS(1272), 7,
-      sym_important,
+    ACTIONS(1277), 6,
       aux_sym_integer_value_token1,
       aux_sym_float_value_token1,
       sym__url_keyword,
       sym_identifier,
       sym_plain_value,
       sym_important_value,
-  [13227] = 8,
+    ACTIONS(1271), 8,
+      anon_sym_SEMI,
+      anon_sym_LPAREN2,
+      sym__dotted_name,
+      anon_sym_POUND,
+      sym_important,
+      anon_sym_SQUOTE,
+      anon_sym_DQUOTE,
+      anon_sym_LBRACK2,
+  [13233] = 8,
     ACTIONS(285), 1,
       anon_sym_selector,
-    ACTIONS(470), 1,
+    ACTIONS(472), 1,
       anon_sym_LPAREN2,
-    ACTIONS(476), 1,
-      sym__url_keyword,
     ACTIONS(478), 1,
+      sym__url_keyword,
+    ACTIONS(480), 1,
       sym_identifier,
     ACTIONS(5), 2,
       sym_js_comment,
@@ -20292,23 +20315,13 @@ static const uint16_t ts_small_parse_table[] = {
       sym_selector_query,
       sym_call_expression,
       sym__url,
-  [13264] = 4,
+  [13270] = 4,
     ACTIONS(3), 1,
       sym_js_comment,
     ACTIONS(5), 1,
       sym_comment,
-    ACTIONS(894), 8,
-      anon_sym_SEMI,
-      anon_sym_LPAREN2,
-      sym__dotted_name,
-      anon_sym_STAR,
-      anon_sym_POUND,
-      anon_sym_SQUOTE,
-      anon_sym_DQUOTE,
-      anon_sym_LBRACK2,
-    ACTIONS(892), 10,
+    ACTIONS(897), 9,
       anon_sym_PLUS,
-      sym_important,
       anon_sym_SLASH,
       aux_sym_integer_value_token1,
       aux_sym_float_value_token1,
@@ -20317,22 +20330,32 @@ static const uint16_t ts_small_parse_table[] = {
       sym_identifier,
       sym_plain_value,
       sym_important_value,
-  [13293] = 8,
-    ACTIONS(335), 1,
+    ACTIONS(899), 9,
+      anon_sym_SEMI,
       anon_sym_LPAREN2,
-    ACTIONS(343), 1,
+      sym__dotted_name,
+      anon_sym_STAR,
+      anon_sym_POUND,
+      sym_important,
+      anon_sym_SQUOTE,
+      anon_sym_DQUOTE,
+      anon_sym_LBRACK2,
+  [13299] = 8,
+    ACTIONS(337), 1,
+      anon_sym_LPAREN2,
+    ACTIONS(345), 1,
       anon_sym_selector,
-    ACTIONS(349), 1,
-      sym__url_keyword,
     ACTIONS(351), 1,
+      sym__url_keyword,
+    ACTIONS(353), 1,
       sym_identifier,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-    ACTIONS(339), 2,
+    ACTIONS(341), 2,
       anon_sym_not,
       anon_sym_only,
-    ACTIONS(341), 2,
+    ACTIONS(343), 2,
       anon_sym_style,
       anon_sym_scroll_DASHstate,
     STATE(313), 10,
@@ -20346,14 +20369,14 @@ static const uint16_t ts_small_parse_table[] = {
       sym_selector_query,
       sym_call_expression,
       sym__url,
-  [13330] = 8,
+  [13336] = 8,
     ACTIONS(285), 1,
       anon_sym_selector,
-    ACTIONS(470), 1,
+    ACTIONS(472), 1,
       anon_sym_LPAREN2,
-    ACTIONS(476), 1,
-      sym__url_keyword,
     ACTIONS(478), 1,
+      sym__url_keyword,
+    ACTIONS(480), 1,
       sym_identifier,
     ACTIONS(5), 2,
       sym_js_comment,
@@ -20375,24 +20398,24 @@ static const uint16_t ts_small_parse_table[] = {
       sym_selector_query,
       sym_call_expression,
       sym__url,
-  [13367] = 6,
+  [13373] = 6,
     ACTIONS(3), 1,
       sym_js_comment,
     ACTIONS(5), 1,
       sym_comment,
-    ACTIONS(359), 1,
+    ACTIONS(361), 1,
       anon_sym_STAR,
-    ACTIONS(363), 3,
+    ACTIONS(365), 3,
       anon_sym_PLUS,
       anon_sym_SLASH,
       anon_sym_DASH,
-    ACTIONS(1276), 5,
+    ACTIONS(1281), 5,
       aux_sym_integer_value_token1,
       aux_sym_float_value_token1,
       sym__url_keyword,
       sym_identifier,
       sym_plain_value,
-    ACTIONS(1274), 9,
+    ACTIONS(1279), 9,
       anon_sym_COMMA,
       anon_sym_SEMI,
       anon_sym_RBRACE,
@@ -20402,23 +20425,23 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_SQUOTE,
       anon_sym_DQUOTE,
       anon_sym_LBRACK2,
-  [13400] = 4,
+  [13406] = 4,
     ACTIONS(3), 1,
       sym_js_comment,
     ACTIONS(5), 1,
       sym_comment,
-    ACTIONS(1254), 8,
+    ACTIONS(1259), 9,
       anon_sym_SEMI,
       anon_sym_LPAREN2,
       sym__dotted_name,
       anon_sym_STAR,
       anon_sym_POUND,
+      sym_important,
       anon_sym_SQUOTE,
       anon_sym_DQUOTE,
       anon_sym_LBRACK2,
-    ACTIONS(1256), 10,
+    ACTIONS(1261), 9,
       anon_sym_PLUS,
-      sym_important,
       anon_sym_SLASH,
       aux_sym_integer_value_token1,
       aux_sym_float_value_token1,
@@ -20427,23 +20450,23 @@ static const uint16_t ts_small_parse_table[] = {
       sym_identifier,
       sym_plain_value,
       sym_important_value,
-  [13429] = 4,
+  [13435] = 4,
     ACTIONS(3), 1,
       sym_js_comment,
     ACTIONS(5), 1,
       sym_comment,
-    ACTIONS(950), 8,
+    ACTIONS(955), 9,
       anon_sym_SEMI,
       anon_sym_LPAREN2,
       sym__dotted_name,
       anon_sym_STAR,
       anon_sym_POUND,
+      sym_important,
       anon_sym_SQUOTE,
       anon_sym_DQUOTE,
       anon_sym_LBRACK2,
-    ACTIONS(952), 10,
+    ACTIONS(957), 9,
       anon_sym_PLUS,
-      sym_important,
       anon_sym_SLASH,
       aux_sym_integer_value_token1,
       aux_sym_float_value_token1,
@@ -20452,23 +20475,23 @@ static const uint16_t ts_small_parse_table[] = {
       sym_identifier,
       sym_plain_value,
       sym_important_value,
-  [13458] = 4,
+  [13464] = 4,
     ACTIONS(3), 1,
       sym_js_comment,
     ACTIONS(5), 1,
       sym_comment,
-    ACTIONS(954), 8,
+    ACTIONS(959), 9,
       anon_sym_SEMI,
       anon_sym_LPAREN2,
       sym__dotted_name,
       anon_sym_STAR,
       anon_sym_POUND,
+      sym_important,
       anon_sym_SQUOTE,
       anon_sym_DQUOTE,
       anon_sym_LBRACK2,
-    ACTIONS(956), 10,
+    ACTIONS(961), 9,
       anon_sym_PLUS,
-      sym_important,
       anon_sym_SLASH,
       aux_sym_integer_value_token1,
       aux_sym_float_value_token1,
@@ -20477,23 +20500,23 @@ static const uint16_t ts_small_parse_table[] = {
       sym_identifier,
       sym_plain_value,
       sym_important_value,
-  [13487] = 4,
+  [13493] = 4,
     ACTIONS(3), 1,
       sym_js_comment,
     ACTIONS(5), 1,
       sym_comment,
-    ACTIONS(1232), 8,
+    ACTIONS(1237), 9,
       anon_sym_SEMI,
       anon_sym_LPAREN2,
       sym__dotted_name,
       anon_sym_STAR,
       anon_sym_POUND,
+      sym_important,
       anon_sym_SQUOTE,
       anon_sym_DQUOTE,
       anon_sym_LBRACK2,
-    ACTIONS(1234), 10,
+    ACTIONS(1239), 9,
       anon_sym_PLUS,
-      sym_important,
       anon_sym_SLASH,
       aux_sym_integer_value_token1,
       aux_sym_float_value_token1,
@@ -20502,14 +20525,14 @@ static const uint16_t ts_small_parse_table[] = {
       sym_identifier,
       sym_plain_value,
       sym_important_value,
-  [13516] = 8,
+  [13522] = 8,
     ACTIONS(285), 1,
       anon_sym_selector,
-    ACTIONS(470), 1,
+    ACTIONS(472), 1,
       anon_sym_LPAREN2,
-    ACTIONS(476), 1,
-      sym__url_keyword,
     ACTIONS(478), 1,
+      sym__url_keyword,
+    ACTIONS(480), 1,
       sym_identifier,
     ACTIONS(5), 2,
       sym_js_comment,
@@ -20531,23 +20554,23 @@ static const uint16_t ts_small_parse_table[] = {
       sym_selector_query,
       sym_call_expression,
       sym__url,
-  [13553] = 4,
+  [13559] = 4,
     ACTIONS(3), 1,
       sym_js_comment,
     ACTIONS(5), 1,
       sym_comment,
-    ACTIONS(934), 8,
+    ACTIONS(939), 9,
       anon_sym_SEMI,
       anon_sym_LPAREN2,
       sym__dotted_name,
       anon_sym_STAR,
       anon_sym_POUND,
+      sym_important,
       anon_sym_SQUOTE,
       anon_sym_DQUOTE,
       anon_sym_LBRACK2,
-    ACTIONS(936), 10,
+    ACTIONS(941), 9,
       anon_sym_PLUS,
-      sym_important,
       anon_sym_SLASH,
       aux_sym_integer_value_token1,
       aux_sym_float_value_token1,
@@ -20556,24 +20579,24 @@ static const uint16_t ts_small_parse_table[] = {
       sym_identifier,
       sym_plain_value,
       sym_important_value,
-  [13582] = 6,
+  [13588] = 6,
     ACTIONS(3), 1,
       sym_js_comment,
     ACTIONS(5), 1,
       sym_comment,
-    ACTIONS(359), 1,
+    ACTIONS(361), 1,
       anon_sym_STAR,
-    ACTIONS(363), 3,
+    ACTIONS(365), 3,
       anon_sym_PLUS,
       anon_sym_SLASH,
       anon_sym_DASH,
-    ACTIONS(1278), 5,
+    ACTIONS(1283), 5,
       aux_sym_integer_value_token1,
       aux_sym_float_value_token1,
       sym__url_keyword,
       sym_identifier,
       sym_plain_value,
-    ACTIONS(684), 9,
+    ACTIONS(689), 9,
       anon_sym_COMMA,
       anon_sym_SEMI,
       anon_sym_RBRACE,
@@ -20583,23 +20606,23 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_SQUOTE,
       anon_sym_DQUOTE,
       anon_sym_LBRACK2,
-  [13615] = 4,
+  [13621] = 4,
     ACTIONS(3), 1,
       sym_js_comment,
     ACTIONS(5), 1,
       sym_comment,
-    ACTIONS(1236), 8,
+    ACTIONS(1241), 9,
       anon_sym_SEMI,
       anon_sym_LPAREN2,
       sym__dotted_name,
       anon_sym_STAR,
       anon_sym_POUND,
+      sym_important,
       anon_sym_SQUOTE,
       anon_sym_DQUOTE,
       anon_sym_LBRACK2,
-    ACTIONS(1238), 10,
+    ACTIONS(1243), 9,
       anon_sym_PLUS,
-      sym_important,
       anon_sym_SLASH,
       aux_sym_integer_value_token1,
       aux_sym_float_value_token1,
@@ -20608,23 +20631,23 @@ static const uint16_t ts_small_parse_table[] = {
       sym_identifier,
       sym_plain_value,
       sym_important_value,
-  [13644] = 4,
+  [13650] = 4,
     ACTIONS(3), 1,
       sym_js_comment,
     ACTIONS(5), 1,
       sym_comment,
-    ACTIONS(902), 8,
+    ACTIONS(907), 9,
       anon_sym_SEMI,
       anon_sym_LPAREN2,
       sym__dotted_name,
       anon_sym_STAR,
       anon_sym_POUND,
+      sym_important,
       anon_sym_SQUOTE,
       anon_sym_DQUOTE,
       anon_sym_LBRACK2,
-    ACTIONS(904), 10,
+    ACTIONS(909), 9,
       anon_sym_PLUS,
-      sym_important,
       anon_sym_SLASH,
       aux_sym_integer_value_token1,
       aux_sym_float_value_token1,
@@ -20633,16 +20656,16 @@ static const uint16_t ts_small_parse_table[] = {
       sym_identifier,
       sym_plain_value,
       sym_important_value,
-  [13673] = 6,
+  [13679] = 6,
     ACTIONS(3), 1,
       sym_js_comment,
     ACTIONS(5), 1,
       sym_comment,
-    ACTIONS(1280), 1,
+    ACTIONS(1285), 1,
       anon_sym_SEMI,
-    ACTIONS(1282), 1,
+    ACTIONS(1287), 1,
       anon_sym_RBRACE,
-    ACTIONS(819), 8,
+    ACTIONS(824), 8,
       anon_sym_COMMA,
       anon_sym_LPAREN2,
       anon_sym_STAR,
@@ -20651,7 +20674,7 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_SQUOTE,
       anon_sym_DQUOTE,
       anon_sym_LBRACK2,
-    ACTIONS(823), 8,
+    ACTIONS(828), 8,
       anon_sym_PLUS,
       anon_sym_SLASH,
       aux_sym_integer_value_token1,
@@ -20660,23 +20683,13 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_DASH,
       sym_identifier,
       sym_plain_value,
-  [13706] = 4,
+  [13712] = 4,
     ACTIONS(3), 1,
       sym_js_comment,
     ACTIONS(5), 1,
       sym_comment,
-    ACTIONS(878), 8,
-      anon_sym_SEMI,
-      anon_sym_LPAREN2,
-      sym__dotted_name,
-      anon_sym_STAR,
-      anon_sym_POUND,
-      anon_sym_SQUOTE,
-      anon_sym_DQUOTE,
-      anon_sym_LBRACK2,
-    ACTIONS(876), 10,
+    ACTIONS(881), 9,
       anon_sym_PLUS,
-      sym_important,
       anon_sym_SLASH,
       aux_sym_integer_value_token1,
       aux_sym_float_value_token1,
@@ -20685,14 +20698,24 @@ static const uint16_t ts_small_parse_table[] = {
       sym_identifier,
       sym_plain_value,
       sym_important_value,
-  [13735] = 8,
+    ACTIONS(883), 9,
+      anon_sym_SEMI,
+      anon_sym_LPAREN2,
+      sym__dotted_name,
+      anon_sym_STAR,
+      anon_sym_POUND,
+      sym_important,
+      anon_sym_SQUOTE,
+      anon_sym_DQUOTE,
+      anon_sym_LBRACK2,
+  [13741] = 8,
     ACTIONS(285), 1,
       anon_sym_selector,
-    ACTIONS(470), 1,
+    ACTIONS(472), 1,
       anon_sym_LPAREN2,
-    ACTIONS(476), 1,
-      sym__url_keyword,
     ACTIONS(478), 1,
+      sym__url_keyword,
+    ACTIONS(480), 1,
       sym_identifier,
     ACTIONS(5), 2,
       sym_js_comment,
@@ -20714,11 +20737,11 @@ static const uint16_t ts_small_parse_table[] = {
       sym_selector_query,
       sym_call_expression,
       sym__url,
-  [13772] = 3,
+  [13778] = 3,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-    ACTIONS(1284), 8,
+    ACTIONS(1289), 8,
       anon_sym_COMMA,
       anon_sym_SEMI,
       anon_sym_LBRACE,
@@ -20727,7 +20750,7 @@ static const uint16_t ts_small_parse_table[] = {
       sym_page_selector,
       anon_sym_SQUOTE,
       anon_sym_DQUOTE,
-    ACTIONS(1286), 9,
+    ACTIONS(1291), 9,
       anon_sym_not,
       anon_sym_style,
       anon_sym_scroll_DASHstate,
@@ -20737,23 +20760,23 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_selector,
       sym__url_keyword,
       sym_identifier,
-  [13798] = 5,
-    ACTIONS(1290), 1,
+  [13804] = 5,
+    ACTIONS(1295), 1,
       anon_sym_RBRACK,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-    ACTIONS(440), 2,
+    ACTIONS(442), 2,
       anon_sym_TILDE,
       anon_sym_PIPE,
-    ACTIONS(1288), 6,
+    ACTIONS(1293), 6,
       anon_sym_EQ,
       anon_sym_TILDE_EQ,
       anon_sym_CARET_EQ,
       anon_sym_PIPE_EQ,
       anon_sym_STAR_EQ,
       anon_sym_DOLLAR_EQ,
-    ACTIONS(432), 8,
+    ACTIONS(434), 8,
       sym__descendant_operator,
       sym__pseudo_class_selector_colon,
       anon_sym_DOT,
@@ -20762,23 +20785,23 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_LBRACK,
       anon_sym_GT,
       anon_sym_PLUS,
-  [13828] = 5,
-    ACTIONS(1290), 1,
+  [13834] = 5,
+    ACTIONS(1295), 1,
       anon_sym_RBRACK,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-    ACTIONS(821), 2,
+    ACTIONS(826), 2,
       anon_sym_TILDE,
       anon_sym_PIPE,
-    ACTIONS(1288), 6,
+    ACTIONS(1293), 6,
       anon_sym_EQ,
       anon_sym_TILDE_EQ,
       anon_sym_CARET_EQ,
       anon_sym_PIPE_EQ,
       anon_sym_STAR_EQ,
       anon_sym_DOLLAR_EQ,
-    ACTIONS(817), 8,
+    ACTIONS(822), 8,
       sym__descendant_operator,
       sym__pseudo_class_selector_colon,
       anon_sym_DOT,
@@ -20787,19 +20810,19 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_LBRACK,
       anon_sym_GT,
       anon_sym_PLUS,
-  [13858] = 4,
+  [13864] = 4,
     ACTIONS(3), 1,
       sym_js_comment,
     ACTIONS(5), 1,
       sym_comment,
-    ACTIONS(799), 6,
+    ACTIONS(804), 6,
       anon_sym_SEMI,
       anon_sym_RPAREN,
       anon_sym_LBRACE,
       anon_sym_LPAREN2,
       anon_sym_STAR,
       anon_sym_PLUS,
-    ACTIONS(801), 11,
+    ACTIONS(806), 11,
       anon_sym_layer,
       anon_sym_supports,
       anon_sym_not,
@@ -20811,11 +20834,11 @@ static const uint16_t ts_small_parse_table[] = {
       sym__url_keyword,
       anon_sym_DASH,
       sym_identifier,
-  [13886] = 3,
+  [13892] = 3,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-    ACTIONS(1292), 8,
+    ACTIONS(1297), 8,
       anon_sym_COMMA,
       anon_sym_SEMI,
       anon_sym_LBRACE,
@@ -20824,7 +20847,7 @@ static const uint16_t ts_small_parse_table[] = {
       sym_page_selector,
       anon_sym_SQUOTE,
       anon_sym_DQUOTE,
-    ACTIONS(1294), 9,
+    ACTIONS(1299), 9,
       anon_sym_not,
       anon_sym_style,
       anon_sym_scroll_DASHstate,
@@ -20834,19 +20857,19 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_selector,
       sym__url_keyword,
       sym_identifier,
-  [13912] = 4,
+  [13918] = 4,
     ACTIONS(3), 1,
       sym_js_comment,
     ACTIONS(5), 1,
       sym_comment,
-    ACTIONS(803), 6,
+    ACTIONS(808), 6,
       anon_sym_SEMI,
       anon_sym_RPAREN,
       anon_sym_LBRACE,
       anon_sym_LPAREN2,
       anon_sym_STAR,
       anon_sym_PLUS,
-    ACTIONS(805), 11,
+    ACTIONS(810), 11,
       anon_sym_layer,
       anon_sym_supports,
       anon_sym_not,
@@ -20858,11 +20881,11 @@ static const uint16_t ts_small_parse_table[] = {
       sym__url_keyword,
       anon_sym_DASH,
       sym_identifier,
-  [13940] = 3,
+  [13946] = 3,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-    ACTIONS(1296), 8,
+    ACTIONS(1301), 8,
       anon_sym_COMMA,
       anon_sym_SEMI,
       anon_sym_LBRACE,
@@ -20871,7 +20894,7 @@ static const uint16_t ts_small_parse_table[] = {
       sym_page_selector,
       anon_sym_SQUOTE,
       anon_sym_DQUOTE,
-    ACTIONS(1298), 9,
+    ACTIONS(1303), 9,
       anon_sym_not,
       anon_sym_style,
       anon_sym_scroll_DASHstate,
@@ -20881,11 +20904,11 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_selector,
       sym__url_keyword,
       sym_identifier,
-  [13966] = 3,
+  [13972] = 3,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-    ACTIONS(1300), 8,
+    ACTIONS(1305), 8,
       anon_sym_COMMA,
       anon_sym_SEMI,
       anon_sym_LBRACE,
@@ -20894,7 +20917,7 @@ static const uint16_t ts_small_parse_table[] = {
       sym_page_selector,
       anon_sym_SQUOTE,
       anon_sym_DQUOTE,
-    ACTIONS(1302), 9,
+    ACTIONS(1307), 9,
       anon_sym_not,
       anon_sym_style,
       anon_sym_scroll_DASHstate,
@@ -20904,11 +20927,11 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_selector,
       sym__url_keyword,
       sym_identifier,
-  [13992] = 3,
+  [13998] = 3,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-    ACTIONS(1304), 8,
+    ACTIONS(1309), 8,
       anon_sym_COMMA,
       anon_sym_SEMI,
       anon_sym_LBRACE,
@@ -20917,7 +20940,7 @@ static const uint16_t ts_small_parse_table[] = {
       sym_page_selector,
       anon_sym_SQUOTE,
       anon_sym_DQUOTE,
-    ACTIONS(1306), 9,
+    ACTIONS(1311), 9,
       anon_sym_not,
       anon_sym_style,
       anon_sym_scroll_DASHstate,
@@ -20927,11 +20950,11 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_selector,
       sym__url_keyword,
       sym_identifier,
-  [14018] = 3,
+  [14024] = 3,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-    ACTIONS(1308), 8,
+    ACTIONS(1313), 8,
       anon_sym_COMMA,
       anon_sym_SEMI,
       anon_sym_LBRACE,
@@ -20940,7 +20963,7 @@ static const uint16_t ts_small_parse_table[] = {
       sym_page_selector,
       anon_sym_SQUOTE,
       anon_sym_DQUOTE,
-    ACTIONS(1310), 9,
+    ACTIONS(1315), 9,
       anon_sym_not,
       anon_sym_style,
       anon_sym_scroll_DASHstate,
@@ -20950,11 +20973,11 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_selector,
       sym__url_keyword,
       sym_identifier,
-  [14044] = 3,
+  [14050] = 3,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-    ACTIONS(1312), 8,
+    ACTIONS(1317), 8,
       anon_sym_COMMA,
       anon_sym_SEMI,
       anon_sym_LBRACE,
@@ -20963,7 +20986,7 @@ static const uint16_t ts_small_parse_table[] = {
       sym_page_selector,
       anon_sym_SQUOTE,
       anon_sym_DQUOTE,
-    ACTIONS(1314), 9,
+    ACTIONS(1319), 9,
       anon_sym_not,
       anon_sym_style,
       anon_sym_scroll_DASHstate,
@@ -20973,11 +20996,11 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_selector,
       sym__url_keyword,
       sym_identifier,
-  [14070] = 3,
+  [14076] = 3,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-    ACTIONS(950), 8,
+    ACTIONS(955), 8,
       anon_sym_COMMA,
       anon_sym_SEMI,
       anon_sym_LBRACE,
@@ -20986,7 +21009,7 @@ static const uint16_t ts_small_parse_table[] = {
       sym_page_selector,
       anon_sym_SQUOTE,
       anon_sym_DQUOTE,
-    ACTIONS(952), 9,
+    ACTIONS(957), 9,
       anon_sym_not,
       anon_sym_style,
       anon_sym_scroll_DASHstate,
@@ -20996,11 +21019,11 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_selector,
       sym__url_keyword,
       sym_identifier,
-  [14096] = 3,
+  [14102] = 3,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-    ACTIONS(954), 8,
+    ACTIONS(959), 8,
       anon_sym_COMMA,
       anon_sym_SEMI,
       anon_sym_LBRACE,
@@ -21009,7 +21032,7 @@ static const uint16_t ts_small_parse_table[] = {
       sym_page_selector,
       anon_sym_SQUOTE,
       anon_sym_DQUOTE,
-    ACTIONS(956), 9,
+    ACTIONS(961), 9,
       anon_sym_not,
       anon_sym_style,
       anon_sym_scroll_DASHstate,
@@ -21019,11 +21042,11 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_selector,
       sym__url_keyword,
       sym_identifier,
-  [14122] = 3,
+  [14128] = 3,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-    ACTIONS(934), 8,
+    ACTIONS(939), 8,
       anon_sym_COMMA,
       anon_sym_SEMI,
       anon_sym_LBRACE,
@@ -21032,7 +21055,7 @@ static const uint16_t ts_small_parse_table[] = {
       sym_page_selector,
       anon_sym_SQUOTE,
       anon_sym_DQUOTE,
-    ACTIONS(936), 9,
+    ACTIONS(941), 9,
       anon_sym_not,
       anon_sym_style,
       anon_sym_scroll_DASHstate,
@@ -21042,11 +21065,11 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_selector,
       sym__url_keyword,
       sym_identifier,
-  [14148] = 3,
+  [14154] = 3,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-    ACTIONS(930), 8,
+    ACTIONS(935), 8,
       anon_sym_COMMA,
       anon_sym_SEMI,
       anon_sym_LBRACE,
@@ -21055,7 +21078,7 @@ static const uint16_t ts_small_parse_table[] = {
       sym_page_selector,
       anon_sym_SQUOTE,
       anon_sym_DQUOTE,
-    ACTIONS(932), 9,
+    ACTIONS(937), 9,
       anon_sym_not,
       anon_sym_style,
       anon_sym_scroll_DASHstate,
@@ -21065,11 +21088,11 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_selector,
       sym__url_keyword,
       sym_identifier,
-  [14174] = 3,
+  [14180] = 3,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-    ACTIONS(902), 8,
+    ACTIONS(907), 8,
       anon_sym_COMMA,
       anon_sym_SEMI,
       anon_sym_LBRACE,
@@ -21078,7 +21101,7 @@ static const uint16_t ts_small_parse_table[] = {
       sym_page_selector,
       anon_sym_SQUOTE,
       anon_sym_DQUOTE,
-    ACTIONS(904), 9,
+    ACTIONS(909), 9,
       anon_sym_not,
       anon_sym_style,
       anon_sym_scroll_DASHstate,
@@ -21088,11 +21111,11 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_selector,
       sym__url_keyword,
       sym_identifier,
-  [14200] = 3,
+  [14206] = 3,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-    ACTIONS(938), 8,
+    ACTIONS(943), 8,
       anon_sym_COMMA,
       anon_sym_SEMI,
       anon_sym_LBRACE,
@@ -21101,7 +21124,7 @@ static const uint16_t ts_small_parse_table[] = {
       sym_page_selector,
       anon_sym_SQUOTE,
       anon_sym_DQUOTE,
-    ACTIONS(940), 9,
+    ACTIONS(945), 9,
       anon_sym_not,
       anon_sym_style,
       anon_sym_scroll_DASHstate,
@@ -21111,11 +21134,11 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_selector,
       sym__url_keyword,
       sym_identifier,
-  [14226] = 3,
+  [14232] = 3,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-    ACTIONS(942), 8,
+    ACTIONS(947), 8,
       anon_sym_COMMA,
       anon_sym_SEMI,
       anon_sym_LBRACE,
@@ -21124,7 +21147,7 @@ static const uint16_t ts_small_parse_table[] = {
       sym_page_selector,
       anon_sym_SQUOTE,
       anon_sym_DQUOTE,
-    ACTIONS(944), 9,
+    ACTIONS(949), 9,
       anon_sym_not,
       anon_sym_style,
       anon_sym_scroll_DASHstate,
@@ -21134,23 +21157,23 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_selector,
       sym__url_keyword,
       sym_identifier,
-  [14252] = 5,
-    ACTIONS(1318), 1,
+  [14258] = 5,
+    ACTIONS(1323), 1,
       anon_sym_RBRACK,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-    ACTIONS(440), 2,
+    ACTIONS(442), 2,
       anon_sym_TILDE,
       anon_sym_PIPE,
-    ACTIONS(1316), 6,
+    ACTIONS(1321), 6,
       anon_sym_EQ,
       anon_sym_TILDE_EQ,
       anon_sym_CARET_EQ,
       anon_sym_PIPE_EQ,
       anon_sym_STAR_EQ,
       anon_sym_DOLLAR_EQ,
-    ACTIONS(432), 8,
+    ACTIONS(434), 8,
       sym__descendant_operator,
       sym__pseudo_class_selector_colon,
       anon_sym_DOT,
@@ -21159,23 +21182,23 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_LBRACK,
       anon_sym_GT,
       anon_sym_PLUS,
-  [14282] = 5,
-    ACTIONS(1318), 1,
+  [14288] = 5,
+    ACTIONS(1323), 1,
       anon_sym_RBRACK,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-    ACTIONS(821), 2,
+    ACTIONS(826), 2,
       anon_sym_TILDE,
       anon_sym_PIPE,
-    ACTIONS(1316), 6,
+    ACTIONS(1321), 6,
       anon_sym_EQ,
       anon_sym_TILDE_EQ,
       anon_sym_CARET_EQ,
       anon_sym_PIPE_EQ,
       anon_sym_STAR_EQ,
       anon_sym_DOLLAR_EQ,
-    ACTIONS(817), 8,
+    ACTIONS(822), 8,
       sym__descendant_operator,
       sym__pseudo_class_selector_colon,
       anon_sym_DOT,
@@ -21184,14 +21207,14 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_LBRACK,
       anon_sym_GT,
       anon_sym_PLUS,
-  [14312] = 5,
+  [14318] = 5,
     ACTIONS(3), 1,
       sym_js_comment,
     ACTIONS(5), 1,
       sym_comment,
-    ACTIONS(851), 1,
+    ACTIONS(856), 1,
       anon_sym_SEMI,
-    ACTIONS(819), 8,
+    ACTIONS(824), 8,
       anon_sym_COMMA,
       anon_sym_LPAREN2,
       anon_sym_STAR,
@@ -21200,7 +21223,7 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_SQUOTE,
       anon_sym_DQUOTE,
       anon_sym_LBRACK2,
-    ACTIONS(823), 8,
+    ACTIONS(828), 8,
       anon_sym_PLUS,
       anon_sym_SLASH,
       aux_sym_integer_value_token1,
@@ -21209,14 +21232,14 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_DASH,
       sym_identifier,
       sym_plain_value,
-  [14342] = 5,
+  [14348] = 5,
     ACTIONS(3), 1,
       sym_js_comment,
     ACTIONS(5), 1,
       sym_comment,
-    ACTIONS(1320), 1,
+    ACTIONS(1325), 1,
       anon_sym_SEMI,
-    ACTIONS(819), 8,
+    ACTIONS(824), 8,
       anon_sym_COMMA,
       anon_sym_LPAREN2,
       anon_sym_STAR,
@@ -21225,7 +21248,7 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_SQUOTE,
       anon_sym_DQUOTE,
       anon_sym_LBRACK2,
-    ACTIONS(823), 8,
+    ACTIONS(828), 8,
       anon_sym_PLUS,
       anon_sym_SLASH,
       aux_sym_integer_value_token1,
@@ -21234,14 +21257,14 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_DASH,
       sym_identifier,
       sym_plain_value,
-  [14372] = 4,
+  [14378] = 4,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-    ACTIONS(1326), 2,
+    ACTIONS(1331), 2,
       anon_sym_and,
       anon_sym_or,
-    ACTIONS(1324), 7,
+    ACTIONS(1329), 7,
       anon_sym_not,
       anon_sym_style,
       anon_sym_scroll_DASHstate,
@@ -21249,7 +21272,7 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_selector,
       sym__url_keyword,
       sym_identifier,
-    ACTIONS(1322), 8,
+    ACTIONS(1327), 8,
       anon_sym_COMMA,
       anon_sym_SEMI,
       anon_sym_LBRACE,
@@ -21258,20 +21281,20 @@ static const uint16_t ts_small_parse_table[] = {
       sym_page_selector,
       anon_sym_SQUOTE,
       anon_sym_DQUOTE,
-  [14400] = 6,
+  [14406] = 6,
     ACTIONS(3), 1,
       sym_js_comment,
     ACTIONS(5), 1,
       sym_comment,
-    ACTIONS(1328), 1,
+    ACTIONS(1333), 1,
       anon_sym_LPAREN,
     STATE(353), 1,
       sym__url_arguments,
-    ACTIONS(438), 3,
+    ACTIONS(440), 3,
       anon_sym_SEMI,
       anon_sym_STAR,
       anon_sym_PLUS,
-    ACTIONS(436), 12,
+    ACTIONS(438), 12,
       anon_sym_layer,
       anon_sym_supports,
       anon_sym_LPAREN2,
@@ -21284,20 +21307,20 @@ static const uint16_t ts_small_parse_table[] = {
       sym__url_keyword,
       anon_sym_DASH,
       sym_identifier,
-  [14432] = 6,
+  [14438] = 6,
     ACTIONS(3), 1,
       sym_js_comment,
     ACTIONS(5), 1,
       sym_comment,
-    ACTIONS(1330), 1,
+    ACTIONS(1335), 1,
       anon_sym_LPAREN,
     STATE(193), 1,
       sym_arguments,
-    ACTIONS(438), 3,
+    ACTIONS(440), 3,
       anon_sym_SEMI,
       anon_sym_STAR,
       anon_sym_PLUS,
-    ACTIONS(436), 12,
+    ACTIONS(438), 12,
       anon_sym_layer,
       anon_sym_supports,
       anon_sym_LPAREN2,
@@ -21310,14 +21333,14 @@ static const uint16_t ts_small_parse_table[] = {
       sym__url_keyword,
       anon_sym_DASH,
       sym_identifier,
-  [14464] = 5,
+  [14470] = 5,
     ACTIONS(3), 1,
       sym_js_comment,
     ACTIONS(5), 1,
       sym_comment,
-    ACTIONS(725), 1,
+    ACTIONS(730), 1,
       anon_sym_SEMI,
-    ACTIONS(819), 8,
+    ACTIONS(824), 8,
       anon_sym_COMMA,
       anon_sym_LPAREN2,
       anon_sym_STAR,
@@ -21326,7 +21349,7 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_SQUOTE,
       anon_sym_DQUOTE,
       anon_sym_LBRACK2,
-    ACTIONS(823), 8,
+    ACTIONS(828), 8,
       anon_sym_PLUS,
       anon_sym_SLASH,
       aux_sym_integer_value_token1,
@@ -21335,14 +21358,14 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_DASH,
       sym_identifier,
       sym_plain_value,
-  [14494] = 5,
+  [14500] = 5,
     ACTIONS(3), 1,
       sym_js_comment,
     ACTIONS(5), 1,
       sym_comment,
-    ACTIONS(1280), 1,
+    ACTIONS(1285), 1,
       anon_sym_SEMI,
-    ACTIONS(819), 8,
+    ACTIONS(824), 8,
       anon_sym_COMMA,
       anon_sym_LPAREN2,
       anon_sym_STAR,
@@ -21351,7 +21374,7 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_SQUOTE,
       anon_sym_DQUOTE,
       anon_sym_LBRACK2,
-    ACTIONS(823), 8,
+    ACTIONS(828), 8,
       anon_sym_PLUS,
       anon_sym_SLASH,
       aux_sym_integer_value_token1,
@@ -21360,19 +21383,19 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_DASH,
       sym_identifier,
       sym_plain_value,
-  [14524] = 5,
+  [14530] = 5,
     ACTIONS(3), 1,
       sym_js_comment,
     ACTIONS(5), 1,
       sym_comment,
-    ACTIONS(1332), 1,
+    ACTIONS(1337), 1,
       sym_unit,
-    ACTIONS(1092), 4,
+    ACTIONS(1097), 4,
       anon_sym_SEMI,
       anon_sym_LPAREN2,
       anon_sym_STAR,
       anon_sym_PLUS,
-    ACTIONS(1094), 11,
+    ACTIONS(1099), 11,
       anon_sym_layer,
       anon_sym_supports,
       anon_sym_not,
@@ -21384,40 +21407,40 @@ static const uint16_t ts_small_parse_table[] = {
       sym__url_keyword,
       anon_sym_DASH,
       sym_identifier,
-  [14553] = 5,
+  [14559] = 5,
     ACTIONS(3), 1,
       sym_js_comment,
     ACTIONS(5), 1,
       sym_comment,
-    ACTIONS(1322), 3,
+    ACTIONS(1327), 3,
       anon_sym_COMMA,
       anon_sym_SEMI,
       anon_sym_LBRACE,
-    ACTIONS(1334), 6,
-      anon_sym_LPAREN2,
-      sym__dotted_name,
-      anon_sym_POUND,
-      anon_sym_SQUOTE,
-      anon_sym_DQUOTE,
-      anon_sym_LBRACK2,
-    ACTIONS(1336), 7,
-      sym_important,
+    ACTIONS(1341), 6,
       aux_sym_integer_value_token1,
       aux_sym_float_value_token1,
       sym__url_keyword,
       sym_identifier,
       sym_plain_value,
       sym_important_value,
-  [14582] = 4,
+    ACTIONS(1339), 7,
+      anon_sym_LPAREN2,
+      sym__dotted_name,
+      anon_sym_POUND,
+      sym_important,
+      anon_sym_SQUOTE,
+      anon_sym_DQUOTE,
+      anon_sym_LBRACK2,
+  [14588] = 4,
     ACTIONS(3), 1,
       sym_js_comment,
     ACTIONS(5), 1,
       sym_comment,
-    ACTIONS(940), 3,
+    ACTIONS(945), 3,
       anon_sym_GT,
       anon_sym_LT,
       anon_sym_SLASH,
-    ACTIONS(938), 13,
+    ACTIONS(943), 13,
       anon_sym_COMMA,
       anon_sym_SEMI,
       anon_sym_RPAREN,
@@ -21431,19 +21454,19 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_and,
       anon_sym_or,
       anon_sym_DASH,
-  [14609] = 5,
+  [14615] = 5,
     ACTIONS(3), 1,
       sym_js_comment,
     ACTIONS(5), 1,
       sym_comment,
-    ACTIONS(1338), 1,
+    ACTIONS(1343), 1,
       sym_unit,
-    ACTIONS(1086), 4,
+    ACTIONS(1091), 4,
       anon_sym_SEMI,
       anon_sym_LPAREN2,
       anon_sym_STAR,
       anon_sym_PLUS,
-    ACTIONS(1088), 11,
+    ACTIONS(1093), 11,
       anon_sym_layer,
       anon_sym_supports,
       anon_sym_not,
@@ -21455,16 +21478,16 @@ static const uint16_t ts_small_parse_table[] = {
       sym__url_keyword,
       anon_sym_DASH,
       sym_identifier,
-  [14638] = 4,
+  [14644] = 4,
     ACTIONS(3), 1,
       sym_js_comment,
     ACTIONS(5), 1,
       sym_comment,
-    ACTIONS(944), 3,
+    ACTIONS(949), 3,
       anon_sym_GT,
       anon_sym_LT,
       anon_sym_SLASH,
-    ACTIONS(942), 13,
+    ACTIONS(947), 13,
       anon_sym_COMMA,
       anon_sym_SEMI,
       anon_sym_RPAREN,
@@ -21478,16 +21501,16 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_and,
       anon_sym_or,
       anon_sym_DASH,
-  [14665] = 4,
+  [14671] = 4,
     ACTIONS(3), 1,
       sym_js_comment,
     ACTIONS(5), 1,
       sym_comment,
-    ACTIONS(932), 3,
+    ACTIONS(937), 3,
       anon_sym_GT,
       anon_sym_LT,
       anon_sym_SLASH,
-    ACTIONS(930), 13,
+    ACTIONS(935), 13,
       anon_sym_COMMA,
       anon_sym_SEMI,
       anon_sym_RPAREN,
@@ -21501,16 +21524,16 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_and,
       anon_sym_or,
       anon_sym_DASH,
-  [14692] = 4,
+  [14698] = 4,
     ACTIONS(3), 1,
       sym_js_comment,
     ACTIONS(5), 1,
       sym_comment,
-    ACTIONS(956), 3,
+    ACTIONS(961), 3,
       anon_sym_GT,
       anon_sym_LT,
       anon_sym_SLASH,
-    ACTIONS(954), 13,
+    ACTIONS(959), 13,
       anon_sym_COMMA,
       anon_sym_SEMI,
       anon_sym_RPAREN,
@@ -21524,11 +21547,11 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_and,
       anon_sym_or,
       anon_sym_DASH,
-  [14719] = 3,
+  [14725] = 3,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-    ACTIONS(805), 7,
+    ACTIONS(810), 7,
       anon_sym_not,
       anon_sym_style,
       anon_sym_scroll_DASHstate,
@@ -21536,7 +21559,7 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_selector,
       sym__url_keyword,
       sym_identifier,
-    ACTIONS(803), 8,
+    ACTIONS(808), 8,
       anon_sym_COMMA,
       anon_sym_SEMI,
       anon_sym_LBRACE,
@@ -21545,11 +21568,11 @@ static const uint16_t ts_small_parse_table[] = {
       sym_page_selector,
       anon_sym_SQUOTE,
       anon_sym_DQUOTE,
-  [14743] = 3,
+  [14749] = 3,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-    ACTIONS(801), 7,
+    ACTIONS(806), 7,
       anon_sym_not,
       anon_sym_style,
       anon_sym_scroll_DASHstate,
@@ -21557,7 +21580,7 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_selector,
       sym__url_keyword,
       sym_identifier,
-    ACTIONS(799), 8,
+    ACTIONS(804), 8,
       anon_sym_COMMA,
       anon_sym_SEMI,
       anon_sym_LBRACE,
@@ -21566,17 +21589,17 @@ static const uint16_t ts_small_parse_table[] = {
       sym_page_selector,
       anon_sym_SQUOTE,
       anon_sym_DQUOTE,
-  [14767] = 4,
+  [14773] = 4,
     ACTIONS(3), 1,
       sym_js_comment,
     ACTIONS(5), 1,
       sym_comment,
-    ACTIONS(934), 4,
+    ACTIONS(939), 4,
       anon_sym_SEMI,
       anon_sym_LPAREN2,
       anon_sym_STAR,
       anon_sym_PLUS,
-    ACTIONS(936), 11,
+    ACTIONS(941), 11,
       anon_sym_layer,
       anon_sym_supports,
       anon_sym_not,
@@ -21588,17 +21611,17 @@ static const uint16_t ts_small_parse_table[] = {
       sym__url_keyword,
       anon_sym_DASH,
       sym_identifier,
-  [14793] = 4,
+  [14799] = 4,
     ACTIONS(3), 1,
       sym_js_comment,
     ACTIONS(5), 1,
       sym_comment,
-    ACTIONS(1232), 4,
+    ACTIONS(1237), 4,
       anon_sym_SEMI,
       anon_sym_LPAREN2,
       anon_sym_STAR,
       anon_sym_PLUS,
-    ACTIONS(1234), 11,
+    ACTIONS(1239), 11,
       anon_sym_layer,
       anon_sym_supports,
       anon_sym_not,
@@ -21610,17 +21633,17 @@ static const uint16_t ts_small_parse_table[] = {
       sym__url_keyword,
       anon_sym_DASH,
       sym_identifier,
-  [14819] = 4,
+  [14825] = 4,
     ACTIONS(3), 1,
       sym_js_comment,
     ACTIONS(5), 1,
       sym_comment,
-    ACTIONS(1244), 4,
+    ACTIONS(1249), 4,
       anon_sym_SEMI,
       anon_sym_LPAREN2,
       anon_sym_STAR,
       anon_sym_PLUS,
-    ACTIONS(1246), 11,
+    ACTIONS(1251), 11,
       anon_sym_layer,
       anon_sym_supports,
       anon_sym_not,
@@ -21632,17 +21655,17 @@ static const uint16_t ts_small_parse_table[] = {
       sym__url_keyword,
       anon_sym_DASH,
       sym_identifier,
-  [14845] = 4,
+  [14851] = 4,
     ACTIONS(3), 1,
       sym_js_comment,
     ACTIONS(5), 1,
       sym_comment,
-    ACTIONS(902), 4,
+    ACTIONS(907), 4,
       anon_sym_SEMI,
       anon_sym_LPAREN2,
       anon_sym_STAR,
       anon_sym_PLUS,
-    ACTIONS(904), 11,
+    ACTIONS(909), 11,
       anon_sym_layer,
       anon_sym_supports,
       anon_sym_not,
@@ -21654,17 +21677,17 @@ static const uint16_t ts_small_parse_table[] = {
       sym__url_keyword,
       anon_sym_DASH,
       sym_identifier,
-  [14871] = 4,
+  [14877] = 4,
     ACTIONS(3), 1,
       sym_js_comment,
     ACTIONS(5), 1,
       sym_comment,
-    ACTIONS(950), 4,
+    ACTIONS(955), 4,
       anon_sym_SEMI,
       anon_sym_LPAREN2,
       anon_sym_STAR,
       anon_sym_PLUS,
-    ACTIONS(952), 11,
+    ACTIONS(957), 11,
       anon_sym_layer,
       anon_sym_supports,
       anon_sym_not,
@@ -21676,17 +21699,17 @@ static const uint16_t ts_small_parse_table[] = {
       sym__url_keyword,
       anon_sym_DASH,
       sym_identifier,
-  [14897] = 4,
+  [14903] = 4,
     ACTIONS(3), 1,
       sym_js_comment,
     ACTIONS(5), 1,
       sym_comment,
-    ACTIONS(1240), 4,
+    ACTIONS(1245), 4,
       anon_sym_SEMI,
       anon_sym_LPAREN2,
       anon_sym_STAR,
       anon_sym_PLUS,
-    ACTIONS(1242), 11,
+    ACTIONS(1247), 11,
       anon_sym_layer,
       anon_sym_supports,
       anon_sym_not,
@@ -21698,17 +21721,17 @@ static const uint16_t ts_small_parse_table[] = {
       sym__url_keyword,
       anon_sym_DASH,
       sym_identifier,
-  [14923] = 4,
+  [14929] = 4,
     ACTIONS(3), 1,
       sym_js_comment,
     ACTIONS(5), 1,
       sym_comment,
-    ACTIONS(1236), 4,
+    ACTIONS(1241), 4,
       anon_sym_SEMI,
       anon_sym_LPAREN2,
       anon_sym_STAR,
       anon_sym_PLUS,
-    ACTIONS(1238), 11,
+    ACTIONS(1243), 11,
       anon_sym_layer,
       anon_sym_supports,
       anon_sym_not,
@@ -21720,17 +21743,17 @@ static const uint16_t ts_small_parse_table[] = {
       sym__url_keyword,
       anon_sym_DASH,
       sym_identifier,
-  [14949] = 4,
+  [14955] = 4,
     ACTIONS(3), 1,
       sym_js_comment,
     ACTIONS(5), 1,
       sym_comment,
-    ACTIONS(1254), 4,
+    ACTIONS(1259), 4,
       anon_sym_SEMI,
       anon_sym_LPAREN2,
       anon_sym_STAR,
       anon_sym_PLUS,
-    ACTIONS(1256), 11,
+    ACTIONS(1261), 11,
       anon_sym_layer,
       anon_sym_supports,
       anon_sym_not,
@@ -21742,67 +21765,67 @@ static const uint16_t ts_small_parse_table[] = {
       sym__url_keyword,
       anon_sym_DASH,
       sym_identifier,
-  [14975] = 10,
+  [14981] = 10,
     ACTIONS(3), 1,
       sym_js_comment,
     ACTIONS(5), 1,
       sym_comment,
-    ACTIONS(436), 1,
+    ACTIONS(438), 1,
       anon_sym_SLASH,
-    ACTIONS(837), 1,
+    ACTIONS(842), 1,
       anon_sym_LPAREN,
-    ACTIONS(1344), 1,
+    ACTIONS(1349), 1,
       anon_sym_COLON,
     STATE(346), 1,
       sym_arguments,
-    ACTIONS(1342), 2,
+    ACTIONS(1347), 2,
       anon_sym_GT,
       anon_sym_LT,
-    ACTIONS(438), 3,
+    ACTIONS(440), 3,
       anon_sym_STAR,
       anon_sym_PLUS,
       anon_sym_DASH,
-    ACTIONS(855), 3,
+    ACTIONS(860), 3,
       anon_sym_RPAREN,
       anon_sym_and,
       anon_sym_or,
-    ACTIONS(1340), 3,
+    ACTIONS(1345), 3,
       anon_sym_EQ,
       anon_sym_LT_EQ,
       anon_sym_GT_EQ,
-  [15013] = 4,
+  [15019] = 4,
     ACTIONS(3), 1,
       sym_js_comment,
     ACTIONS(5), 1,
       sym_comment,
-    ACTIONS(1334), 7,
-      anon_sym_SEMI,
-      anon_sym_LPAREN2,
-      sym__dotted_name,
-      anon_sym_POUND,
-      anon_sym_SQUOTE,
-      anon_sym_DQUOTE,
-      anon_sym_LBRACK2,
-    ACTIONS(1336), 7,
-      sym_important,
+    ACTIONS(1341), 6,
       aux_sym_integer_value_token1,
       aux_sym_float_value_token1,
       sym__url_keyword,
       sym_identifier,
       sym_plain_value,
       sym_important_value,
-  [15038] = 5,
+    ACTIONS(1339), 8,
+      anon_sym_SEMI,
+      anon_sym_LPAREN2,
+      sym__dotted_name,
+      anon_sym_POUND,
+      sym_important,
+      anon_sym_SQUOTE,
+      anon_sym_DQUOTE,
+      anon_sym_LBRACK2,
+  [15044] = 5,
     ACTIONS(3), 1,
       sym_js_comment,
     ACTIONS(5), 1,
       sym_comment,
-    ACTIONS(1346), 1,
+    ACTIONS(1351), 1,
       sym_unit,
-    ACTIONS(1094), 3,
+    ACTIONS(1099), 3,
       anon_sym_GT,
       anon_sym_LT,
       anon_sym_SLASH,
-    ACTIONS(1092), 10,
+    ACTIONS(1097), 10,
       anon_sym_COMMA,
       anon_sym_SEMI,
       anon_sym_RPAREN,
@@ -21813,16 +21836,16 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_LT_EQ,
       anon_sym_GT_EQ,
       anon_sym_DASH,
-  [15065] = 4,
+  [15071] = 4,
     ACTIONS(3), 1,
       sym_js_comment,
     ACTIONS(5), 1,
       sym_comment,
-    ACTIONS(876), 3,
+    ACTIONS(881), 3,
       anon_sym_GT,
       anon_sym_LT,
       anon_sym_SLASH,
-    ACTIONS(878), 11,
+    ACTIONS(883), 11,
       anon_sym_COMMA,
       anon_sym_SEMI,
       anon_sym_RPAREN,
@@ -21834,18 +21857,18 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_LT_EQ,
       anon_sym_GT_EQ,
       anon_sym_DASH,
-  [15090] = 5,
+  [15096] = 5,
     ACTIONS(3), 1,
       sym_js_comment,
     ACTIONS(5), 1,
       sym_comment,
-    ACTIONS(1348), 1,
+    ACTIONS(1353), 1,
       sym_unit,
-    ACTIONS(1088), 3,
+    ACTIONS(1093), 3,
       anon_sym_GT,
       anon_sym_LT,
       anon_sym_SLASH,
-    ACTIONS(1086), 10,
+    ACTIONS(1091), 10,
       anon_sym_COMMA,
       anon_sym_SEMI,
       anon_sym_RPAREN,
@@ -21856,13 +21879,13 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_LT_EQ,
       anon_sym_GT_EQ,
       anon_sym_DASH,
-  [15117] = 3,
-    ACTIONS(1350), 1,
+  [15123] = 3,
+    ACTIONS(1355), 1,
       anon_sym_COLON,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-    ACTIONS(432), 12,
+    ACTIONS(434), 12,
       sym__descendant_operator,
       sym__pseudo_class_selector_colon,
       anon_sym_COMMA,
@@ -21875,106 +21898,106 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_TILDE,
       anon_sym_PLUS,
       anon_sym_PIPE,
-  [15139] = 14,
-    ACTIONS(1070), 1,
+  [15145] = 14,
+    ACTIONS(1075), 1,
       anon_sym_DOT,
-    ACTIONS(1352), 1,
+    ACTIONS(1357), 1,
       anon_sym_COMMA,
-    ACTIONS(1354), 1,
+    ACTIONS(1359), 1,
       anon_sym_RPAREN,
-    ACTIONS(1356), 1,
+    ACTIONS(1361), 1,
       anon_sym_COLON_COLON,
-    ACTIONS(1358), 1,
+    ACTIONS(1363), 1,
       anon_sym_POUND,
-    ACTIONS(1360), 1,
+    ACTIONS(1365), 1,
       anon_sym_LBRACK,
-    ACTIONS(1362), 1,
+    ACTIONS(1367), 1,
       anon_sym_GT,
-    ACTIONS(1364), 1,
+    ACTIONS(1369), 1,
       anon_sym_TILDE,
-    ACTIONS(1366), 1,
+    ACTIONS(1371), 1,
       anon_sym_PLUS,
-    ACTIONS(1368), 1,
+    ACTIONS(1373), 1,
       anon_sym_PIPE,
-    ACTIONS(1370), 1,
+    ACTIONS(1375), 1,
       sym__descendant_operator,
-    ACTIONS(1372), 1,
+    ACTIONS(1377), 1,
       sym__pseudo_class_selector_colon,
     STATE(541), 1,
       aux_sym_scope_statement_repeat1,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-  [15183] = 14,
-    ACTIONS(1070), 1,
+  [15189] = 14,
+    ACTIONS(1075), 1,
       anon_sym_DOT,
-    ACTIONS(1352), 1,
+    ACTIONS(1357), 1,
       anon_sym_COMMA,
-    ACTIONS(1356), 1,
+    ACTIONS(1361), 1,
       anon_sym_COLON_COLON,
-    ACTIONS(1358), 1,
+    ACTIONS(1363), 1,
       anon_sym_POUND,
-    ACTIONS(1360), 1,
+    ACTIONS(1365), 1,
       anon_sym_LBRACK,
-    ACTIONS(1362), 1,
+    ACTIONS(1367), 1,
       anon_sym_GT,
-    ACTIONS(1364), 1,
+    ACTIONS(1369), 1,
       anon_sym_TILDE,
-    ACTIONS(1366), 1,
+    ACTIONS(1371), 1,
       anon_sym_PLUS,
-    ACTIONS(1368), 1,
+    ACTIONS(1373), 1,
       anon_sym_PIPE,
-    ACTIONS(1370), 1,
+    ACTIONS(1375), 1,
       sym__descendant_operator,
-    ACTIONS(1372), 1,
+    ACTIONS(1377), 1,
       sym__pseudo_class_selector_colon,
-    ACTIONS(1374), 1,
+    ACTIONS(1379), 1,
       anon_sym_RPAREN,
     STATE(559), 1,
       aux_sym_scope_statement_repeat1,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-  [15227] = 14,
-    ACTIONS(1070), 1,
+  [15233] = 14,
+    ACTIONS(1075), 1,
       anon_sym_DOT,
-    ACTIONS(1352), 1,
+    ACTIONS(1357), 1,
       anon_sym_COMMA,
-    ACTIONS(1356), 1,
+    ACTIONS(1361), 1,
       anon_sym_COLON_COLON,
-    ACTIONS(1358), 1,
+    ACTIONS(1363), 1,
       anon_sym_POUND,
-    ACTIONS(1360), 1,
+    ACTIONS(1365), 1,
       anon_sym_LBRACK,
-    ACTIONS(1362), 1,
+    ACTIONS(1367), 1,
       anon_sym_GT,
-    ACTIONS(1364), 1,
+    ACTIONS(1369), 1,
       anon_sym_TILDE,
-    ACTIONS(1366), 1,
+    ACTIONS(1371), 1,
       anon_sym_PLUS,
-    ACTIONS(1368), 1,
+    ACTIONS(1373), 1,
       anon_sym_PIPE,
-    ACTIONS(1370), 1,
+    ACTIONS(1375), 1,
       sym__descendant_operator,
-    ACTIONS(1372), 1,
+    ACTIONS(1377), 1,
       sym__pseudo_class_selector_colon,
-    ACTIONS(1376), 1,
+    ACTIONS(1381), 1,
       anon_sym_RPAREN,
     STATE(577), 1,
       aux_sym_scope_statement_repeat1,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-  [15271] = 4,
+  [15277] = 4,
     ACTIONS(3), 1,
       sym_js_comment,
     ACTIONS(5), 1,
       sym_comment,
-    ACTIONS(892), 3,
+    ACTIONS(897), 3,
       anon_sym_GT,
       anon_sym_LT,
       anon_sym_SLASH,
-    ACTIONS(894), 10,
+    ACTIONS(899), 10,
       anon_sym_COMMA,
       anon_sym_SEMI,
       anon_sym_RPAREN,
@@ -21985,161 +22008,161 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_LT_EQ,
       anon_sym_GT_EQ,
       anon_sym_DASH,
-  [15295] = 14,
-    ACTIONS(590), 1,
+  [15301] = 14,
+    ACTIONS(595), 1,
       anon_sym_COMMA,
-    ACTIONS(592), 1,
+    ACTIONS(597), 1,
       anon_sym_RPAREN,
-    ACTIONS(1070), 1,
+    ACTIONS(1075), 1,
       anon_sym_DOT,
-    ACTIONS(1356), 1,
+    ACTIONS(1361), 1,
       anon_sym_COLON_COLON,
-    ACTIONS(1358), 1,
+    ACTIONS(1363), 1,
       anon_sym_POUND,
-    ACTIONS(1360), 1,
+    ACTIONS(1365), 1,
       anon_sym_LBRACK,
-    ACTIONS(1362), 1,
+    ACTIONS(1367), 1,
       anon_sym_GT,
-    ACTIONS(1364), 1,
+    ACTIONS(1369), 1,
       anon_sym_TILDE,
-    ACTIONS(1366), 1,
+    ACTIONS(1371), 1,
       anon_sym_PLUS,
-    ACTIONS(1368), 1,
+    ACTIONS(1373), 1,
       anon_sym_PIPE,
-    ACTIONS(1370), 1,
+    ACTIONS(1375), 1,
       sym__descendant_operator,
-    ACTIONS(1372), 1,
+    ACTIONS(1377), 1,
       sym__pseudo_class_selector_colon,
     STATE(578), 1,
       aux_sym_pseudo_class_arguments_repeat2,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-  [15339] = 14,
-    ACTIONS(1070), 1,
+  [15345] = 14,
+    ACTIONS(1075), 1,
       anon_sym_DOT,
-    ACTIONS(1352), 1,
+    ACTIONS(1357), 1,
       anon_sym_COMMA,
-    ACTIONS(1356), 1,
+    ACTIONS(1361), 1,
       anon_sym_COLON_COLON,
-    ACTIONS(1358), 1,
+    ACTIONS(1363), 1,
       anon_sym_POUND,
-    ACTIONS(1360), 1,
+    ACTIONS(1365), 1,
       anon_sym_LBRACK,
-    ACTIONS(1362), 1,
+    ACTIONS(1367), 1,
       anon_sym_GT,
-    ACTIONS(1364), 1,
+    ACTIONS(1369), 1,
       anon_sym_TILDE,
-    ACTIONS(1366), 1,
+    ACTIONS(1371), 1,
       anon_sym_PLUS,
-    ACTIONS(1368), 1,
+    ACTIONS(1373), 1,
       anon_sym_PIPE,
-    ACTIONS(1370), 1,
+    ACTIONS(1375), 1,
       sym__descendant_operator,
-    ACTIONS(1372), 1,
+    ACTIONS(1377), 1,
       sym__pseudo_class_selector_colon,
-    ACTIONS(1378), 1,
+    ACTIONS(1383), 1,
       anon_sym_RPAREN,
     STATE(568), 1,
       aux_sym_scope_statement_repeat1,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-  [15383] = 12,
-    ACTIONS(1070), 1,
+  [15389] = 12,
+    ACTIONS(1075), 1,
       anon_sym_DOT,
-    ACTIONS(1356), 1,
+    ACTIONS(1361), 1,
       anon_sym_COLON_COLON,
-    ACTIONS(1358), 1,
+    ACTIONS(1363), 1,
       anon_sym_POUND,
-    ACTIONS(1360), 1,
+    ACTIONS(1365), 1,
       anon_sym_LBRACK,
-    ACTIONS(1362), 1,
+    ACTIONS(1367), 1,
       anon_sym_GT,
-    ACTIONS(1364), 1,
+    ACTIONS(1369), 1,
       anon_sym_TILDE,
-    ACTIONS(1366), 1,
+    ACTIONS(1371), 1,
       anon_sym_PLUS,
-    ACTIONS(1368), 1,
+    ACTIONS(1373), 1,
       anon_sym_PIPE,
-    ACTIONS(1370), 1,
+    ACTIONS(1375), 1,
       sym__descendant_operator,
-    ACTIONS(1372), 1,
+    ACTIONS(1377), 1,
       sym__pseudo_class_selector_colon,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-    ACTIONS(1380), 3,
+    ACTIONS(1385), 3,
       anon_sym_COMMA,
       anon_sym_RPAREN,
       anon_sym_LBRACE,
-  [15423] = 14,
-    ACTIONS(1070), 1,
+  [15429] = 14,
+    ACTIONS(1075), 1,
       anon_sym_DOT,
-    ACTIONS(1352), 1,
+    ACTIONS(1357), 1,
       anon_sym_COMMA,
-    ACTIONS(1356), 1,
+    ACTIONS(1361), 1,
       anon_sym_COLON_COLON,
-    ACTIONS(1358), 1,
+    ACTIONS(1363), 1,
       anon_sym_POUND,
-    ACTIONS(1360), 1,
+    ACTIONS(1365), 1,
       anon_sym_LBRACK,
-    ACTIONS(1362), 1,
+    ACTIONS(1367), 1,
       anon_sym_GT,
-    ACTIONS(1364), 1,
+    ACTIONS(1369), 1,
       anon_sym_TILDE,
-    ACTIONS(1366), 1,
+    ACTIONS(1371), 1,
       anon_sym_PLUS,
-    ACTIONS(1368), 1,
+    ACTIONS(1373), 1,
       anon_sym_PIPE,
-    ACTIONS(1370), 1,
+    ACTIONS(1375), 1,
       sym__descendant_operator,
-    ACTIONS(1372), 1,
+    ACTIONS(1377), 1,
       sym__pseudo_class_selector_colon,
-    ACTIONS(1382), 1,
+    ACTIONS(1387), 1,
       anon_sym_RPAREN,
     STATE(549), 1,
       aux_sym_scope_statement_repeat1,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-  [15467] = 14,
-    ACTIONS(590), 1,
+  [15473] = 14,
+    ACTIONS(595), 1,
       anon_sym_COMMA,
-    ACTIONS(825), 1,
+    ACTIONS(830), 1,
       anon_sym_RPAREN,
-    ACTIONS(1070), 1,
+    ACTIONS(1075), 1,
       anon_sym_DOT,
-    ACTIONS(1356), 1,
+    ACTIONS(1361), 1,
       anon_sym_COLON_COLON,
-    ACTIONS(1358), 1,
+    ACTIONS(1363), 1,
       anon_sym_POUND,
-    ACTIONS(1360), 1,
+    ACTIONS(1365), 1,
       anon_sym_LBRACK,
-    ACTIONS(1362), 1,
+    ACTIONS(1367), 1,
       anon_sym_GT,
-    ACTIONS(1364), 1,
+    ACTIONS(1369), 1,
       anon_sym_TILDE,
-    ACTIONS(1366), 1,
+    ACTIONS(1371), 1,
       anon_sym_PLUS,
-    ACTIONS(1368), 1,
+    ACTIONS(1373), 1,
       anon_sym_PIPE,
-    ACTIONS(1370), 1,
+    ACTIONS(1375), 1,
       sym__descendant_operator,
-    ACTIONS(1372), 1,
+    ACTIONS(1377), 1,
       sym__pseudo_class_selector_colon,
     STATE(547), 1,
       aux_sym_pseudo_class_arguments_repeat2,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-  [15511] = 3,
-    ACTIONS(1384), 1,
+  [15517] = 3,
+    ACTIONS(1389), 1,
       anon_sym_COLON,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-    ACTIONS(432), 12,
+    ACTIONS(434), 12,
       sym__descendant_operator,
       sym__pseudo_class_selector_colon,
       anon_sym_COMMA,
@@ -22152,103 +22175,103 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_TILDE,
       anon_sym_PLUS,
       anon_sym_PIPE,
-  [15533] = 14,
-    ACTIONS(1070), 1,
+  [15539] = 14,
+    ACTIONS(1075), 1,
       anon_sym_DOT,
-    ACTIONS(1352), 1,
+    ACTIONS(1357), 1,
       anon_sym_COMMA,
-    ACTIONS(1356), 1,
+    ACTIONS(1361), 1,
       anon_sym_COLON_COLON,
-    ACTIONS(1358), 1,
+    ACTIONS(1363), 1,
       anon_sym_POUND,
-    ACTIONS(1360), 1,
+    ACTIONS(1365), 1,
       anon_sym_LBRACK,
-    ACTIONS(1362), 1,
+    ACTIONS(1367), 1,
       anon_sym_GT,
-    ACTIONS(1364), 1,
+    ACTIONS(1369), 1,
       anon_sym_TILDE,
-    ACTIONS(1366), 1,
+    ACTIONS(1371), 1,
       anon_sym_PLUS,
-    ACTIONS(1368), 1,
+    ACTIONS(1373), 1,
       anon_sym_PIPE,
-    ACTIONS(1370), 1,
+    ACTIONS(1375), 1,
       sym__descendant_operator,
-    ACTIONS(1372), 1,
+    ACTIONS(1377), 1,
       sym__pseudo_class_selector_colon,
-    ACTIONS(1386), 1,
+    ACTIONS(1391), 1,
       anon_sym_RPAREN,
     STATE(574), 1,
       aux_sym_scope_statement_repeat1,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-  [15577] = 14,
-    ACTIONS(1070), 1,
+  [15583] = 14,
+    ACTIONS(1075), 1,
       anon_sym_DOT,
-    ACTIONS(1352), 1,
+    ACTIONS(1357), 1,
       anon_sym_COMMA,
-    ACTIONS(1356), 1,
+    ACTIONS(1361), 1,
       anon_sym_COLON_COLON,
-    ACTIONS(1358), 1,
+    ACTIONS(1363), 1,
       anon_sym_POUND,
-    ACTIONS(1360), 1,
+    ACTIONS(1365), 1,
       anon_sym_LBRACK,
-    ACTIONS(1362), 1,
+    ACTIONS(1367), 1,
       anon_sym_GT,
-    ACTIONS(1364), 1,
+    ACTIONS(1369), 1,
       anon_sym_TILDE,
-    ACTIONS(1366), 1,
+    ACTIONS(1371), 1,
       anon_sym_PLUS,
-    ACTIONS(1368), 1,
+    ACTIONS(1373), 1,
       anon_sym_PIPE,
-    ACTIONS(1370), 1,
+    ACTIONS(1375), 1,
       sym__descendant_operator,
-    ACTIONS(1372), 1,
+    ACTIONS(1377), 1,
       sym__pseudo_class_selector_colon,
-    ACTIONS(1388), 1,
+    ACTIONS(1393), 1,
       anon_sym_RPAREN,
     STATE(573), 1,
       aux_sym_scope_statement_repeat1,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-  [15621] = 14,
-    ACTIONS(1070), 1,
+  [15627] = 14,
+    ACTIONS(1075), 1,
       anon_sym_DOT,
-    ACTIONS(1352), 1,
+    ACTIONS(1357), 1,
       anon_sym_COMMA,
-    ACTIONS(1356), 1,
+    ACTIONS(1361), 1,
       anon_sym_COLON_COLON,
-    ACTIONS(1358), 1,
+    ACTIONS(1363), 1,
       anon_sym_POUND,
-    ACTIONS(1360), 1,
+    ACTIONS(1365), 1,
       anon_sym_LBRACK,
-    ACTIONS(1362), 1,
+    ACTIONS(1367), 1,
       anon_sym_GT,
-    ACTIONS(1364), 1,
+    ACTIONS(1369), 1,
       anon_sym_TILDE,
-    ACTIONS(1366), 1,
+    ACTIONS(1371), 1,
       anon_sym_PLUS,
-    ACTIONS(1368), 1,
+    ACTIONS(1373), 1,
       anon_sym_PIPE,
-    ACTIONS(1370), 1,
+    ACTIONS(1375), 1,
       sym__descendant_operator,
-    ACTIONS(1372), 1,
+    ACTIONS(1377), 1,
       sym__pseudo_class_selector_colon,
-    ACTIONS(1390), 1,
+    ACTIONS(1395), 1,
       anon_sym_LBRACE,
     STATE(540), 1,
       aux_sym_scope_statement_repeat1,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-  [15665] = 3,
-    ACTIONS(1392), 1,
+  [15671] = 3,
+    ACTIONS(1397), 1,
       anon_sym_COLON,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-    ACTIONS(432), 12,
+    ACTIONS(434), 12,
       sym__descendant_operator,
       sym__pseudo_class_selector_colon,
       anon_sym_COMMA,
@@ -22261,78 +22284,78 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_TILDE,
       anon_sym_PLUS,
       anon_sym_PIPE,
-  [15687] = 14,
-    ACTIONS(1070), 1,
+  [15693] = 14,
+    ACTIONS(1075), 1,
       anon_sym_DOT,
-    ACTIONS(1352), 1,
+    ACTIONS(1357), 1,
       anon_sym_COMMA,
-    ACTIONS(1356), 1,
+    ACTIONS(1361), 1,
       anon_sym_COLON_COLON,
-    ACTIONS(1358), 1,
+    ACTIONS(1363), 1,
       anon_sym_POUND,
-    ACTIONS(1360), 1,
+    ACTIONS(1365), 1,
       anon_sym_LBRACK,
-    ACTIONS(1362), 1,
+    ACTIONS(1367), 1,
       anon_sym_GT,
-    ACTIONS(1364), 1,
+    ACTIONS(1369), 1,
       anon_sym_TILDE,
-    ACTIONS(1366), 1,
+    ACTIONS(1371), 1,
       anon_sym_PLUS,
-    ACTIONS(1368), 1,
+    ACTIONS(1373), 1,
       anon_sym_PIPE,
-    ACTIONS(1370), 1,
+    ACTIONS(1375), 1,
       sym__descendant_operator,
-    ACTIONS(1372), 1,
+    ACTIONS(1377), 1,
       sym__pseudo_class_selector_colon,
-    ACTIONS(1394), 1,
+    ACTIONS(1399), 1,
       anon_sym_RPAREN,
     STATE(576), 1,
       aux_sym_scope_statement_repeat1,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-  [15731] = 14,
-    ACTIONS(1070), 1,
+  [15737] = 14,
+    ACTIONS(1075), 1,
       anon_sym_DOT,
-    ACTIONS(1352), 1,
+    ACTIONS(1357), 1,
       anon_sym_COMMA,
-    ACTIONS(1356), 1,
+    ACTIONS(1361), 1,
       anon_sym_COLON_COLON,
-    ACTIONS(1358), 1,
+    ACTIONS(1363), 1,
       anon_sym_POUND,
-    ACTIONS(1360), 1,
+    ACTIONS(1365), 1,
       anon_sym_LBRACK,
-    ACTIONS(1362), 1,
+    ACTIONS(1367), 1,
       anon_sym_GT,
-    ACTIONS(1364), 1,
+    ACTIONS(1369), 1,
       anon_sym_TILDE,
-    ACTIONS(1366), 1,
+    ACTIONS(1371), 1,
       anon_sym_PLUS,
-    ACTIONS(1368), 1,
+    ACTIONS(1373), 1,
       anon_sym_PIPE,
-    ACTIONS(1370), 1,
+    ACTIONS(1375), 1,
       sym__descendant_operator,
-    ACTIONS(1372), 1,
+    ACTIONS(1377), 1,
       sym__pseudo_class_selector_colon,
-    ACTIONS(1396), 1,
+    ACTIONS(1401), 1,
       anon_sym_RPAREN,
     STATE(572), 1,
       aux_sym_scope_statement_repeat1,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-  [15775] = 9,
-    ACTIONS(484), 1,
-      aux_sym_integer_value_token1,
+  [15781] = 9,
     ACTIONS(486), 1,
+      aux_sym_integer_value_token1,
+    ACTIONS(488), 1,
       aux_sym_float_value_token1,
-    ACTIONS(1398), 1,
+    ACTIONS(1403), 1,
       anon_sym_RBRACE,
-    ACTIONS(1400), 1,
+    ACTIONS(1405), 1,
       sym_from,
-    ACTIONS(1402), 1,
+    ACTIONS(1407), 1,
       aux_sym_to_token1,
-    ACTIONS(1404), 1,
+    ACTIONS(1409), 1,
       sym_identifier,
     ACTIONS(5), 2,
       sym_js_comment,
@@ -22345,39 +22368,39 @@ static const uint16_t ts_small_parse_table[] = {
       sym_to,
       sym_integer_value,
       sym_float_value,
-  [15808] = 12,
-    ACTIONS(1070), 1,
+  [15814] = 12,
+    ACTIONS(1075), 1,
       anon_sym_DOT,
-    ACTIONS(1356), 1,
+    ACTIONS(1361), 1,
       anon_sym_COLON_COLON,
-    ACTIONS(1358), 1,
+    ACTIONS(1363), 1,
       anon_sym_POUND,
-    ACTIONS(1360), 1,
+    ACTIONS(1365), 1,
       anon_sym_LBRACK,
-    ACTIONS(1362), 1,
+    ACTIONS(1367), 1,
       anon_sym_GT,
-    ACTIONS(1364), 1,
+    ACTIONS(1369), 1,
       anon_sym_TILDE,
-    ACTIONS(1366), 1,
+    ACTIONS(1371), 1,
       anon_sym_PLUS,
-    ACTIONS(1368), 1,
+    ACTIONS(1373), 1,
       anon_sym_PIPE,
-    ACTIONS(1370), 1,
+    ACTIONS(1375), 1,
       sym__descendant_operator,
-    ACTIONS(1372), 1,
+    ACTIONS(1377), 1,
       sym__pseudo_class_selector_colon,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-    ACTIONS(849), 2,
+    ACTIONS(854), 2,
       anon_sym_COMMA,
       anon_sym_RPAREN,
-  [15847] = 8,
-    ACTIONS(1408), 1,
+  [15853] = 8,
+    ACTIONS(1413), 1,
       anon_sym_host,
-    ACTIONS(1412), 1,
+    ACTIONS(1417), 1,
       sym_escape_sequence,
-    ACTIONS(1414), 1,
+    ACTIONS(1419), 1,
       sym_identifier,
     STATE(166), 1,
       sym_class_name,
@@ -22386,21 +22409,21 @@ static const uint16_t ts_small_parse_table[] = {
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-    ACTIONS(1410), 2,
+    ACTIONS(1415), 2,
       anon_sym_nth_DASHchild,
       anon_sym_nth_DASHlast_DASHchild,
-    ACTIONS(1406), 5,
+    ACTIONS(1411), 5,
       anon_sym_has,
       anon_sym_not,
       anon_sym_is,
       anon_sym_where,
       anon_sym_host_DASHcontext,
-  [15878] = 8,
-    ACTIONS(1412), 1,
+  [15884] = 8,
+    ACTIONS(1417), 1,
       sym_escape_sequence,
-    ACTIONS(1414), 1,
+    ACTIONS(1419), 1,
       sym_identifier,
-    ACTIONS(1418), 1,
+    ACTIONS(1423), 1,
       anon_sym_host,
     STATE(167), 1,
       sym_class_name,
@@ -22409,75 +22432,51 @@ static const uint16_t ts_small_parse_table[] = {
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-    ACTIONS(1410), 2,
+    ACTIONS(1415), 2,
       anon_sym_nth_DASHchild,
       anon_sym_nth_DASHlast_DASHchild,
-    ACTIONS(1416), 5,
+    ACTIONS(1421), 5,
       anon_sym_has,
       anon_sym_not,
       anon_sym_is,
       anon_sym_where,
       anon_sym_host_DASHcontext,
-  [15909] = 9,
-    ACTIONS(1420), 1,
-      anon_sym_RBRACE,
-    ACTIONS(1422), 1,
-      sym_from,
+  [15915] = 9,
     ACTIONS(1425), 1,
-      aux_sym_to_token1,
-    ACTIONS(1428), 1,
-      aux_sym_integer_value_token1,
-    ACTIONS(1431), 1,
-      aux_sym_float_value_token1,
-    ACTIONS(1434), 1,
-      sym_identifier,
-    ACTIONS(5), 2,
-      sym_js_comment,
-      sym_comment,
-    STATE(383), 2,
-      sym_keyframe_block,
-      aux_sym_keyframe_block_list_repeat1,
-    STATE(477), 4,
-      sym__keyframe_percentage,
-      sym_to,
-      sym_integer_value,
-      sym_float_value,
-  [15942] = 9,
-    ACTIONS(484), 1,
-      aux_sym_integer_value_token1,
-    ACTIONS(486), 1,
-      aux_sym_float_value_token1,
-    ACTIONS(1400), 1,
-      sym_from,
-    ACTIONS(1402), 1,
-      aux_sym_to_token1,
-    ACTIONS(1404), 1,
-      sym_identifier,
-    ACTIONS(1437), 1,
       anon_sym_RBRACE,
-    ACTIONS(5), 2,
-      sym_js_comment,
-      sym_comment,
-    STATE(383), 2,
-      sym_keyframe_block,
-      aux_sym_keyframe_block_list_repeat1,
-    STATE(477), 4,
-      sym__keyframe_percentage,
-      sym_to,
-      sym_integer_value,
-      sym_float_value,
-  [15975] = 9,
-    ACTIONS(484), 1,
-      aux_sym_integer_value_token1,
-    ACTIONS(486), 1,
-      aux_sym_float_value_token1,
-    ACTIONS(1400), 1,
+    ACTIONS(1427), 1,
       sym_from,
-    ACTIONS(1402), 1,
+    ACTIONS(1430), 1,
       aux_sym_to_token1,
-    ACTIONS(1404), 1,
-      sym_identifier,
+    ACTIONS(1433), 1,
+      aux_sym_integer_value_token1,
+    ACTIONS(1436), 1,
+      aux_sym_float_value_token1,
     ACTIONS(1439), 1,
+      sym_identifier,
+    ACTIONS(5), 2,
+      sym_js_comment,
+      sym_comment,
+    STATE(383), 2,
+      sym_keyframe_block,
+      aux_sym_keyframe_block_list_repeat1,
+    STATE(477), 4,
+      sym__keyframe_percentage,
+      sym_to,
+      sym_integer_value,
+      sym_float_value,
+  [15948] = 9,
+    ACTIONS(486), 1,
+      aux_sym_integer_value_token1,
+    ACTIONS(488), 1,
+      aux_sym_float_value_token1,
+    ACTIONS(1405), 1,
+      sym_from,
+    ACTIONS(1407), 1,
+      aux_sym_to_token1,
+    ACTIONS(1409), 1,
+      sym_identifier,
+    ACTIONS(1442), 1,
       anon_sym_RBRACE,
     ACTIONS(5), 2,
       sym_js_comment,
@@ -22490,40 +22489,64 @@ static const uint16_t ts_small_parse_table[] = {
       sym_to,
       sym_integer_value,
       sym_float_value,
-  [16008] = 7,
+  [15981] = 9,
+    ACTIONS(486), 1,
+      aux_sym_integer_value_token1,
+    ACTIONS(488), 1,
+      aux_sym_float_value_token1,
+    ACTIONS(1405), 1,
+      sym_from,
+    ACTIONS(1407), 1,
+      aux_sym_to_token1,
+    ACTIONS(1409), 1,
+      sym_identifier,
+    ACTIONS(1444), 1,
+      anon_sym_RBRACE,
+    ACTIONS(5), 2,
+      sym_js_comment,
+      sym_comment,
+    STATE(383), 2,
+      sym_keyframe_block,
+      aux_sym_keyframe_block_list_repeat1,
+    STATE(477), 4,
+      sym__keyframe_percentage,
+      sym_to,
+      sym_integer_value,
+      sym_float_value,
+  [16014] = 7,
     ACTIONS(3), 1,
       sym_js_comment,
     ACTIONS(5), 1,
       sym_comment,
-    ACTIONS(823), 1,
+    ACTIONS(828), 1,
       anon_sym_SLASH,
-    ACTIONS(1443), 2,
+    ACTIONS(1448), 2,
       anon_sym_GT,
       anon_sym_LT,
-    ACTIONS(819), 3,
+    ACTIONS(824), 3,
       anon_sym_STAR,
       anon_sym_PLUS,
       anon_sym_DASH,
-    ACTIONS(920), 3,
+    ACTIONS(925), 3,
       anon_sym_RPAREN,
       anon_sym_and,
       anon_sym_or,
-    ACTIONS(1441), 3,
+    ACTIONS(1446), 3,
       anon_sym_EQ,
       anon_sym_LT_EQ,
       anon_sym_GT_EQ,
-  [16037] = 9,
-    ACTIONS(484), 1,
-      aux_sym_integer_value_token1,
+  [16043] = 9,
     ACTIONS(486), 1,
+      aux_sym_integer_value_token1,
+    ACTIONS(488), 1,
       aux_sym_float_value_token1,
-    ACTIONS(1400), 1,
+    ACTIONS(1405), 1,
       sym_from,
-    ACTIONS(1402), 1,
+    ACTIONS(1407), 1,
       aux_sym_to_token1,
-    ACTIONS(1404), 1,
+    ACTIONS(1409), 1,
       sym_identifier,
-    ACTIONS(1445), 1,
+    ACTIONS(1450), 1,
       anon_sym_RBRACE,
     ACTIONS(5), 2,
       sym_js_comment,
@@ -22536,40 +22559,40 @@ static const uint16_t ts_small_parse_table[] = {
       sym_to,
       sym_integer_value,
       sym_float_value,
-  [16070] = 12,
-    ACTIONS(1070), 1,
+  [16076] = 12,
+    ACTIONS(1075), 1,
       anon_sym_DOT,
-    ACTIONS(1356), 1,
+    ACTIONS(1361), 1,
       anon_sym_COLON_COLON,
-    ACTIONS(1358), 1,
+    ACTIONS(1363), 1,
       anon_sym_POUND,
-    ACTIONS(1360), 1,
+    ACTIONS(1365), 1,
       anon_sym_LBRACK,
-    ACTIONS(1362), 1,
+    ACTIONS(1367), 1,
       anon_sym_GT,
-    ACTIONS(1364), 1,
+    ACTIONS(1369), 1,
       anon_sym_TILDE,
-    ACTIONS(1366), 1,
+    ACTIONS(1371), 1,
       anon_sym_PLUS,
-    ACTIONS(1368), 1,
+    ACTIONS(1373), 1,
       anon_sym_PIPE,
-    ACTIONS(1370), 1,
+    ACTIONS(1375), 1,
       sym__descendant_operator,
-    ACTIONS(1372), 1,
+    ACTIONS(1377), 1,
       sym__pseudo_class_selector_colon,
-    ACTIONS(1447), 1,
+    ACTIONS(1452), 1,
       anon_sym_RPAREN,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-  [16108] = 4,
+  [16114] = 4,
     ACTIONS(3), 1,
       sym_js_comment,
     ACTIONS(5), 1,
       sym_comment,
-    ACTIONS(936), 1,
+    ACTIONS(941), 1,
       anon_sym_SLASH,
-    ACTIONS(934), 10,
+    ACTIONS(939), 10,
       anon_sym_COMMA,
       anon_sym_SEMI,
       anon_sym_RPAREN,
@@ -22580,61 +22603,61 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_and,
       anon_sym_or,
       anon_sym_DASH,
-  [16130] = 7,
-    ACTIONS(837), 1,
+  [16136] = 7,
+    ACTIONS(842), 1,
       anon_sym_LPAREN,
-    ACTIONS(1344), 1,
+    ACTIONS(1349), 1,
       anon_sym_COLON,
     STATE(346), 1,
       sym_arguments,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-    ACTIONS(1342), 2,
+    ACTIONS(1347), 2,
       anon_sym_GT,
       anon_sym_LT,
-    ACTIONS(855), 3,
+    ACTIONS(860), 3,
       anon_sym_RPAREN,
       anon_sym_and,
       anon_sym_or,
-    ACTIONS(1340), 3,
+    ACTIONS(1345), 3,
       anon_sym_EQ,
       anon_sym_LT_EQ,
       anon_sym_GT_EQ,
-  [16158] = 12,
-    ACTIONS(1070), 1,
+  [16164] = 12,
+    ACTIONS(1075), 1,
       anon_sym_DOT,
-    ACTIONS(1356), 1,
+    ACTIONS(1361), 1,
       anon_sym_COLON_COLON,
-    ACTIONS(1358), 1,
+    ACTIONS(1363), 1,
       anon_sym_POUND,
-    ACTIONS(1360), 1,
+    ACTIONS(1365), 1,
       anon_sym_LBRACK,
-    ACTIONS(1362), 1,
+    ACTIONS(1367), 1,
       anon_sym_GT,
-    ACTIONS(1364), 1,
+    ACTIONS(1369), 1,
       anon_sym_TILDE,
-    ACTIONS(1366), 1,
+    ACTIONS(1371), 1,
       anon_sym_PLUS,
-    ACTIONS(1368), 1,
+    ACTIONS(1373), 1,
       anon_sym_PIPE,
-    ACTIONS(1370), 1,
+    ACTIONS(1375), 1,
       sym__descendant_operator,
-    ACTIONS(1372), 1,
+    ACTIONS(1377), 1,
       sym__pseudo_class_selector_colon,
-    ACTIONS(1449), 1,
+    ACTIONS(1454), 1,
       anon_sym_RPAREN,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-  [16196] = 4,
+  [16202] = 4,
     ACTIONS(3), 1,
       sym_js_comment,
     ACTIONS(5), 1,
       sym_comment,
-    ACTIONS(904), 1,
+    ACTIONS(909), 1,
       anon_sym_SLASH,
-    ACTIONS(902), 10,
+    ACTIONS(907), 10,
       anon_sym_COMMA,
       anon_sym_SEMI,
       anon_sym_RPAREN,
@@ -22645,14 +22668,14 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_and,
       anon_sym_or,
       anon_sym_DASH,
-  [16218] = 4,
+  [16224] = 4,
     ACTIONS(3), 1,
       sym_js_comment,
     ACTIONS(5), 1,
       sym_comment,
-    ACTIONS(952), 1,
+    ACTIONS(957), 1,
       anon_sym_SLASH,
-    ACTIONS(950), 10,
+    ACTIONS(955), 10,
       anon_sym_COMMA,
       anon_sym_SEMI,
       anon_sym_RPAREN,
@@ -22663,64 +22686,64 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_and,
       anon_sym_or,
       anon_sym_DASH,
-  [16240] = 12,
-    ACTIONS(1070), 1,
+  [16246] = 12,
+    ACTIONS(1075), 1,
       anon_sym_DOT,
-    ACTIONS(1356), 1,
+    ACTIONS(1361), 1,
       anon_sym_COLON_COLON,
-    ACTIONS(1358), 1,
+    ACTIONS(1363), 1,
       anon_sym_POUND,
-    ACTIONS(1360), 1,
+    ACTIONS(1365), 1,
       anon_sym_LBRACK,
-    ACTIONS(1362), 1,
+    ACTIONS(1367), 1,
       anon_sym_GT,
-    ACTIONS(1364), 1,
+    ACTIONS(1369), 1,
       anon_sym_TILDE,
-    ACTIONS(1366), 1,
+    ACTIONS(1371), 1,
       anon_sym_PLUS,
-    ACTIONS(1368), 1,
+    ACTIONS(1373), 1,
       anon_sym_PIPE,
-    ACTIONS(1370), 1,
+    ACTIONS(1375), 1,
       sym__descendant_operator,
-    ACTIONS(1372), 1,
+    ACTIONS(1377), 1,
       sym__pseudo_class_selector_colon,
-    ACTIONS(1451), 1,
+    ACTIONS(1456), 1,
       anon_sym_RPAREN,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-  [16278] = 11,
-    ACTIONS(1070), 1,
+  [16284] = 11,
+    ACTIONS(1075), 1,
       anon_sym_DOT,
-    ACTIONS(1356), 1,
+    ACTIONS(1361), 1,
       anon_sym_COLON_COLON,
-    ACTIONS(1358), 1,
+    ACTIONS(1363), 1,
       anon_sym_POUND,
-    ACTIONS(1360), 1,
+    ACTIONS(1365), 1,
       anon_sym_LBRACK,
-    ACTIONS(1362), 1,
+    ACTIONS(1367), 1,
       anon_sym_GT,
-    ACTIONS(1364), 1,
+    ACTIONS(1369), 1,
       anon_sym_TILDE,
-    ACTIONS(1366), 1,
+    ACTIONS(1371), 1,
       anon_sym_PLUS,
-    ACTIONS(1368), 1,
+    ACTIONS(1373), 1,
       anon_sym_PIPE,
-    ACTIONS(1370), 1,
+    ACTIONS(1375), 1,
       sym__descendant_operator,
-    ACTIONS(1372), 1,
+    ACTIONS(1377), 1,
       sym__pseudo_class_selector_colon,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-  [16313] = 3,
+  [16319] = 3,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-    ACTIONS(1453), 2,
+    ACTIONS(1458), 2,
       anon_sym_SEMI,
       anon_sym_LPAREN2,
-    ACTIONS(1455), 8,
+    ACTIONS(1460), 8,
       anon_sym_supports,
       anon_sym_not,
       anon_sym_style,
@@ -22729,32 +22752,32 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_selector,
       sym__url_keyword,
       sym_identifier,
-  [16332] = 5,
+  [16338] = 5,
     ACTIONS(3), 1,
       sym_js_comment,
     ACTIONS(5), 1,
       sym_comment,
-    ACTIONS(1457), 3,
+    ACTIONS(1462), 3,
       anon_sym_EQ,
       anon_sym_LT_EQ,
       anon_sym_GT_EQ,
-    ACTIONS(1459), 3,
+    ACTIONS(1464), 3,
       anon_sym_GT,
       anon_sym_LT,
       anon_sym_SLASH,
-    ACTIONS(819), 4,
+    ACTIONS(824), 4,
       anon_sym_RPAREN,
       anon_sym_STAR,
       anon_sym_PLUS,
       anon_sym_DASH,
-  [16355] = 3,
+  [16361] = 3,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-    ACTIONS(930), 2,
+    ACTIONS(935), 2,
       anon_sym_SEMI,
       anon_sym_LPAREN2,
-    ACTIONS(932), 8,
+    ACTIONS(937), 8,
       anon_sym_supports,
       anon_sym_not,
       anon_sym_style,
@@ -22763,14 +22786,14 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_selector,
       sym__url_keyword,
       sym_identifier,
-  [16374] = 3,
+  [16380] = 3,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-    ACTIONS(938), 2,
+    ACTIONS(943), 2,
       anon_sym_SEMI,
       anon_sym_LPAREN2,
-    ACTIONS(940), 8,
+    ACTIONS(945), 8,
       anon_sym_supports,
       anon_sym_not,
       anon_sym_style,
@@ -22779,18 +22802,18 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_selector,
       sym__url_keyword,
       sym_identifier,
-  [16393] = 6,
+  [16399] = 6,
     ACTIONS(3), 1,
       sym_js_comment,
     ACTIONS(5), 1,
       sym_comment,
-    ACTIONS(436), 1,
+    ACTIONS(438), 1,
       anon_sym_SLASH,
-    ACTIONS(1461), 1,
+    ACTIONS(1466), 1,
       anon_sym_LPAREN,
     STATE(393), 1,
       sym__url_arguments,
-    ACTIONS(438), 7,
+    ACTIONS(440), 7,
       anon_sym_COMMA,
       anon_sym_SEMI,
       anon_sym_RPAREN,
@@ -22798,18 +22821,18 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_RBRACK,
       anon_sym_PLUS,
       anon_sym_DASH,
-  [16418] = 6,
+  [16424] = 6,
     ACTIONS(3), 1,
       sym_js_comment,
     ACTIONS(5), 1,
       sym_comment,
-    ACTIONS(436), 1,
+    ACTIONS(438), 1,
       anon_sym_SLASH,
-    ACTIONS(837), 1,
+    ACTIONS(842), 1,
       anon_sym_LPAREN,
     STATE(346), 1,
       sym_arguments,
-    ACTIONS(438), 7,
+    ACTIONS(440), 7,
       anon_sym_COMMA,
       anon_sym_SEMI,
       anon_sym_RPAREN,
@@ -22817,14 +22840,14 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_RBRACK,
       anon_sym_PLUS,
       anon_sym_DASH,
-  [16443] = 3,
+  [16449] = 3,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-    ACTIONS(942), 2,
+    ACTIONS(947), 2,
       anon_sym_SEMI,
       anon_sym_LPAREN2,
-    ACTIONS(944), 8,
+    ACTIONS(949), 8,
       anon_sym_supports,
       anon_sym_not,
       anon_sym_style,
@@ -22833,52 +22856,52 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_selector,
       sym__url_keyword,
       sym_identifier,
-  [16462] = 5,
+  [16468] = 5,
     ACTIONS(3), 1,
       sym_js_comment,
     ACTIONS(5), 1,
       sym_comment,
-    ACTIONS(1463), 1,
+    ACTIONS(1468), 1,
       sym_unit,
-    ACTIONS(1088), 3,
+    ACTIONS(1093), 3,
       anon_sym_GT,
       anon_sym_LT,
       anon_sym_SLASH,
-    ACTIONS(1086), 6,
+    ACTIONS(1091), 6,
       anon_sym_COMMA,
       anon_sym_RPAREN,
       anon_sym_LBRACE,
       anon_sym_EQ,
       anon_sym_LT_EQ,
       anon_sym_GT_EQ,
-  [16485] = 5,
+  [16491] = 5,
     ACTIONS(3), 1,
       sym_js_comment,
     ACTIONS(5), 1,
       sym_comment,
-    ACTIONS(1465), 1,
+    ACTIONS(1470), 1,
       sym_unit,
-    ACTIONS(1094), 3,
+    ACTIONS(1099), 3,
       anon_sym_GT,
       anon_sym_LT,
       anon_sym_SLASH,
-    ACTIONS(1092), 6,
+    ACTIONS(1097), 6,
       anon_sym_COMMA,
       anon_sym_RPAREN,
       anon_sym_LBRACE,
       anon_sym_EQ,
       anon_sym_LT_EQ,
       anon_sym_GT_EQ,
-  [16508] = 8,
-    ACTIONS(1020), 1,
+  [16514] = 8,
+    ACTIONS(1025), 1,
       anon_sym_SQUOTE,
-    ACTIONS(1022), 1,
+    ACTIONS(1027), 1,
       anon_sym_DQUOTE,
-    ACTIONS(1330), 1,
+    ACTIONS(1335), 1,
       anon_sym_LPAREN,
-    ACTIONS(1467), 1,
+    ACTIONS(1472), 1,
       sym__url_keyword,
-    ACTIONS(1469), 1,
+    ACTIONS(1474), 1,
       sym_identifier,
     STATE(193), 1,
       sym_arguments,
@@ -22889,14 +22912,14 @@ static const uint16_t ts_small_parse_table[] = {
       sym_string_value,
       sym_call_expression,
       sym__url,
-  [16536] = 3,
+  [16542] = 3,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-    ACTIONS(1471), 2,
+    ACTIONS(1476), 2,
       anon_sym_SEMI,
       anon_sym_LPAREN2,
-    ACTIONS(1473), 7,
+    ACTIONS(1478), 7,
       anon_sym_not,
       anon_sym_style,
       anon_sym_scroll_DASHstate,
@@ -22904,12 +22927,12 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_selector,
       sym__url_keyword,
       sym_identifier,
-  [16554] = 6,
-    ACTIONS(484), 1,
-      aux_sym_integer_value_token1,
+  [16560] = 6,
     ACTIONS(486), 1,
+      aux_sym_integer_value_token1,
+    ACTIONS(488), 1,
       aux_sym_float_value_token1,
-    ACTIONS(1475), 1,
+    ACTIONS(1480), 1,
       sym_identifier,
     ACTIONS(5), 2,
       sym_js_comment,
@@ -22922,12 +22945,12 @@ static const uint16_t ts_small_parse_table[] = {
       sym__range_number,
       sym_integer_value,
       sym_float_value,
-  [16578] = 6,
-    ACTIONS(484), 1,
-      aux_sym_integer_value_token1,
+  [16584] = 6,
     ACTIONS(486), 1,
+      aux_sym_integer_value_token1,
+    ACTIONS(488), 1,
       aux_sym_float_value_token1,
-    ACTIONS(1475), 1,
+    ACTIONS(1480), 1,
       sym_identifier,
     ACTIONS(5), 2,
       sym_js_comment,
@@ -22940,16 +22963,16 @@ static const uint16_t ts_small_parse_table[] = {
       sym__range_operand,
       sym__ratio,
       sym_call_expression,
-  [16602] = 7,
-    ACTIONS(484), 1,
-      aux_sym_integer_value_token1,
+  [16608] = 7,
     ACTIONS(486), 1,
+      aux_sym_integer_value_token1,
+    ACTIONS(488), 1,
       aux_sym_float_value_token1,
-    ACTIONS(1402), 1,
+    ACTIONS(1407), 1,
       aux_sym_to_token1,
-    ACTIONS(1404), 1,
+    ACTIONS(1409), 1,
       sym_identifier,
-    ACTIONS(1477), 1,
+    ACTIONS(1482), 1,
       sym_from,
     ACTIONS(5), 2,
       sym_js_comment,
@@ -22959,16 +22982,16 @@ static const uint16_t ts_small_parse_table[] = {
       sym_to,
       sym_integer_value,
       sym_float_value,
-  [16628] = 8,
-    ACTIONS(1020), 1,
+  [16634] = 8,
+    ACTIONS(1025), 1,
       anon_sym_SQUOTE,
-    ACTIONS(1022), 1,
+    ACTIONS(1027), 1,
       anon_sym_DQUOTE,
-    ACTIONS(1330), 1,
+    ACTIONS(1335), 1,
       anon_sym_LPAREN,
-    ACTIONS(1467), 1,
+    ACTIONS(1472), 1,
       sym__url_keyword,
-    ACTIONS(1469), 1,
+    ACTIONS(1474), 1,
       sym_identifier,
     STATE(193), 1,
       sym_arguments,
@@ -22979,14 +23002,14 @@ static const uint16_t ts_small_parse_table[] = {
       sym_string_value,
       sym_call_expression,
       sym__url,
-  [16656] = 4,
+  [16662] = 4,
     ACTIONS(3), 1,
       sym_js_comment,
     ACTIONS(5), 1,
       sym_comment,
-    ACTIONS(801), 1,
+    ACTIONS(806), 1,
       anon_sym_SLASH,
-    ACTIONS(799), 7,
+    ACTIONS(804), 7,
       anon_sym_COMMA,
       anon_sym_SEMI,
       anon_sym_RPAREN,
@@ -22994,14 +23017,14 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_RBRACK,
       anon_sym_PLUS,
       anon_sym_DASH,
-  [16675] = 4,
+  [16681] = 4,
     ACTIONS(3), 1,
       sym_js_comment,
     ACTIONS(5), 1,
       sym_comment,
-    ACTIONS(1246), 1,
+    ACTIONS(1251), 1,
       anon_sym_SLASH,
-    ACTIONS(1244), 7,
+    ACTIONS(1249), 7,
       anon_sym_COMMA,
       anon_sym_SEMI,
       anon_sym_RPAREN,
@@ -23009,14 +23032,14 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_RBRACK,
       anon_sym_PLUS,
       anon_sym_DASH,
-  [16694] = 4,
+  [16700] = 4,
     ACTIONS(3), 1,
       sym_js_comment,
     ACTIONS(5), 1,
       sym_comment,
-    ACTIONS(1256), 1,
+    ACTIONS(1261), 1,
       anon_sym_SLASH,
-    ACTIONS(1254), 7,
+    ACTIONS(1259), 7,
       anon_sym_COMMA,
       anon_sym_SEMI,
       anon_sym_RPAREN,
@@ -23024,14 +23047,14 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_RBRACK,
       anon_sym_PLUS,
       anon_sym_DASH,
-  [16713] = 4,
+  [16719] = 4,
     ACTIONS(3), 1,
       sym_js_comment,
     ACTIONS(5), 1,
       sym_comment,
-    ACTIONS(1234), 1,
+    ACTIONS(1239), 1,
       anon_sym_SLASH,
-    ACTIONS(1232), 7,
+    ACTIONS(1237), 7,
       anon_sym_COMMA,
       anon_sym_SEMI,
       anon_sym_RPAREN,
@@ -23039,14 +23062,14 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_RBRACK,
       anon_sym_PLUS,
       anon_sym_DASH,
-  [16732] = 4,
+  [16738] = 4,
     ACTIONS(3), 1,
       sym_js_comment,
     ACTIONS(5), 1,
       sym_comment,
-    ACTIONS(1238), 1,
+    ACTIONS(1243), 1,
       anon_sym_SLASH,
-    ACTIONS(1236), 7,
+    ACTIONS(1241), 7,
       anon_sym_COMMA,
       anon_sym_SEMI,
       anon_sym_RPAREN,
@@ -23054,14 +23077,14 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_RBRACK,
       anon_sym_PLUS,
       anon_sym_DASH,
-  [16751] = 4,
+  [16757] = 4,
     ACTIONS(3), 1,
       sym_js_comment,
     ACTIONS(5), 1,
       sym_comment,
-    ACTIONS(1242), 1,
+    ACTIONS(1247), 1,
       anon_sym_SLASH,
-    ACTIONS(1240), 7,
+    ACTIONS(1245), 7,
       anon_sym_COMMA,
       anon_sym_SEMI,
       anon_sym_RPAREN,
@@ -23069,14 +23092,14 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_RBRACK,
       anon_sym_PLUS,
       anon_sym_DASH,
-  [16770] = 4,
+  [16776] = 4,
     ACTIONS(3), 1,
       sym_js_comment,
     ACTIONS(5), 1,
       sym_comment,
-    ACTIONS(805), 1,
+    ACTIONS(810), 1,
       anon_sym_SLASH,
-    ACTIONS(803), 7,
+    ACTIONS(808), 7,
       anon_sym_COMMA,
       anon_sym_SEMI,
       anon_sym_RPAREN,
@@ -23084,77 +23107,77 @@ static const uint16_t ts_small_parse_table[] = {
       anon_sym_RBRACK,
       anon_sym_PLUS,
       anon_sym_DASH,
-  [16789] = 5,
-    ACTIONS(1330), 1,
+  [16795] = 5,
+    ACTIONS(1335), 1,
       anon_sym_LPAREN,
     STATE(193), 1,
       sym_arguments,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-    ACTIONS(1342), 2,
+    ACTIONS(1347), 2,
       anon_sym_GT,
       anon_sym_LT,
-    ACTIONS(1340), 4,
+    ACTIONS(1345), 4,
       anon_sym_RPAREN,
       anon_sym_EQ,
       anon_sym_LT_EQ,
       anon_sym_GT_EQ,
-  [16810] = 4,
-    ACTIONS(837), 1,
+  [16816] = 4,
+    ACTIONS(842), 1,
       anon_sym_LPAREN,
     STATE(346), 1,
       sym_arguments,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-    ACTIONS(855), 6,
+    ACTIONS(860), 6,
       anon_sym_COMMA,
       anon_sym_SEMI,
       anon_sym_RPAREN,
       anon_sym_LBRACE,
       anon_sym_and,
       anon_sym_or,
-  [16829] = 4,
+  [16835] = 4,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-    ACTIONS(1443), 2,
+    ACTIONS(1448), 2,
       anon_sym_GT,
       anon_sym_LT,
-    ACTIONS(920), 3,
+    ACTIONS(925), 3,
       anon_sym_RPAREN,
       anon_sym_and,
       anon_sym_or,
-    ACTIONS(1441), 3,
+    ACTIONS(1446), 3,
       anon_sym_EQ,
       anon_sym_LT_EQ,
       anon_sym_GT_EQ,
-  [16848] = 7,
+  [16854] = 7,
     ACTIONS(3), 1,
       sym_js_comment,
     ACTIONS(5), 1,
       sym_comment,
-    ACTIONS(1479), 1,
+    ACTIONS(1484), 1,
       anon_sym_COMMA,
-    ACTIONS(1483), 1,
+    ACTIONS(1488), 1,
       anon_sym_RBRACK,
-    ACTIONS(1485), 1,
+    ACTIONS(1490), 1,
       anon_sym_SLASH,
     STATE(553), 1,
       aux_sym_grid_value_repeat1,
-    ACTIONS(1481), 3,
+    ACTIONS(1486), 3,
       anon_sym_STAR,
       anon_sym_PLUS,
       anon_sym_DASH,
-  [16872] = 6,
-    ACTIONS(1020), 1,
+  [16878] = 6,
+    ACTIONS(1025), 1,
       anon_sym_SQUOTE,
-    ACTIONS(1022), 1,
+    ACTIONS(1027), 1,
       anon_sym_DQUOTE,
-    ACTIONS(1467), 1,
+    ACTIONS(1472), 1,
       sym__url_keyword,
-    ACTIONS(1487), 1,
+    ACTIONS(1492), 1,
       sym_identifier,
     ACTIONS(5), 2,
       sym_js_comment,
@@ -23163,95 +23186,95 @@ static const uint16_t ts_small_parse_table[] = {
       sym_string_value,
       sym_call_expression,
       sym__url,
-  [16894] = 7,
+  [16900] = 7,
     ACTIONS(3), 1,
       sym_js_comment,
     ACTIONS(5), 1,
       sym_comment,
-    ACTIONS(1479), 1,
+    ACTIONS(1484), 1,
       anon_sym_COMMA,
-    ACTIONS(1485), 1,
+    ACTIONS(1490), 1,
       anon_sym_SLASH,
-    ACTIONS(1489), 1,
+    ACTIONS(1494), 1,
       anon_sym_RBRACK,
     STATE(562), 1,
       aux_sym_grid_value_repeat1,
-    ACTIONS(1481), 3,
+    ACTIONS(1486), 3,
       anon_sym_STAR,
       anon_sym_PLUS,
       anon_sym_DASH,
-  [16918] = 5,
-    ACTIONS(1491), 1,
+  [16924] = 5,
+    ACTIONS(1496), 1,
       anon_sym_RPAREN,
     STATE(408), 1,
       sym__range_operator,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-    ACTIONS(1495), 2,
+    ACTIONS(1500), 2,
       anon_sym_GT,
       anon_sym_LT,
-    ACTIONS(1493), 3,
+    ACTIONS(1498), 3,
       anon_sym_EQ,
       anon_sym_LT_EQ,
       anon_sym_GT_EQ,
-  [16938] = 7,
+  [16944] = 7,
     ACTIONS(3), 1,
       sym_js_comment,
     ACTIONS(5), 1,
       sym_comment,
-    ACTIONS(1479), 1,
+    ACTIONS(1484), 1,
       anon_sym_COMMA,
-    ACTIONS(1485), 1,
+    ACTIONS(1490), 1,
       anon_sym_SLASH,
-    ACTIONS(1497), 1,
+    ACTIONS(1502), 1,
       anon_sym_RBRACK,
     STATE(550), 1,
       aux_sym_grid_value_repeat1,
-    ACTIONS(1481), 3,
+    ACTIONS(1486), 3,
       anon_sym_STAR,
       anon_sym_PLUS,
       anon_sym_DASH,
-  [16962] = 7,
+  [16968] = 7,
     ACTIONS(3), 1,
       sym_js_comment,
     ACTIONS(5), 1,
       sym_comment,
-    ACTIONS(1479), 1,
+    ACTIONS(1484), 1,
       anon_sym_COMMA,
-    ACTIONS(1485), 1,
+    ACTIONS(1490), 1,
       anon_sym_SLASH,
-    ACTIONS(1499), 1,
+    ACTIONS(1504), 1,
       anon_sym_RBRACK,
     STATE(544), 1,
       aux_sym_grid_value_repeat1,
-    ACTIONS(1481), 3,
+    ACTIONS(1486), 3,
       anon_sym_STAR,
       anon_sym_PLUS,
       anon_sym_DASH,
-  [16986] = 5,
+  [16992] = 5,
     ACTIONS(3), 1,
       sym_js_comment,
     ACTIONS(5), 1,
       sym_comment,
-    ACTIONS(823), 1,
+    ACTIONS(828), 1,
       anon_sym_SLASH,
-    ACTIONS(819), 3,
+    ACTIONS(824), 3,
       anon_sym_STAR,
       anon_sym_PLUS,
       anon_sym_DASH,
-    ACTIONS(920), 3,
+    ACTIONS(925), 3,
       anon_sym_RPAREN,
       anon_sym_and,
       anon_sym_or,
-  [17006] = 6,
-    ACTIONS(1020), 1,
+  [17012] = 6,
+    ACTIONS(1025), 1,
       anon_sym_SQUOTE,
-    ACTIONS(1022), 1,
+    ACTIONS(1027), 1,
       anon_sym_DQUOTE,
-    ACTIONS(1467), 1,
+    ACTIONS(1472), 1,
       sym__url_keyword,
-    ACTIONS(1501), 1,
+    ACTIONS(1506), 1,
       sym_identifier,
     ACTIONS(5), 2,
       sym_js_comment,
@@ -23260,29 +23283,29 @@ static const uint16_t ts_small_parse_table[] = {
       sym_string_value,
       sym_call_expression,
       sym__url,
-  [17028] = 5,
+  [17034] = 5,
     ACTIONS(3), 1,
       sym_js_comment,
     ACTIONS(5), 1,
       sym_comment,
-    ACTIONS(1503), 1,
+    ACTIONS(1508), 1,
       anon_sym_SLASH,
-    ACTIONS(1443), 2,
+    ACTIONS(1448), 2,
       anon_sym_GT,
       anon_sym_LT,
-    ACTIONS(1441), 4,
+    ACTIONS(1446), 4,
       anon_sym_RPAREN,
       anon_sym_EQ,
       anon_sym_LT_EQ,
       anon_sym_GT_EQ,
-  [17048] = 7,
-    ACTIONS(1020), 1,
+  [17054] = 7,
+    ACTIONS(1025), 1,
       anon_sym_SQUOTE,
-    ACTIONS(1022), 1,
+    ACTIONS(1027), 1,
       anon_sym_DQUOTE,
-    ACTIONS(1505), 1,
+    ACTIONS(1510), 1,
       anon_sym_RPAREN,
-    ACTIONS(1507), 1,
+    ACTIONS(1512), 1,
       sym__unquoted_url,
     STATE(563), 1,
       aux_sym__url_arguments_repeat1,
@@ -23291,14 +23314,14 @@ static const uint16_t ts_small_parse_table[] = {
     ACTIONS(3), 2,
       sym_js_comment,
       sym_comment,
-  [17071] = 7,
-    ACTIONS(1020), 1,
+  [17077] = 7,
+    ACTIONS(1025), 1,
       anon_sym_SQUOTE,
-    ACTIONS(1022), 1,
+    ACTIONS(1027), 1,
       anon_sym_DQUOTE,
-    ACTIONS(1509), 1,
+    ACTIONS(1514), 1,
       anon_sym_RPAREN,
-    ACTIONS(1511), 1,
+    ACTIONS(1516), 1,
       sym__unquoted_url,
     STATE(567), 1,
       aux_sym__url_arguments_repeat1,
@@ -23307,100 +23330,100 @@ static const uint16_t ts_small_parse_table[] = {
     ACTIONS(3), 2,
       sym_js_comment,
       sym_comment,
-  [17094] = 5,
-    ACTIONS(837), 1,
+  [17100] = 5,
+    ACTIONS(842), 1,
       anon_sym_LPAREN,
-    ACTIONS(1344), 1,
+    ACTIONS(1349), 1,
       anon_sym_COLON,
     STATE(346), 1,
       sym_arguments,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-    ACTIONS(855), 3,
+    ACTIONS(860), 3,
       anon_sym_RPAREN,
       anon_sym_and,
       anon_sym_or,
-  [17113] = 2,
+  [17119] = 2,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-    ACTIONS(1284), 6,
+    ACTIONS(1289), 6,
       anon_sym_COMMA,
       anon_sym_SEMI,
       anon_sym_RPAREN,
       anon_sym_LBRACE,
       anon_sym_and,
       anon_sym_or,
-  [17126] = 3,
+  [17132] = 3,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-    ACTIONS(779), 3,
+    ACTIONS(784), 3,
       aux_sym_integer_value_token1,
       aux_sym_float_value_token1,
       sym_identifier,
-    ACTIONS(781), 3,
+    ACTIONS(786), 3,
       anon_sym_RBRACE,
       sym_from,
       aux_sym_to_token1,
-  [17141] = 3,
+  [17147] = 3,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-    ACTIONS(1513), 3,
+    ACTIONS(1518), 3,
       anon_sym_RBRACE,
       sym_from,
       aux_sym_to_token1,
-    ACTIONS(1515), 3,
+    ACTIONS(1520), 3,
       aux_sym_integer_value_token1,
       aux_sym_float_value_token1,
       sym_identifier,
-  [17156] = 5,
+  [17162] = 5,
     ACTIONS(3), 1,
       sym_js_comment,
     ACTIONS(5), 1,
       sym_comment,
-    ACTIONS(1485), 1,
+    ACTIONS(1490), 1,
       anon_sym_SLASH,
-    ACTIONS(1517), 2,
+    ACTIONS(1522), 2,
       anon_sym_COMMA,
       anon_sym_RBRACK,
-    ACTIONS(1481), 3,
+    ACTIONS(1486), 3,
       anon_sym_STAR,
       anon_sym_PLUS,
       anon_sym_DASH,
-  [17175] = 3,
+  [17181] = 3,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-    ACTIONS(1521), 2,
+    ACTIONS(1526), 2,
       anon_sym_GT,
       anon_sym_LT,
-    ACTIONS(1519), 4,
+    ACTIONS(1524), 4,
       anon_sym_RPAREN,
       anon_sym_EQ,
       anon_sym_LT_EQ,
       anon_sym_GT_EQ,
-  [17190] = 2,
+  [17196] = 2,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-    ACTIONS(1304), 6,
+    ACTIONS(1309), 6,
       anon_sym_COMMA,
       anon_sym_SEMI,
       anon_sym_RPAREN,
       anon_sym_LBRACE,
       anon_sym_and,
       anon_sym_or,
-  [17203] = 7,
-    ACTIONS(1020), 1,
+  [17209] = 7,
+    ACTIONS(1025), 1,
       anon_sym_SQUOTE,
-    ACTIONS(1022), 1,
+    ACTIONS(1027), 1,
       anon_sym_DQUOTE,
-    ACTIONS(1523), 1,
+    ACTIONS(1528), 1,
       anon_sym_RPAREN,
-    ACTIONS(1525), 1,
+    ACTIONS(1530), 1,
       sym__unquoted_url,
     STATE(545), 1,
       aux_sym__url_arguments_repeat1,
@@ -23409,36 +23432,36 @@ static const uint16_t ts_small_parse_table[] = {
     ACTIONS(3), 2,
       sym_js_comment,
       sym_comment,
-  [17226] = 2,
+  [17232] = 2,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-    ACTIONS(1308), 6,
+    ACTIONS(1313), 6,
       anon_sym_COMMA,
       anon_sym_SEMI,
       anon_sym_RPAREN,
       anon_sym_LBRACE,
       anon_sym_and,
       anon_sym_or,
-  [17239] = 2,
+  [17245] = 2,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-    ACTIONS(1312), 6,
+    ACTIONS(1317), 6,
       anon_sym_COMMA,
       anon_sym_SEMI,
       anon_sym_RPAREN,
       anon_sym_LBRACE,
       anon_sym_and,
       anon_sym_or,
-  [17252] = 7,
-    ACTIONS(1020), 1,
+  [17258] = 7,
+    ACTIONS(1025), 1,
       anon_sym_SQUOTE,
-    ACTIONS(1022), 1,
+    ACTIONS(1027), 1,
       anon_sym_DQUOTE,
-    ACTIONS(1527), 1,
+    ACTIONS(1532), 1,
       anon_sym_RPAREN,
-    ACTIONS(1529), 1,
+    ACTIONS(1534), 1,
       sym__unquoted_url,
     STATE(551), 1,
       aux_sym__url_arguments_repeat1,
@@ -23447,26 +23470,26 @@ static const uint16_t ts_small_parse_table[] = {
     ACTIONS(3), 2,
       sym_js_comment,
       sym_comment,
-  [17275] = 3,
+  [17281] = 3,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-    ACTIONS(1531), 3,
+    ACTIONS(1536), 3,
       anon_sym_RBRACE,
       sym_from,
       aux_sym_to_token1,
-    ACTIONS(1533), 3,
+    ACTIONS(1538), 3,
       aux_sym_integer_value_token1,
       aux_sym_float_value_token1,
       sym_identifier,
-  [17290] = 7,
-    ACTIONS(1020), 1,
+  [17296] = 7,
+    ACTIONS(1025), 1,
       anon_sym_SQUOTE,
-    ACTIONS(1022), 1,
+    ACTIONS(1027), 1,
       anon_sym_DQUOTE,
-    ACTIONS(1535), 1,
+    ACTIONS(1540), 1,
       anon_sym_RPAREN,
-    ACTIONS(1537), 1,
+    ACTIONS(1542), 1,
       sym__unquoted_url,
     STATE(579), 1,
       aux_sym__url_arguments_repeat1,
@@ -23475,14 +23498,14 @@ static const uint16_t ts_small_parse_table[] = {
     ACTIONS(3), 2,
       sym_js_comment,
       sym_comment,
-  [17313] = 7,
-    ACTIONS(1020), 1,
+  [17319] = 7,
+    ACTIONS(1025), 1,
       anon_sym_SQUOTE,
-    ACTIONS(1022), 1,
+    ACTIONS(1027), 1,
       anon_sym_DQUOTE,
-    ACTIONS(1539), 1,
+    ACTIONS(1544), 1,
       anon_sym_RPAREN,
-    ACTIONS(1541), 1,
+    ACTIONS(1546), 1,
       sym__unquoted_url,
     STATE(558), 1,
       aux_sym__url_arguments_repeat1,
@@ -23491,10 +23514,10 @@ static const uint16_t ts_small_parse_table[] = {
     ACTIONS(3), 2,
       sym_js_comment,
       sym_comment,
-  [17336] = 6,
-    ACTIONS(333), 1,
+  [17342] = 6,
+    ACTIONS(335), 1,
       anon_sym_LBRACE,
-    ACTIONS(1543), 1,
+    ACTIONS(1548), 1,
       anon_sym_COMMA,
     STATE(77), 1,
       sym_block,
@@ -23503,25 +23526,25 @@ static const uint16_t ts_small_parse_table[] = {
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-    ACTIONS(1545), 2,
+    ACTIONS(1550), 2,
       anon_sym_and,
       anon_sym_or,
-  [17357] = 3,
+  [17363] = 3,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-    ACTIONS(582), 3,
+    ACTIONS(587), 3,
       anon_sym_RBRACE,
       sym_from,
       aux_sym_to_token1,
-    ACTIONS(584), 3,
+    ACTIONS(589), 3,
       aux_sym_integer_value_token1,
       aux_sym_float_value_token1,
       sym_identifier,
-  [17372] = 6,
+  [17378] = 6,
     ACTIONS(269), 1,
       anon_sym_LBRACE,
-    ACTIONS(1543), 1,
+    ACTIONS(1548), 1,
       anon_sym_COMMA,
     STATE(101), 1,
       sym_block,
@@ -23530,138 +23553,138 @@ static const uint16_t ts_small_parse_table[] = {
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-    ACTIONS(1545), 2,
+    ACTIONS(1550), 2,
       anon_sym_and,
       anon_sym_or,
-  [17393] = 3,
+  [17399] = 3,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-    ACTIONS(669), 3,
+    ACTIONS(674), 3,
       anon_sym_RBRACE,
       sym_from,
       aux_sym_to_token1,
-    ACTIONS(671), 3,
+    ACTIONS(676), 3,
       aux_sym_integer_value_token1,
       aux_sym_float_value_token1,
       sym_identifier,
-  [17408] = 2,
+  [17414] = 2,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-    ACTIONS(1296), 6,
+    ACTIONS(1301), 6,
       anon_sym_COMMA,
       anon_sym_SEMI,
       anon_sym_RPAREN,
       anon_sym_LBRACE,
       anon_sym_and,
       anon_sym_or,
-  [17421] = 4,
+  [17427] = 4,
     STATE(407), 1,
       sym__range_operator,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-    ACTIONS(1549), 2,
+    ACTIONS(1554), 2,
       anon_sym_GT,
       anon_sym_LT,
-    ACTIONS(1547), 3,
+    ACTIONS(1552), 3,
       anon_sym_EQ,
       anon_sym_LT_EQ,
       anon_sym_GT_EQ,
-  [17438] = 2,
+  [17444] = 2,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-    ACTIONS(1292), 6,
+    ACTIONS(1297), 6,
       anon_sym_COMMA,
       anon_sym_SEMI,
       anon_sym_RPAREN,
       anon_sym_LBRACE,
       anon_sym_and,
       anon_sym_or,
-  [17451] = 2,
+  [17457] = 2,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-    ACTIONS(1300), 6,
+    ACTIONS(1305), 6,
       anon_sym_COMMA,
       anon_sym_SEMI,
       anon_sym_RPAREN,
       anon_sym_LBRACE,
       anon_sym_and,
       anon_sym_or,
-  [17464] = 5,
+  [17470] = 5,
     ACTIONS(3), 1,
       sym_js_comment,
     ACTIONS(5), 1,
       sym_comment,
-    ACTIONS(1485), 1,
+    ACTIONS(1490), 1,
       anon_sym_SLASH,
-    ACTIONS(1551), 1,
+    ACTIONS(1556), 1,
       anon_sym_SEMI,
-    ACTIONS(1481), 3,
+    ACTIONS(1486), 3,
       anon_sym_STAR,
       anon_sym_PLUS,
       anon_sym_DASH,
-  [17482] = 5,
-    ACTIONS(1543), 1,
+  [17488] = 5,
+    ACTIONS(1548), 1,
       anon_sym_COMMA,
-    ACTIONS(1553), 1,
+    ACTIONS(1558), 1,
       anon_sym_SEMI,
     STATE(543), 1,
       aux_sym_import_statement_repeat1,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-    ACTIONS(1545), 2,
+    ACTIONS(1550), 2,
       anon_sym_and,
       anon_sym_or,
-  [17500] = 5,
-    ACTIONS(866), 1,
+  [17506] = 5,
+    ACTIONS(871), 1,
       anon_sym_SEMI,
-    ACTIONS(1543), 1,
+    ACTIONS(1548), 1,
       anon_sym_COMMA,
     STATE(569), 1,
       aux_sym_import_statement_repeat1,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-    ACTIONS(1545), 2,
+    ACTIONS(1550), 2,
       anon_sym_and,
       anon_sym_or,
-  [17518] = 5,
+  [17524] = 5,
     ACTIONS(3), 1,
       sym_js_comment,
     ACTIONS(5), 1,
       sym_comment,
-    ACTIONS(1485), 1,
+    ACTIONS(1490), 1,
       anon_sym_SLASH,
-    ACTIONS(1555), 1,
+    ACTIONS(1560), 1,
       anon_sym_RPAREN,
-    ACTIONS(1481), 3,
+    ACTIONS(1486), 3,
       anon_sym_STAR,
       anon_sym_PLUS,
       anon_sym_DASH,
-  [17536] = 5,
+  [17542] = 5,
     ACTIONS(3), 1,
       sym_js_comment,
     ACTIONS(5), 1,
       sym_comment,
-    ACTIONS(1485), 1,
+    ACTIONS(1490), 1,
       anon_sym_SLASH,
-    ACTIONS(1557), 1,
+    ACTIONS(1562), 1,
       anon_sym_RBRACK,
-    ACTIONS(1481), 3,
+    ACTIONS(1486), 3,
       anon_sym_STAR,
       anon_sym_PLUS,
       anon_sym_DASH,
-  [17554] = 6,
+  [17560] = 6,
     ACTIONS(269), 1,
       anon_sym_LBRACE,
-    ACTIONS(1559), 1,
+    ACTIONS(1564), 1,
       anon_sym_COMMA,
-    ACTIONS(1561), 1,
+    ACTIONS(1566), 1,
       anon_sym_SEMI,
     STATE(78), 1,
       sym_block,
@@ -23670,34 +23693,34 @@ static const uint16_t ts_small_parse_table[] = {
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-  [17574] = 5,
+  [17580] = 5,
     ACTIONS(3), 1,
       sym_js_comment,
     ACTIONS(5), 1,
       sym_comment,
-    ACTIONS(1485), 1,
+    ACTIONS(1490), 1,
       anon_sym_SLASH,
-    ACTIONS(1563), 1,
+    ACTIONS(1568), 1,
       anon_sym_RBRACK,
-    ACTIONS(1481), 3,
+    ACTIONS(1486), 3,
       anon_sym_STAR,
       anon_sym_PLUS,
       anon_sym_DASH,
-  [17592] = 3,
+  [17598] = 3,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-    ACTIONS(1545), 2,
+    ACTIONS(1550), 2,
       anon_sym_and,
       anon_sym_or,
-    ACTIONS(1565), 3,
+    ACTIONS(1570), 3,
       anon_sym_COMMA,
       anon_sym_SEMI,
       anon_sym_LBRACE,
-  [17606] = 4,
-    ACTIONS(484), 1,
+  [17612] = 4,
+    ACTIONS(486), 1,
       aux_sym_integer_value_token1,
-    ACTIONS(1567), 1,
+    ACTIONS(1572), 1,
       aux_sym_float_value_token1,
     ACTIONS(5), 2,
       sym_js_comment,
@@ -23706,51 +23729,51 @@ static const uint16_t ts_small_parse_table[] = {
       sym__range_number,
       sym_integer_value,
       sym_float_value,
-  [17622] = 5,
+  [17628] = 5,
     ACTIONS(3), 1,
       sym_js_comment,
     ACTIONS(5), 1,
       sym_comment,
-    ACTIONS(1485), 1,
+    ACTIONS(1490), 1,
       anon_sym_SLASH,
-    ACTIONS(1569), 1,
+    ACTIONS(1574), 1,
       anon_sym_SEMI,
-    ACTIONS(1481), 3,
+    ACTIONS(1486), 3,
       anon_sym_STAR,
       anon_sym_PLUS,
       anon_sym_DASH,
-  [17640] = 5,
-    ACTIONS(1543), 1,
+  [17646] = 5,
+    ACTIONS(1548), 1,
       anon_sym_COMMA,
-    ACTIONS(1571), 1,
+    ACTIONS(1576), 1,
       anon_sym_SEMI,
     STATE(539), 1,
       aux_sym_import_statement_repeat1,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-    ACTIONS(1545), 2,
+    ACTIONS(1550), 2,
       anon_sym_and,
       anon_sym_or,
-  [17658] = 5,
-    ACTIONS(1258), 1,
+  [17664] = 5,
+    ACTIONS(1263), 1,
       anon_sym_SEMI,
-    ACTIONS(1543), 1,
+    ACTIONS(1548), 1,
       anon_sym_COMMA,
     STATE(552), 1,
       aux_sym_import_statement_repeat1,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-    ACTIONS(1545), 2,
+    ACTIONS(1550), 2,
       anon_sym_and,
       anon_sym_or,
-  [17676] = 6,
+  [17682] = 6,
     ACTIONS(269), 1,
       anon_sym_LBRACE,
-    ACTIONS(1559), 1,
+    ACTIONS(1564), 1,
       anon_sym_COMMA,
-    ACTIONS(1573), 1,
+    ACTIONS(1578), 1,
       anon_sym_SEMI,
     STATE(88), 1,
       sym_block,
@@ -23759,100 +23782,100 @@ static const uint16_t ts_small_parse_table[] = {
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-  [17696] = 4,
-    ACTIONS(1577), 1,
+  [17702] = 4,
+    ACTIONS(1582), 1,
       aux_sym_integer_value_token1,
     STATE(588), 1,
       sym_integer_value,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-    ACTIONS(1575), 3,
+    ACTIONS(1580), 3,
       anon_sym_even,
       anon_sym_odd,
       sym__nth_functional_notation,
-  [17712] = 5,
+  [17718] = 5,
     ACTIONS(3), 1,
       sym_js_comment,
     ACTIONS(5), 1,
       sym_comment,
-    ACTIONS(1485), 1,
+    ACTIONS(1490), 1,
       anon_sym_SLASH,
-    ACTIONS(1579), 1,
+    ACTIONS(1584), 1,
       anon_sym_RPAREN,
-    ACTIONS(1481), 3,
+    ACTIONS(1486), 3,
       anon_sym_STAR,
       anon_sym_PLUS,
       anon_sym_DASH,
-  [17730] = 5,
+  [17736] = 5,
     ACTIONS(3), 1,
       sym_js_comment,
     ACTIONS(5), 1,
       sym_comment,
-    ACTIONS(1485), 1,
+    ACTIONS(1490), 1,
       anon_sym_SLASH,
-    ACTIONS(1581), 1,
+    ACTIONS(1586), 1,
       anon_sym_RPAREN,
-    ACTIONS(1481), 3,
+    ACTIONS(1486), 3,
       anon_sym_STAR,
       anon_sym_PLUS,
       anon_sym_DASH,
-  [17748] = 3,
+  [17754] = 3,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-    ACTIONS(1545), 2,
+    ACTIONS(1550), 2,
       anon_sym_and,
       anon_sym_or,
-    ACTIONS(1322), 3,
+    ACTIONS(1327), 3,
       anon_sym_COMMA,
       anon_sym_SEMI,
       anon_sym_LBRACE,
-  [17762] = 5,
-    ACTIONS(890), 1,
+  [17768] = 5,
+    ACTIONS(895), 1,
       anon_sym_SEMI,
-    ACTIONS(1543), 1,
+    ACTIONS(1548), 1,
       anon_sym_COMMA,
     STATE(536), 1,
       aux_sym_import_statement_repeat1,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-    ACTIONS(1545), 2,
+    ACTIONS(1550), 2,
       anon_sym_and,
       anon_sym_or,
-  [17780] = 5,
+  [17786] = 5,
     ACTIONS(3), 1,
       sym_js_comment,
     ACTIONS(5), 1,
       sym_comment,
-    ACTIONS(1485), 1,
+    ACTIONS(1490), 1,
       anon_sym_SLASH,
-    ACTIONS(1583), 1,
+    ACTIONS(1588), 1,
       anon_sym_RPAREN,
-    ACTIONS(1481), 3,
+    ACTIONS(1486), 3,
       anon_sym_STAR,
       anon_sym_PLUS,
       anon_sym_DASH,
-  [17798] = 5,
-    ACTIONS(1230), 1,
+  [17804] = 5,
+    ACTIONS(1235), 1,
       anon_sym_SEMI,
-    ACTIONS(1543), 1,
+    ACTIONS(1548), 1,
       anon_sym_COMMA,
     STATE(537), 1,
       aux_sym_import_statement_repeat1,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-    ACTIONS(1545), 2,
+    ACTIONS(1550), 2,
       anon_sym_and,
       anon_sym_or,
-  [17816] = 6,
-    ACTIONS(329), 1,
+  [17822] = 6,
+    ACTIONS(331), 1,
       anon_sym_COMMA,
-    ACTIONS(333), 1,
+    ACTIONS(335), 1,
       anon_sym_LBRACE,
-    ACTIONS(1585), 1,
+    ACTIONS(1590), 1,
       anon_sym_SEMI,
     STATE(72), 1,
       sym_block,
@@ -23861,32 +23884,32 @@ static const uint16_t ts_small_parse_table[] = {
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-  [17836] = 4,
-    ACTIONS(1587), 1,
+  [17842] = 4,
+    ACTIONS(1592), 1,
       anon_sym_DQUOTE,
     STATE(524), 1,
       aux_sym_string_value_repeat2,
     ACTIONS(3), 2,
       sym_js_comment,
       sym_comment,
-    ACTIONS(1589), 2,
+    ACTIONS(1594), 2,
       aux_sym_string_value_token2,
       sym_escape_sequence,
-  [17851] = 4,
-    ACTIONS(1591), 1,
+  [17857] = 4,
+    ACTIONS(1596), 1,
       anon_sym_SQUOTE,
     STATE(528), 1,
       aux_sym_string_value_repeat1,
     ACTIONS(3), 2,
       sym_js_comment,
       sym_comment,
-    ACTIONS(1593), 2,
+    ACTIONS(1598), 2,
       aux_sym_string_value_token1,
       sym_escape_sequence,
-  [17866] = 5,
-    ACTIONS(1595), 1,
+  [17872] = 5,
+    ACTIONS(1600), 1,
       anon_sym_COMMA,
-    ACTIONS(1597), 1,
+    ACTIONS(1602), 1,
       anon_sym_LBRACE,
     STATE(443), 1,
       sym_block,
@@ -23895,21 +23918,21 @@ static const uint16_t ts_small_parse_table[] = {
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-  [17883] = 4,
-    ACTIONS(1591), 1,
+  [17889] = 4,
+    ACTIONS(1596), 1,
       anon_sym_DQUOTE,
     STATE(530), 1,
       aux_sym_string_value_repeat2,
     ACTIONS(3), 2,
       sym_js_comment,
       sym_comment,
-    ACTIONS(1599), 2,
+    ACTIONS(1604), 2,
       aux_sym_string_value_token2,
       sym_escape_sequence,
-  [17898] = 5,
-    ACTIONS(333), 1,
+  [17904] = 5,
+    ACTIONS(335), 1,
       anon_sym_LBRACE,
-    ACTIONS(1601), 1,
+    ACTIONS(1606), 1,
       anon_sym_COMMA,
     STATE(132), 1,
       sym_block,
@@ -23918,31 +23941,31 @@ static const uint16_t ts_small_parse_table[] = {
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-  [17915] = 4,
-    ACTIONS(1603), 1,
+  [17921] = 4,
+    ACTIONS(1608), 1,
       anon_sym_SQUOTE,
     STATE(476), 1,
       aux_sym_string_value_repeat1,
     ACTIONS(3), 2,
       sym_js_comment,
       sym_comment,
-    ACTIONS(1605), 2,
+    ACTIONS(1610), 2,
       aux_sym_string_value_token1,
       sym_escape_sequence,
-  [17930] = 3,
+  [17936] = 3,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-    ACTIONS(1545), 2,
+    ACTIONS(1550), 2,
       anon_sym_and,
       anon_sym_or,
-    ACTIONS(1607), 2,
+    ACTIONS(1612), 2,
       anon_sym_COMMA,
       anon_sym_LBRACE,
-  [17943] = 4,
-    ACTIONS(484), 1,
+  [17949] = 4,
+    ACTIONS(486), 1,
       aux_sym_integer_value_token1,
-    ACTIONS(1567), 1,
+    ACTIONS(1572), 1,
       aux_sym_float_value_token1,
     ACTIONS(5), 2,
       sym_js_comment,
@@ -23950,52 +23973,52 @@ static const uint16_t ts_small_parse_table[] = {
     STATE(586), 2,
       sym_integer_value,
       sym_float_value,
-  [17958] = 5,
+  [17964] = 5,
     ACTIONS(269), 1,
       anon_sym_LBRACE,
-    ACTIONS(1609), 1,
+    ACTIONS(1614), 1,
       anon_sym_LPAREN2,
-    ACTIONS(1611), 1,
+    ACTIONS(1616), 1,
       anon_sym_to,
     STATE(98), 1,
       sym_block,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-  [17975] = 4,
-    ACTIONS(1613), 1,
+  [17981] = 4,
+    ACTIONS(1618), 1,
       anon_sym_SQUOTE,
     STATE(489), 1,
       aux_sym_string_value_repeat1,
     ACTIONS(3), 2,
       sym_js_comment,
       sym_comment,
-    ACTIONS(1615), 2,
+    ACTIONS(1620), 2,
       aux_sym_string_value_token1,
       sym_escape_sequence,
-  [17990] = 4,
-    ACTIONS(1613), 1,
+  [17996] = 4,
+    ACTIONS(1618), 1,
       anon_sym_DQUOTE,
     STATE(490), 1,
       aux_sym_string_value_repeat2,
     ACTIONS(3), 2,
       sym_js_comment,
       sym_comment,
-    ACTIONS(1617), 2,
+    ACTIONS(1622), 2,
       aux_sym_string_value_token2,
       sym_escape_sequence,
-  [18005] = 4,
-    ACTIONS(719), 1,
+  [18011] = 4,
+    ACTIONS(724), 1,
       anon_sym_RPAREN,
     STATE(486), 1,
       aux_sym_arguments_repeat1,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-    ACTIONS(1619), 2,
+    ACTIONS(1624), 2,
       anon_sym_COMMA,
       anon_sym_SEMI,
-  [18020] = 4,
+  [18026] = 4,
     ACTIONS(269), 1,
       anon_sym_LBRACE,
     STATE(105), 1,
@@ -24003,13 +24026,13 @@ static const uint16_t ts_small_parse_table[] = {
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-    ACTIONS(1545), 2,
+    ACTIONS(1550), 2,
       anon_sym_and,
       anon_sym_or,
-  [18035] = 5,
+  [18041] = 5,
     ACTIONS(269), 1,
       anon_sym_LBRACE,
-    ACTIONS(1601), 1,
+    ACTIONS(1606), 1,
       anon_sym_COMMA,
     STATE(107), 1,
       sym_block,
@@ -24018,54 +24041,54 @@ static const uint16_t ts_small_parse_table[] = {
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-  [18052] = 4,
-    ACTIONS(1622), 1,
+  [18058] = 4,
+    ACTIONS(1627), 1,
       anon_sym_SQUOTE,
     STATE(528), 1,
       aux_sym_string_value_repeat1,
     ACTIONS(3), 2,
       sym_js_comment,
       sym_comment,
-    ACTIONS(1593), 2,
+    ACTIONS(1598), 2,
       aux_sym_string_value_token1,
       sym_escape_sequence,
-  [18067] = 4,
-    ACTIONS(1622), 1,
+  [18073] = 4,
+    ACTIONS(1627), 1,
       anon_sym_DQUOTE,
     STATE(530), 1,
       aux_sym_string_value_repeat2,
     ACTIONS(3), 2,
       sym_js_comment,
       sym_comment,
-    ACTIONS(1599), 2,
+    ACTIONS(1604), 2,
       aux_sym_string_value_token2,
       sym_escape_sequence,
-  [18082] = 4,
-    ACTIONS(1624), 1,
+  [18088] = 4,
+    ACTIONS(1629), 1,
       anon_sym_COMMA,
     STATE(491), 1,
       aux_sym__nested_at_rule_repeat1,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-    ACTIONS(1627), 2,
+    ACTIONS(1632), 2,
       anon_sym_SEMI,
       anon_sym_LBRACE,
-  [18097] = 4,
-    ACTIONS(1629), 1,
+  [18103] = 4,
+    ACTIONS(1634), 1,
       anon_sym_RPAREN,
     STATE(486), 1,
       aux_sym_arguments_repeat1,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-    ACTIONS(508), 2,
+    ACTIONS(510), 2,
       anon_sym_COMMA,
       anon_sym_SEMI,
-  [18112] = 5,
-    ACTIONS(333), 1,
+  [18118] = 5,
+    ACTIONS(335), 1,
       anon_sym_LBRACE,
-    ACTIONS(1601), 1,
+    ACTIONS(1606), 1,
       anon_sym_COMMA,
     STATE(68), 1,
       sym_block,
@@ -24074,10 +24097,10 @@ static const uint16_t ts_small_parse_table[] = {
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-  [18129] = 5,
+  [18135] = 5,
     ACTIONS(269), 1,
       anon_sym_LBRACE,
-    ACTIONS(1543), 1,
+    ACTIONS(1548), 1,
       anon_sym_COMMA,
     STATE(110), 1,
       sym_block,
@@ -24086,10 +24109,10 @@ static const uint16_t ts_small_parse_table[] = {
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-  [18146] = 5,
+  [18152] = 5,
     ACTIONS(269), 1,
       anon_sym_LBRACE,
-    ACTIONS(1601), 1,
+    ACTIONS(1606), 1,
       anon_sym_COMMA,
     STATE(114), 1,
       sym_block,
@@ -24098,152 +24121,152 @@ static const uint16_t ts_small_parse_table[] = {
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-  [18163] = 3,
+  [18169] = 3,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-    ACTIONS(1545), 2,
+    ACTIONS(1550), 2,
       anon_sym_and,
       anon_sym_or,
-    ACTIONS(1631), 2,
+    ACTIONS(1636), 2,
       anon_sym_COMMA,
       anon_sym_LBRACE,
-  [18176] = 4,
-    ACTIONS(1633), 1,
+  [18182] = 4,
+    ACTIONS(1638), 1,
       anon_sym_COMMA,
     STATE(497), 1,
       aux_sym_scope_statement_repeat1,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-    ACTIONS(1380), 2,
+    ACTIONS(1385), 2,
       anon_sym_RPAREN,
       anon_sym_LBRACE,
-  [18191] = 4,
-    ACTIONS(1636), 1,
+  [18197] = 4,
+    ACTIONS(1641), 1,
       anon_sym_RPAREN,
     STATE(486), 1,
       aux_sym_arguments_repeat1,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-    ACTIONS(508), 2,
+    ACTIONS(510), 2,
       anon_sym_COMMA,
       anon_sym_SEMI,
-  [18206] = 4,
-    ACTIONS(333), 1,
+  [18212] = 4,
+    ACTIONS(335), 1,
       anon_sym_LBRACE,
     STATE(93), 1,
       sym_block,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-    ACTIONS(1545), 2,
+    ACTIONS(1550), 2,
       anon_sym_and,
       anon_sym_or,
-  [18221] = 4,
-    ACTIONS(1638), 1,
+  [18227] = 4,
+    ACTIONS(1643), 1,
       anon_sym_SQUOTE,
     STATE(502), 1,
       aux_sym_string_value_repeat1,
     ACTIONS(3), 2,
       sym_js_comment,
       sym_comment,
-    ACTIONS(1640), 2,
+    ACTIONS(1645), 2,
       aux_sym_string_value_token1,
       sym_escape_sequence,
-  [18236] = 4,
-    ACTIONS(1638), 1,
+  [18242] = 4,
+    ACTIONS(1643), 1,
       anon_sym_DQUOTE,
     STATE(533), 1,
       aux_sym_string_value_repeat2,
     ACTIONS(3), 2,
       sym_js_comment,
       sym_comment,
-    ACTIONS(1642), 2,
+    ACTIONS(1647), 2,
       aux_sym_string_value_token2,
       sym_escape_sequence,
-  [18251] = 4,
-    ACTIONS(1644), 1,
+  [18257] = 4,
+    ACTIONS(1649), 1,
       anon_sym_SQUOTE,
     STATE(528), 1,
       aux_sym_string_value_repeat1,
     ACTIONS(3), 2,
       sym_js_comment,
       sym_comment,
-    ACTIONS(1593), 2,
+    ACTIONS(1598), 2,
       aux_sym_string_value_token1,
       sym_escape_sequence,
-  [18266] = 4,
-    ACTIONS(1646), 1,
+  [18272] = 4,
+    ACTIONS(1651), 1,
       anon_sym_COMMA,
     STATE(503), 1,
       aux_sym_at_rule_repeat2,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-    ACTIONS(393), 2,
+    ACTIONS(395), 2,
       anon_sym_SEMI,
       anon_sym_LBRACE,
-  [18281] = 4,
-    ACTIONS(1649), 1,
+  [18287] = 4,
+    ACTIONS(1654), 1,
       anon_sym_RPAREN,
     STATE(486), 1,
       aux_sym_arguments_repeat1,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-    ACTIONS(508), 2,
+    ACTIONS(510), 2,
       anon_sym_COMMA,
       anon_sym_SEMI,
-  [18296] = 4,
-    ACTIONS(1651), 1,
+  [18302] = 4,
+    ACTIONS(1656), 1,
       anon_sym_SQUOTE,
     STATE(507), 1,
       aux_sym_string_value_repeat1,
     ACTIONS(3), 2,
       sym_js_comment,
       sym_comment,
-    ACTIONS(1653), 2,
+    ACTIONS(1658), 2,
       aux_sym_string_value_token1,
       sym_escape_sequence,
-  [18311] = 4,
-    ACTIONS(1651), 1,
+  [18317] = 4,
+    ACTIONS(1656), 1,
       anon_sym_DQUOTE,
     STATE(508), 1,
       aux_sym_string_value_repeat2,
     ACTIONS(3), 2,
       sym_js_comment,
       sym_comment,
-    ACTIONS(1655), 2,
+    ACTIONS(1660), 2,
       aux_sym_string_value_token2,
       sym_escape_sequence,
-  [18326] = 4,
-    ACTIONS(1657), 1,
+  [18332] = 4,
+    ACTIONS(1662), 1,
       anon_sym_SQUOTE,
     STATE(528), 1,
       aux_sym_string_value_repeat1,
     ACTIONS(3), 2,
       sym_js_comment,
       sym_comment,
-    ACTIONS(1593), 2,
+    ACTIONS(1598), 2,
       aux_sym_string_value_token1,
       sym_escape_sequence,
-  [18341] = 4,
-    ACTIONS(1657), 1,
+  [18347] = 4,
+    ACTIONS(1662), 1,
       anon_sym_DQUOTE,
     STATE(530), 1,
       aux_sym_string_value_repeat2,
     ACTIONS(3), 2,
       sym_js_comment,
       sym_comment,
-    ACTIONS(1599), 2,
+    ACTIONS(1604), 2,
       aux_sym_string_value_token2,
       sym_escape_sequence,
-  [18356] = 5,
-    ACTIONS(1595), 1,
+  [18362] = 5,
+    ACTIONS(1600), 1,
       anon_sym_COMMA,
-    ACTIONS(1597), 1,
+    ACTIONS(1602), 1,
       anon_sym_LBRACE,
     STATE(435), 1,
       sym_block,
@@ -24252,221 +24275,221 @@ static const uint16_t ts_small_parse_table[] = {
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-  [18373] = 4,
-    ACTIONS(1659), 1,
+  [18379] = 4,
+    ACTIONS(1664), 1,
       anon_sym_RPAREN,
     STATE(486), 1,
       aux_sym_arguments_repeat1,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-    ACTIONS(508), 2,
+    ACTIONS(510), 2,
       anon_sym_COMMA,
       anon_sym_SEMI,
-  [18388] = 4,
-    ACTIONS(1661), 1,
+  [18394] = 4,
+    ACTIONS(1666), 1,
       anon_sym_SQUOTE,
     STATE(513), 1,
       aux_sym_string_value_repeat1,
     ACTIONS(3), 2,
       sym_js_comment,
       sym_comment,
-    ACTIONS(1663), 2,
+    ACTIONS(1668), 2,
       aux_sym_string_value_token1,
       sym_escape_sequence,
-  [18403] = 4,
-    ACTIONS(1661), 1,
+  [18409] = 4,
+    ACTIONS(1666), 1,
       anon_sym_DQUOTE,
     STATE(514), 1,
       aux_sym_string_value_repeat2,
     ACTIONS(3), 2,
       sym_js_comment,
       sym_comment,
-    ACTIONS(1665), 2,
+    ACTIONS(1670), 2,
       aux_sym_string_value_token2,
       sym_escape_sequence,
-  [18418] = 4,
-    ACTIONS(1667), 1,
+  [18424] = 4,
+    ACTIONS(1672), 1,
       anon_sym_SQUOTE,
     STATE(528), 1,
       aux_sym_string_value_repeat1,
     ACTIONS(3), 2,
       sym_js_comment,
       sym_comment,
-    ACTIONS(1593), 2,
+    ACTIONS(1598), 2,
       aux_sym_string_value_token1,
       sym_escape_sequence,
-  [18433] = 4,
-    ACTIONS(1667), 1,
+  [18439] = 4,
+    ACTIONS(1672), 1,
       anon_sym_DQUOTE,
     STATE(530), 1,
       aux_sym_string_value_repeat2,
     ACTIONS(3), 2,
       sym_js_comment,
       sym_comment,
-    ACTIONS(1599), 2,
+    ACTIONS(1604), 2,
       aux_sym_string_value_token2,
       sym_escape_sequence,
-  [18448] = 4,
-    ACTIONS(1603), 1,
+  [18454] = 4,
+    ACTIONS(1608), 1,
       anon_sym_DQUOTE,
     STATE(478), 1,
       aux_sym_string_value_repeat2,
     ACTIONS(3), 2,
       sym_js_comment,
       sym_comment,
-    ACTIONS(1669), 2,
+    ACTIONS(1674), 2,
       aux_sym_string_value_token2,
       sym_escape_sequence,
-  [18463] = 4,
-    ACTIONS(1671), 1,
+  [18469] = 4,
+    ACTIONS(1676), 1,
       anon_sym_RPAREN,
     STATE(486), 1,
       aux_sym_arguments_repeat1,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-    ACTIONS(508), 2,
+    ACTIONS(510), 2,
       anon_sym_COMMA,
       anon_sym_SEMI,
-  [18478] = 4,
-    ACTIONS(1673), 1,
+  [18484] = 4,
+    ACTIONS(1678), 1,
       anon_sym_SQUOTE,
     STATE(519), 1,
       aux_sym_string_value_repeat1,
     ACTIONS(3), 2,
       sym_js_comment,
       sym_comment,
-    ACTIONS(1675), 2,
+    ACTIONS(1680), 2,
       aux_sym_string_value_token1,
       sym_escape_sequence,
-  [18493] = 4,
-    ACTIONS(1673), 1,
+  [18499] = 4,
+    ACTIONS(1678), 1,
       anon_sym_DQUOTE,
     STATE(520), 1,
       aux_sym_string_value_repeat2,
     ACTIONS(3), 2,
       sym_js_comment,
       sym_comment,
-    ACTIONS(1677), 2,
+    ACTIONS(1682), 2,
       aux_sym_string_value_token2,
       sym_escape_sequence,
-  [18508] = 4,
-    ACTIONS(1679), 1,
+  [18514] = 4,
+    ACTIONS(1684), 1,
       anon_sym_SQUOTE,
     STATE(528), 1,
       aux_sym_string_value_repeat1,
     ACTIONS(3), 2,
       sym_js_comment,
       sym_comment,
-    ACTIONS(1593), 2,
+    ACTIONS(1598), 2,
       aux_sym_string_value_token1,
       sym_escape_sequence,
-  [18523] = 4,
-    ACTIONS(1679), 1,
+  [18529] = 4,
+    ACTIONS(1684), 1,
       anon_sym_DQUOTE,
     STATE(530), 1,
       aux_sym_string_value_repeat2,
     ACTIONS(3), 2,
       sym_js_comment,
       sym_comment,
-    ACTIONS(1599), 2,
+    ACTIONS(1604), 2,
       aux_sym_string_value_token2,
       sym_escape_sequence,
-  [18538] = 4,
-    ACTIONS(1681), 1,
+  [18544] = 4,
+    ACTIONS(1686), 1,
       anon_sym_RPAREN,
     STATE(486), 1,
       aux_sym_arguments_repeat1,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-    ACTIONS(508), 2,
+    ACTIONS(510), 2,
       anon_sym_COMMA,
       anon_sym_SEMI,
-  [18553] = 4,
-    ACTIONS(1587), 1,
+  [18559] = 4,
+    ACTIONS(1592), 1,
       anon_sym_SQUOTE,
     STATE(523), 1,
       aux_sym_string_value_repeat1,
     ACTIONS(3), 2,
       sym_js_comment,
       sym_comment,
-    ACTIONS(1683), 2,
+    ACTIONS(1688), 2,
       aux_sym_string_value_token1,
       sym_escape_sequence,
-  [18568] = 4,
-    ACTIONS(1685), 1,
+  [18574] = 4,
+    ACTIONS(1690), 1,
       anon_sym_SQUOTE,
     STATE(528), 1,
       aux_sym_string_value_repeat1,
     ACTIONS(3), 2,
       sym_js_comment,
       sym_comment,
-    ACTIONS(1593), 2,
+    ACTIONS(1598), 2,
       aux_sym_string_value_token1,
       sym_escape_sequence,
-  [18583] = 4,
-    ACTIONS(1685), 1,
+  [18589] = 4,
+    ACTIONS(1690), 1,
       anon_sym_DQUOTE,
     STATE(530), 1,
       aux_sym_string_value_repeat2,
     ACTIONS(3), 2,
       sym_js_comment,
       sym_comment,
-    ACTIONS(1599), 2,
+    ACTIONS(1604), 2,
       aux_sym_string_value_token2,
       sym_escape_sequence,
-  [18598] = 5,
-    ACTIONS(333), 1,
+  [18604] = 5,
+    ACTIONS(335), 1,
       anon_sym_LBRACE,
-    ACTIONS(1687), 1,
+    ACTIONS(1692), 1,
       anon_sym_LPAREN2,
-    ACTIONS(1689), 1,
+    ACTIONS(1694), 1,
       anon_sym_to,
     STATE(73), 1,
       sym_block,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-  [18615] = 4,
-    ACTIONS(1691), 1,
+  [18621] = 4,
+    ACTIONS(1696), 1,
       anon_sym_RPAREN,
     STATE(486), 1,
       aux_sym_arguments_repeat1,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-    ACTIONS(508), 2,
+    ACTIONS(510), 2,
       anon_sym_COMMA,
       anon_sym_SEMI,
-  [18630] = 5,
-    ACTIONS(1020), 1,
+  [18636] = 5,
+    ACTIONS(1025), 1,
       anon_sym_SQUOTE,
-    ACTIONS(1022), 1,
+    ACTIONS(1027), 1,
       anon_sym_DQUOTE,
-    ACTIONS(1693), 1,
+    ACTIONS(1698), 1,
       sym_identifier,
     STATE(585), 1,
       sym_string_value,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-  [18647] = 4,
-    ACTIONS(1695), 1,
+  [18653] = 4,
+    ACTIONS(1700), 1,
       anon_sym_SQUOTE,
     STATE(528), 1,
       aux_sym_string_value_repeat1,
     ACTIONS(3), 2,
       sym_js_comment,
       sym_comment,
-    ACTIONS(1697), 2,
+    ACTIONS(1702), 2,
       aux_sym_string_value_token1,
       sym_escape_sequence,
-  [18662] = 5,
-    ACTIONS(333), 1,
+  [18668] = 5,
+    ACTIONS(335), 1,
       anon_sym_LBRACE,
-    ACTIONS(1543), 1,
+    ACTIONS(1548), 1,
       anon_sym_COMMA,
     STATE(140), 1,
       sym_block,
@@ -24475,510 +24498,510 @@ static const uint16_t ts_small_parse_table[] = {
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-  [18679] = 4,
-    ACTIONS(1700), 1,
+  [18685] = 4,
+    ACTIONS(1705), 1,
       anon_sym_DQUOTE,
     STATE(530), 1,
       aux_sym_string_value_repeat2,
     ACTIONS(3), 2,
       sym_js_comment,
       sym_comment,
-    ACTIONS(1702), 2,
+    ACTIONS(1707), 2,
       aux_sym_string_value_token2,
       sym_escape_sequence,
-  [18694] = 4,
-    ACTIONS(1705), 1,
+  [18700] = 4,
+    ACTIONS(1710), 1,
       anon_sym_COMMA,
     STATE(531), 1,
       aux_sym_import_statement_repeat1,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-    ACTIONS(1565), 2,
+    ACTIONS(1570), 2,
       anon_sym_SEMI,
       anon_sym_LBRACE,
-  [18709] = 5,
-    ACTIONS(1020), 1,
+  [18715] = 5,
+    ACTIONS(1025), 1,
       anon_sym_SQUOTE,
-    ACTIONS(1022), 1,
+    ACTIONS(1027), 1,
       anon_sym_DQUOTE,
-    ACTIONS(1708), 1,
+    ACTIONS(1713), 1,
       sym_identifier,
     STATE(606), 1,
       sym_string_value,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-  [18726] = 4,
-    ACTIONS(1644), 1,
+  [18732] = 4,
+    ACTIONS(1649), 1,
       anon_sym_DQUOTE,
     STATE(530), 1,
       aux_sym_string_value_repeat2,
     ACTIONS(3), 2,
       sym_js_comment,
       sym_comment,
-    ACTIONS(1599), 2,
+    ACTIONS(1604), 2,
       aux_sym_string_value_token2,
       sym_escape_sequence,
-  [18741] = 4,
-    ACTIONS(1517), 1,
+  [18747] = 4,
+    ACTIONS(1522), 1,
       anon_sym_RBRACK,
-    ACTIONS(1710), 1,
+    ACTIONS(1715), 1,
       anon_sym_COMMA,
     STATE(534), 1,
       aux_sym_grid_value_repeat1,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-  [18755] = 4,
+  [18761] = 4,
     ACTIONS(269), 1,
       anon_sym_LBRACE,
-    ACTIONS(1713), 1,
+    ACTIONS(1718), 1,
       anon_sym_to,
     STATE(119), 1,
       sym_block,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-  [18769] = 4,
-    ACTIONS(1258), 1,
+  [18775] = 4,
+    ACTIONS(1263), 1,
       anon_sym_SEMI,
-    ACTIONS(1543), 1,
+    ACTIONS(1548), 1,
       anon_sym_COMMA,
     STATE(531), 1,
       aux_sym_import_statement_repeat1,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-  [18783] = 4,
-    ACTIONS(1543), 1,
+  [18789] = 4,
+    ACTIONS(1548), 1,
       anon_sym_COMMA,
-    ACTIONS(1571), 1,
+    ACTIONS(1576), 1,
       anon_sym_SEMI,
     STATE(531), 1,
       aux_sym_import_statement_repeat1,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-  [18797] = 4,
+  [18803] = 4,
     ACTIONS(269), 1,
       anon_sym_LBRACE,
-    ACTIONS(1715), 1,
+    ACTIONS(1720), 1,
       anon_sym_to,
     STATE(122), 1,
       sym_block,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-  [18811] = 4,
-    ACTIONS(1543), 1,
+  [18817] = 4,
+    ACTIONS(1548), 1,
       anon_sym_COMMA,
-    ACTIONS(1717), 1,
+    ACTIONS(1722), 1,
       anon_sym_SEMI,
     STATE(531), 1,
       aux_sym_import_statement_repeat1,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-  [18825] = 4,
-    ACTIONS(1352), 1,
+  [18831] = 4,
+    ACTIONS(1357), 1,
       anon_sym_COMMA,
-    ACTIONS(1719), 1,
+    ACTIONS(1724), 1,
       anon_sym_LBRACE,
     STATE(497), 1,
       aux_sym_scope_statement_repeat1,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-  [18839] = 4,
-    ACTIONS(1352), 1,
+  [18845] = 4,
+    ACTIONS(1357), 1,
       anon_sym_COMMA,
-    ACTIONS(1721), 1,
+    ACTIONS(1726), 1,
       anon_sym_RPAREN,
     STATE(497), 1,
       aux_sym_scope_statement_repeat1,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-  [18853] = 4,
-    ACTIONS(1723), 1,
+  [18859] = 4,
+    ACTIONS(1728), 1,
       anon_sym_COMMA,
-    ACTIONS(1726), 1,
+    ACTIONS(1731), 1,
       anon_sym_LBRACE,
     STATE(542), 1,
       aux_sym_keyframe_block_repeat1,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-  [18867] = 4,
-    ACTIONS(1543), 1,
+  [18873] = 4,
+    ACTIONS(1548), 1,
       anon_sym_COMMA,
-    ACTIONS(1728), 1,
+    ACTIONS(1733), 1,
       anon_sym_SEMI,
     STATE(531), 1,
       aux_sym_import_statement_repeat1,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-  [18881] = 4,
-    ACTIONS(1479), 1,
+  [18887] = 4,
+    ACTIONS(1484), 1,
       anon_sym_COMMA,
-    ACTIONS(1730), 1,
+    ACTIONS(1735), 1,
       anon_sym_RBRACK,
     STATE(534), 1,
       aux_sym_grid_value_repeat1,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-  [18895] = 4,
-    ACTIONS(1732), 1,
+  [18901] = 4,
+    ACTIONS(1737), 1,
       anon_sym_RPAREN,
-    ACTIONS(1734), 1,
+    ACTIONS(1739), 1,
       sym__unquoted_url,
     STATE(560), 1,
       aux_sym__url_arguments_repeat1,
     ACTIONS(3), 2,
       sym_js_comment,
       sym_comment,
-  [18909] = 4,
-    ACTIONS(333), 1,
+  [18915] = 4,
+    ACTIONS(335), 1,
       anon_sym_LBRACE,
-    ACTIONS(1736), 1,
+    ACTIONS(1741), 1,
       anon_sym_to,
     STATE(82), 1,
       sym_block,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-  [18923] = 4,
-    ACTIONS(590), 1,
+  [18929] = 4,
+    ACTIONS(595), 1,
       anon_sym_COMMA,
-    ACTIONS(1738), 1,
+    ACTIONS(1743), 1,
       anon_sym_RPAREN,
     STATE(564), 1,
       aux_sym_pseudo_class_arguments_repeat2,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-  [18937] = 3,
-    ACTIONS(1740), 1,
+  [18943] = 3,
+    ACTIONS(1745), 1,
       anon_sym_RPAREN,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-    ACTIONS(1545), 2,
+    ACTIONS(1550), 2,
       anon_sym_and,
       anon_sym_or,
-  [18949] = 4,
-    ACTIONS(1352), 1,
+  [18955] = 4,
+    ACTIONS(1357), 1,
       anon_sym_COMMA,
-    ACTIONS(1742), 1,
+    ACTIONS(1747), 1,
       anon_sym_RPAREN,
     STATE(497), 1,
       aux_sym_scope_statement_repeat1,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-  [18963] = 4,
-    ACTIONS(1479), 1,
+  [18969] = 4,
+    ACTIONS(1484), 1,
       anon_sym_COMMA,
-    ACTIONS(1744), 1,
+    ACTIONS(1749), 1,
       anon_sym_RBRACK,
     STATE(534), 1,
       aux_sym_grid_value_repeat1,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-  [18977] = 4,
-    ACTIONS(1734), 1,
+  [18983] = 4,
+    ACTIONS(1739), 1,
       sym__unquoted_url,
-    ACTIONS(1746), 1,
+    ACTIONS(1751), 1,
       anon_sym_RPAREN,
     STATE(560), 1,
       aux_sym__url_arguments_repeat1,
     ACTIONS(3), 2,
       sym_js_comment,
       sym_comment,
-  [18991] = 4,
-    ACTIONS(1543), 1,
+  [18997] = 4,
+    ACTIONS(1548), 1,
       anon_sym_COMMA,
-    ACTIONS(1553), 1,
+    ACTIONS(1558), 1,
       anon_sym_SEMI,
     STATE(531), 1,
       aux_sym_import_statement_repeat1,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-  [19005] = 4,
-    ACTIONS(1479), 1,
+  [19011] = 4,
+    ACTIONS(1484), 1,
       anon_sym_COMMA,
-    ACTIONS(1748), 1,
+    ACTIONS(1753), 1,
       anon_sym_RBRACK,
     STATE(534), 1,
       aux_sym_grid_value_repeat1,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-  [19019] = 2,
+  [19025] = 2,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-    ACTIONS(1627), 3,
+    ACTIONS(1632), 3,
       anon_sym_COMMA,
       anon_sym_SEMI,
       anon_sym_LBRACE,
-  [19029] = 3,
-    ACTIONS(1750), 1,
+  [19035] = 3,
+    ACTIONS(1755), 1,
       anon_sym_RPAREN,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-    ACTIONS(1545), 2,
+    ACTIONS(1550), 2,
       anon_sym_and,
       anon_sym_or,
-  [19041] = 4,
-    ACTIONS(1752), 1,
+  [19047] = 4,
+    ACTIONS(1757), 1,
       anon_sym_COMMA,
-    ACTIONS(1755), 1,
+    ACTIONS(1760), 1,
       anon_sym_LBRACE,
     STATE(556), 1,
       aux_sym_container_statement_repeat1,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-  [19055] = 3,
-    ACTIONS(1757), 1,
+  [19061] = 3,
+    ACTIONS(1762), 1,
       anon_sym_RPAREN,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-    ACTIONS(1545), 2,
+    ACTIONS(1550), 2,
       anon_sym_and,
       anon_sym_or,
-  [19067] = 4,
-    ACTIONS(1734), 1,
+  [19073] = 4,
+    ACTIONS(1739), 1,
       sym__unquoted_url,
-    ACTIONS(1759), 1,
+    ACTIONS(1764), 1,
       anon_sym_RPAREN,
     STATE(560), 1,
       aux_sym__url_arguments_repeat1,
     ACTIONS(3), 2,
       sym_js_comment,
       sym_comment,
-  [19081] = 4,
-    ACTIONS(1352), 1,
+  [19087] = 4,
+    ACTIONS(1357), 1,
       anon_sym_COMMA,
-    ACTIONS(1378), 1,
+    ACTIONS(1383), 1,
       anon_sym_RPAREN,
     STATE(497), 1,
       aux_sym_scope_statement_repeat1,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-  [19095] = 4,
-    ACTIONS(1761), 1,
+  [19101] = 4,
+    ACTIONS(1766), 1,
       anon_sym_RPAREN,
-    ACTIONS(1763), 1,
+    ACTIONS(1768), 1,
       sym__unquoted_url,
     STATE(560), 1,
       aux_sym__url_arguments_repeat1,
     ACTIONS(3), 2,
       sym_js_comment,
       sym_comment,
-  [19109] = 3,
-    ACTIONS(1766), 1,
+  [19115] = 3,
+    ACTIONS(1771), 1,
       anon_sym_RPAREN,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-    ACTIONS(1545), 2,
+    ACTIONS(1550), 2,
       anon_sym_and,
       anon_sym_or,
-  [19121] = 4,
-    ACTIONS(1479), 1,
+  [19127] = 4,
+    ACTIONS(1484), 1,
       anon_sym_COMMA,
-    ACTIONS(1768), 1,
+    ACTIONS(1773), 1,
       anon_sym_RBRACK,
     STATE(534), 1,
       aux_sym_grid_value_repeat1,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-  [19135] = 4,
-    ACTIONS(1734), 1,
+  [19141] = 4,
+    ACTIONS(1739), 1,
       sym__unquoted_url,
-    ACTIONS(1770), 1,
+    ACTIONS(1775), 1,
       anon_sym_RPAREN,
     STATE(560), 1,
       aux_sym__url_arguments_repeat1,
     ACTIONS(3), 2,
       sym_js_comment,
       sym_comment,
-  [19149] = 4,
-    ACTIONS(849), 1,
+  [19155] = 4,
+    ACTIONS(854), 1,
       anon_sym_RPAREN,
-    ACTIONS(1772), 1,
+    ACTIONS(1777), 1,
       anon_sym_COMMA,
     STATE(564), 1,
       aux_sym_pseudo_class_arguments_repeat2,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-  [19163] = 3,
+  [19169] = 3,
     STATE(227), 1,
       sym_class_name,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-    ACTIONS(1412), 2,
+    ACTIONS(1417), 2,
       sym_escape_sequence,
       sym_identifier,
-  [19175] = 4,
-    ACTIONS(1086), 1,
+  [19181] = 4,
+    ACTIONS(1091), 1,
       anon_sym_RPAREN,
-    ACTIONS(1088), 1,
+    ACTIONS(1093), 1,
       anon_sym_of,
-    ACTIONS(1775), 1,
+    ACTIONS(1780), 1,
       sym_unit,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-  [19189] = 4,
-    ACTIONS(1734), 1,
+  [19195] = 4,
+    ACTIONS(1739), 1,
       sym__unquoted_url,
-    ACTIONS(1777), 1,
+    ACTIONS(1782), 1,
       anon_sym_RPAREN,
     STATE(560), 1,
       aux_sym__url_arguments_repeat1,
     ACTIONS(3), 2,
       sym_js_comment,
       sym_comment,
-  [19203] = 4,
-    ACTIONS(1352), 1,
+  [19209] = 4,
+    ACTIONS(1357), 1,
       anon_sym_COMMA,
-    ACTIONS(1779), 1,
+    ACTIONS(1784), 1,
       anon_sym_RPAREN,
     STATE(497), 1,
       aux_sym_scope_statement_repeat1,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-  [19217] = 4,
-    ACTIONS(1230), 1,
+  [19223] = 4,
+    ACTIONS(1235), 1,
       anon_sym_SEMI,
-    ACTIONS(1543), 1,
+    ACTIONS(1548), 1,
       anon_sym_COMMA,
     STATE(531), 1,
       aux_sym_import_statement_repeat1,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-  [19231] = 4,
-    ACTIONS(333), 1,
+  [19237] = 4,
+    ACTIONS(335), 1,
       anon_sym_LBRACE,
-    ACTIONS(1781), 1,
+    ACTIONS(1786), 1,
       anon_sym_to,
     STATE(64), 1,
       sym_block,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-  [19245] = 3,
-    ACTIONS(1783), 1,
+  [19251] = 3,
+    ACTIONS(1788), 1,
       anon_sym_RPAREN,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-    ACTIONS(1545), 2,
+    ACTIONS(1550), 2,
       anon_sym_and,
       anon_sym_or,
-  [19257] = 4,
-    ACTIONS(1352), 1,
+  [19263] = 4,
+    ACTIONS(1357), 1,
       anon_sym_COMMA,
-    ACTIONS(1785), 1,
+    ACTIONS(1790), 1,
       anon_sym_RPAREN,
     STATE(497), 1,
       aux_sym_scope_statement_repeat1,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-  [19271] = 4,
-    ACTIONS(1352), 1,
+  [19277] = 4,
+    ACTIONS(1357), 1,
       anon_sym_COMMA,
-    ACTIONS(1787), 1,
+    ACTIONS(1792), 1,
       anon_sym_RPAREN,
     STATE(497), 1,
       aux_sym_scope_statement_repeat1,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-  [19285] = 4,
-    ACTIONS(1352), 1,
+  [19291] = 4,
+    ACTIONS(1357), 1,
       anon_sym_COMMA,
-    ACTIONS(1394), 1,
+    ACTIONS(1399), 1,
       anon_sym_RPAREN,
     STATE(497), 1,
       aux_sym_scope_statement_repeat1,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-  [19299] = 3,
+  [19305] = 3,
     STATE(230), 1,
       sym_class_name,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-    ACTIONS(1412), 2,
+    ACTIONS(1417), 2,
       sym_escape_sequence,
       sym_identifier,
-  [19311] = 4,
-    ACTIONS(1352), 1,
+  [19317] = 4,
+    ACTIONS(1357), 1,
       anon_sym_COMMA,
-    ACTIONS(1789), 1,
+    ACTIONS(1794), 1,
       anon_sym_RPAREN,
     STATE(497), 1,
       aux_sym_scope_statement_repeat1,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-  [19325] = 4,
-    ACTIONS(1352), 1,
+  [19331] = 4,
+    ACTIONS(1357), 1,
       anon_sym_COMMA,
-    ACTIONS(1791), 1,
+    ACTIONS(1796), 1,
       anon_sym_RPAREN,
     STATE(497), 1,
       aux_sym_scope_statement_repeat1,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-  [19339] = 4,
-    ACTIONS(590), 1,
+  [19345] = 4,
+    ACTIONS(595), 1,
       anon_sym_COMMA,
-    ACTIONS(1793), 1,
+    ACTIONS(1798), 1,
       anon_sym_RPAREN,
     STATE(564), 1,
       aux_sym_pseudo_class_arguments_repeat2,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-  [19353] = 4,
-    ACTIONS(1734), 1,
+  [19359] = 4,
+    ACTIONS(1739), 1,
       sym__unquoted_url,
-    ACTIONS(1795), 1,
+    ACTIONS(1800), 1,
       anon_sym_RPAREN,
     STATE(560), 1,
       aux_sym__url_arguments_repeat1,
     ACTIONS(3), 2,
       sym_js_comment,
       sym_comment,
-  [19367] = 2,
+  [19373] = 2,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-    ACTIONS(1797), 2,
+    ACTIONS(1802), 2,
       anon_sym_COMMA,
       anon_sym_LBRACE,
-  [19376] = 3,
+  [19382] = 3,
     ACTIONS(269), 1,
       anon_sym_LBRACE,
     STATE(128), 1,
@@ -24986,22 +25009,22 @@ static const uint16_t ts_small_parse_table[] = {
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-  [19387] = 3,
-    ACTIONS(1799), 1,
+  [19393] = 3,
+    ACTIONS(1804), 1,
       anon_sym_LPAREN,
     STATE(245), 1,
       sym_pseudo_class_nth_child_arguments,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-  [19398] = 2,
+  [19404] = 2,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-    ACTIONS(1726), 2,
+    ACTIONS(1731), 2,
       anon_sym_COMMA,
       anon_sym_LBRACE,
-  [19407] = 3,
+  [19413] = 3,
     ACTIONS(269), 1,
       anon_sym_LBRACE,
     STATE(99), 1,
@@ -25009,46 +25032,46 @@ static const uint16_t ts_small_parse_table[] = {
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-  [19418] = 3,
-    ACTIONS(1801), 1,
+  [19424] = 3,
+    ACTIONS(1806), 1,
       anon_sym_LBRACE,
     STATE(141), 1,
       sym_keyframe_block_list,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-  [19429] = 2,
+  [19435] = 2,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-    ACTIONS(1803), 2,
+    ACTIONS(1808), 2,
       anon_sym_COMMA,
       anon_sym_LBRACE,
-  [19438] = 3,
-    ACTIONS(1805), 1,
+  [19444] = 3,
+    ACTIONS(1810), 1,
       anon_sym_LPAREN,
     STATE(324), 1,
       sym__url_arguments,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-  [19449] = 3,
-    ACTIONS(1807), 1,
+  [19455] = 3,
+    ACTIONS(1812), 1,
       anon_sym_RPAREN,
-    ACTIONS(1809), 1,
+    ACTIONS(1814), 1,
       anon_sym_of,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-  [19460] = 3,
-    ACTIONS(333), 1,
+  [19466] = 3,
+    ACTIONS(335), 1,
       anon_sym_LBRACE,
     STATE(133), 1,
       sym_block,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-  [19471] = 3,
+  [19477] = 3,
     ACTIONS(269), 1,
       anon_sym_LBRACE,
     STATE(122), 1,
@@ -25056,71 +25079,71 @@ static const uint16_t ts_small_parse_table[] = {
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-  [19482] = 3,
-    ACTIONS(333), 1,
+  [19488] = 3,
+    ACTIONS(335), 1,
       anon_sym_LBRACE,
     STATE(97), 1,
       sym_block,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-  [19493] = 3,
-    ACTIONS(898), 1,
+  [19499] = 3,
+    ACTIONS(903), 1,
       anon_sym_LPAREN,
     STATE(244), 1,
       sym_pseudo_class_with_selector_arguments,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-  [19504] = 3,
-    ACTIONS(333), 1,
+  [19510] = 3,
+    ACTIONS(335), 1,
       anon_sym_LBRACE,
     STATE(94), 1,
       sym_block,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-  [19515] = 3,
-    ACTIONS(1328), 1,
+  [19521] = 3,
+    ACTIONS(1333), 1,
       anon_sym_LPAREN,
     STATE(353), 1,
       sym__url_arguments,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-  [19526] = 3,
-    ACTIONS(1461), 1,
+  [19532] = 3,
+    ACTIONS(1466), 1,
       anon_sym_LPAREN,
     STATE(393), 1,
       sym__url_arguments,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-  [19537] = 3,
-    ACTIONS(333), 1,
+  [19543] = 3,
+    ACTIONS(335), 1,
       anon_sym_LBRACE,
     STATE(96), 1,
       sym_block,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-  [19548] = 3,
-    ACTIONS(333), 1,
+  [19554] = 3,
+    ACTIONS(335), 1,
       anon_sym_LBRACE,
     STATE(64), 1,
       sym_block,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-  [19559] = 3,
-    ACTIONS(1330), 1,
+  [19565] = 3,
+    ACTIONS(1335), 1,
       anon_sym_LPAREN,
     STATE(193), 1,
       sym_arguments,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-  [19570] = 3,
+  [19576] = 3,
     ACTIONS(269), 1,
       anon_sym_LBRACE,
     STATE(125), 1,
@@ -25128,7 +25151,7 @@ static const uint16_t ts_small_parse_table[] = {
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-  [19581] = 3,
+  [19587] = 3,
     ACTIONS(269), 1,
       anon_sym_LBRACE,
     STATE(126), 1,
@@ -25136,7 +25159,7 @@ static const uint16_t ts_small_parse_table[] = {
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-  [19592] = 3,
+  [19598] = 3,
     ACTIONS(269), 1,
       anon_sym_LBRACE,
     STATE(127), 1,
@@ -25144,305 +25167,305 @@ static const uint16_t ts_small_parse_table[] = {
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-  [19603] = 3,
-    ACTIONS(1811), 1,
+  [19609] = 3,
+    ACTIONS(1816), 1,
       aux_sym_color_value_token1,
-    ACTIONS(1813), 1,
+    ACTIONS(1818), 1,
       sym_identifier,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-  [19614] = 2,
+  [19620] = 2,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-    ACTIONS(1755), 2,
+    ACTIONS(1760), 2,
       anon_sym_COMMA,
       anon_sym_LBRACE,
-  [19623] = 3,
-    ACTIONS(333), 1,
+  [19629] = 3,
+    ACTIONS(335), 1,
       anon_sym_LBRACE,
     STATE(95), 1,
       sym_block,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-  [19634] = 3,
-    ACTIONS(898), 1,
+  [19640] = 3,
+    ACTIONS(903), 1,
       anon_sym_LPAREN,
     STATE(251), 1,
       sym_pseudo_class_with_selector_arguments,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-  [19645] = 3,
-    ACTIONS(1815), 1,
+  [19651] = 3,
+    ACTIONS(1820), 1,
       anon_sym_LBRACE,
     STATE(90), 1,
       sym_keyframe_block_list,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-  [19656] = 2,
-    ACTIONS(1817), 1,
+  [19662] = 2,
+    ACTIONS(1822), 1,
       anon_sym_RPAREN,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-  [19664] = 2,
-    ACTIONS(1819), 1,
+  [19670] = 2,
+    ACTIONS(1824), 1,
       ts_builtin_sym_end,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-  [19672] = 2,
-    ACTIONS(1821), 1,
+  [19678] = 2,
+    ACTIONS(1826), 1,
       anon_sym_RPAREN,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-  [19680] = 2,
-    ACTIONS(1823), 1,
+  [19686] = 2,
+    ACTIONS(1828), 1,
       anon_sym_RBRACE,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-  [19688] = 2,
-    ACTIONS(1770), 1,
+  [19694] = 2,
+    ACTIONS(1775), 1,
       anon_sym_RPAREN,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-  [19696] = 2,
-    ACTIONS(1777), 1,
+  [19702] = 2,
+    ACTIONS(1782), 1,
       anon_sym_RPAREN,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-  [19704] = 2,
+  [19710] = 2,
     ACTIONS(85), 1,
       anon_sym_RBRACE,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-  [19712] = 2,
-    ACTIONS(1825), 1,
+  [19718] = 2,
+    ACTIONS(1830), 1,
       anon_sym_RBRACE,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-  [19720] = 2,
-    ACTIONS(1827), 1,
+  [19726] = 2,
+    ACTIONS(1832), 1,
       sym_identifier,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-  [19728] = 2,
-    ACTIONS(1732), 1,
+  [19734] = 2,
+    ACTIONS(1737), 1,
       anon_sym_RPAREN,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-  [19736] = 2,
-    ACTIONS(1746), 1,
+  [19742] = 2,
+    ACTIONS(1751), 1,
       anon_sym_RPAREN,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-  [19744] = 2,
-    ACTIONS(1795), 1,
+  [19750] = 2,
+    ACTIONS(1800), 1,
       anon_sym_RPAREN,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-  [19752] = 2,
-    ACTIONS(1766), 1,
+  [19758] = 2,
+    ACTIONS(1771), 1,
       anon_sym_RPAREN,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-  [19760] = 2,
-    ACTIONS(1829), 1,
+  [19766] = 2,
+    ACTIONS(1834), 1,
       aux_sym_color_value_token1,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-  [19768] = 2,
-    ACTIONS(1831), 1,
+  [19774] = 2,
+    ACTIONS(1836), 1,
       anon_sym_LPAREN2,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-  [19776] = 2,
-    ACTIONS(1833), 1,
+  [19782] = 2,
+    ACTIONS(1838), 1,
       sym_identifier,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-  [19784] = 2,
-    ACTIONS(1835), 1,
+  [19790] = 2,
+    ACTIONS(1840), 1,
       anon_sym_RBRACE,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-  [19792] = 2,
-    ACTIONS(1837), 1,
+  [19798] = 2,
+    ACTIONS(1842), 1,
       anon_sym_LPAREN2,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-  [19800] = 2,
-    ACTIONS(1839), 1,
+  [19806] = 2,
+    ACTIONS(1844), 1,
       sym_identifier,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-  [19808] = 2,
-    ACTIONS(1841), 1,
+  [19814] = 2,
+    ACTIONS(1846), 1,
       anon_sym_LPAREN2,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-  [19816] = 2,
-    ACTIONS(1843), 1,
+  [19822] = 2,
+    ACTIONS(1848), 1,
       anon_sym_RPAREN,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-  [19824] = 2,
-    ACTIONS(1845), 1,
+  [19830] = 2,
+    ACTIONS(1850), 1,
       aux_sym_color_value_token1,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-  [19832] = 2,
+  [19838] = 2,
     ACTIONS(77), 1,
       anon_sym_RBRACE,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-  [19840] = 2,
-    ACTIONS(1847), 1,
+  [19846] = 2,
+    ACTIONS(1852), 1,
       anon_sym_SEMI,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-  [19848] = 2,
-    ACTIONS(1849), 1,
+  [19854] = 2,
+    ACTIONS(1854), 1,
       aux_sym_color_value_token1,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-  [19856] = 2,
-    ACTIONS(1851), 1,
+  [19862] = 2,
+    ACTIONS(1856), 1,
       anon_sym_SEMI,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-  [19864] = 2,
-    ACTIONS(1853), 1,
+  [19870] = 2,
+    ACTIONS(1858), 1,
       anon_sym_RPAREN,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-  [19872] = 2,
-    ACTIONS(1855), 1,
+  [19878] = 2,
+    ACTIONS(1860), 1,
       anon_sym_SEMI,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-  [19880] = 2,
-    ACTIONS(1857), 1,
+  [19886] = 2,
+    ACTIONS(1862), 1,
       anon_sym_LPAREN,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-  [19888] = 2,
-    ACTIONS(1759), 1,
+  [19894] = 2,
+    ACTIONS(1764), 1,
       anon_sym_RPAREN,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-  [19896] = 2,
-    ACTIONS(1859), 1,
+  [19902] = 2,
+    ACTIONS(1864), 1,
       sym_identifier,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-  [19904] = 2,
-    ACTIONS(1861), 1,
+  [19910] = 2,
+    ACTIONS(1866), 1,
       anon_sym_SEMI,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-  [19912] = 2,
-    ACTIONS(1863), 1,
+  [19918] = 2,
+    ACTIONS(1868), 1,
       anon_sym_LPAREN,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-  [19920] = 2,
-    ACTIONS(1783), 1,
+  [19926] = 2,
+    ACTIONS(1788), 1,
       anon_sym_RPAREN,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-  [19928] = 2,
-    ACTIONS(1865), 1,
+  [19934] = 2,
+    ACTIONS(1870), 1,
       anon_sym_LPAREN,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-  [19936] = 2,
-    ACTIONS(1867), 1,
+  [19942] = 2,
+    ACTIONS(1872), 1,
       anon_sym_LPAREN2,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-  [19944] = 2,
-    ACTIONS(1757), 1,
+  [19950] = 2,
+    ACTIONS(1762), 1,
       anon_sym_RPAREN,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-  [19952] = 2,
-    ACTIONS(1869), 1,
+  [19958] = 2,
+    ACTIONS(1874), 1,
       anon_sym_LPAREN2,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-  [19960] = 2,
-    ACTIONS(1871), 1,
+  [19966] = 2,
+    ACTIONS(1876), 1,
       aux_sym_color_value_token1,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-  [19968] = 2,
+  [19974] = 2,
     ACTIONS(83), 1,
       anon_sym_RBRACE,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-  [19976] = 2,
-    ACTIONS(1873), 1,
+  [19982] = 2,
+    ACTIONS(1878), 1,
       anon_sym_LPAREN2,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-  [19984] = 2,
-    ACTIONS(1875), 1,
+  [19990] = 2,
+    ACTIONS(1880), 1,
       anon_sym_LPAREN2,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-  [19992] = 2,
-    ACTIONS(1877), 1,
+  [19998] = 2,
+    ACTIONS(1882), 1,
       anon_sym_LPAREN2,
     ACTIONS(5), 2,
       sym_js_comment,
       sym_comment,
-  [20000] = 2,
-    ACTIONS(1879), 1,
+  [20006] = 2,
+    ACTIONS(1884), 1,
       anon_sym_RPAREN,
     ACTIONS(5), 2,
       sym_js_comment,
@@ -25463,642 +25486,642 @@ static const uint32_t ts_small_parse_table_map[] = {
   [SMALL_STATE(12)] = 1119,
   [SMALL_STATE(13)] = 1223,
   [SMALL_STATE(14)] = 1324,
-  [SMALL_STATE(15)] = 1422,
-  [SMALL_STATE(16)] = 1514,
-  [SMALL_STATE(17)] = 1606,
-  [SMALL_STATE(18)] = 1673,
-  [SMALL_STATE(19)] = 1745,
-  [SMALL_STATE(20)] = 1810,
-  [SMALL_STATE(21)] = 1871,
-  [SMALL_STATE(22)] = 1940,
-  [SMALL_STATE(23)] = 2009,
-  [SMALL_STATE(24)] = 2066,
-  [SMALL_STATE(25)] = 2123,
-  [SMALL_STATE(26)] = 2185,
-  [SMALL_STATE(27)] = 2247,
-  [SMALL_STATE(28)] = 2309,
-  [SMALL_STATE(29)] = 2371,
-  [SMALL_STATE(30)] = 2417,
-  [SMALL_STATE(31)] = 2481,
-  [SMALL_STATE(32)] = 2543,
-  [SMALL_STATE(33)] = 2605,
-  [SMALL_STATE(34)] = 2669,
-  [SMALL_STATE(35)] = 2731,
-  [SMALL_STATE(36)] = 2793,
-  [SMALL_STATE(37)] = 2855,
-  [SMALL_STATE(38)] = 2917,
-  [SMALL_STATE(39)] = 2979,
-  [SMALL_STATE(40)] = 3041,
-  [SMALL_STATE(41)] = 3103,
-  [SMALL_STATE(42)] = 3165,
-  [SMALL_STATE(43)] = 3225,
-  [SMALL_STATE(44)] = 3283,
-  [SMALL_STATE(45)] = 3345,
-  [SMALL_STATE(46)] = 3407,
-  [SMALL_STATE(47)] = 3467,
-  [SMALL_STATE(48)] = 3529,
-  [SMALL_STATE(49)] = 3587,
-  [SMALL_STATE(50)] = 3649,
-  [SMALL_STATE(51)] = 3711,
-  [SMALL_STATE(52)] = 3773,
-  [SMALL_STATE(53)] = 3835,
-  [SMALL_STATE(54)] = 3897,
-  [SMALL_STATE(55)] = 3959,
-  [SMALL_STATE(56)] = 4024,
-  [SMALL_STATE(57)] = 4089,
-  [SMALL_STATE(58)] = 4154,
-  [SMALL_STATE(59)] = 4217,
-  [SMALL_STATE(60)] = 4280,
-  [SMALL_STATE(61)] = 4345,
-  [SMALL_STATE(62)] = 4410,
-  [SMALL_STATE(63)] = 4475,
-  [SMALL_STATE(64)] = 4540,
-  [SMALL_STATE(65)] = 4574,
-  [SMALL_STATE(66)] = 4608,
-  [SMALL_STATE(67)] = 4642,
-  [SMALL_STATE(68)] = 4676,
-  [SMALL_STATE(69)] = 4710,
-  [SMALL_STATE(70)] = 4774,
-  [SMALL_STATE(71)] = 4808,
-  [SMALL_STATE(72)] = 4842,
-  [SMALL_STATE(73)] = 4876,
-  [SMALL_STATE(74)] = 4910,
-  [SMALL_STATE(75)] = 4970,
-  [SMALL_STATE(76)] = 5004,
-  [SMALL_STATE(77)] = 5038,
-  [SMALL_STATE(78)] = 5072,
-  [SMALL_STATE(79)] = 5106,
-  [SMALL_STATE(80)] = 5140,
-  [SMALL_STATE(81)] = 5174,
-  [SMALL_STATE(82)] = 5208,
-  [SMALL_STATE(83)] = 5242,
-  [SMALL_STATE(84)] = 5276,
-  [SMALL_STATE(85)] = 5338,
-  [SMALL_STATE(86)] = 5398,
-  [SMALL_STATE(87)] = 5432,
-  [SMALL_STATE(88)] = 5496,
-  [SMALL_STATE(89)] = 5530,
-  [SMALL_STATE(90)] = 5564,
-  [SMALL_STATE(91)] = 5598,
-  [SMALL_STATE(92)] = 5632,
-  [SMALL_STATE(93)] = 5666,
-  [SMALL_STATE(94)] = 5700,
-  [SMALL_STATE(95)] = 5734,
-  [SMALL_STATE(96)] = 5768,
-  [SMALL_STATE(97)] = 5802,
-  [SMALL_STATE(98)] = 5836,
-  [SMALL_STATE(99)] = 5870,
-  [SMALL_STATE(100)] = 5904,
-  [SMALL_STATE(101)] = 5938,
-  [SMALL_STATE(102)] = 5972,
-  [SMALL_STATE(103)] = 6006,
-  [SMALL_STATE(104)] = 6040,
-  [SMALL_STATE(105)] = 6074,
-  [SMALL_STATE(106)] = 6108,
-  [SMALL_STATE(107)] = 6142,
-  [SMALL_STATE(108)] = 6176,
-  [SMALL_STATE(109)] = 6210,
-  [SMALL_STATE(110)] = 6244,
-  [SMALL_STATE(111)] = 6278,
-  [SMALL_STATE(112)] = 6312,
-  [SMALL_STATE(113)] = 6346,
-  [SMALL_STATE(114)] = 6380,
-  [SMALL_STATE(115)] = 6414,
-  [SMALL_STATE(116)] = 6448,
-  [SMALL_STATE(117)] = 6482,
-  [SMALL_STATE(118)] = 6516,
-  [SMALL_STATE(119)] = 6550,
-  [SMALL_STATE(120)] = 6584,
-  [SMALL_STATE(121)] = 6618,
-  [SMALL_STATE(122)] = 6652,
-  [SMALL_STATE(123)] = 6686,
-  [SMALL_STATE(124)] = 6720,
-  [SMALL_STATE(125)] = 6754,
-  [SMALL_STATE(126)] = 6788,
-  [SMALL_STATE(127)] = 6822,
-  [SMALL_STATE(128)] = 6856,
-  [SMALL_STATE(129)] = 6890,
-  [SMALL_STATE(130)] = 6926,
-  [SMALL_STATE(131)] = 6962,
-  [SMALL_STATE(132)] = 6996,
-  [SMALL_STATE(133)] = 7030,
-  [SMALL_STATE(134)] = 7064,
-  [SMALL_STATE(135)] = 7116,
-  [SMALL_STATE(136)] = 7150,
-  [SMALL_STATE(137)] = 7184,
-  [SMALL_STATE(138)] = 7224,
-  [SMALL_STATE(139)] = 7288,
-  [SMALL_STATE(140)] = 7322,
-  [SMALL_STATE(141)] = 7356,
-  [SMALL_STATE(142)] = 7390,
-  [SMALL_STATE(143)] = 7427,
-  [SMALL_STATE(144)] = 7488,
-  [SMALL_STATE(145)] = 7539,
-  [SMALL_STATE(146)] = 7576,
-  [SMALL_STATE(147)] = 7635,
-  [SMALL_STATE(148)] = 7696,
-  [SMALL_STATE(149)] = 7739,
-  [SMALL_STATE(150)] = 7776,
-  [SMALL_STATE(151)] = 7828,
-  [SMALL_STATE(152)] = 7886,
-  [SMALL_STATE(153)] = 7944,
-  [SMALL_STATE(154)] = 8002,
-  [SMALL_STATE(155)] = 8036,
-  [SMALL_STATE(156)] = 8094,
-  [SMALL_STATE(157)] = 8152,
-  [SMALL_STATE(158)] = 8210,
-  [SMALL_STATE(159)] = 8268,
-  [SMALL_STATE(160)] = 8326,
-  [SMALL_STATE(161)] = 8378,
-  [SMALL_STATE(162)] = 8412,
-  [SMALL_STATE(163)] = 8447,
-  [SMALL_STATE(164)] = 8480,
-  [SMALL_STATE(165)] = 8535,
-  [SMALL_STATE(166)] = 8570,
-  [SMALL_STATE(167)] = 8605,
-  [SMALL_STATE(168)] = 8640,
-  [SMALL_STATE(169)] = 8677,
-  [SMALL_STATE(170)] = 8712,
-  [SMALL_STATE(171)] = 8745,
-  [SMALL_STATE(172)] = 8778,
-  [SMALL_STATE(173)] = 8811,
-  [SMALL_STATE(174)] = 8844,
-  [SMALL_STATE(175)] = 8879,
-  [SMALL_STATE(176)] = 8912,
-  [SMALL_STATE(177)] = 8967,
-  [SMALL_STATE(178)] = 9000,
-  [SMALL_STATE(179)] = 9052,
-  [SMALL_STATE(180)] = 9084,
-  [SMALL_STATE(181)] = 9136,
-  [SMALL_STATE(182)] = 9188,
-  [SMALL_STATE(183)] = 9240,
-  [SMALL_STATE(184)] = 9292,
-  [SMALL_STATE(185)] = 9344,
-  [SMALL_STATE(186)] = 9396,
-  [SMALL_STATE(187)] = 9448,
-  [SMALL_STATE(188)] = 9484,
-  [SMALL_STATE(189)] = 9520,
-  [SMALL_STATE(190)] = 9572,
-  [SMALL_STATE(191)] = 9624,
-  [SMALL_STATE(192)] = 9656,
-  [SMALL_STATE(193)] = 9700,
-  [SMALL_STATE(194)] = 9732,
-  [SMALL_STATE(195)] = 9778,
-  [SMALL_STATE(196)] = 9830,
-  [SMALL_STATE(197)] = 9862,
-  [SMALL_STATE(198)] = 9914,
-  [SMALL_STATE(199)] = 9966,
-  [SMALL_STATE(200)] = 10018,
-  [SMALL_STATE(201)] = 10070,
-  [SMALL_STATE(202)] = 10122,
-  [SMALL_STATE(203)] = 10174,
-  [SMALL_STATE(204)] = 10220,
-  [SMALL_STATE(205)] = 10272,
-  [SMALL_STATE(206)] = 10324,
-  [SMALL_STATE(207)] = 10376,
-  [SMALL_STATE(208)] = 10428,
-  [SMALL_STATE(209)] = 10480,
-  [SMALL_STATE(210)] = 10532,
-  [SMALL_STATE(211)] = 10563,
-  [SMALL_STATE(212)] = 10592,
-  [SMALL_STATE(213)] = 10621,
-  [SMALL_STATE(214)] = 10650,
-  [SMALL_STATE(215)] = 10681,
-  [SMALL_STATE(216)] = 10714,
-  [SMALL_STATE(217)] = 10747,
-  [SMALL_STATE(218)] = 10782,
-  [SMALL_STATE(219)] = 10817,
-  [SMALL_STATE(220)] = 10846,
-  [SMALL_STATE(221)] = 10877,
-  [SMALL_STATE(222)] = 10906,
-  [SMALL_STATE(223)] = 10935,
-  [SMALL_STATE(224)] = 10966,
-  [SMALL_STATE(225)] = 10997,
-  [SMALL_STATE(226)] = 11026,
-  [SMALL_STATE(227)] = 11055,
-  [SMALL_STATE(228)] = 11084,
-  [SMALL_STATE(229)] = 11113,
-  [SMALL_STATE(230)] = 11144,
-  [SMALL_STATE(231)] = 11173,
-  [SMALL_STATE(232)] = 11204,
-  [SMALL_STATE(233)] = 11233,
-  [SMALL_STATE(234)] = 11262,
-  [SMALL_STATE(235)] = 11297,
-  [SMALL_STATE(236)] = 11328,
-  [SMALL_STATE(237)] = 11359,
-  [SMALL_STATE(238)] = 11388,
-  [SMALL_STATE(239)] = 11417,
-  [SMALL_STATE(240)] = 11446,
-  [SMALL_STATE(241)] = 11475,
-  [SMALL_STATE(242)] = 11504,
-  [SMALL_STATE(243)] = 11533,
-  [SMALL_STATE(244)] = 11562,
-  [SMALL_STATE(245)] = 11591,
-  [SMALL_STATE(246)] = 11620,
-  [SMALL_STATE(247)] = 11649,
-  [SMALL_STATE(248)] = 11678,
-  [SMALL_STATE(249)] = 11707,
-  [SMALL_STATE(250)] = 11736,
-  [SMALL_STATE(251)] = 11765,
-  [SMALL_STATE(252)] = 11794,
-  [SMALL_STATE(253)] = 11823,
-  [SMALL_STATE(254)] = 11852,
-  [SMALL_STATE(255)] = 11881,
-  [SMALL_STATE(256)] = 11913,
-  [SMALL_STATE(257)] = 11943,
-  [SMALL_STATE(258)] = 11983,
-  [SMALL_STATE(259)] = 12013,
-  [SMALL_STATE(260)] = 12043,
-  [SMALL_STATE(261)] = 12073,
-  [SMALL_STATE(262)] = 12103,
-  [SMALL_STATE(263)] = 12133,
-  [SMALL_STATE(264)] = 12163,
-  [SMALL_STATE(265)] = 12193,
-  [SMALL_STATE(266)] = 12223,
-  [SMALL_STATE(267)] = 12255,
-  [SMALL_STATE(268)] = 12295,
-  [SMALL_STATE(269)] = 12327,
-  [SMALL_STATE(270)] = 12357,
-  [SMALL_STATE(271)] = 12397,
-  [SMALL_STATE(272)] = 12437,
-  [SMALL_STATE(273)] = 12477,
-  [SMALL_STATE(274)] = 12507,
-  [SMALL_STATE(275)] = 12537,
-  [SMALL_STATE(276)] = 12567,
-  [SMALL_STATE(277)] = 12597,
-  [SMALL_STATE(278)] = 12637,
-  [SMALL_STATE(279)] = 12667,
-  [SMALL_STATE(280)] = 12707,
-  [SMALL_STATE(281)] = 12737,
-  [SMALL_STATE(282)] = 12777,
-  [SMALL_STATE(283)] = 12814,
-  [SMALL_STATE(284)] = 12843,
-  [SMALL_STATE(285)] = 12872,
-  [SMALL_STATE(286)] = 12901,
-  [SMALL_STATE(287)] = 12938,
-  [SMALL_STATE(288)] = 12967,
-  [SMALL_STATE(289)] = 12996,
-  [SMALL_STATE(290)] = 13029,
-  [SMALL_STATE(291)] = 13058,
-  [SMALL_STATE(292)] = 13091,
-  [SMALL_STATE(293)] = 13120,
-  [SMALL_STATE(294)] = 13157,
-  [SMALL_STATE(295)] = 13194,
-  [SMALL_STATE(296)] = 13227,
-  [SMALL_STATE(297)] = 13264,
-  [SMALL_STATE(298)] = 13293,
-  [SMALL_STATE(299)] = 13330,
-  [SMALL_STATE(300)] = 13367,
-  [SMALL_STATE(301)] = 13400,
-  [SMALL_STATE(302)] = 13429,
-  [SMALL_STATE(303)] = 13458,
-  [SMALL_STATE(304)] = 13487,
-  [SMALL_STATE(305)] = 13516,
-  [SMALL_STATE(306)] = 13553,
-  [SMALL_STATE(307)] = 13582,
-  [SMALL_STATE(308)] = 13615,
-  [SMALL_STATE(309)] = 13644,
-  [SMALL_STATE(310)] = 13673,
-  [SMALL_STATE(311)] = 13706,
-  [SMALL_STATE(312)] = 13735,
-  [SMALL_STATE(313)] = 13772,
-  [SMALL_STATE(314)] = 13798,
-  [SMALL_STATE(315)] = 13828,
-  [SMALL_STATE(316)] = 13858,
-  [SMALL_STATE(317)] = 13886,
-  [SMALL_STATE(318)] = 13912,
-  [SMALL_STATE(319)] = 13940,
-  [SMALL_STATE(320)] = 13966,
-  [SMALL_STATE(321)] = 13992,
-  [SMALL_STATE(322)] = 14018,
-  [SMALL_STATE(323)] = 14044,
-  [SMALL_STATE(324)] = 14070,
-  [SMALL_STATE(325)] = 14096,
-  [SMALL_STATE(326)] = 14122,
-  [SMALL_STATE(327)] = 14148,
-  [SMALL_STATE(328)] = 14174,
-  [SMALL_STATE(329)] = 14200,
-  [SMALL_STATE(330)] = 14226,
-  [SMALL_STATE(331)] = 14252,
-  [SMALL_STATE(332)] = 14282,
-  [SMALL_STATE(333)] = 14312,
-  [SMALL_STATE(334)] = 14342,
-  [SMALL_STATE(335)] = 14372,
-  [SMALL_STATE(336)] = 14400,
-  [SMALL_STATE(337)] = 14432,
-  [SMALL_STATE(338)] = 14464,
-  [SMALL_STATE(339)] = 14494,
-  [SMALL_STATE(340)] = 14524,
-  [SMALL_STATE(341)] = 14553,
-  [SMALL_STATE(342)] = 14582,
-  [SMALL_STATE(343)] = 14609,
-  [SMALL_STATE(344)] = 14638,
-  [SMALL_STATE(345)] = 14665,
-  [SMALL_STATE(346)] = 14692,
-  [SMALL_STATE(347)] = 14719,
-  [SMALL_STATE(348)] = 14743,
-  [SMALL_STATE(349)] = 14767,
-  [SMALL_STATE(350)] = 14793,
-  [SMALL_STATE(351)] = 14819,
-  [SMALL_STATE(352)] = 14845,
-  [SMALL_STATE(353)] = 14871,
-  [SMALL_STATE(354)] = 14897,
-  [SMALL_STATE(355)] = 14923,
-  [SMALL_STATE(356)] = 14949,
-  [SMALL_STATE(357)] = 14975,
-  [SMALL_STATE(358)] = 15013,
-  [SMALL_STATE(359)] = 15038,
-  [SMALL_STATE(360)] = 15065,
-  [SMALL_STATE(361)] = 15090,
-  [SMALL_STATE(362)] = 15117,
-  [SMALL_STATE(363)] = 15139,
-  [SMALL_STATE(364)] = 15183,
-  [SMALL_STATE(365)] = 15227,
-  [SMALL_STATE(366)] = 15271,
-  [SMALL_STATE(367)] = 15295,
-  [SMALL_STATE(368)] = 15339,
-  [SMALL_STATE(369)] = 15383,
-  [SMALL_STATE(370)] = 15423,
-  [SMALL_STATE(371)] = 15467,
-  [SMALL_STATE(372)] = 15511,
-  [SMALL_STATE(373)] = 15533,
-  [SMALL_STATE(374)] = 15577,
-  [SMALL_STATE(375)] = 15621,
-  [SMALL_STATE(376)] = 15665,
-  [SMALL_STATE(377)] = 15687,
-  [SMALL_STATE(378)] = 15731,
-  [SMALL_STATE(379)] = 15775,
-  [SMALL_STATE(380)] = 15808,
-  [SMALL_STATE(381)] = 15847,
-  [SMALL_STATE(382)] = 15878,
-  [SMALL_STATE(383)] = 15909,
-  [SMALL_STATE(384)] = 15942,
-  [SMALL_STATE(385)] = 15975,
-  [SMALL_STATE(386)] = 16008,
-  [SMALL_STATE(387)] = 16037,
-  [SMALL_STATE(388)] = 16070,
-  [SMALL_STATE(389)] = 16108,
-  [SMALL_STATE(390)] = 16130,
-  [SMALL_STATE(391)] = 16158,
-  [SMALL_STATE(392)] = 16196,
-  [SMALL_STATE(393)] = 16218,
-  [SMALL_STATE(394)] = 16240,
-  [SMALL_STATE(395)] = 16278,
-  [SMALL_STATE(396)] = 16313,
-  [SMALL_STATE(397)] = 16332,
-  [SMALL_STATE(398)] = 16355,
-  [SMALL_STATE(399)] = 16374,
-  [SMALL_STATE(400)] = 16393,
-  [SMALL_STATE(401)] = 16418,
-  [SMALL_STATE(402)] = 16443,
-  [SMALL_STATE(403)] = 16462,
-  [SMALL_STATE(404)] = 16485,
-  [SMALL_STATE(405)] = 16508,
-  [SMALL_STATE(406)] = 16536,
-  [SMALL_STATE(407)] = 16554,
-  [SMALL_STATE(408)] = 16578,
-  [SMALL_STATE(409)] = 16602,
-  [SMALL_STATE(410)] = 16628,
-  [SMALL_STATE(411)] = 16656,
-  [SMALL_STATE(412)] = 16675,
-  [SMALL_STATE(413)] = 16694,
-  [SMALL_STATE(414)] = 16713,
-  [SMALL_STATE(415)] = 16732,
-  [SMALL_STATE(416)] = 16751,
-  [SMALL_STATE(417)] = 16770,
-  [SMALL_STATE(418)] = 16789,
-  [SMALL_STATE(419)] = 16810,
-  [SMALL_STATE(420)] = 16829,
-  [SMALL_STATE(421)] = 16848,
-  [SMALL_STATE(422)] = 16872,
-  [SMALL_STATE(423)] = 16894,
-  [SMALL_STATE(424)] = 16918,
-  [SMALL_STATE(425)] = 16938,
-  [SMALL_STATE(426)] = 16962,
-  [SMALL_STATE(427)] = 16986,
-  [SMALL_STATE(428)] = 17006,
-  [SMALL_STATE(429)] = 17028,
-  [SMALL_STATE(430)] = 17048,
-  [SMALL_STATE(431)] = 17071,
-  [SMALL_STATE(432)] = 17094,
-  [SMALL_STATE(433)] = 17113,
-  [SMALL_STATE(434)] = 17126,
-  [SMALL_STATE(435)] = 17141,
-  [SMALL_STATE(436)] = 17156,
-  [SMALL_STATE(437)] = 17175,
-  [SMALL_STATE(438)] = 17190,
-  [SMALL_STATE(439)] = 17203,
-  [SMALL_STATE(440)] = 17226,
-  [SMALL_STATE(441)] = 17239,
-  [SMALL_STATE(442)] = 17252,
-  [SMALL_STATE(443)] = 17275,
-  [SMALL_STATE(444)] = 17290,
-  [SMALL_STATE(445)] = 17313,
-  [SMALL_STATE(446)] = 17336,
-  [SMALL_STATE(447)] = 17357,
-  [SMALL_STATE(448)] = 17372,
-  [SMALL_STATE(449)] = 17393,
-  [SMALL_STATE(450)] = 17408,
-  [SMALL_STATE(451)] = 17421,
-  [SMALL_STATE(452)] = 17438,
-  [SMALL_STATE(453)] = 17451,
-  [SMALL_STATE(454)] = 17464,
-  [SMALL_STATE(455)] = 17482,
-  [SMALL_STATE(456)] = 17500,
-  [SMALL_STATE(457)] = 17518,
-  [SMALL_STATE(458)] = 17536,
-  [SMALL_STATE(459)] = 17554,
-  [SMALL_STATE(460)] = 17574,
-  [SMALL_STATE(461)] = 17592,
-  [SMALL_STATE(462)] = 17606,
-  [SMALL_STATE(463)] = 17622,
-  [SMALL_STATE(464)] = 17640,
-  [SMALL_STATE(465)] = 17658,
-  [SMALL_STATE(466)] = 17676,
-  [SMALL_STATE(467)] = 17696,
-  [SMALL_STATE(468)] = 17712,
-  [SMALL_STATE(469)] = 17730,
-  [SMALL_STATE(470)] = 17748,
-  [SMALL_STATE(471)] = 17762,
-  [SMALL_STATE(472)] = 17780,
-  [SMALL_STATE(473)] = 17798,
-  [SMALL_STATE(474)] = 17816,
-  [SMALL_STATE(475)] = 17836,
-  [SMALL_STATE(476)] = 17851,
-  [SMALL_STATE(477)] = 17866,
-  [SMALL_STATE(478)] = 17883,
-  [SMALL_STATE(479)] = 17898,
-  [SMALL_STATE(480)] = 17915,
-  [SMALL_STATE(481)] = 17930,
-  [SMALL_STATE(482)] = 17943,
-  [SMALL_STATE(483)] = 17958,
-  [SMALL_STATE(484)] = 17975,
-  [SMALL_STATE(485)] = 17990,
-  [SMALL_STATE(486)] = 18005,
-  [SMALL_STATE(487)] = 18020,
-  [SMALL_STATE(488)] = 18035,
-  [SMALL_STATE(489)] = 18052,
-  [SMALL_STATE(490)] = 18067,
-  [SMALL_STATE(491)] = 18082,
-  [SMALL_STATE(492)] = 18097,
-  [SMALL_STATE(493)] = 18112,
-  [SMALL_STATE(494)] = 18129,
-  [SMALL_STATE(495)] = 18146,
-  [SMALL_STATE(496)] = 18163,
-  [SMALL_STATE(497)] = 18176,
-  [SMALL_STATE(498)] = 18191,
-  [SMALL_STATE(499)] = 18206,
-  [SMALL_STATE(500)] = 18221,
-  [SMALL_STATE(501)] = 18236,
-  [SMALL_STATE(502)] = 18251,
-  [SMALL_STATE(503)] = 18266,
-  [SMALL_STATE(504)] = 18281,
-  [SMALL_STATE(505)] = 18296,
-  [SMALL_STATE(506)] = 18311,
-  [SMALL_STATE(507)] = 18326,
-  [SMALL_STATE(508)] = 18341,
-  [SMALL_STATE(509)] = 18356,
-  [SMALL_STATE(510)] = 18373,
-  [SMALL_STATE(511)] = 18388,
-  [SMALL_STATE(512)] = 18403,
-  [SMALL_STATE(513)] = 18418,
-  [SMALL_STATE(514)] = 18433,
-  [SMALL_STATE(515)] = 18448,
-  [SMALL_STATE(516)] = 18463,
-  [SMALL_STATE(517)] = 18478,
-  [SMALL_STATE(518)] = 18493,
-  [SMALL_STATE(519)] = 18508,
-  [SMALL_STATE(520)] = 18523,
-  [SMALL_STATE(521)] = 18538,
-  [SMALL_STATE(522)] = 18553,
-  [SMALL_STATE(523)] = 18568,
-  [SMALL_STATE(524)] = 18583,
-  [SMALL_STATE(525)] = 18598,
-  [SMALL_STATE(526)] = 18615,
-  [SMALL_STATE(527)] = 18630,
-  [SMALL_STATE(528)] = 18647,
-  [SMALL_STATE(529)] = 18662,
-  [SMALL_STATE(530)] = 18679,
-  [SMALL_STATE(531)] = 18694,
-  [SMALL_STATE(532)] = 18709,
-  [SMALL_STATE(533)] = 18726,
-  [SMALL_STATE(534)] = 18741,
-  [SMALL_STATE(535)] = 18755,
-  [SMALL_STATE(536)] = 18769,
-  [SMALL_STATE(537)] = 18783,
-  [SMALL_STATE(538)] = 18797,
-  [SMALL_STATE(539)] = 18811,
-  [SMALL_STATE(540)] = 18825,
-  [SMALL_STATE(541)] = 18839,
-  [SMALL_STATE(542)] = 18853,
-  [SMALL_STATE(543)] = 18867,
-  [SMALL_STATE(544)] = 18881,
-  [SMALL_STATE(545)] = 18895,
-  [SMALL_STATE(546)] = 18909,
-  [SMALL_STATE(547)] = 18923,
-  [SMALL_STATE(548)] = 18937,
-  [SMALL_STATE(549)] = 18949,
-  [SMALL_STATE(550)] = 18963,
-  [SMALL_STATE(551)] = 18977,
-  [SMALL_STATE(552)] = 18991,
-  [SMALL_STATE(553)] = 19005,
-  [SMALL_STATE(554)] = 19019,
-  [SMALL_STATE(555)] = 19029,
-  [SMALL_STATE(556)] = 19041,
-  [SMALL_STATE(557)] = 19055,
-  [SMALL_STATE(558)] = 19067,
-  [SMALL_STATE(559)] = 19081,
-  [SMALL_STATE(560)] = 19095,
-  [SMALL_STATE(561)] = 19109,
-  [SMALL_STATE(562)] = 19121,
-  [SMALL_STATE(563)] = 19135,
-  [SMALL_STATE(564)] = 19149,
-  [SMALL_STATE(565)] = 19163,
-  [SMALL_STATE(566)] = 19175,
-  [SMALL_STATE(567)] = 19189,
-  [SMALL_STATE(568)] = 19203,
-  [SMALL_STATE(569)] = 19217,
-  [SMALL_STATE(570)] = 19231,
-  [SMALL_STATE(571)] = 19245,
-  [SMALL_STATE(572)] = 19257,
-  [SMALL_STATE(573)] = 19271,
-  [SMALL_STATE(574)] = 19285,
-  [SMALL_STATE(575)] = 19299,
-  [SMALL_STATE(576)] = 19311,
-  [SMALL_STATE(577)] = 19325,
-  [SMALL_STATE(578)] = 19339,
-  [SMALL_STATE(579)] = 19353,
-  [SMALL_STATE(580)] = 19367,
-  [SMALL_STATE(581)] = 19376,
-  [SMALL_STATE(582)] = 19387,
-  [SMALL_STATE(583)] = 19398,
-  [SMALL_STATE(584)] = 19407,
-  [SMALL_STATE(585)] = 19418,
-  [SMALL_STATE(586)] = 19429,
-  [SMALL_STATE(587)] = 19438,
-  [SMALL_STATE(588)] = 19449,
-  [SMALL_STATE(589)] = 19460,
-  [SMALL_STATE(590)] = 19471,
-  [SMALL_STATE(591)] = 19482,
-  [SMALL_STATE(592)] = 19493,
-  [SMALL_STATE(593)] = 19504,
-  [SMALL_STATE(594)] = 19515,
-  [SMALL_STATE(595)] = 19526,
-  [SMALL_STATE(596)] = 19537,
-  [SMALL_STATE(597)] = 19548,
-  [SMALL_STATE(598)] = 19559,
-  [SMALL_STATE(599)] = 19570,
-  [SMALL_STATE(600)] = 19581,
-  [SMALL_STATE(601)] = 19592,
-  [SMALL_STATE(602)] = 19603,
-  [SMALL_STATE(603)] = 19614,
-  [SMALL_STATE(604)] = 19623,
-  [SMALL_STATE(605)] = 19634,
-  [SMALL_STATE(606)] = 19645,
-  [SMALL_STATE(607)] = 19656,
-  [SMALL_STATE(608)] = 19664,
-  [SMALL_STATE(609)] = 19672,
-  [SMALL_STATE(610)] = 19680,
-  [SMALL_STATE(611)] = 19688,
-  [SMALL_STATE(612)] = 19696,
-  [SMALL_STATE(613)] = 19704,
-  [SMALL_STATE(614)] = 19712,
-  [SMALL_STATE(615)] = 19720,
-  [SMALL_STATE(616)] = 19728,
-  [SMALL_STATE(617)] = 19736,
-  [SMALL_STATE(618)] = 19744,
-  [SMALL_STATE(619)] = 19752,
-  [SMALL_STATE(620)] = 19760,
-  [SMALL_STATE(621)] = 19768,
-  [SMALL_STATE(622)] = 19776,
-  [SMALL_STATE(623)] = 19784,
-  [SMALL_STATE(624)] = 19792,
-  [SMALL_STATE(625)] = 19800,
-  [SMALL_STATE(626)] = 19808,
-  [SMALL_STATE(627)] = 19816,
-  [SMALL_STATE(628)] = 19824,
-  [SMALL_STATE(629)] = 19832,
-  [SMALL_STATE(630)] = 19840,
-  [SMALL_STATE(631)] = 19848,
-  [SMALL_STATE(632)] = 19856,
-  [SMALL_STATE(633)] = 19864,
-  [SMALL_STATE(634)] = 19872,
-  [SMALL_STATE(635)] = 19880,
-  [SMALL_STATE(636)] = 19888,
-  [SMALL_STATE(637)] = 19896,
-  [SMALL_STATE(638)] = 19904,
-  [SMALL_STATE(639)] = 19912,
-  [SMALL_STATE(640)] = 19920,
-  [SMALL_STATE(641)] = 19928,
-  [SMALL_STATE(642)] = 19936,
-  [SMALL_STATE(643)] = 19944,
-  [SMALL_STATE(644)] = 19952,
-  [SMALL_STATE(645)] = 19960,
-  [SMALL_STATE(646)] = 19968,
-  [SMALL_STATE(647)] = 19976,
-  [SMALL_STATE(648)] = 19984,
-  [SMALL_STATE(649)] = 19992,
-  [SMALL_STATE(650)] = 20000,
+  [SMALL_STATE(15)] = 1424,
+  [SMALL_STATE(16)] = 1516,
+  [SMALL_STATE(17)] = 1608,
+  [SMALL_STATE(18)] = 1675,
+  [SMALL_STATE(19)] = 1747,
+  [SMALL_STATE(20)] = 1812,
+  [SMALL_STATE(21)] = 1873,
+  [SMALL_STATE(22)] = 1942,
+  [SMALL_STATE(23)] = 2011,
+  [SMALL_STATE(24)] = 2068,
+  [SMALL_STATE(25)] = 2125,
+  [SMALL_STATE(26)] = 2187,
+  [SMALL_STATE(27)] = 2249,
+  [SMALL_STATE(28)] = 2311,
+  [SMALL_STATE(29)] = 2373,
+  [SMALL_STATE(30)] = 2419,
+  [SMALL_STATE(31)] = 2483,
+  [SMALL_STATE(32)] = 2545,
+  [SMALL_STATE(33)] = 2607,
+  [SMALL_STATE(34)] = 2671,
+  [SMALL_STATE(35)] = 2733,
+  [SMALL_STATE(36)] = 2795,
+  [SMALL_STATE(37)] = 2857,
+  [SMALL_STATE(38)] = 2919,
+  [SMALL_STATE(39)] = 2981,
+  [SMALL_STATE(40)] = 3043,
+  [SMALL_STATE(41)] = 3105,
+  [SMALL_STATE(42)] = 3167,
+  [SMALL_STATE(43)] = 3227,
+  [SMALL_STATE(44)] = 3285,
+  [SMALL_STATE(45)] = 3347,
+  [SMALL_STATE(46)] = 3409,
+  [SMALL_STATE(47)] = 3469,
+  [SMALL_STATE(48)] = 3531,
+  [SMALL_STATE(49)] = 3589,
+  [SMALL_STATE(50)] = 3651,
+  [SMALL_STATE(51)] = 3713,
+  [SMALL_STATE(52)] = 3775,
+  [SMALL_STATE(53)] = 3837,
+  [SMALL_STATE(54)] = 3899,
+  [SMALL_STATE(55)] = 3961,
+  [SMALL_STATE(56)] = 4026,
+  [SMALL_STATE(57)] = 4091,
+  [SMALL_STATE(58)] = 4156,
+  [SMALL_STATE(59)] = 4221,
+  [SMALL_STATE(60)] = 4286,
+  [SMALL_STATE(61)] = 4351,
+  [SMALL_STATE(62)] = 4416,
+  [SMALL_STATE(63)] = 4481,
+  [SMALL_STATE(64)] = 4546,
+  [SMALL_STATE(65)] = 4580,
+  [SMALL_STATE(66)] = 4614,
+  [SMALL_STATE(67)] = 4648,
+  [SMALL_STATE(68)] = 4682,
+  [SMALL_STATE(69)] = 4716,
+  [SMALL_STATE(70)] = 4780,
+  [SMALL_STATE(71)] = 4814,
+  [SMALL_STATE(72)] = 4848,
+  [SMALL_STATE(73)] = 4882,
+  [SMALL_STATE(74)] = 4916,
+  [SMALL_STATE(75)] = 4976,
+  [SMALL_STATE(76)] = 5010,
+  [SMALL_STATE(77)] = 5044,
+  [SMALL_STATE(78)] = 5078,
+  [SMALL_STATE(79)] = 5112,
+  [SMALL_STATE(80)] = 5146,
+  [SMALL_STATE(81)] = 5180,
+  [SMALL_STATE(82)] = 5214,
+  [SMALL_STATE(83)] = 5248,
+  [SMALL_STATE(84)] = 5282,
+  [SMALL_STATE(85)] = 5344,
+  [SMALL_STATE(86)] = 5404,
+  [SMALL_STATE(87)] = 5438,
+  [SMALL_STATE(88)] = 5502,
+  [SMALL_STATE(89)] = 5536,
+  [SMALL_STATE(90)] = 5570,
+  [SMALL_STATE(91)] = 5604,
+  [SMALL_STATE(92)] = 5638,
+  [SMALL_STATE(93)] = 5672,
+  [SMALL_STATE(94)] = 5706,
+  [SMALL_STATE(95)] = 5740,
+  [SMALL_STATE(96)] = 5774,
+  [SMALL_STATE(97)] = 5808,
+  [SMALL_STATE(98)] = 5842,
+  [SMALL_STATE(99)] = 5876,
+  [SMALL_STATE(100)] = 5910,
+  [SMALL_STATE(101)] = 5944,
+  [SMALL_STATE(102)] = 5978,
+  [SMALL_STATE(103)] = 6012,
+  [SMALL_STATE(104)] = 6046,
+  [SMALL_STATE(105)] = 6080,
+  [SMALL_STATE(106)] = 6114,
+  [SMALL_STATE(107)] = 6148,
+  [SMALL_STATE(108)] = 6182,
+  [SMALL_STATE(109)] = 6216,
+  [SMALL_STATE(110)] = 6250,
+  [SMALL_STATE(111)] = 6284,
+  [SMALL_STATE(112)] = 6318,
+  [SMALL_STATE(113)] = 6352,
+  [SMALL_STATE(114)] = 6386,
+  [SMALL_STATE(115)] = 6420,
+  [SMALL_STATE(116)] = 6454,
+  [SMALL_STATE(117)] = 6488,
+  [SMALL_STATE(118)] = 6522,
+  [SMALL_STATE(119)] = 6556,
+  [SMALL_STATE(120)] = 6590,
+  [SMALL_STATE(121)] = 6624,
+  [SMALL_STATE(122)] = 6658,
+  [SMALL_STATE(123)] = 6692,
+  [SMALL_STATE(124)] = 6726,
+  [SMALL_STATE(125)] = 6760,
+  [SMALL_STATE(126)] = 6794,
+  [SMALL_STATE(127)] = 6828,
+  [SMALL_STATE(128)] = 6862,
+  [SMALL_STATE(129)] = 6896,
+  [SMALL_STATE(130)] = 6932,
+  [SMALL_STATE(131)] = 6968,
+  [SMALL_STATE(132)] = 7002,
+  [SMALL_STATE(133)] = 7036,
+  [SMALL_STATE(134)] = 7070,
+  [SMALL_STATE(135)] = 7122,
+  [SMALL_STATE(136)] = 7156,
+  [SMALL_STATE(137)] = 7190,
+  [SMALL_STATE(138)] = 7230,
+  [SMALL_STATE(139)] = 7294,
+  [SMALL_STATE(140)] = 7328,
+  [SMALL_STATE(141)] = 7362,
+  [SMALL_STATE(142)] = 7396,
+  [SMALL_STATE(143)] = 7433,
+  [SMALL_STATE(144)] = 7494,
+  [SMALL_STATE(145)] = 7545,
+  [SMALL_STATE(146)] = 7582,
+  [SMALL_STATE(147)] = 7641,
+  [SMALL_STATE(148)] = 7702,
+  [SMALL_STATE(149)] = 7745,
+  [SMALL_STATE(150)] = 7782,
+  [SMALL_STATE(151)] = 7834,
+  [SMALL_STATE(152)] = 7892,
+  [SMALL_STATE(153)] = 7950,
+  [SMALL_STATE(154)] = 8008,
+  [SMALL_STATE(155)] = 8042,
+  [SMALL_STATE(156)] = 8100,
+  [SMALL_STATE(157)] = 8158,
+  [SMALL_STATE(158)] = 8216,
+  [SMALL_STATE(159)] = 8274,
+  [SMALL_STATE(160)] = 8332,
+  [SMALL_STATE(161)] = 8384,
+  [SMALL_STATE(162)] = 8418,
+  [SMALL_STATE(163)] = 8453,
+  [SMALL_STATE(164)] = 8486,
+  [SMALL_STATE(165)] = 8541,
+  [SMALL_STATE(166)] = 8576,
+  [SMALL_STATE(167)] = 8611,
+  [SMALL_STATE(168)] = 8646,
+  [SMALL_STATE(169)] = 8683,
+  [SMALL_STATE(170)] = 8718,
+  [SMALL_STATE(171)] = 8751,
+  [SMALL_STATE(172)] = 8784,
+  [SMALL_STATE(173)] = 8817,
+  [SMALL_STATE(174)] = 8850,
+  [SMALL_STATE(175)] = 8885,
+  [SMALL_STATE(176)] = 8918,
+  [SMALL_STATE(177)] = 8973,
+  [SMALL_STATE(178)] = 9006,
+  [SMALL_STATE(179)] = 9058,
+  [SMALL_STATE(180)] = 9090,
+  [SMALL_STATE(181)] = 9142,
+  [SMALL_STATE(182)] = 9194,
+  [SMALL_STATE(183)] = 9246,
+  [SMALL_STATE(184)] = 9298,
+  [SMALL_STATE(185)] = 9350,
+  [SMALL_STATE(186)] = 9402,
+  [SMALL_STATE(187)] = 9454,
+  [SMALL_STATE(188)] = 9490,
+  [SMALL_STATE(189)] = 9526,
+  [SMALL_STATE(190)] = 9578,
+  [SMALL_STATE(191)] = 9630,
+  [SMALL_STATE(192)] = 9662,
+  [SMALL_STATE(193)] = 9706,
+  [SMALL_STATE(194)] = 9738,
+  [SMALL_STATE(195)] = 9784,
+  [SMALL_STATE(196)] = 9836,
+  [SMALL_STATE(197)] = 9868,
+  [SMALL_STATE(198)] = 9920,
+  [SMALL_STATE(199)] = 9972,
+  [SMALL_STATE(200)] = 10024,
+  [SMALL_STATE(201)] = 10076,
+  [SMALL_STATE(202)] = 10128,
+  [SMALL_STATE(203)] = 10180,
+  [SMALL_STATE(204)] = 10226,
+  [SMALL_STATE(205)] = 10278,
+  [SMALL_STATE(206)] = 10330,
+  [SMALL_STATE(207)] = 10382,
+  [SMALL_STATE(208)] = 10434,
+  [SMALL_STATE(209)] = 10486,
+  [SMALL_STATE(210)] = 10538,
+  [SMALL_STATE(211)] = 10569,
+  [SMALL_STATE(212)] = 10598,
+  [SMALL_STATE(213)] = 10627,
+  [SMALL_STATE(214)] = 10656,
+  [SMALL_STATE(215)] = 10687,
+  [SMALL_STATE(216)] = 10720,
+  [SMALL_STATE(217)] = 10753,
+  [SMALL_STATE(218)] = 10788,
+  [SMALL_STATE(219)] = 10823,
+  [SMALL_STATE(220)] = 10852,
+  [SMALL_STATE(221)] = 10883,
+  [SMALL_STATE(222)] = 10912,
+  [SMALL_STATE(223)] = 10941,
+  [SMALL_STATE(224)] = 10972,
+  [SMALL_STATE(225)] = 11003,
+  [SMALL_STATE(226)] = 11032,
+  [SMALL_STATE(227)] = 11061,
+  [SMALL_STATE(228)] = 11090,
+  [SMALL_STATE(229)] = 11119,
+  [SMALL_STATE(230)] = 11150,
+  [SMALL_STATE(231)] = 11179,
+  [SMALL_STATE(232)] = 11210,
+  [SMALL_STATE(233)] = 11239,
+  [SMALL_STATE(234)] = 11268,
+  [SMALL_STATE(235)] = 11303,
+  [SMALL_STATE(236)] = 11334,
+  [SMALL_STATE(237)] = 11365,
+  [SMALL_STATE(238)] = 11394,
+  [SMALL_STATE(239)] = 11423,
+  [SMALL_STATE(240)] = 11452,
+  [SMALL_STATE(241)] = 11481,
+  [SMALL_STATE(242)] = 11510,
+  [SMALL_STATE(243)] = 11539,
+  [SMALL_STATE(244)] = 11568,
+  [SMALL_STATE(245)] = 11597,
+  [SMALL_STATE(246)] = 11626,
+  [SMALL_STATE(247)] = 11655,
+  [SMALL_STATE(248)] = 11684,
+  [SMALL_STATE(249)] = 11713,
+  [SMALL_STATE(250)] = 11742,
+  [SMALL_STATE(251)] = 11771,
+  [SMALL_STATE(252)] = 11800,
+  [SMALL_STATE(253)] = 11829,
+  [SMALL_STATE(254)] = 11858,
+  [SMALL_STATE(255)] = 11887,
+  [SMALL_STATE(256)] = 11919,
+  [SMALL_STATE(257)] = 11949,
+  [SMALL_STATE(258)] = 11989,
+  [SMALL_STATE(259)] = 12019,
+  [SMALL_STATE(260)] = 12049,
+  [SMALL_STATE(261)] = 12079,
+  [SMALL_STATE(262)] = 12109,
+  [SMALL_STATE(263)] = 12139,
+  [SMALL_STATE(264)] = 12169,
+  [SMALL_STATE(265)] = 12199,
+  [SMALL_STATE(266)] = 12229,
+  [SMALL_STATE(267)] = 12261,
+  [SMALL_STATE(268)] = 12301,
+  [SMALL_STATE(269)] = 12333,
+  [SMALL_STATE(270)] = 12363,
+  [SMALL_STATE(271)] = 12403,
+  [SMALL_STATE(272)] = 12443,
+  [SMALL_STATE(273)] = 12483,
+  [SMALL_STATE(274)] = 12513,
+  [SMALL_STATE(275)] = 12543,
+  [SMALL_STATE(276)] = 12573,
+  [SMALL_STATE(277)] = 12603,
+  [SMALL_STATE(278)] = 12643,
+  [SMALL_STATE(279)] = 12673,
+  [SMALL_STATE(280)] = 12713,
+  [SMALL_STATE(281)] = 12743,
+  [SMALL_STATE(282)] = 12783,
+  [SMALL_STATE(283)] = 12820,
+  [SMALL_STATE(284)] = 12849,
+  [SMALL_STATE(285)] = 12878,
+  [SMALL_STATE(286)] = 12907,
+  [SMALL_STATE(287)] = 12944,
+  [SMALL_STATE(288)] = 12973,
+  [SMALL_STATE(289)] = 13002,
+  [SMALL_STATE(290)] = 13035,
+  [SMALL_STATE(291)] = 13064,
+  [SMALL_STATE(292)] = 13097,
+  [SMALL_STATE(293)] = 13126,
+  [SMALL_STATE(294)] = 13163,
+  [SMALL_STATE(295)] = 13200,
+  [SMALL_STATE(296)] = 13233,
+  [SMALL_STATE(297)] = 13270,
+  [SMALL_STATE(298)] = 13299,
+  [SMALL_STATE(299)] = 13336,
+  [SMALL_STATE(300)] = 13373,
+  [SMALL_STATE(301)] = 13406,
+  [SMALL_STATE(302)] = 13435,
+  [SMALL_STATE(303)] = 13464,
+  [SMALL_STATE(304)] = 13493,
+  [SMALL_STATE(305)] = 13522,
+  [SMALL_STATE(306)] = 13559,
+  [SMALL_STATE(307)] = 13588,
+  [SMALL_STATE(308)] = 13621,
+  [SMALL_STATE(309)] = 13650,
+  [SMALL_STATE(310)] = 13679,
+  [SMALL_STATE(311)] = 13712,
+  [SMALL_STATE(312)] = 13741,
+  [SMALL_STATE(313)] = 13778,
+  [SMALL_STATE(314)] = 13804,
+  [SMALL_STATE(315)] = 13834,
+  [SMALL_STATE(316)] = 13864,
+  [SMALL_STATE(317)] = 13892,
+  [SMALL_STATE(318)] = 13918,
+  [SMALL_STATE(319)] = 13946,
+  [SMALL_STATE(320)] = 13972,
+  [SMALL_STATE(321)] = 13998,
+  [SMALL_STATE(322)] = 14024,
+  [SMALL_STATE(323)] = 14050,
+  [SMALL_STATE(324)] = 14076,
+  [SMALL_STATE(325)] = 14102,
+  [SMALL_STATE(326)] = 14128,
+  [SMALL_STATE(327)] = 14154,
+  [SMALL_STATE(328)] = 14180,
+  [SMALL_STATE(329)] = 14206,
+  [SMALL_STATE(330)] = 14232,
+  [SMALL_STATE(331)] = 14258,
+  [SMALL_STATE(332)] = 14288,
+  [SMALL_STATE(333)] = 14318,
+  [SMALL_STATE(334)] = 14348,
+  [SMALL_STATE(335)] = 14378,
+  [SMALL_STATE(336)] = 14406,
+  [SMALL_STATE(337)] = 14438,
+  [SMALL_STATE(338)] = 14470,
+  [SMALL_STATE(339)] = 14500,
+  [SMALL_STATE(340)] = 14530,
+  [SMALL_STATE(341)] = 14559,
+  [SMALL_STATE(342)] = 14588,
+  [SMALL_STATE(343)] = 14615,
+  [SMALL_STATE(344)] = 14644,
+  [SMALL_STATE(345)] = 14671,
+  [SMALL_STATE(346)] = 14698,
+  [SMALL_STATE(347)] = 14725,
+  [SMALL_STATE(348)] = 14749,
+  [SMALL_STATE(349)] = 14773,
+  [SMALL_STATE(350)] = 14799,
+  [SMALL_STATE(351)] = 14825,
+  [SMALL_STATE(352)] = 14851,
+  [SMALL_STATE(353)] = 14877,
+  [SMALL_STATE(354)] = 14903,
+  [SMALL_STATE(355)] = 14929,
+  [SMALL_STATE(356)] = 14955,
+  [SMALL_STATE(357)] = 14981,
+  [SMALL_STATE(358)] = 15019,
+  [SMALL_STATE(359)] = 15044,
+  [SMALL_STATE(360)] = 15071,
+  [SMALL_STATE(361)] = 15096,
+  [SMALL_STATE(362)] = 15123,
+  [SMALL_STATE(363)] = 15145,
+  [SMALL_STATE(364)] = 15189,
+  [SMALL_STATE(365)] = 15233,
+  [SMALL_STATE(366)] = 15277,
+  [SMALL_STATE(367)] = 15301,
+  [SMALL_STATE(368)] = 15345,
+  [SMALL_STATE(369)] = 15389,
+  [SMALL_STATE(370)] = 15429,
+  [SMALL_STATE(371)] = 15473,
+  [SMALL_STATE(372)] = 15517,
+  [SMALL_STATE(373)] = 15539,
+  [SMALL_STATE(374)] = 15583,
+  [SMALL_STATE(375)] = 15627,
+  [SMALL_STATE(376)] = 15671,
+  [SMALL_STATE(377)] = 15693,
+  [SMALL_STATE(378)] = 15737,
+  [SMALL_STATE(379)] = 15781,
+  [SMALL_STATE(380)] = 15814,
+  [SMALL_STATE(381)] = 15853,
+  [SMALL_STATE(382)] = 15884,
+  [SMALL_STATE(383)] = 15915,
+  [SMALL_STATE(384)] = 15948,
+  [SMALL_STATE(385)] = 15981,
+  [SMALL_STATE(386)] = 16014,
+  [SMALL_STATE(387)] = 16043,
+  [SMALL_STATE(388)] = 16076,
+  [SMALL_STATE(389)] = 16114,
+  [SMALL_STATE(390)] = 16136,
+  [SMALL_STATE(391)] = 16164,
+  [SMALL_STATE(392)] = 16202,
+  [SMALL_STATE(393)] = 16224,
+  [SMALL_STATE(394)] = 16246,
+  [SMALL_STATE(395)] = 16284,
+  [SMALL_STATE(396)] = 16319,
+  [SMALL_STATE(397)] = 16338,
+  [SMALL_STATE(398)] = 16361,
+  [SMALL_STATE(399)] = 16380,
+  [SMALL_STATE(400)] = 16399,
+  [SMALL_STATE(401)] = 16424,
+  [SMALL_STATE(402)] = 16449,
+  [SMALL_STATE(403)] = 16468,
+  [SMALL_STATE(404)] = 16491,
+  [SMALL_STATE(405)] = 16514,
+  [SMALL_STATE(406)] = 16542,
+  [SMALL_STATE(407)] = 16560,
+  [SMALL_STATE(408)] = 16584,
+  [SMALL_STATE(409)] = 16608,
+  [SMALL_STATE(410)] = 16634,
+  [SMALL_STATE(411)] = 16662,
+  [SMALL_STATE(412)] = 16681,
+  [SMALL_STATE(413)] = 16700,
+  [SMALL_STATE(414)] = 16719,
+  [SMALL_STATE(415)] = 16738,
+  [SMALL_STATE(416)] = 16757,
+  [SMALL_STATE(417)] = 16776,
+  [SMALL_STATE(418)] = 16795,
+  [SMALL_STATE(419)] = 16816,
+  [SMALL_STATE(420)] = 16835,
+  [SMALL_STATE(421)] = 16854,
+  [SMALL_STATE(422)] = 16878,
+  [SMALL_STATE(423)] = 16900,
+  [SMALL_STATE(424)] = 16924,
+  [SMALL_STATE(425)] = 16944,
+  [SMALL_STATE(426)] = 16968,
+  [SMALL_STATE(427)] = 16992,
+  [SMALL_STATE(428)] = 17012,
+  [SMALL_STATE(429)] = 17034,
+  [SMALL_STATE(430)] = 17054,
+  [SMALL_STATE(431)] = 17077,
+  [SMALL_STATE(432)] = 17100,
+  [SMALL_STATE(433)] = 17119,
+  [SMALL_STATE(434)] = 17132,
+  [SMALL_STATE(435)] = 17147,
+  [SMALL_STATE(436)] = 17162,
+  [SMALL_STATE(437)] = 17181,
+  [SMALL_STATE(438)] = 17196,
+  [SMALL_STATE(439)] = 17209,
+  [SMALL_STATE(440)] = 17232,
+  [SMALL_STATE(441)] = 17245,
+  [SMALL_STATE(442)] = 17258,
+  [SMALL_STATE(443)] = 17281,
+  [SMALL_STATE(444)] = 17296,
+  [SMALL_STATE(445)] = 17319,
+  [SMALL_STATE(446)] = 17342,
+  [SMALL_STATE(447)] = 17363,
+  [SMALL_STATE(448)] = 17378,
+  [SMALL_STATE(449)] = 17399,
+  [SMALL_STATE(450)] = 17414,
+  [SMALL_STATE(451)] = 17427,
+  [SMALL_STATE(452)] = 17444,
+  [SMALL_STATE(453)] = 17457,
+  [SMALL_STATE(454)] = 17470,
+  [SMALL_STATE(455)] = 17488,
+  [SMALL_STATE(456)] = 17506,
+  [SMALL_STATE(457)] = 17524,
+  [SMALL_STATE(458)] = 17542,
+  [SMALL_STATE(459)] = 17560,
+  [SMALL_STATE(460)] = 17580,
+  [SMALL_STATE(461)] = 17598,
+  [SMALL_STATE(462)] = 17612,
+  [SMALL_STATE(463)] = 17628,
+  [SMALL_STATE(464)] = 17646,
+  [SMALL_STATE(465)] = 17664,
+  [SMALL_STATE(466)] = 17682,
+  [SMALL_STATE(467)] = 17702,
+  [SMALL_STATE(468)] = 17718,
+  [SMALL_STATE(469)] = 17736,
+  [SMALL_STATE(470)] = 17754,
+  [SMALL_STATE(471)] = 17768,
+  [SMALL_STATE(472)] = 17786,
+  [SMALL_STATE(473)] = 17804,
+  [SMALL_STATE(474)] = 17822,
+  [SMALL_STATE(475)] = 17842,
+  [SMALL_STATE(476)] = 17857,
+  [SMALL_STATE(477)] = 17872,
+  [SMALL_STATE(478)] = 17889,
+  [SMALL_STATE(479)] = 17904,
+  [SMALL_STATE(480)] = 17921,
+  [SMALL_STATE(481)] = 17936,
+  [SMALL_STATE(482)] = 17949,
+  [SMALL_STATE(483)] = 17964,
+  [SMALL_STATE(484)] = 17981,
+  [SMALL_STATE(485)] = 17996,
+  [SMALL_STATE(486)] = 18011,
+  [SMALL_STATE(487)] = 18026,
+  [SMALL_STATE(488)] = 18041,
+  [SMALL_STATE(489)] = 18058,
+  [SMALL_STATE(490)] = 18073,
+  [SMALL_STATE(491)] = 18088,
+  [SMALL_STATE(492)] = 18103,
+  [SMALL_STATE(493)] = 18118,
+  [SMALL_STATE(494)] = 18135,
+  [SMALL_STATE(495)] = 18152,
+  [SMALL_STATE(496)] = 18169,
+  [SMALL_STATE(497)] = 18182,
+  [SMALL_STATE(498)] = 18197,
+  [SMALL_STATE(499)] = 18212,
+  [SMALL_STATE(500)] = 18227,
+  [SMALL_STATE(501)] = 18242,
+  [SMALL_STATE(502)] = 18257,
+  [SMALL_STATE(503)] = 18272,
+  [SMALL_STATE(504)] = 18287,
+  [SMALL_STATE(505)] = 18302,
+  [SMALL_STATE(506)] = 18317,
+  [SMALL_STATE(507)] = 18332,
+  [SMALL_STATE(508)] = 18347,
+  [SMALL_STATE(509)] = 18362,
+  [SMALL_STATE(510)] = 18379,
+  [SMALL_STATE(511)] = 18394,
+  [SMALL_STATE(512)] = 18409,
+  [SMALL_STATE(513)] = 18424,
+  [SMALL_STATE(514)] = 18439,
+  [SMALL_STATE(515)] = 18454,
+  [SMALL_STATE(516)] = 18469,
+  [SMALL_STATE(517)] = 18484,
+  [SMALL_STATE(518)] = 18499,
+  [SMALL_STATE(519)] = 18514,
+  [SMALL_STATE(520)] = 18529,
+  [SMALL_STATE(521)] = 18544,
+  [SMALL_STATE(522)] = 18559,
+  [SMALL_STATE(523)] = 18574,
+  [SMALL_STATE(524)] = 18589,
+  [SMALL_STATE(525)] = 18604,
+  [SMALL_STATE(526)] = 18621,
+  [SMALL_STATE(527)] = 18636,
+  [SMALL_STATE(528)] = 18653,
+  [SMALL_STATE(529)] = 18668,
+  [SMALL_STATE(530)] = 18685,
+  [SMALL_STATE(531)] = 18700,
+  [SMALL_STATE(532)] = 18715,
+  [SMALL_STATE(533)] = 18732,
+  [SMALL_STATE(534)] = 18747,
+  [SMALL_STATE(535)] = 18761,
+  [SMALL_STATE(536)] = 18775,
+  [SMALL_STATE(537)] = 18789,
+  [SMALL_STATE(538)] = 18803,
+  [SMALL_STATE(539)] = 18817,
+  [SMALL_STATE(540)] = 18831,
+  [SMALL_STATE(541)] = 18845,
+  [SMALL_STATE(542)] = 18859,
+  [SMALL_STATE(543)] = 18873,
+  [SMALL_STATE(544)] = 18887,
+  [SMALL_STATE(545)] = 18901,
+  [SMALL_STATE(546)] = 18915,
+  [SMALL_STATE(547)] = 18929,
+  [SMALL_STATE(548)] = 18943,
+  [SMALL_STATE(549)] = 18955,
+  [SMALL_STATE(550)] = 18969,
+  [SMALL_STATE(551)] = 18983,
+  [SMALL_STATE(552)] = 18997,
+  [SMALL_STATE(553)] = 19011,
+  [SMALL_STATE(554)] = 19025,
+  [SMALL_STATE(555)] = 19035,
+  [SMALL_STATE(556)] = 19047,
+  [SMALL_STATE(557)] = 19061,
+  [SMALL_STATE(558)] = 19073,
+  [SMALL_STATE(559)] = 19087,
+  [SMALL_STATE(560)] = 19101,
+  [SMALL_STATE(561)] = 19115,
+  [SMALL_STATE(562)] = 19127,
+  [SMALL_STATE(563)] = 19141,
+  [SMALL_STATE(564)] = 19155,
+  [SMALL_STATE(565)] = 19169,
+  [SMALL_STATE(566)] = 19181,
+  [SMALL_STATE(567)] = 19195,
+  [SMALL_STATE(568)] = 19209,
+  [SMALL_STATE(569)] = 19223,
+  [SMALL_STATE(570)] = 19237,
+  [SMALL_STATE(571)] = 19251,
+  [SMALL_STATE(572)] = 19263,
+  [SMALL_STATE(573)] = 19277,
+  [SMALL_STATE(574)] = 19291,
+  [SMALL_STATE(575)] = 19305,
+  [SMALL_STATE(576)] = 19317,
+  [SMALL_STATE(577)] = 19331,
+  [SMALL_STATE(578)] = 19345,
+  [SMALL_STATE(579)] = 19359,
+  [SMALL_STATE(580)] = 19373,
+  [SMALL_STATE(581)] = 19382,
+  [SMALL_STATE(582)] = 19393,
+  [SMALL_STATE(583)] = 19404,
+  [SMALL_STATE(584)] = 19413,
+  [SMALL_STATE(585)] = 19424,
+  [SMALL_STATE(586)] = 19435,
+  [SMALL_STATE(587)] = 19444,
+  [SMALL_STATE(588)] = 19455,
+  [SMALL_STATE(589)] = 19466,
+  [SMALL_STATE(590)] = 19477,
+  [SMALL_STATE(591)] = 19488,
+  [SMALL_STATE(592)] = 19499,
+  [SMALL_STATE(593)] = 19510,
+  [SMALL_STATE(594)] = 19521,
+  [SMALL_STATE(595)] = 19532,
+  [SMALL_STATE(596)] = 19543,
+  [SMALL_STATE(597)] = 19554,
+  [SMALL_STATE(598)] = 19565,
+  [SMALL_STATE(599)] = 19576,
+  [SMALL_STATE(600)] = 19587,
+  [SMALL_STATE(601)] = 19598,
+  [SMALL_STATE(602)] = 19609,
+  [SMALL_STATE(603)] = 19620,
+  [SMALL_STATE(604)] = 19629,
+  [SMALL_STATE(605)] = 19640,
+  [SMALL_STATE(606)] = 19651,
+  [SMALL_STATE(607)] = 19662,
+  [SMALL_STATE(608)] = 19670,
+  [SMALL_STATE(609)] = 19678,
+  [SMALL_STATE(610)] = 19686,
+  [SMALL_STATE(611)] = 19694,
+  [SMALL_STATE(612)] = 19702,
+  [SMALL_STATE(613)] = 19710,
+  [SMALL_STATE(614)] = 19718,
+  [SMALL_STATE(615)] = 19726,
+  [SMALL_STATE(616)] = 19734,
+  [SMALL_STATE(617)] = 19742,
+  [SMALL_STATE(618)] = 19750,
+  [SMALL_STATE(619)] = 19758,
+  [SMALL_STATE(620)] = 19766,
+  [SMALL_STATE(621)] = 19774,
+  [SMALL_STATE(622)] = 19782,
+  [SMALL_STATE(623)] = 19790,
+  [SMALL_STATE(624)] = 19798,
+  [SMALL_STATE(625)] = 19806,
+  [SMALL_STATE(626)] = 19814,
+  [SMALL_STATE(627)] = 19822,
+  [SMALL_STATE(628)] = 19830,
+  [SMALL_STATE(629)] = 19838,
+  [SMALL_STATE(630)] = 19846,
+  [SMALL_STATE(631)] = 19854,
+  [SMALL_STATE(632)] = 19862,
+  [SMALL_STATE(633)] = 19870,
+  [SMALL_STATE(634)] = 19878,
+  [SMALL_STATE(635)] = 19886,
+  [SMALL_STATE(636)] = 19894,
+  [SMALL_STATE(637)] = 19902,
+  [SMALL_STATE(638)] = 19910,
+  [SMALL_STATE(639)] = 19918,
+  [SMALL_STATE(640)] = 19926,
+  [SMALL_STATE(641)] = 19934,
+  [SMALL_STATE(642)] = 19942,
+  [SMALL_STATE(643)] = 19950,
+  [SMALL_STATE(644)] = 19958,
+  [SMALL_STATE(645)] = 19966,
+  [SMALL_STATE(646)] = 19974,
+  [SMALL_STATE(647)] = 19982,
+  [SMALL_STATE(648)] = 19990,
+  [SMALL_STATE(649)] = 19998,
+  [SMALL_STATE(650)] = 20006,
 };
 
 static const TSParseActionEntry ts_parse_actions[] = {
@@ -26220,7 +26243,7 @@ static const TSParseActionEntry ts_parse_actions[] = {
   [275] = {.entry = {.count = 1, .reusable = true}}, SHIFT(459),
   [277] = {.entry = {.count = 1, .reusable = false}}, SHIFT(305),
   [279] = {.entry = {.count = 1, .reusable = true}}, SHIFT(631),
-  [281] = {.entry = {.count = 1, .reusable = false}}, SHIFT(295),
+  [281] = {.entry = {.count = 1, .reusable = true}}, SHIFT(295),
   [283] = {.entry = {.count = 1, .reusable = false}}, SHIFT(639),
   [285] = {.entry = {.count = 1, .reusable = false}}, SHIFT(644),
   [287] = {.entry = {.count = 1, .reusable = true}}, SHIFT(522),
@@ -26230,765 +26253,767 @@ static const TSParseActionEntry ts_parse_actions[] = {
   [295] = {.entry = {.count = 1, .reusable = true}}, SHIFT(208),
   [297] = {.entry = {.count = 1, .reusable = false}}, SHIFT(217),
   [299] = {.entry = {.count = 1, .reusable = false}}, SHIFT(148),
-  [301] = {.entry = {.count = 1, .reusable = false}}, SHIFT(59),
-  [303] = {.entry = {.count = 1, .reusable = true}}, SHIFT(15),
-  [305] = {.entry = {.count = 1, .reusable = true}}, SHIFT(628),
-  [307] = {.entry = {.count = 1, .reusable = true}}, SHIFT(469),
-  [309] = {.entry = {.count = 1, .reusable = true}}, SHIFT(500),
-  [311] = {.entry = {.count = 1, .reusable = true}}, SHIFT(501),
-  [313] = {.entry = {.count = 1, .reusable = false}}, SHIFT(361),
-  [315] = {.entry = {.count = 1, .reusable = false}}, SHIFT(359),
-  [317] = {.entry = {.count = 1, .reusable = true}}, SHIFT(202),
-  [319] = {.entry = {.count = 1, .reusable = false}}, SHIFT(400),
-  [321] = {.entry = {.count = 1, .reusable = false}}, SHIFT(357),
-  [323] = {.entry = {.count = 1, .reusable = false}}, SHIFT(469),
-  [325] = {.entry = {.count = 1, .reusable = true}}, SHIFT(468),
-  [327] = {.entry = {.count = 1, .reusable = false}}, SHIFT(468),
-  [329] = {.entry = {.count = 1, .reusable = true}}, SHIFT(134),
-  [331] = {.entry = {.count = 1, .reusable = true}}, SHIFT(135),
-  [333] = {.entry = {.count = 1, .reusable = true}}, SHIFT(2),
-  [335] = {.entry = {.count = 1, .reusable = true}}, SHIFT(46),
-  [337] = {.entry = {.count = 1, .reusable = true}}, SHIFT(24),
-  [339] = {.entry = {.count = 1, .reusable = false}}, SHIFT(293),
-  [341] = {.entry = {.count = 1, .reusable = false}}, SHIFT(641),
-  [343] = {.entry = {.count = 1, .reusable = false}}, SHIFT(642),
-  [345] = {.entry = {.count = 1, .reusable = true}}, SHIFT(505),
-  [347] = {.entry = {.count = 1, .reusable = true}}, SHIFT(506),
-  [349] = {.entry = {.count = 1, .reusable = false}}, SHIFT(587),
-  [351] = {.entry = {.count = 1, .reusable = false}}, SHIFT(268),
-  [353] = {.entry = {.count = 1, .reusable = true}}, SHIFT(184),
-  [355] = {.entry = {.count = 1, .reusable = true}}, SHIFT(115),
-  [357] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym_last_declaration, 3, 0, 16),
-  [359] = {.entry = {.count = 1, .reusable = true}}, SHIFT(189),
-  [361] = {.entry = {.count = 1, .reusable = true}}, SHIFT(620),
-  [363] = {.entry = {.count = 1, .reusable = false}}, SHIFT(189),
-  [365] = {.entry = {.count = 1, .reusable = true}}, SHIFT(289),
-  [367] = {.entry = {.count = 1, .reusable = true}}, SHIFT(511),
-  [369] = {.entry = {.count = 1, .reusable = true}}, SHIFT(512),
-  [371] = {.entry = {.count = 1, .reusable = true}}, SHIFT(206),
-  [373] = {.entry = {.count = 1, .reusable = false}}, SHIFT(188),
-  [375] = {.entry = {.count = 1, .reusable = false}}, SHIFT(300),
-  [377] = {.entry = {.count = 1, .reusable = true}}, SHIFT(238),
-  [379] = {.entry = {.count = 1, .reusable = true}}, SHIFT(363),
-  [381] = {.entry = {.count = 1, .reusable = true}}, SHIFT(242),
-  [383] = {.entry = {.count = 1, .reusable = true}}, SHIFT(131),
-  [385] = {.entry = {.count = 1, .reusable = true}}, SHIFT(17),
-  [387] = {.entry = {.count = 1, .reusable = true}}, SHIFT(70),
-  [389] = {.entry = {.count = 1, .reusable = true}}, SHIFT(333),
-  [391] = {.entry = {.count = 1, .reusable = true}}, SHIFT(338),
-  [393] = {.entry = {.count = 1, .reusable = true}}, REDUCE(aux_sym_at_rule_repeat2, 2, 0, 0),
-  [395] = {.entry = {.count = 1, .reusable = true}}, REDUCE(aux_sym_at_rule_repeat1, 2, 0, 0),
-  [397] = {.entry = {.count = 2, .reusable = true}}, REDUCE(aux_sym_at_rule_repeat1, 2, 0, 0), SHIFT_REPEAT(46),
-  [400] = {.entry = {.count = 2, .reusable = true}}, REDUCE(aux_sym_at_rule_repeat1, 2, 0, 0), SHIFT_REPEAT(24),
-  [403] = {.entry = {.count = 2, .reusable = false}}, REDUCE(aux_sym_at_rule_repeat1, 2, 0, 0), SHIFT_REPEAT(293),
-  [406] = {.entry = {.count = 2, .reusable = false}}, REDUCE(aux_sym_at_rule_repeat1, 2, 0, 0), SHIFT_REPEAT(641),
-  [409] = {.entry = {.count = 2, .reusable = false}}, REDUCE(aux_sym_at_rule_repeat1, 2, 0, 0), SHIFT_REPEAT(642),
-  [412] = {.entry = {.count = 2, .reusable = true}}, REDUCE(aux_sym_at_rule_repeat1, 2, 0, 0), SHIFT_REPEAT(505),
-  [415] = {.entry = {.count = 2, .reusable = true}}, REDUCE(aux_sym_at_rule_repeat1, 2, 0, 0), SHIFT_REPEAT(506),
-  [418] = {.entry = {.count = 2, .reusable = false}}, REDUCE(aux_sym_at_rule_repeat1, 2, 0, 0), SHIFT_REPEAT(587),
-  [421] = {.entry = {.count = 2, .reusable = false}}, REDUCE(aux_sym_at_rule_repeat1, 2, 0, 0), SHIFT_REPEAT(268),
-  [424] = {.entry = {.count = 1, .reusable = true}}, SHIFT(388),
-  [426] = {.entry = {.count = 1, .reusable = true}}, SHIFT(220),
-  [428] = {.entry = {.count = 1, .reusable = true}}, SHIFT(224),
-  [430] = {.entry = {.count = 1, .reusable = true}}, SHIFT(369),
-  [432] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym__selector, 1, 0, 1),
-  [434] = {.entry = {.count = 1, .reusable = true}}, SHIFT(157),
-  [436] = {.entry = {.count = 1, .reusable = false}}, REDUCE(sym__value, 1, 0, 3),
-  [438] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym__value, 1, 0, 3),
-  [440] = {.entry = {.count = 1, .reusable = false}}, REDUCE(sym__selector, 1, 0, 1),
-  [442] = {.entry = {.count = 1, .reusable = true}}, SHIFT(395),
-  [444] = {.entry = {.count = 1, .reusable = true}}, SHIFT(314),
-  [446] = {.entry = {.count = 1, .reusable = true}}, SHIFT(229),
-  [448] = {.entry = {.count = 1, .reusable = true}}, SHIFT(231),
-  [450] = {.entry = {.count = 1, .reusable = true}}, SHIFT(331),
-  [452] = {.entry = {.count = 1, .reusable = true}}, SHIFT(235),
-  [454] = {.entry = {.count = 1, .reusable = true}}, SHIFT(236),
-  [456] = {.entry = {.count = 1, .reusable = true}}, SHIFT(364),
-  [458] = {.entry = {.count = 1, .reusable = true}}, SHIFT(377),
-  [460] = {.entry = {.count = 1, .reusable = true}}, SHIFT(368),
-  [462] = {.entry = {.count = 1, .reusable = true}}, SHIFT(223),
-  [464] = {.entry = {.count = 1, .reusable = false}}, SHIFT(150),
-  [466] = {.entry = {.count = 1, .reusable = true}}, SHIFT(100),
-  [468] = {.entry = {.count = 1, .reusable = false}}, SHIFT(635),
-  [470] = {.entry = {.count = 1, .reusable = true}}, SHIFT(42),
-  [472] = {.entry = {.count = 1, .reusable = true}}, SHIFT(198),
-  [474] = {.entry = {.count = 1, .reusable = false}}, SHIFT(198),
-  [476] = {.entry = {.count = 1, .reusable = false}}, SHIFT(595),
-  [478] = {.entry = {.count = 1, .reusable = false}}, SHIFT(419),
-  [480] = {.entry = {.count = 1, .reusable = false}}, SHIFT(160),
-  [482] = {.entry = {.count = 1, .reusable = true}}, SHIFT(71),
-  [484] = {.entry = {.count = 1, .reusable = false}}, SHIFT(403),
-  [486] = {.entry = {.count = 1, .reusable = false}}, SHIFT(404),
-  [488] = {.entry = {.count = 1, .reusable = false}}, SHIFT(390),
-  [490] = {.entry = {.count = 1, .reusable = true}}, SHIFT(391),
-  [492] = {.entry = {.count = 1, .reusable = true}}, SHIFT(210),
-  [494] = {.entry = {.count = 1, .reusable = true}}, SHIFT(370),
-  [496] = {.entry = {.count = 1, .reusable = true}}, SHIFT(394),
-  [498] = {.entry = {.count = 1, .reusable = true}}, SHIFT(365),
-  [500] = {.entry = {.count = 1, .reusable = true}}, SHIFT(378),
-  [502] = {.entry = {.count = 1, .reusable = true}}, SHIFT(374),
-  [504] = {.entry = {.count = 1, .reusable = true}}, SHIFT(373),
-  [506] = {.entry = {.count = 1, .reusable = true}}, SHIFT(214),
-  [508] = {.entry = {.count = 1, .reusable = true}}, SHIFT(164),
-  [510] = {.entry = {.count = 1, .reusable = true}}, SHIFT(288),
-  [512] = {.entry = {.count = 1, .reusable = true}}, SHIFT(191),
-  [514] = {.entry = {.count = 1, .reusable = true}}, SHIFT(342),
-  [516] = {.entry = {.count = 1, .reusable = true}}, REDUCE(aux_sym_postcss_statement_repeat1, 2, 0, 0),
-  [518] = {.entry = {.count = 2, .reusable = true}}, REDUCE(aux_sym_postcss_statement_repeat1, 2, 0, 0), SHIFT_REPEAT(207),
-  [521] = {.entry = {.count = 2, .reusable = true}}, REDUCE(aux_sym_postcss_statement_repeat1, 2, 0, 0), SHIFT_REPEAT(358),
-  [524] = {.entry = {.count = 2, .reusable = true}}, REDUCE(aux_sym_postcss_statement_repeat1, 2, 0, 0), SHIFT_REPEAT(631),
-  [527] = {.entry = {.count = 2, .reusable = false}}, REDUCE(aux_sym_postcss_statement_repeat1, 2, 0, 0), SHIFT_REPEAT(295),
-  [530] = {.entry = {.count = 2, .reusable = true}}, REDUCE(aux_sym_postcss_statement_repeat1, 2, 0, 0), SHIFT_REPEAT(522),
-  [533] = {.entry = {.count = 2, .reusable = true}}, REDUCE(aux_sym_postcss_statement_repeat1, 2, 0, 0), SHIFT_REPEAT(475),
-  [536] = {.entry = {.count = 2, .reusable = false}}, REDUCE(aux_sym_postcss_statement_repeat1, 2, 0, 0), SHIFT_REPEAT(266),
-  [539] = {.entry = {.count = 2, .reusable = false}}, REDUCE(aux_sym_postcss_statement_repeat1, 2, 0, 0), SHIFT_REPEAT(255),
-  [542] = {.entry = {.count = 2, .reusable = true}}, REDUCE(aux_sym_postcss_statement_repeat1, 2, 0, 0), SHIFT_REPEAT(208),
-  [545] = {.entry = {.count = 2, .reusable = false}}, REDUCE(aux_sym_postcss_statement_repeat1, 2, 0, 0), SHIFT_REPEAT(234),
-  [548] = {.entry = {.count = 2, .reusable = false}}, REDUCE(aux_sym_postcss_statement_repeat1, 2, 0, 0), SHIFT_REPEAT(218),
-  [551] = {.entry = {.count = 2, .reusable = false}}, REDUCE(aux_sym_postcss_statement_repeat1, 2, 0, 0), SHIFT_REPEAT(58),
-  [554] = {.entry = {.count = 1, .reusable = true}}, SHIFT(79),
-  [556] = {.entry = {.count = 1, .reusable = true}}, SHIFT(207),
-  [558] = {.entry = {.count = 1, .reusable = true}}, SHIFT(358),
-  [560] = {.entry = {.count = 1, .reusable = false}}, SHIFT(234),
-  [562] = {.entry = {.count = 1, .reusable = false}}, SHIFT(218),
-  [564] = {.entry = {.count = 1, .reusable = false}}, SHIFT(58),
-  [566] = {.entry = {.count = 1, .reusable = true}}, SHIFT(329),
-  [568] = {.entry = {.count = 1, .reusable = true}}, SHIFT(399),
-  [570] = {.entry = {.count = 1, .reusable = true}}, SHIFT(264),
-  [572] = {.entry = {.count = 1, .reusable = true}}, SHIFT(172),
-  [574] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym_scope_statement, 6, 0, 0),
-  [576] = {.entry = {.count = 1, .reusable = false}}, REDUCE(sym_scope_statement, 6, 0, 0),
-  [578] = {.entry = {.count = 1, .reusable = false}}, REDUCE(sym__nested_at_rule, 2, 0, 0),
-  [580] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym__nested_at_rule, 2, 0, 0),
-  [582] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym_block, 3, 0, 0),
-  [584] = {.entry = {.count = 1, .reusable = false}}, REDUCE(sym_block, 3, 0, 0),
-  [586] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym_container_statement, 4, 0, 0),
-  [588] = {.entry = {.count = 1, .reusable = false}}, REDUCE(sym_container_statement, 4, 0, 0),
-  [590] = {.entry = {.count = 1, .reusable = true}}, SHIFT(13),
-  [592] = {.entry = {.count = 1, .reusable = true}}, SHIFT(232),
-  [594] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym_declaration, 4, 0, 16),
-  [596] = {.entry = {.count = 1, .reusable = false}}, REDUCE(sym_declaration, 4, 0, 16),
-  [598] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym_import_statement, 3, 0, 0),
-  [600] = {.entry = {.count = 1, .reusable = false}}, REDUCE(sym_import_statement, 3, 0, 0),
-  [602] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym_at_rule, 4, 0, 0),
-  [604] = {.entry = {.count = 1, .reusable = false}}, REDUCE(sym_at_rule, 4, 0, 0),
-  [606] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym_scope_statement, 2, 0, 0),
-  [608] = {.entry = {.count = 1, .reusable = false}}, REDUCE(sym_scope_statement, 2, 0, 0),
-  [610] = {.entry = {.count = 1, .reusable = true}}, REDUCE(aux_sym_pseudo_class_arguments_repeat1, 2, 0, 0),
-  [612] = {.entry = {.count = 2, .reusable = true}}, REDUCE(aux_sym_pseudo_class_arguments_repeat1, 2, 0, 0), SHIFT_REPEAT(205),
-  [615] = {.entry = {.count = 2, .reusable = true}}, REDUCE(aux_sym_pseudo_class_arguments_repeat1, 2, 0, 0), SHIFT_REPEAT(620),
-  [618] = {.entry = {.count = 2, .reusable = true}}, REDUCE(aux_sym_pseudo_class_arguments_repeat1, 2, 0, 0), SHIFT_REPEAT(291),
-  [621] = {.entry = {.count = 2, .reusable = true}}, REDUCE(aux_sym_pseudo_class_arguments_repeat1, 2, 0, 0), SHIFT_REPEAT(511),
-  [624] = {.entry = {.count = 2, .reusable = true}}, REDUCE(aux_sym_pseudo_class_arguments_repeat1, 2, 0, 0), SHIFT_REPEAT(512),
-  [627] = {.entry = {.count = 2, .reusable = false}}, REDUCE(aux_sym_pseudo_class_arguments_repeat1, 2, 0, 0), SHIFT_REPEAT(215),
-  [630] = {.entry = {.count = 2, .reusable = false}}, REDUCE(aux_sym_pseudo_class_arguments_repeat1, 2, 0, 0), SHIFT_REPEAT(216),
-  [633] = {.entry = {.count = 2, .reusable = true}}, REDUCE(aux_sym_pseudo_class_arguments_repeat1, 2, 0, 0), SHIFT_REPEAT(206),
-  [636] = {.entry = {.count = 2, .reusable = false}}, REDUCE(aux_sym_pseudo_class_arguments_repeat1, 2, 0, 0), SHIFT_REPEAT(187),
-  [639] = {.entry = {.count = 2, .reusable = false}}, REDUCE(aux_sym_pseudo_class_arguments_repeat1, 2, 0, 0), SHIFT_REPEAT(188),
-  [642] = {.entry = {.count = 2, .reusable = false}}, REDUCE(aux_sym_pseudo_class_arguments_repeat1, 2, 0, 0), SHIFT_REPEAT(291),
-  [645] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym_import_statement, 5, 0, 0),
-  [647] = {.entry = {.count = 1, .reusable = false}}, REDUCE(sym_import_statement, 5, 0, 0),
-  [649] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym_keyframe_block_list, 3, 0, 0),
-  [651] = {.entry = {.count = 1, .reusable = false}}, REDUCE(sym_keyframe_block_list, 3, 0, 0),
-  [653] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym_media_statement, 3, 0, 0),
-  [655] = {.entry = {.count = 1, .reusable = false}}, REDUCE(sym_media_statement, 3, 0, 0),
-  [657] = {.entry = {.count = 1, .reusable = false}}, REDUCE(sym__nested_at_rule, 3, 0, 0),
-  [659] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym__nested_at_rule, 3, 0, 0),
-  [661] = {.entry = {.count = 1, .reusable = false}}, REDUCE(sym_postcss_statement, 3, 0, 0),
-  [663] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym_postcss_statement, 3, 0, 0),
-  [665] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym_charset_statement, 3, 0, 0),
-  [667] = {.entry = {.count = 1, .reusable = false}}, REDUCE(sym_charset_statement, 3, 0, 0),
-  [669] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym_block, 4, 0, 0),
-  [671] = {.entry = {.count = 1, .reusable = false}}, REDUCE(sym_block, 4, 0, 0),
-  [673] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym_scope_statement, 5, 0, 0),
-  [675] = {.entry = {.count = 1, .reusable = false}}, REDUCE(sym_scope_statement, 5, 0, 0),
-  [677] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym_declaration, 5, 0, 16),
-  [679] = {.entry = {.count = 1, .reusable = false}}, REDUCE(sym_declaration, 5, 0, 16),
-  [681] = {.entry = {.count = 2, .reusable = true}}, REDUCE(aux_sym_declaration_repeat1, 2, 0, 0), SHIFT_REPEAT(184),
-  [684] = {.entry = {.count = 1, .reusable = true}}, REDUCE(aux_sym_declaration_repeat1, 2, 0, 0),
-  [686] = {.entry = {.count = 2, .reusable = true}}, REDUCE(aux_sym_declaration_repeat1, 2, 0, 0), SHIFT_REPEAT(205),
-  [689] = {.entry = {.count = 2, .reusable = true}}, REDUCE(aux_sym_declaration_repeat1, 2, 0, 0), SHIFT_REPEAT(620),
-  [692] = {.entry = {.count = 2, .reusable = true}}, REDUCE(aux_sym_declaration_repeat1, 2, 0, 0), SHIFT_REPEAT(300),
-  [695] = {.entry = {.count = 2, .reusable = true}}, REDUCE(aux_sym_declaration_repeat1, 2, 0, 0), SHIFT_REPEAT(511),
-  [698] = {.entry = {.count = 2, .reusable = true}}, REDUCE(aux_sym_declaration_repeat1, 2, 0, 0), SHIFT_REPEAT(512),
-  [701] = {.entry = {.count = 2, .reusable = false}}, REDUCE(aux_sym_declaration_repeat1, 2, 0, 0), SHIFT_REPEAT(215),
-  [704] = {.entry = {.count = 2, .reusable = false}}, REDUCE(aux_sym_declaration_repeat1, 2, 0, 0), SHIFT_REPEAT(216),
-  [707] = {.entry = {.count = 2, .reusable = true}}, REDUCE(aux_sym_declaration_repeat1, 2, 0, 0), SHIFT_REPEAT(206),
-  [710] = {.entry = {.count = 2, .reusable = false}}, REDUCE(aux_sym_declaration_repeat1, 2, 0, 0), SHIFT_REPEAT(187),
-  [713] = {.entry = {.count = 2, .reusable = false}}, REDUCE(aux_sym_declaration_repeat1, 2, 0, 0), SHIFT_REPEAT(188),
-  [716] = {.entry = {.count = 2, .reusable = false}}, REDUCE(aux_sym_declaration_repeat1, 2, 0, 0), SHIFT_REPEAT(300),
-  [719] = {.entry = {.count = 1, .reusable = true}}, REDUCE(aux_sym_arguments_repeat1, 2, 0, 0),
-  [721] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym_import_statement, 6, 0, 0),
-  [723] = {.entry = {.count = 1, .reusable = false}}, REDUCE(sym_import_statement, 6, 0, 0),
-  [725] = {.entry = {.count = 1, .reusable = true}}, SHIFT(120),
-  [727] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym_last_declaration, 4, 0, 16),
-  [729] = {.entry = {.count = 1, .reusable = true}}, SHIFT(310),
-  [731] = {.entry = {.count = 1, .reusable = false}}, REDUCE(sym__nested_at_rule, 4, 0, 0),
-  [733] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym__nested_at_rule, 4, 0, 0),
-  [735] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym_namespace_statement, 3, 0, 0),
-  [737] = {.entry = {.count = 1, .reusable = false}}, REDUCE(sym_namespace_statement, 3, 0, 0),
-  [739] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym_keyframes_statement, 3, 0, 10),
-  [741] = {.entry = {.count = 1, .reusable = false}}, REDUCE(sym_keyframes_statement, 3, 0, 10),
-  [743] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym_declaration, 6, 0, 16),
-  [745] = {.entry = {.count = 1, .reusable = false}}, REDUCE(sym_declaration, 6, 0, 16),
-  [747] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym_import_statement, 7, 0, 0),
-  [749] = {.entry = {.count = 1, .reusable = false}}, REDUCE(sym_import_statement, 7, 0, 0),
-  [751] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym_supports_statement, 3, 0, 0),
-  [753] = {.entry = {.count = 1, .reusable = false}}, REDUCE(sym_supports_statement, 3, 0, 0),
-  [755] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym_scope_statement, 7, 0, 0),
-  [757] = {.entry = {.count = 1, .reusable = false}}, REDUCE(sym_scope_statement, 7, 0, 0),
-  [759] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym_scope_statement, 9, 0, 0),
-  [761] = {.entry = {.count = 1, .reusable = false}}, REDUCE(sym_scope_statement, 9, 0, 0),
-  [763] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym_scope_statement, 10, 0, 0),
-  [765] = {.entry = {.count = 1, .reusable = false}}, REDUCE(sym_scope_statement, 10, 0, 0),
-  [767] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym_scope_statement, 11, 0, 0),
-  [769] = {.entry = {.count = 1, .reusable = false}}, REDUCE(sym_scope_statement, 11, 0, 0),
-  [771] = {.entry = {.count = 1, .reusable = false}}, REDUCE(sym_rule_set, 2, 0, 0),
-  [773] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym_rule_set, 2, 0, 0),
-  [775] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym_keyframe_block_list, 2, 0, 0),
-  [777] = {.entry = {.count = 1, .reusable = false}}, REDUCE(sym_keyframe_block_list, 2, 0, 0),
-  [779] = {.entry = {.count = 1, .reusable = false}}, REDUCE(sym_block, 2, 0, 0),
-  [781] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym_block, 2, 0, 0),
-  [783] = {.entry = {.count = 1, .reusable = false}}, REDUCE(sym_container_statement, 3, 0, 0),
-  [785] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym_container_statement, 3, 0, 0),
-  [787] = {.entry = {.count = 1, .reusable = false}}, REDUCE(sym_import_statement, 4, 0, 0),
-  [789] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym_import_statement, 4, 0, 0),
-  [791] = {.entry = {.count = 1, .reusable = false}}, REDUCE(sym_media_statement, 4, 0, 0),
-  [793] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym_media_statement, 4, 0, 0),
-  [795] = {.entry = {.count = 1, .reusable = false}}, REDUCE(sym_namespace_statement, 4, 0, 15),
-  [797] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym_namespace_statement, 4, 0, 15),
-  [799] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym_string_value, 2, 0, 0),
-  [801] = {.entry = {.count = 1, .reusable = false}}, REDUCE(sym_string_value, 2, 0, 0),
-  [803] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym_string_value, 3, 0, 0),
-  [805] = {.entry = {.count = 1, .reusable = false}}, REDUCE(sym_string_value, 3, 0, 0),
-  [807] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym_at_rule, 2, 0, 0),
-  [809] = {.entry = {.count = 1, .reusable = false}}, REDUCE(sym_at_rule, 2, 0, 0),
-  [811] = {.entry = {.count = 1, .reusable = true}}, SHIFT(23),
-  [813] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym_at_rule, 3, 0, 0),
-  [815] = {.entry = {.count = 1, .reusable = false}}, REDUCE(sym_at_rule, 3, 0, 0),
-  [817] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym__selector, 1, 0, 0),
-  [819] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym__value, 1, 0, 0),
-  [821] = {.entry = {.count = 1, .reusable = false}}, REDUCE(sym__selector, 1, 0, 0),
-  [823] = {.entry = {.count = 1, .reusable = false}}, REDUCE(sym__value, 1, 0, 0),
-  [825] = {.entry = {.count = 1, .reusable = true}}, SHIFT(219),
-  [827] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym_class_name, 2, 0, 0),
-  [829] = {.entry = {.count = 1, .reusable = false}}, REDUCE(sym_class_name, 2, 0, 0),
-  [831] = {.entry = {.count = 1, .reusable = true}}, SHIFT(149),
-  [833] = {.entry = {.count = 1, .reusable = true}}, SHIFT(339),
-  [835] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym__container_condition, 1, 0, 5),
-  [837] = {.entry = {.count = 1, .reusable = true}}, SHIFT(151),
-  [839] = {.entry = {.count = 1, .reusable = false}}, SHIFT(42),
-  [841] = {.entry = {.count = 1, .reusable = false}}, REDUCE(sym__query, 1, 0, 4),
-  [843] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym_class_name, 1, 0, 0),
-  [845] = {.entry = {.count = 1, .reusable = false}}, REDUCE(sym_class_name, 1, 0, 0),
-  [847] = {.entry = {.count = 1, .reusable = true}}, SHIFT(142),
-  [849] = {.entry = {.count = 1, .reusable = true}}, REDUCE(aux_sym_pseudo_class_arguments_repeat2, 2, 0, 0),
-  [851] = {.entry = {.count = 1, .reusable = true}}, SHIFT(83),
-  [853] = {.entry = {.count = 1, .reusable = true}}, SHIFT(334),
-  [855] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym__query, 1, 0, 4),
-  [857] = {.entry = {.count = 1, .reusable = true}}, SHIFT(159),
-  [859] = {.entry = {.count = 1, .reusable = true}}, REDUCE(aux_sym_class_name_repeat1, 2, 0, 0),
-  [861] = {.entry = {.count = 1, .reusable = false}}, REDUCE(aux_sym_class_name_repeat1, 2, 0, 0),
-  [863] = {.entry = {.count = 2, .reusable = true}}, REDUCE(aux_sym_class_name_repeat1, 2, 0, 0), SHIFT_REPEAT(149),
-  [866] = {.entry = {.count = 1, .reusable = true}}, SHIFT(108),
-  [868] = {.entry = {.count = 1, .reusable = true}}, SHIFT(156),
-  [870] = {.entry = {.count = 1, .reusable = true}}, SHIFT(345),
-  [872] = {.entry = {.count = 1, .reusable = true}}, SHIFT(179),
-  [874] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym__feature, 3, 0, 9),
-  [876] = {.entry = {.count = 1, .reusable = false}}, REDUCE(sym_integer_value, 2, 0, 0),
-  [878] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym_integer_value, 2, 0, 0),
-  [880] = {.entry = {.count = 1, .reusable = true}}, SHIFT(327),
-  [882] = {.entry = {.count = 1, .reusable = true}}, SHIFT(398),
-  [884] = {.entry = {.count = 1, .reusable = true}}, SHIFT(262),
-  [886] = {.entry = {.count = 1, .reusable = true}}, SHIFT(287),
-  [888] = {.entry = {.count = 1, .reusable = true}}, SHIFT(170),
-  [890] = {.entry = {.count = 1, .reusable = true}}, SHIFT(139),
-  [892] = {.entry = {.count = 1, .reusable = false}}, REDUCE(sym_float_value, 2, 0, 0),
-  [894] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym_float_value, 2, 0, 0),
-  [896] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym_pseudo_class_selector, 2, 0, 2),
-  [898] = {.entry = {.count = 1, .reusable = true}}, SHIFT(19),
-  [900] = {.entry = {.count = 1, .reusable = false}}, REDUCE(sym_pseudo_class_selector, 2, 0, 2),
-  [902] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym__url_arguments, 3, 0, 0),
-  [904] = {.entry = {.count = 1, .reusable = false}}, REDUCE(sym__url_arguments, 3, 0, 0),
-  [906] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym_pseudo_class_selector, 3, 0, 12),
-  [908] = {.entry = {.count = 1, .reusable = false}}, REDUCE(sym_pseudo_class_selector, 3, 0, 12),
-  [910] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym_pseudo_class_selector, 2, 0, 0),
-  [912] = {.entry = {.count = 1, .reusable = true}}, SHIFT(11),
-  [914] = {.entry = {.count = 1, .reusable = false}}, REDUCE(sym_pseudo_class_selector, 2, 0, 0),
-  [916] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym_pseudo_class_selector, 3, 0, 0),
-  [918] = {.entry = {.count = 1, .reusable = false}}, REDUCE(sym_pseudo_class_selector, 3, 0, 0),
-  [920] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym__query, 1, 0, 0),
-  [922] = {.entry = {.count = 1, .reusable = false}}, REDUCE(sym__query, 1, 0, 0),
-  [924] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym_pseudo_element_selector, 3, 0, 13),
-  [926] = {.entry = {.count = 1, .reusable = true}}, SHIFT(12),
-  [928] = {.entry = {.count = 1, .reusable = false}}, REDUCE(sym_pseudo_element_selector, 3, 0, 13),
-  [930] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym_arguments, 2, 0, 0),
-  [932] = {.entry = {.count = 1, .reusable = false}}, REDUCE(sym_arguments, 2, 0, 0),
-  [934] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym__url_arguments, 2, 0, 0),
-  [936] = {.entry = {.count = 1, .reusable = false}}, REDUCE(sym__url_arguments, 2, 0, 0),
-  [938] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym_arguments, 3, 0, 0),
-  [940] = {.entry = {.count = 1, .reusable = false}}, REDUCE(sym_arguments, 3, 0, 0),
-  [942] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym_arguments, 4, 0, 0),
-  [944] = {.entry = {.count = 1, .reusable = false}}, REDUCE(sym_arguments, 4, 0, 0),
-  [946] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym_pseudo_element_selector, 2, 0, 6),
-  [948] = {.entry = {.count = 1, .reusable = false}}, REDUCE(sym_pseudo_element_selector, 2, 0, 6),
-  [950] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym__url, 2, 0, 8),
-  [952] = {.entry = {.count = 1, .reusable = false}}, REDUCE(sym__url, 2, 0, 8),
-  [954] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym_call_expression, 2, 0, 8),
-  [956] = {.entry = {.count = 1, .reusable = false}}, REDUCE(sym_call_expression, 2, 0, 8),
-  [958] = {.entry = {.count = 1, .reusable = true}}, SHIFT(22),
-  [960] = {.entry = {.count = 1, .reusable = false}}, SHIFT(22),
-  [962] = {.entry = {.count = 1, .reusable = true}}, SHIFT(201),
-  [964] = {.entry = {.count = 1, .reusable = true}}, SHIFT(454),
-  [966] = {.entry = {.count = 1, .reusable = false}}, SHIFT(401),
-  [968] = {.entry = {.count = 1, .reusable = false}}, SHIFT(454),
-  [970] = {.entry = {.count = 1, .reusable = true}}, SHIFT(416),
-  [972] = {.entry = {.count = 1, .reusable = false}}, SHIFT(416),
-  [974] = {.entry = {.count = 1, .reusable = true}}, SHIFT(18),
-  [976] = {.entry = {.count = 1, .reusable = false}}, SHIFT(18),
-  [978] = {.entry = {.count = 1, .reusable = true}}, SHIFT(472),
-  [980] = {.entry = {.count = 1, .reusable = false}}, SHIFT(472),
-  [982] = {.entry = {.count = 1, .reusable = true}}, SHIFT(307),
-  [984] = {.entry = {.count = 1, .reusable = false}}, SHIFT(307),
-  [986] = {.entry = {.count = 1, .reusable = true}}, SHIFT(458),
-  [988] = {.entry = {.count = 1, .reusable = false}}, SHIFT(458),
-  [990] = {.entry = {.count = 1, .reusable = true}}, SHIFT(460),
-  [992] = {.entry = {.count = 1, .reusable = false}}, SHIFT(460),
-  [994] = {.entry = {.count = 1, .reusable = true}}, SHIFT(442),
-  [996] = {.entry = {.count = 1, .reusable = true}}, SHIFT(261),
-  [998] = {.entry = {.count = 1, .reusable = false}}, SHIFT(261),
-  [1000] = {.entry = {.count = 1, .reusable = true}}, SHIFT(283),
-  [1002] = {.entry = {.count = 1, .reusable = false}}, SHIFT(283),
-  [1004] = {.entry = {.count = 1, .reusable = true}}, SHIFT(554),
-  [1006] = {.entry = {.count = 1, .reusable = true}}, SHIFT(21),
-  [1008] = {.entry = {.count = 1, .reusable = false}}, SHIFT(21),
-  [1010] = {.entry = {.count = 1, .reusable = true}}, SHIFT(421),
-  [1012] = {.entry = {.count = 1, .reusable = false}}, SHIFT(421),
-  [1014] = {.entry = {.count = 1, .reusable = true}}, SHIFT(183),
-  [1016] = {.entry = {.count = 1, .reusable = true}}, SHIFT(645),
-  [1018] = {.entry = {.count = 1, .reusable = true}}, SHIFT(354),
-  [1020] = {.entry = {.count = 1, .reusable = true}}, SHIFT(484),
-  [1022] = {.entry = {.count = 1, .reusable = true}}, SHIFT(485),
-  [1024] = {.entry = {.count = 1, .reusable = false}}, SHIFT(343),
-  [1026] = {.entry = {.count = 1, .reusable = false}}, SHIFT(340),
-  [1028] = {.entry = {.count = 1, .reusable = true}}, SHIFT(197),
-  [1030] = {.entry = {.count = 1, .reusable = false}}, SHIFT(336),
-  [1032] = {.entry = {.count = 1, .reusable = false}}, SHIFT(337),
-  [1034] = {.entry = {.count = 1, .reusable = false}}, SHIFT(354),
-  [1036] = {.entry = {.count = 1, .reusable = true}}, SHIFT(40),
-  [1038] = {.entry = {.count = 1, .reusable = false}}, SHIFT(40),
-  [1040] = {.entry = {.count = 1, .reusable = true}}, SHIFT(463),
-  [1042] = {.entry = {.count = 1, .reusable = false}}, SHIFT(463),
-  [1044] = {.entry = {.count = 1, .reusable = true}}, SHIFT(423),
-  [1046] = {.entry = {.count = 1, .reusable = false}}, SHIFT(423),
-  [1048] = {.entry = {.count = 1, .reusable = true}}, SHIFT(436),
-  [1050] = {.entry = {.count = 1, .reusable = false}}, SHIFT(436),
-  [1052] = {.entry = {.count = 1, .reusable = true}}, SHIFT(457),
-  [1054] = {.entry = {.count = 1, .reusable = false}}, SHIFT(457),
-  [1056] = {.entry = {.count = 1, .reusable = true}}, SHIFT(426),
-  [1058] = {.entry = {.count = 1, .reusable = false}}, SHIFT(426),
-  [1060] = {.entry = {.count = 1, .reusable = true}}, SHIFT(425),
-  [1062] = {.entry = {.count = 1, .reusable = false}}, SHIFT(425),
-  [1064] = {.entry = {.count = 1, .reusable = true}}, SHIFT(41),
-  [1066] = {.entry = {.count = 1, .reusable = false}}, SHIFT(41),
-  [1068] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym_namespace_selector, 2, 0, 0),
-  [1070] = {.entry = {.count = 1, .reusable = true}}, SHIFT(565),
-  [1072] = {.entry = {.count = 1, .reusable = false}}, REDUCE(sym_namespace_selector, 2, 0, 0),
-  [1074] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym_pseudo_class_with_selector_arguments, 3, 0, 0),
-  [1076] = {.entry = {.count = 1, .reusable = false}}, REDUCE(sym_pseudo_class_with_selector_arguments, 3, 0, 0),
-  [1078] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym_pseudo_class_nth_child_arguments, 3, 0, 0),
-  [1080] = {.entry = {.count = 1, .reusable = false}}, REDUCE(sym_pseudo_class_nth_child_arguments, 3, 0, 0),
-  [1082] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym_child_selector, 2, 0, 0),
-  [1084] = {.entry = {.count = 1, .reusable = false}}, REDUCE(sym_child_selector, 2, 0, 0),
-  [1086] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym_integer_value, 1, 0, 0),
-  [1088] = {.entry = {.count = 1, .reusable = false}}, REDUCE(sym_integer_value, 1, 0, 0),
-  [1090] = {.entry = {.count = 1, .reusable = false}}, SHIFT(273),
-  [1092] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym_float_value, 1, 0, 0),
-  [1094] = {.entry = {.count = 1, .reusable = false}}, REDUCE(sym_float_value, 1, 0, 0),
-  [1096] = {.entry = {.count = 1, .reusable = false}}, SHIFT(274),
-  [1098] = {.entry = {.count = 1, .reusable = true}}, SHIFT(444),
-  [1100] = {.entry = {.count = 1, .reusable = true}}, SHIFT(158),
-  [1102] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym_pseudo_class_arguments, 3, 0, 0),
-  [1104] = {.entry = {.count = 1, .reusable = false}}, REDUCE(sym_pseudo_class_arguments, 3, 0, 0),
-  [1106] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym_sibling_selector, 2, 0, 0),
-  [1108] = {.entry = {.count = 1, .reusable = false}}, REDUCE(sym_sibling_selector, 2, 0, 0),
-  [1110] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym_adjacent_sibling_selector, 2, 0, 0),
-  [1112] = {.entry = {.count = 1, .reusable = false}}, REDUCE(sym_adjacent_sibling_selector, 2, 0, 0),
-  [1114] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym_descendant_selector, 3, 0, 0),
-  [1116] = {.entry = {.count = 1, .reusable = false}}, REDUCE(sym_descendant_selector, 3, 0, 0),
-  [1118] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym_universal_selector, 1, 0, 0),
-  [1120] = {.entry = {.count = 1, .reusable = false}}, REDUCE(sym_universal_selector, 1, 0, 0),
-  [1122] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym_class_selector, 3, 0, 0),
-  [1124] = {.entry = {.count = 1, .reusable = false}}, REDUCE(sym_class_selector, 3, 0, 0),
-  [1126] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym_id_selector, 3, 0, 14),
-  [1128] = {.entry = {.count = 1, .reusable = false}}, REDUCE(sym_id_selector, 3, 0, 14),
-  [1130] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym_child_selector, 3, 0, 0),
-  [1132] = {.entry = {.count = 1, .reusable = false}}, REDUCE(sym_child_selector, 3, 0, 0),
-  [1134] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym_class_selector, 2, 0, 0),
-  [1136] = {.entry = {.count = 1, .reusable = false}}, REDUCE(sym_class_selector, 2, 0, 0),
-  [1138] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym_sibling_selector, 3, 0, 0),
-  [1140] = {.entry = {.count = 1, .reusable = false}}, REDUCE(sym_sibling_selector, 3, 0, 0),
-  [1142] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym_pseudo_element_arguments, 3, 0, 0),
-  [1144] = {.entry = {.count = 1, .reusable = false}}, REDUCE(sym_pseudo_element_arguments, 3, 0, 0),
-  [1146] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym_attribute_selector, 5, 0, 11),
-  [1148] = {.entry = {.count = 1, .reusable = false}}, REDUCE(sym_attribute_selector, 5, 0, 11),
-  [1150] = {.entry = {.count = 1, .reusable = true}}, SHIFT(445),
-  [1152] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym_adjacent_sibling_selector, 3, 0, 0),
-  [1154] = {.entry = {.count = 1, .reusable = false}}, REDUCE(sym_adjacent_sibling_selector, 3, 0, 0),
-  [1156] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym_namespace_selector, 3, 0, 0),
-  [1158] = {.entry = {.count = 1, .reusable = false}}, REDUCE(sym_namespace_selector, 3, 0, 0),
-  [1160] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym_pseudo_class_with_selector_arguments, 4, 0, 0),
-  [1162] = {.entry = {.count = 1, .reusable = false}}, REDUCE(sym_pseudo_class_with_selector_arguments, 4, 0, 0),
-  [1164] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym_pseudo_class_with_selector_arguments, 2, 0, 0),
-  [1166] = {.entry = {.count = 1, .reusable = false}}, REDUCE(sym_pseudo_class_with_selector_arguments, 2, 0, 0),
-  [1168] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym_pseudo_class_arguments, 4, 0, 0),
-  [1170] = {.entry = {.count = 1, .reusable = false}}, REDUCE(sym_pseudo_class_arguments, 4, 0, 0),
-  [1172] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym_id_selector, 2, 0, 7),
-  [1174] = {.entry = {.count = 1, .reusable = false}}, REDUCE(sym_id_selector, 2, 0, 7),
-  [1176] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym_pseudo_class_arguments, 2, 0, 0),
-  [1178] = {.entry = {.count = 1, .reusable = false}}, REDUCE(sym_pseudo_class_arguments, 2, 0, 0),
-  [1180] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym_pseudo_element_arguments, 2, 0, 0),
-  [1182] = {.entry = {.count = 1, .reusable = false}}, REDUCE(sym_pseudo_element_arguments, 2, 0, 0),
-  [1184] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym_pseudo_class_selector, 3, 0, 2),
-  [1186] = {.entry = {.count = 1, .reusable = false}}, REDUCE(sym_pseudo_class_selector, 3, 0, 2),
-  [1188] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym__nth_child_pseudo_class_selector, 2, 0, 0),
-  [1190] = {.entry = {.count = 1, .reusable = false}}, REDUCE(sym__nth_child_pseudo_class_selector, 2, 0, 0),
-  [1192] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym_pseudo_element_arguments, 4, 0, 0),
-  [1194] = {.entry = {.count = 1, .reusable = false}}, REDUCE(sym_pseudo_element_arguments, 4, 0, 0),
-  [1196] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym_pseudo_element_selector, 3, 0, 6),
-  [1198] = {.entry = {.count = 1, .reusable = false}}, REDUCE(sym_pseudo_element_selector, 3, 0, 6),
-  [1200] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym_attribute_selector, 6, 0, 17),
-  [1202] = {.entry = {.count = 1, .reusable = false}}, REDUCE(sym_attribute_selector, 6, 0, 17),
-  [1204] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym_pseudo_class_nth_child_arguments, 5, 0, 0),
-  [1206] = {.entry = {.count = 1, .reusable = false}}, REDUCE(sym_pseudo_class_nth_child_arguments, 5, 0, 0),
-  [1208] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym_attribute_selector, 3, 0, 11),
-  [1210] = {.entry = {.count = 1, .reusable = false}}, REDUCE(sym_attribute_selector, 3, 0, 11),
-  [1212] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym_pseudo_class_selector, 4, 0, 12),
-  [1214] = {.entry = {.count = 1, .reusable = false}}, REDUCE(sym_pseudo_class_selector, 4, 0, 12),
-  [1216] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym_pseudo_class_selector, 4, 0, 0),
-  [1218] = {.entry = {.count = 1, .reusable = false}}, REDUCE(sym_pseudo_class_selector, 4, 0, 0),
-  [1220] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym_pseudo_element_selector, 4, 0, 13),
-  [1222] = {.entry = {.count = 1, .reusable = false}}, REDUCE(sym_pseudo_element_selector, 4, 0, 13),
-  [1224] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym_attribute_selector, 4, 0, 17),
-  [1226] = {.entry = {.count = 1, .reusable = false}}, REDUCE(sym_attribute_selector, 4, 0, 17),
-  [1228] = {.entry = {.count = 1, .reusable = false}}, SHIFT(297),
-  [1230] = {.entry = {.count = 1, .reusable = true}}, SHIFT(116),
-  [1232] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym_parenthesized_value, 3, 0, 0),
-  [1234] = {.entry = {.count = 1, .reusable = false}}, REDUCE(sym_parenthesized_value, 3, 0, 0),
-  [1236] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym_grid_value, 3, 0, 0),
-  [1238] = {.entry = {.count = 1, .reusable = false}}, REDUCE(sym_grid_value, 3, 0, 0),
-  [1240] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym_binary_expression, 3, 0, 0),
-  [1242] = {.entry = {.count = 1, .reusable = false}}, REDUCE(sym_binary_expression, 3, 0, 0),
-  [1244] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym_grid_value, 4, 0, 0),
-  [1246] = {.entry = {.count = 1, .reusable = false}}, REDUCE(sym_grid_value, 4, 0, 0),
-  [1248] = {.entry = {.count = 1, .reusable = false}}, SHIFT(311),
-  [1250] = {.entry = {.count = 1, .reusable = false}}, SHIFT(144),
-  [1252] = {.entry = {.count = 1, .reusable = true}}, SHIFT(155),
-  [1254] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym_color_value, 2, 0, 0),
-  [1256] = {.entry = {.count = 1, .reusable = false}}, REDUCE(sym_color_value, 2, 0, 0),
-  [1258] = {.entry = {.count = 1, .reusable = true}}, SHIFT(75),
-  [1260] = {.entry = {.count = 1, .reusable = false}}, SHIFT(432),
-  [1262] = {.entry = {.count = 1, .reusable = true}}, REDUCE(aux_sym_pseudo_class_arguments_repeat1, 1, 0, 0),
-  [1264] = {.entry = {.count = 1, .reusable = false}}, REDUCE(aux_sym_pseudo_class_arguments_repeat1, 1, 0, 0),
-  [1266] = {.entry = {.count = 1, .reusable = true}}, REDUCE(aux_sym_postcss_statement_repeat1, 1, 0, 0),
-  [1268] = {.entry = {.count = 1, .reusable = true}}, SHIFT(190),
-  [1270] = {.entry = {.count = 1, .reusable = false}}, SHIFT(190),
-  [1272] = {.entry = {.count = 1, .reusable = false}}, REDUCE(aux_sym_postcss_statement_repeat1, 1, 0, 0),
-  [1274] = {.entry = {.count = 1, .reusable = true}}, REDUCE(aux_sym_declaration_repeat1, 1, 0, 0),
-  [1276] = {.entry = {.count = 1, .reusable = false}}, REDUCE(aux_sym_declaration_repeat1, 1, 0, 0),
-  [1278] = {.entry = {.count = 1, .reusable = false}}, REDUCE(aux_sym_declaration_repeat1, 2, 0, 0),
-  [1280] = {.entry = {.count = 1, .reusable = true}}, SHIFT(123),
-  [1282] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym_last_declaration, 5, 0, 16),
-  [1284] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym_binary_query, 3, 0, 0),
-  [1286] = {.entry = {.count = 1, .reusable = false}}, REDUCE(sym_binary_query, 3, 0, 0),
-  [1288] = {.entry = {.count = 1, .reusable = true}}, SHIFT(186),
-  [1290] = {.entry = {.count = 1, .reusable = true}}, SHIFT(254),
-  [1292] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym_unary_query, 2, 0, 0),
-  [1294] = {.entry = {.count = 1, .reusable = false}}, REDUCE(sym_unary_query, 2, 0, 0),
-  [1296] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym_parenthesized_query, 3, 0, 0),
-  [1298] = {.entry = {.count = 1, .reusable = false}}, REDUCE(sym_parenthesized_query, 3, 0, 0),
-  [1300] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym_feature_query, 3, 0, 0),
-  [1302] = {.entry = {.count = 1, .reusable = false}}, REDUCE(sym_feature_query, 3, 0, 0),
-  [1304] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym_range_query, 3, 0, 0),
-  [1306] = {.entry = {.count = 1, .reusable = false}}, REDUCE(sym_range_query, 3, 0, 0),
-  [1308] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym_style_query, 4, 0, 0),
-  [1310] = {.entry = {.count = 1, .reusable = false}}, REDUCE(sym_style_query, 4, 0, 0),
-  [1312] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym_selector_query, 4, 0, 0),
-  [1314] = {.entry = {.count = 1, .reusable = false}}, REDUCE(sym_selector_query, 4, 0, 0),
-  [1316] = {.entry = {.count = 1, .reusable = true}}, SHIFT(185),
-  [1318] = {.entry = {.count = 1, .reusable = true}}, SHIFT(250),
-  [1320] = {.entry = {.count = 1, .reusable = true}}, SHIFT(91),
-  [1322] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym__at_rule_query, 1, 0, 0),
-  [1324] = {.entry = {.count = 1, .reusable = false}}, REDUCE(sym__at_rule_query, 1, 0, 0),
-  [1326] = {.entry = {.count = 1, .reusable = false}}, SHIFT(298),
-  [1328] = {.entry = {.count = 1, .reusable = true}}, SHIFT(430),
-  [1330] = {.entry = {.count = 1, .reusable = true}}, SHIFT(152),
-  [1332] = {.entry = {.count = 1, .reusable = false}}, SHIFT(161),
-  [1334] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym__dotted_value, 1, 0, 3),
-  [1336] = {.entry = {.count = 1, .reusable = false}}, REDUCE(sym__dotted_value, 1, 0, 3),
-  [1338] = {.entry = {.count = 1, .reusable = false}}, SHIFT(154),
-  [1340] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym__range_operand, 1, 0, 9),
-  [1342] = {.entry = {.count = 1, .reusable = false}}, REDUCE(sym__range_operand, 1, 0, 9),
-  [1344] = {.entry = {.count = 1, .reusable = true}}, SHIFT(176),
-  [1346] = {.entry = {.count = 1, .reusable = true}}, SHIFT(366),
-  [1348] = {.entry = {.count = 1, .reusable = true}}, SHIFT(360),
-  [1350] = {.entry = {.count = 1, .reusable = false}}, SHIFT(182),
-  [1352] = {.entry = {.count = 1, .reusable = true}}, SHIFT(28),
-  [1354] = {.entry = {.count = 1, .reusable = true}}, SHIFT(211),
-  [1356] = {.entry = {.count = 1, .reusable = true}}, SHIFT(622),
-  [1358] = {.entry = {.count = 1, .reusable = true}}, SHIFT(625),
-  [1360] = {.entry = {.count = 1, .reusable = true}}, SHIFT(30),
-  [1362] = {.entry = {.count = 1, .reusable = true}}, SHIFT(31),
-  [1364] = {.entry = {.count = 1, .reusable = true}}, SHIFT(32),
-  [1366] = {.entry = {.count = 1, .reusable = true}}, SHIFT(34),
-  [1368] = {.entry = {.count = 1, .reusable = true}}, SHIFT(35),
-  [1370] = {.entry = {.count = 1, .reusable = true}}, SHIFT(27),
-  [1372] = {.entry = {.count = 1, .reusable = true}}, SHIFT(382),
-  [1374] = {.entry = {.count = 1, .reusable = true}}, SHIFT(604),
-  [1376] = {.entry = {.count = 1, .reusable = true}}, SHIFT(597),
-  [1378] = {.entry = {.count = 1, .reusable = true}}, SHIFT(596),
-  [1380] = {.entry = {.count = 1, .reusable = true}}, REDUCE(aux_sym_scope_statement_repeat1, 2, 0, 0),
-  [1382] = {.entry = {.count = 1, .reusable = true}}, SHIFT(546),
-  [1384] = {.entry = {.count = 1, .reusable = false}}, SHIFT(178),
-  [1386] = {.entry = {.count = 1, .reusable = true}}, SHIFT(600),
-  [1388] = {.entry = {.count = 1, .reusable = true}}, SHIFT(590),
-  [1390] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym_selectors, 1, 0, 0),
-  [1392] = {.entry = {.count = 1, .reusable = false}}, SHIFT(195),
-  [1394] = {.entry = {.count = 1, .reusable = true}}, SHIFT(601),
-  [1396] = {.entry = {.count = 1, .reusable = true}}, SHIFT(535),
-  [1398] = {.entry = {.count = 1, .reusable = true}}, SHIFT(104),
-  [1400] = {.entry = {.count = 1, .reusable = true}}, SHIFT(477),
-  [1402] = {.entry = {.count = 1, .reusable = true}}, SHIFT(580),
-  [1404] = {.entry = {.count = 1, .reusable = false}}, SHIFT(482),
-  [1406] = {.entry = {.count = 1, .reusable = false}}, SHIFT(592),
-  [1408] = {.entry = {.count = 1, .reusable = false}}, SHIFT(162),
-  [1410] = {.entry = {.count = 1, .reusable = false}}, SHIFT(582),
-  [1412] = {.entry = {.count = 1, .reusable = true}}, SHIFT(145),
-  [1414] = {.entry = {.count = 1, .reusable = false}}, SHIFT(145),
-  [1416] = {.entry = {.count = 1, .reusable = false}}, SHIFT(605),
-  [1418] = {.entry = {.count = 1, .reusable = false}}, SHIFT(165),
-  [1420] = {.entry = {.count = 1, .reusable = true}}, REDUCE(aux_sym_keyframe_block_list_repeat1, 2, 0, 0),
-  [1422] = {.entry = {.count = 2, .reusable = true}}, REDUCE(aux_sym_keyframe_block_list_repeat1, 2, 0, 0), SHIFT_REPEAT(477),
-  [1425] = {.entry = {.count = 2, .reusable = true}}, REDUCE(aux_sym_keyframe_block_list_repeat1, 2, 0, 0), SHIFT_REPEAT(580),
-  [1428] = {.entry = {.count = 2, .reusable = false}}, REDUCE(aux_sym_keyframe_block_list_repeat1, 2, 0, 0), SHIFT_REPEAT(403),
-  [1431] = {.entry = {.count = 2, .reusable = false}}, REDUCE(aux_sym_keyframe_block_list_repeat1, 2, 0, 0), SHIFT_REPEAT(404),
-  [1434] = {.entry = {.count = 2, .reusable = false}}, REDUCE(aux_sym_keyframe_block_list_repeat1, 2, 0, 0), SHIFT_REPEAT(482),
-  [1437] = {.entry = {.count = 1, .reusable = true}}, SHIFT(76),
-  [1439] = {.entry = {.count = 1, .reusable = true}}, SHIFT(117),
-  [1441] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym__range_operand, 1, 0, 0),
-  [1443] = {.entry = {.count = 1, .reusable = false}}, REDUCE(sym__range_operand, 1, 0, 0),
-  [1445] = {.entry = {.count = 1, .reusable = true}}, SHIFT(112),
-  [1447] = {.entry = {.count = 1, .reusable = true}}, SHIFT(249),
-  [1449] = {.entry = {.count = 1, .reusable = true}}, SHIFT(441),
-  [1451] = {.entry = {.count = 1, .reusable = true}}, SHIFT(323),
-  [1453] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym__import_layer, 2, 0, 8),
-  [1455] = {.entry = {.count = 1, .reusable = false}}, REDUCE(sym__import_layer, 2, 0, 8),
-  [1457] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym__range_number, 1, 0, 0),
-  [1459] = {.entry = {.count = 1, .reusable = false}}, REDUCE(sym__range_number, 1, 0, 0),
-  [1461] = {.entry = {.count = 1, .reusable = true}}, SHIFT(431),
-  [1463] = {.entry = {.count = 1, .reusable = true}}, SHIFT(154),
-  [1465] = {.entry = {.count = 1, .reusable = true}}, SHIFT(161),
-  [1467] = {.entry = {.count = 1, .reusable = false}}, SHIFT(594),
-  [1469] = {.entry = {.count = 1, .reusable = false}}, SHIFT(598),
-  [1471] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym_supports_query, 4, 0, 0),
-  [1473] = {.entry = {.count = 1, .reusable = false}}, REDUCE(sym_supports_query, 4, 0, 0),
-  [1475] = {.entry = {.count = 1, .reusable = false}}, SHIFT(418),
-  [1477] = {.entry = {.count = 1, .reusable = true}}, SHIFT(583),
-  [1479] = {.entry = {.count = 1, .reusable = true}}, SHIFT(204),
-  [1481] = {.entry = {.count = 1, .reusable = true}}, SHIFT(181),
-  [1483] = {.entry = {.count = 1, .reusable = true}}, SHIFT(355),
-  [1485] = {.entry = {.count = 1, .reusable = false}}, SHIFT(181),
-  [1487] = {.entry = {.count = 1, .reusable = false}}, SHIFT(410),
-  [1489] = {.entry = {.count = 1, .reusable = true}}, SHIFT(415),
-  [1491] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym__range, 3, 0, 0),
-  [1493] = {.entry = {.count = 1, .reusable = true}}, SHIFT(408),
-  [1495] = {.entry = {.count = 1, .reusable = false}}, SHIFT(408),
-  [1497] = {.entry = {.count = 1, .reusable = true}}, SHIFT(308),
-  [1499] = {.entry = {.count = 1, .reusable = true}}, SHIFT(259),
-  [1501] = {.entry = {.count = 1, .reusable = false}}, SHIFT(405),
-  [1503] = {.entry = {.count = 1, .reusable = false}}, SHIFT(462),
-  [1505] = {.entry = {.count = 1, .reusable = true}}, SHIFT(349),
-  [1507] = {.entry = {.count = 1, .reusable = true}}, SHIFT(563),
-  [1509] = {.entry = {.count = 1, .reusable = true}}, SHIFT(389),
-  [1511] = {.entry = {.count = 1, .reusable = true}}, SHIFT(567),
-  [1513] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym_keyframe_block, 3, 0, 0),
-  [1515] = {.entry = {.count = 1, .reusable = false}}, REDUCE(sym_keyframe_block, 3, 0, 0),
-  [1517] = {.entry = {.count = 1, .reusable = true}}, REDUCE(aux_sym_grid_value_repeat1, 2, 0, 0),
-  [1519] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym__ratio, 3, 0, 0),
-  [1521] = {.entry = {.count = 1, .reusable = false}}, REDUCE(sym__ratio, 3, 0, 0),
-  [1523] = {.entry = {.count = 1, .reusable = true}}, SHIFT(326),
-  [1525] = {.entry = {.count = 1, .reusable = true}}, SHIFT(545),
-  [1527] = {.entry = {.count = 1, .reusable = true}}, SHIFT(278),
-  [1529] = {.entry = {.count = 1, .reusable = true}}, SHIFT(551),
-  [1531] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym_keyframe_block, 2, 0, 0),
-  [1533] = {.entry = {.count = 1, .reusable = false}}, REDUCE(sym_keyframe_block, 2, 0, 0),
-  [1535] = {.entry = {.count = 1, .reusable = true}}, SHIFT(171),
-  [1537] = {.entry = {.count = 1, .reusable = true}}, SHIFT(579),
-  [1539] = {.entry = {.count = 1, .reusable = true}}, SHIFT(306),
-  [1541] = {.entry = {.count = 1, .reusable = true}}, SHIFT(558),
-  [1543] = {.entry = {.count = 1, .reusable = true}}, SHIFT(286),
-  [1545] = {.entry = {.count = 1, .reusable = true}}, SHIFT(282),
-  [1547] = {.entry = {.count = 1, .reusable = true}}, SHIFT(407),
-  [1549] = {.entry = {.count = 1, .reusable = false}}, SHIFT(407),
-  [1551] = {.entry = {.count = 1, .reusable = true}}, SHIFT(80),
-  [1553] = {.entry = {.count = 1, .reusable = true}}, SHIFT(86),
-  [1555] = {.entry = {.count = 1, .reusable = true}}, SHIFT(258),
-  [1557] = {.entry = {.count = 1, .reusable = true}}, SHIFT(233),
-  [1559] = {.entry = {.count = 1, .reusable = true}}, SHIFT(192),
-  [1561] = {.entry = {.count = 1, .reusable = true}}, SHIFT(78),
-  [1563] = {.entry = {.count = 1, .reusable = true}}, SHIFT(248),
-  [1565] = {.entry = {.count = 1, .reusable = true}}, REDUCE(aux_sym_import_statement_repeat1, 2, 0, 0),
-  [1567] = {.entry = {.count = 1, .reusable = true}}, SHIFT(404),
-  [1569] = {.entry = {.count = 1, .reusable = true}}, SHIFT(102),
-  [1571] = {.entry = {.count = 1, .reusable = true}}, SHIFT(121),
-  [1573] = {.entry = {.count = 1, .reusable = true}}, SHIFT(88),
-  [1575] = {.entry = {.count = 1, .reusable = true}}, SHIFT(588),
-  [1577] = {.entry = {.count = 1, .reusable = false}}, SHIFT(566),
-  [1579] = {.entry = {.count = 1, .reusable = true}}, SHIFT(304),
-  [1581] = {.entry = {.count = 1, .reusable = true}}, SHIFT(414),
-  [1583] = {.entry = {.count = 1, .reusable = true}}, SHIFT(350),
-  [1585] = {.entry = {.count = 1, .reusable = true}}, SHIFT(72),
-  [1587] = {.entry = {.count = 1, .reusable = false}}, SHIFT(284),
-  [1589] = {.entry = {.count = 1, .reusable = false}}, SHIFT(524),
-  [1591] = {.entry = {.count = 1, .reusable = false}}, SHIFT(213),
-  [1593] = {.entry = {.count = 1, .reusable = false}}, SHIFT(528),
-  [1595] = {.entry = {.count = 1, .reusable = true}}, SHIFT(409),
-  [1597] = {.entry = {.count = 1, .reusable = true}}, SHIFT(5),
-  [1599] = {.entry = {.count = 1, .reusable = false}}, SHIFT(530),
-  [1601] = {.entry = {.count = 1, .reusable = true}}, SHIFT(267),
-  [1603] = {.entry = {.count = 1, .reusable = false}}, SHIFT(225),
-  [1605] = {.entry = {.count = 1, .reusable = false}}, SHIFT(476),
-  [1607] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym__container_condition, 2, 0, 5),
-  [1609] = {.entry = {.count = 1, .reusable = true}}, SHIFT(51),
-  [1611] = {.entry = {.count = 1, .reusable = true}}, SHIFT(647),
-  [1613] = {.entry = {.count = 1, .reusable = false}}, SHIFT(316),
-  [1615] = {.entry = {.count = 1, .reusable = false}}, SHIFT(489),
-  [1617] = {.entry = {.count = 1, .reusable = false}}, SHIFT(490),
-  [1619] = {.entry = {.count = 2, .reusable = true}}, REDUCE(aux_sym_arguments_repeat1, 2, 0, 0), SHIFT_REPEAT(164),
-  [1622] = {.entry = {.count = 1, .reusable = false}}, SHIFT(318),
-  [1624] = {.entry = {.count = 2, .reusable = true}}, REDUCE(aux_sym__nested_at_rule_repeat1, 2, 0, 0), SHIFT_REPEAT(192),
-  [1627] = {.entry = {.count = 1, .reusable = true}}, REDUCE(aux_sym__nested_at_rule_repeat1, 2, 0, 0),
-  [1629] = {.entry = {.count = 1, .reusable = true}}, SHIFT(196),
-  [1631] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym__container_condition, 1, 0, 0),
-  [1633] = {.entry = {.count = 2, .reusable = true}}, REDUCE(aux_sym_scope_statement_repeat1, 2, 0, 0), SHIFT_REPEAT(28),
-  [1636] = {.entry = {.count = 1, .reusable = true}}, SHIFT(344),
-  [1638] = {.entry = {.count = 1, .reusable = false}}, SHIFT(411),
-  [1640] = {.entry = {.count = 1, .reusable = false}}, SHIFT(502),
-  [1642] = {.entry = {.count = 1, .reusable = false}}, SHIFT(533),
-  [1644] = {.entry = {.count = 1, .reusable = false}}, SHIFT(417),
-  [1646] = {.entry = {.count = 2, .reusable = true}}, REDUCE(aux_sym_at_rule_repeat2, 2, 0, 0), SHIFT_REPEAT(134),
-  [1649] = {.entry = {.count = 1, .reusable = true}}, SHIFT(330),
-  [1651] = {.entry = {.count = 1, .reusable = false}}, SHIFT(348),
-  [1653] = {.entry = {.count = 1, .reusable = false}}, SHIFT(507),
-  [1655] = {.entry = {.count = 1, .reusable = false}}, SHIFT(508),
-  [1657] = {.entry = {.count = 1, .reusable = false}}, SHIFT(347),
-  [1659] = {.entry = {.count = 1, .reusable = true}}, SHIFT(402),
-  [1661] = {.entry = {.count = 1, .reusable = false}}, SHIFT(256),
-  [1663] = {.entry = {.count = 1, .reusable = false}}, SHIFT(513),
-  [1665] = {.entry = {.count = 1, .reusable = false}}, SHIFT(514),
-  [1667] = {.entry = {.count = 1, .reusable = false}}, SHIFT(260),
-  [1669] = {.entry = {.count = 1, .reusable = false}}, SHIFT(478),
-  [1671] = {.entry = {.count = 1, .reusable = true}}, SHIFT(265),
-  [1673] = {.entry = {.count = 1, .reusable = false}}, SHIFT(129),
-  [1675] = {.entry = {.count = 1, .reusable = false}}, SHIFT(519),
-  [1677] = {.entry = {.count = 1, .reusable = false}}, SHIFT(520),
-  [1679] = {.entry = {.count = 1, .reusable = false}}, SHIFT(130),
-  [1681] = {.entry = {.count = 1, .reusable = true}}, SHIFT(173),
-  [1683] = {.entry = {.count = 1, .reusable = false}}, SHIFT(523),
-  [1685] = {.entry = {.count = 1, .reusable = false}}, SHIFT(285),
-  [1687] = {.entry = {.count = 1, .reusable = true}}, SHIFT(47),
-  [1689] = {.entry = {.count = 1, .reusable = true}}, SHIFT(626),
-  [1691] = {.entry = {.count = 1, .reusable = true}}, SHIFT(290),
-  [1693] = {.entry = {.count = 1, .reusable = true}}, SHIFT(585),
-  [1695] = {.entry = {.count = 1, .reusable = false}}, REDUCE(aux_sym_string_value_repeat1, 2, 0, 0),
-  [1697] = {.entry = {.count = 2, .reusable = false}}, REDUCE(aux_sym_string_value_repeat1, 2, 0, 0), SHIFT_REPEAT(528),
-  [1700] = {.entry = {.count = 1, .reusable = false}}, REDUCE(aux_sym_string_value_repeat2, 2, 0, 0),
-  [1702] = {.entry = {.count = 2, .reusable = false}}, REDUCE(aux_sym_string_value_repeat2, 2, 0, 0), SHIFT_REPEAT(530),
-  [1705] = {.entry = {.count = 2, .reusable = true}}, REDUCE(aux_sym_import_statement_repeat1, 2, 0, 0), SHIFT_REPEAT(286),
-  [1708] = {.entry = {.count = 1, .reusable = true}}, SHIFT(606),
-  [1710] = {.entry = {.count = 2, .reusable = true}}, REDUCE(aux_sym_grid_value_repeat1, 2, 0, 0), SHIFT_REPEAT(204),
-  [1713] = {.entry = {.count = 1, .reusable = true}}, SHIFT(648),
-  [1715] = {.entry = {.count = 1, .reusable = true}}, SHIFT(649),
-  [1717] = {.entry = {.count = 1, .reusable = true}}, SHIFT(124),
-  [1719] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym_selectors, 2, 0, 0),
-  [1721] = {.entry = {.count = 1, .reusable = true}}, SHIFT(237),
-  [1723] = {.entry = {.count = 2, .reusable = true}}, REDUCE(aux_sym_keyframe_block_repeat1, 2, 0, 0), SHIFT_REPEAT(409),
-  [1726] = {.entry = {.count = 1, .reusable = true}}, REDUCE(aux_sym_keyframe_block_repeat1, 2, 0, 0),
-  [1728] = {.entry = {.count = 1, .reusable = true}}, SHIFT(92),
-  [1730] = {.entry = {.count = 1, .reusable = true}}, SHIFT(263),
-  [1732] = {.entry = {.count = 1, .reusable = true}}, SHIFT(328),
-  [1734] = {.entry = {.count = 1, .reusable = true}}, SHIFT(560),
-  [1736] = {.entry = {.count = 1, .reusable = true}}, SHIFT(624),
-  [1738] = {.entry = {.count = 1, .reusable = true}}, SHIFT(239),
-  [1740] = {.entry = {.count = 1, .reusable = true}}, SHIFT(450),
-  [1742] = {.entry = {.count = 1, .reusable = true}}, SHIFT(570),
-  [1744] = {.entry = {.count = 1, .reusable = true}}, SHIFT(292),
-  [1746] = {.entry = {.count = 1, .reusable = true}}, SHIFT(280),
-  [1748] = {.entry = {.count = 1, .reusable = true}}, SHIFT(351),
-  [1750] = {.entry = {.count = 1, .reusable = true}}, SHIFT(319),
-  [1752] = {.entry = {.count = 2, .reusable = true}}, REDUCE(aux_sym_container_statement_repeat1, 2, 0, 0), SHIFT_REPEAT(267),
-  [1755] = {.entry = {.count = 1, .reusable = true}}, REDUCE(aux_sym_container_statement_repeat1, 2, 0, 0),
-  [1757] = {.entry = {.count = 1, .reusable = true}}, SHIFT(440),
-  [1759] = {.entry = {.count = 1, .reusable = true}}, SHIFT(309),
-  [1761] = {.entry = {.count = 1, .reusable = true}}, REDUCE(aux_sym__url_arguments_repeat1, 2, 0, 0),
-  [1763] = {.entry = {.count = 2, .reusable = true}}, REDUCE(aux_sym__url_arguments_repeat1, 2, 0, 0), SHIFT_REPEAT(560),
-  [1766] = {.entry = {.count = 1, .reusable = true}}, SHIFT(406),
-  [1768] = {.entry = {.count = 1, .reusable = true}}, SHIFT(412),
-  [1770] = {.entry = {.count = 1, .reusable = true}}, SHIFT(352),
-  [1772] = {.entry = {.count = 2, .reusable = true}}, REDUCE(aux_sym_pseudo_class_arguments_repeat2, 2, 0, 0), SHIFT_REPEAT(13),
-  [1775] = {.entry = {.count = 1, .reusable = false}}, SHIFT(360),
-  [1777] = {.entry = {.count = 1, .reusable = true}}, SHIFT(392),
-  [1779] = {.entry = {.count = 1, .reusable = true}}, SHIFT(591),
-  [1781] = {.entry = {.count = 1, .reusable = true}}, SHIFT(621),
-  [1783] = {.entry = {.count = 1, .reusable = true}}, SHIFT(322),
-  [1785] = {.entry = {.count = 1, .reusable = true}}, SHIFT(538),
-  [1787] = {.entry = {.count = 1, .reusable = true}}, SHIFT(599),
-  [1789] = {.entry = {.count = 1, .reusable = true}}, SHIFT(581),
-  [1791] = {.entry = {.count = 1, .reusable = true}}, SHIFT(593),
-  [1793] = {.entry = {.count = 1, .reusable = true}}, SHIFT(246),
-  [1795] = {.entry = {.count = 1, .reusable = true}}, SHIFT(163),
-  [1797] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym_to, 1, 0, 0),
-  [1799] = {.entry = {.count = 1, .reusable = true}}, SHIFT(467),
-  [1801] = {.entry = {.count = 1, .reusable = true}}, SHIFT(387),
-  [1803] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym__keyframe_percentage, 2, 0, 3),
-  [1805] = {.entry = {.count = 1, .reusable = true}}, SHIFT(439),
-  [1807] = {.entry = {.count = 1, .reusable = true}}, SHIFT(212),
-  [1809] = {.entry = {.count = 1, .reusable = true}}, SHIFT(25),
-  [1811] = {.entry = {.count = 1, .reusable = false}}, SHIFT(269),
-  [1813] = {.entry = {.count = 1, .reusable = false}}, SHIFT(240),
-  [1815] = {.entry = {.count = 1, .reusable = true}}, SHIFT(379),
-  [1817] = {.entry = {.count = 1, .reusable = true}}, SHIFT(320),
-  [1819] = {.entry = {.count = 1, .reusable = true}},  ACCEPT_INPUT(),
-  [1821] = {.entry = {.count = 1, .reusable = true}}, SHIFT(438),
-  [1823] = {.entry = {.count = 1, .reusable = true}}, SHIFT(81),
-  [1825] = {.entry = {.count = 1, .reusable = true}}, SHIFT(118),
-  [1827] = {.entry = {.count = 1, .reusable = true}}, SHIFT(240),
-  [1829] = {.entry = {.count = 1, .reusable = true}}, SHIFT(269),
-  [1831] = {.entry = {.count = 1, .reusable = true}}, SHIFT(38),
-  [1833] = {.entry = {.count = 1, .reusable = true}}, SHIFT(169),
-  [1835] = {.entry = {.count = 1, .reusable = true}}, SHIFT(449),
-  [1837] = {.entry = {.count = 1, .reusable = true}}, SHIFT(36),
-  [1839] = {.entry = {.count = 1, .reusable = true}}, SHIFT(228),
-  [1841] = {.entry = {.count = 1, .reusable = true}}, SHIFT(50),
-  [1843] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym__range, 5, 0, 0),
-  [1845] = {.entry = {.count = 1, .reusable = true}}, SHIFT(413),
-  [1847] = {.entry = {.count = 1, .reusable = true}}, SHIFT(111),
-  [1849] = {.entry = {.count = 1, .reusable = true}}, SHIFT(301),
-  [1851] = {.entry = {.count = 1, .reusable = true}}, SHIFT(136),
-  [1853] = {.entry = {.count = 1, .reusable = true}}, SHIFT(453),
-  [1855] = {.entry = {.count = 1, .reusable = true}}, SHIFT(103),
-  [1857] = {.entry = {.count = 1, .reusable = true}}, SHIFT(272),
-  [1859] = {.entry = {.count = 1, .reusable = true}}, SHIFT(174),
-  [1861] = {.entry = {.count = 1, .reusable = true}}, SHIFT(89),
-  [1863] = {.entry = {.count = 1, .reusable = true}}, SHIFT(43),
-  [1865] = {.entry = {.count = 1, .reusable = true}}, SHIFT(48),
-  [1867] = {.entry = {.count = 1, .reusable = true}}, SHIFT(49),
-  [1869] = {.entry = {.count = 1, .reusable = true}}, SHIFT(44),
-  [1871] = {.entry = {.count = 1, .reusable = true}}, SHIFT(356),
-  [1873] = {.entry = {.count = 1, .reusable = true}}, SHIFT(52),
-  [1875] = {.entry = {.count = 1, .reusable = true}}, SHIFT(53),
-  [1877] = {.entry = {.count = 1, .reusable = true}}, SHIFT(37),
-  [1879] = {.entry = {.count = 1, .reusable = true}}, SHIFT(321),
+  [301] = {.entry = {.count = 1, .reusable = false}}, SHIFT(295),
+  [303] = {.entry = {.count = 1, .reusable = false}}, SHIFT(59),
+  [305] = {.entry = {.count = 1, .reusable = true}}, SHIFT(15),
+  [307] = {.entry = {.count = 1, .reusable = true}}, SHIFT(628),
+  [309] = {.entry = {.count = 1, .reusable = true}}, SHIFT(469),
+  [311] = {.entry = {.count = 1, .reusable = true}}, SHIFT(500),
+  [313] = {.entry = {.count = 1, .reusable = true}}, SHIFT(501),
+  [315] = {.entry = {.count = 1, .reusable = false}}, SHIFT(361),
+  [317] = {.entry = {.count = 1, .reusable = false}}, SHIFT(359),
+  [319] = {.entry = {.count = 1, .reusable = true}}, SHIFT(202),
+  [321] = {.entry = {.count = 1, .reusable = false}}, SHIFT(400),
+  [323] = {.entry = {.count = 1, .reusable = false}}, SHIFT(357),
+  [325] = {.entry = {.count = 1, .reusable = false}}, SHIFT(469),
+  [327] = {.entry = {.count = 1, .reusable = true}}, SHIFT(468),
+  [329] = {.entry = {.count = 1, .reusable = false}}, SHIFT(468),
+  [331] = {.entry = {.count = 1, .reusable = true}}, SHIFT(134),
+  [333] = {.entry = {.count = 1, .reusable = true}}, SHIFT(135),
+  [335] = {.entry = {.count = 1, .reusable = true}}, SHIFT(2),
+  [337] = {.entry = {.count = 1, .reusable = true}}, SHIFT(46),
+  [339] = {.entry = {.count = 1, .reusable = true}}, SHIFT(24),
+  [341] = {.entry = {.count = 1, .reusable = false}}, SHIFT(293),
+  [343] = {.entry = {.count = 1, .reusable = false}}, SHIFT(641),
+  [345] = {.entry = {.count = 1, .reusable = false}}, SHIFT(642),
+  [347] = {.entry = {.count = 1, .reusable = true}}, SHIFT(505),
+  [349] = {.entry = {.count = 1, .reusable = true}}, SHIFT(506),
+  [351] = {.entry = {.count = 1, .reusable = false}}, SHIFT(587),
+  [353] = {.entry = {.count = 1, .reusable = false}}, SHIFT(268),
+  [355] = {.entry = {.count = 1, .reusable = true}}, SHIFT(184),
+  [357] = {.entry = {.count = 1, .reusable = true}}, SHIFT(115),
+  [359] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym_last_declaration, 3, 0, 16),
+  [361] = {.entry = {.count = 1, .reusable = true}}, SHIFT(189),
+  [363] = {.entry = {.count = 1, .reusable = true}}, SHIFT(620),
+  [365] = {.entry = {.count = 1, .reusable = false}}, SHIFT(189),
+  [367] = {.entry = {.count = 1, .reusable = true}}, SHIFT(289),
+  [369] = {.entry = {.count = 1, .reusable = true}}, SHIFT(511),
+  [371] = {.entry = {.count = 1, .reusable = true}}, SHIFT(512),
+  [373] = {.entry = {.count = 1, .reusable = true}}, SHIFT(206),
+  [375] = {.entry = {.count = 1, .reusable = false}}, SHIFT(188),
+  [377] = {.entry = {.count = 1, .reusable = false}}, SHIFT(300),
+  [379] = {.entry = {.count = 1, .reusable = true}}, SHIFT(238),
+  [381] = {.entry = {.count = 1, .reusable = true}}, SHIFT(363),
+  [383] = {.entry = {.count = 1, .reusable = true}}, SHIFT(242),
+  [385] = {.entry = {.count = 1, .reusable = true}}, SHIFT(131),
+  [387] = {.entry = {.count = 1, .reusable = true}}, SHIFT(17),
+  [389] = {.entry = {.count = 1, .reusable = true}}, SHIFT(70),
+  [391] = {.entry = {.count = 1, .reusable = true}}, SHIFT(333),
+  [393] = {.entry = {.count = 1, .reusable = true}}, SHIFT(338),
+  [395] = {.entry = {.count = 1, .reusable = true}}, REDUCE(aux_sym_at_rule_repeat2, 2, 0, 0),
+  [397] = {.entry = {.count = 1, .reusable = true}}, REDUCE(aux_sym_at_rule_repeat1, 2, 0, 0),
+  [399] = {.entry = {.count = 2, .reusable = true}}, REDUCE(aux_sym_at_rule_repeat1, 2, 0, 0), SHIFT_REPEAT(46),
+  [402] = {.entry = {.count = 2, .reusable = true}}, REDUCE(aux_sym_at_rule_repeat1, 2, 0, 0), SHIFT_REPEAT(24),
+  [405] = {.entry = {.count = 2, .reusable = false}}, REDUCE(aux_sym_at_rule_repeat1, 2, 0, 0), SHIFT_REPEAT(293),
+  [408] = {.entry = {.count = 2, .reusable = false}}, REDUCE(aux_sym_at_rule_repeat1, 2, 0, 0), SHIFT_REPEAT(641),
+  [411] = {.entry = {.count = 2, .reusable = false}}, REDUCE(aux_sym_at_rule_repeat1, 2, 0, 0), SHIFT_REPEAT(642),
+  [414] = {.entry = {.count = 2, .reusable = true}}, REDUCE(aux_sym_at_rule_repeat1, 2, 0, 0), SHIFT_REPEAT(505),
+  [417] = {.entry = {.count = 2, .reusable = true}}, REDUCE(aux_sym_at_rule_repeat1, 2, 0, 0), SHIFT_REPEAT(506),
+  [420] = {.entry = {.count = 2, .reusable = false}}, REDUCE(aux_sym_at_rule_repeat1, 2, 0, 0), SHIFT_REPEAT(587),
+  [423] = {.entry = {.count = 2, .reusable = false}}, REDUCE(aux_sym_at_rule_repeat1, 2, 0, 0), SHIFT_REPEAT(268),
+  [426] = {.entry = {.count = 1, .reusable = true}}, SHIFT(388),
+  [428] = {.entry = {.count = 1, .reusable = true}}, SHIFT(220),
+  [430] = {.entry = {.count = 1, .reusable = true}}, SHIFT(224),
+  [432] = {.entry = {.count = 1, .reusable = true}}, SHIFT(369),
+  [434] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym__selector, 1, 0, 1),
+  [436] = {.entry = {.count = 1, .reusable = true}}, SHIFT(157),
+  [438] = {.entry = {.count = 1, .reusable = false}}, REDUCE(sym__value, 1, 0, 3),
+  [440] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym__value, 1, 0, 3),
+  [442] = {.entry = {.count = 1, .reusable = false}}, REDUCE(sym__selector, 1, 0, 1),
+  [444] = {.entry = {.count = 1, .reusable = true}}, SHIFT(395),
+  [446] = {.entry = {.count = 1, .reusable = true}}, SHIFT(314),
+  [448] = {.entry = {.count = 1, .reusable = true}}, SHIFT(229),
+  [450] = {.entry = {.count = 1, .reusable = true}}, SHIFT(231),
+  [452] = {.entry = {.count = 1, .reusable = true}}, SHIFT(331),
+  [454] = {.entry = {.count = 1, .reusable = true}}, SHIFT(235),
+  [456] = {.entry = {.count = 1, .reusable = true}}, SHIFT(236),
+  [458] = {.entry = {.count = 1, .reusable = true}}, SHIFT(364),
+  [460] = {.entry = {.count = 1, .reusable = true}}, SHIFT(377),
+  [462] = {.entry = {.count = 1, .reusable = true}}, SHIFT(368),
+  [464] = {.entry = {.count = 1, .reusable = true}}, SHIFT(223),
+  [466] = {.entry = {.count = 1, .reusable = false}}, SHIFT(150),
+  [468] = {.entry = {.count = 1, .reusable = true}}, SHIFT(100),
+  [470] = {.entry = {.count = 1, .reusable = false}}, SHIFT(635),
+  [472] = {.entry = {.count = 1, .reusable = true}}, SHIFT(42),
+  [474] = {.entry = {.count = 1, .reusable = true}}, SHIFT(198),
+  [476] = {.entry = {.count = 1, .reusable = false}}, SHIFT(198),
+  [478] = {.entry = {.count = 1, .reusable = false}}, SHIFT(595),
+  [480] = {.entry = {.count = 1, .reusable = false}}, SHIFT(419),
+  [482] = {.entry = {.count = 1, .reusable = false}}, SHIFT(160),
+  [484] = {.entry = {.count = 1, .reusable = true}}, SHIFT(71),
+  [486] = {.entry = {.count = 1, .reusable = false}}, SHIFT(403),
+  [488] = {.entry = {.count = 1, .reusable = false}}, SHIFT(404),
+  [490] = {.entry = {.count = 1, .reusable = false}}, SHIFT(390),
+  [492] = {.entry = {.count = 1, .reusable = true}}, SHIFT(391),
+  [494] = {.entry = {.count = 1, .reusable = true}}, SHIFT(210),
+  [496] = {.entry = {.count = 1, .reusable = true}}, SHIFT(370),
+  [498] = {.entry = {.count = 1, .reusable = true}}, SHIFT(394),
+  [500] = {.entry = {.count = 1, .reusable = true}}, SHIFT(365),
+  [502] = {.entry = {.count = 1, .reusable = true}}, SHIFT(378),
+  [504] = {.entry = {.count = 1, .reusable = true}}, SHIFT(374),
+  [506] = {.entry = {.count = 1, .reusable = true}}, SHIFT(373),
+  [508] = {.entry = {.count = 1, .reusable = true}}, SHIFT(214),
+  [510] = {.entry = {.count = 1, .reusable = true}}, SHIFT(164),
+  [512] = {.entry = {.count = 1, .reusable = true}}, SHIFT(288),
+  [514] = {.entry = {.count = 1, .reusable = true}}, SHIFT(191),
+  [516] = {.entry = {.count = 1, .reusable = true}}, SHIFT(342),
+  [518] = {.entry = {.count = 1, .reusable = true}}, REDUCE(aux_sym_postcss_statement_repeat1, 2, 0, 0),
+  [520] = {.entry = {.count = 2, .reusable = true}}, REDUCE(aux_sym_postcss_statement_repeat1, 2, 0, 0), SHIFT_REPEAT(207),
+  [523] = {.entry = {.count = 2, .reusable = true}}, REDUCE(aux_sym_postcss_statement_repeat1, 2, 0, 0), SHIFT_REPEAT(358),
+  [526] = {.entry = {.count = 2, .reusable = true}}, REDUCE(aux_sym_postcss_statement_repeat1, 2, 0, 0), SHIFT_REPEAT(631),
+  [529] = {.entry = {.count = 2, .reusable = true}}, REDUCE(aux_sym_postcss_statement_repeat1, 2, 0, 0), SHIFT_REPEAT(295),
+  [532] = {.entry = {.count = 2, .reusable = true}}, REDUCE(aux_sym_postcss_statement_repeat1, 2, 0, 0), SHIFT_REPEAT(522),
+  [535] = {.entry = {.count = 2, .reusable = true}}, REDUCE(aux_sym_postcss_statement_repeat1, 2, 0, 0), SHIFT_REPEAT(475),
+  [538] = {.entry = {.count = 2, .reusable = false}}, REDUCE(aux_sym_postcss_statement_repeat1, 2, 0, 0), SHIFT_REPEAT(266),
+  [541] = {.entry = {.count = 2, .reusable = false}}, REDUCE(aux_sym_postcss_statement_repeat1, 2, 0, 0), SHIFT_REPEAT(255),
+  [544] = {.entry = {.count = 2, .reusable = true}}, REDUCE(aux_sym_postcss_statement_repeat1, 2, 0, 0), SHIFT_REPEAT(208),
+  [547] = {.entry = {.count = 2, .reusable = false}}, REDUCE(aux_sym_postcss_statement_repeat1, 2, 0, 0), SHIFT_REPEAT(234),
+  [550] = {.entry = {.count = 2, .reusable = false}}, REDUCE(aux_sym_postcss_statement_repeat1, 2, 0, 0), SHIFT_REPEAT(218),
+  [553] = {.entry = {.count = 2, .reusable = false}}, REDUCE(aux_sym_postcss_statement_repeat1, 2, 0, 0), SHIFT_REPEAT(295),
+  [556] = {.entry = {.count = 2, .reusable = false}}, REDUCE(aux_sym_postcss_statement_repeat1, 2, 0, 0), SHIFT_REPEAT(58),
+  [559] = {.entry = {.count = 1, .reusable = true}}, SHIFT(79),
+  [561] = {.entry = {.count = 1, .reusable = true}}, SHIFT(207),
+  [563] = {.entry = {.count = 1, .reusable = true}}, SHIFT(358),
+  [565] = {.entry = {.count = 1, .reusable = false}}, SHIFT(234),
+  [567] = {.entry = {.count = 1, .reusable = false}}, SHIFT(218),
+  [569] = {.entry = {.count = 1, .reusable = false}}, SHIFT(58),
+  [571] = {.entry = {.count = 1, .reusable = true}}, SHIFT(329),
+  [573] = {.entry = {.count = 1, .reusable = true}}, SHIFT(399),
+  [575] = {.entry = {.count = 1, .reusable = true}}, SHIFT(264),
+  [577] = {.entry = {.count = 1, .reusable = true}}, SHIFT(172),
+  [579] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym_scope_statement, 6, 0, 0),
+  [581] = {.entry = {.count = 1, .reusable = false}}, REDUCE(sym_scope_statement, 6, 0, 0),
+  [583] = {.entry = {.count = 1, .reusable = false}}, REDUCE(sym__nested_at_rule, 2, 0, 0),
+  [585] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym__nested_at_rule, 2, 0, 0),
+  [587] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym_block, 3, 0, 0),
+  [589] = {.entry = {.count = 1, .reusable = false}}, REDUCE(sym_block, 3, 0, 0),
+  [591] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym_container_statement, 4, 0, 0),
+  [593] = {.entry = {.count = 1, .reusable = false}}, REDUCE(sym_container_statement, 4, 0, 0),
+  [595] = {.entry = {.count = 1, .reusable = true}}, SHIFT(13),
+  [597] = {.entry = {.count = 1, .reusable = true}}, SHIFT(232),
+  [599] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym_declaration, 4, 0, 16),
+  [601] = {.entry = {.count = 1, .reusable = false}}, REDUCE(sym_declaration, 4, 0, 16),
+  [603] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym_import_statement, 3, 0, 0),
+  [605] = {.entry = {.count = 1, .reusable = false}}, REDUCE(sym_import_statement, 3, 0, 0),
+  [607] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym_at_rule, 4, 0, 0),
+  [609] = {.entry = {.count = 1, .reusable = false}}, REDUCE(sym_at_rule, 4, 0, 0),
+  [611] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym_scope_statement, 2, 0, 0),
+  [613] = {.entry = {.count = 1, .reusable = false}}, REDUCE(sym_scope_statement, 2, 0, 0),
+  [615] = {.entry = {.count = 1, .reusable = true}}, REDUCE(aux_sym_pseudo_class_arguments_repeat1, 2, 0, 0),
+  [617] = {.entry = {.count = 2, .reusable = true}}, REDUCE(aux_sym_pseudo_class_arguments_repeat1, 2, 0, 0), SHIFT_REPEAT(205),
+  [620] = {.entry = {.count = 2, .reusable = true}}, REDUCE(aux_sym_pseudo_class_arguments_repeat1, 2, 0, 0), SHIFT_REPEAT(620),
+  [623] = {.entry = {.count = 2, .reusable = true}}, REDUCE(aux_sym_pseudo_class_arguments_repeat1, 2, 0, 0), SHIFT_REPEAT(291),
+  [626] = {.entry = {.count = 2, .reusable = true}}, REDUCE(aux_sym_pseudo_class_arguments_repeat1, 2, 0, 0), SHIFT_REPEAT(511),
+  [629] = {.entry = {.count = 2, .reusable = true}}, REDUCE(aux_sym_pseudo_class_arguments_repeat1, 2, 0, 0), SHIFT_REPEAT(512),
+  [632] = {.entry = {.count = 2, .reusable = false}}, REDUCE(aux_sym_pseudo_class_arguments_repeat1, 2, 0, 0), SHIFT_REPEAT(215),
+  [635] = {.entry = {.count = 2, .reusable = false}}, REDUCE(aux_sym_pseudo_class_arguments_repeat1, 2, 0, 0), SHIFT_REPEAT(216),
+  [638] = {.entry = {.count = 2, .reusable = true}}, REDUCE(aux_sym_pseudo_class_arguments_repeat1, 2, 0, 0), SHIFT_REPEAT(206),
+  [641] = {.entry = {.count = 2, .reusable = false}}, REDUCE(aux_sym_pseudo_class_arguments_repeat1, 2, 0, 0), SHIFT_REPEAT(187),
+  [644] = {.entry = {.count = 2, .reusable = false}}, REDUCE(aux_sym_pseudo_class_arguments_repeat1, 2, 0, 0), SHIFT_REPEAT(188),
+  [647] = {.entry = {.count = 2, .reusable = false}}, REDUCE(aux_sym_pseudo_class_arguments_repeat1, 2, 0, 0), SHIFT_REPEAT(291),
+  [650] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym_import_statement, 5, 0, 0),
+  [652] = {.entry = {.count = 1, .reusable = false}}, REDUCE(sym_import_statement, 5, 0, 0),
+  [654] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym_keyframe_block_list, 3, 0, 0),
+  [656] = {.entry = {.count = 1, .reusable = false}}, REDUCE(sym_keyframe_block_list, 3, 0, 0),
+  [658] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym_media_statement, 3, 0, 0),
+  [660] = {.entry = {.count = 1, .reusable = false}}, REDUCE(sym_media_statement, 3, 0, 0),
+  [662] = {.entry = {.count = 1, .reusable = false}}, REDUCE(sym__nested_at_rule, 3, 0, 0),
+  [664] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym__nested_at_rule, 3, 0, 0),
+  [666] = {.entry = {.count = 1, .reusable = false}}, REDUCE(sym_postcss_statement, 3, 0, 0),
+  [668] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym_postcss_statement, 3, 0, 0),
+  [670] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym_charset_statement, 3, 0, 0),
+  [672] = {.entry = {.count = 1, .reusable = false}}, REDUCE(sym_charset_statement, 3, 0, 0),
+  [674] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym_block, 4, 0, 0),
+  [676] = {.entry = {.count = 1, .reusable = false}}, REDUCE(sym_block, 4, 0, 0),
+  [678] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym_scope_statement, 5, 0, 0),
+  [680] = {.entry = {.count = 1, .reusable = false}}, REDUCE(sym_scope_statement, 5, 0, 0),
+  [682] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym_declaration, 5, 0, 16),
+  [684] = {.entry = {.count = 1, .reusable = false}}, REDUCE(sym_declaration, 5, 0, 16),
+  [686] = {.entry = {.count = 2, .reusable = true}}, REDUCE(aux_sym_declaration_repeat1, 2, 0, 0), SHIFT_REPEAT(184),
+  [689] = {.entry = {.count = 1, .reusable = true}}, REDUCE(aux_sym_declaration_repeat1, 2, 0, 0),
+  [691] = {.entry = {.count = 2, .reusable = true}}, REDUCE(aux_sym_declaration_repeat1, 2, 0, 0), SHIFT_REPEAT(205),
+  [694] = {.entry = {.count = 2, .reusable = true}}, REDUCE(aux_sym_declaration_repeat1, 2, 0, 0), SHIFT_REPEAT(620),
+  [697] = {.entry = {.count = 2, .reusable = true}}, REDUCE(aux_sym_declaration_repeat1, 2, 0, 0), SHIFT_REPEAT(300),
+  [700] = {.entry = {.count = 2, .reusable = true}}, REDUCE(aux_sym_declaration_repeat1, 2, 0, 0), SHIFT_REPEAT(511),
+  [703] = {.entry = {.count = 2, .reusable = true}}, REDUCE(aux_sym_declaration_repeat1, 2, 0, 0), SHIFT_REPEAT(512),
+  [706] = {.entry = {.count = 2, .reusable = false}}, REDUCE(aux_sym_declaration_repeat1, 2, 0, 0), SHIFT_REPEAT(215),
+  [709] = {.entry = {.count = 2, .reusable = false}}, REDUCE(aux_sym_declaration_repeat1, 2, 0, 0), SHIFT_REPEAT(216),
+  [712] = {.entry = {.count = 2, .reusable = true}}, REDUCE(aux_sym_declaration_repeat1, 2, 0, 0), SHIFT_REPEAT(206),
+  [715] = {.entry = {.count = 2, .reusable = false}}, REDUCE(aux_sym_declaration_repeat1, 2, 0, 0), SHIFT_REPEAT(187),
+  [718] = {.entry = {.count = 2, .reusable = false}}, REDUCE(aux_sym_declaration_repeat1, 2, 0, 0), SHIFT_REPEAT(188),
+  [721] = {.entry = {.count = 2, .reusable = false}}, REDUCE(aux_sym_declaration_repeat1, 2, 0, 0), SHIFT_REPEAT(300),
+  [724] = {.entry = {.count = 1, .reusable = true}}, REDUCE(aux_sym_arguments_repeat1, 2, 0, 0),
+  [726] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym_import_statement, 6, 0, 0),
+  [728] = {.entry = {.count = 1, .reusable = false}}, REDUCE(sym_import_statement, 6, 0, 0),
+  [730] = {.entry = {.count = 1, .reusable = true}}, SHIFT(120),
+  [732] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym_last_declaration, 4, 0, 16),
+  [734] = {.entry = {.count = 1, .reusable = true}}, SHIFT(310),
+  [736] = {.entry = {.count = 1, .reusable = false}}, REDUCE(sym__nested_at_rule, 4, 0, 0),
+  [738] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym__nested_at_rule, 4, 0, 0),
+  [740] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym_namespace_statement, 3, 0, 0),
+  [742] = {.entry = {.count = 1, .reusable = false}}, REDUCE(sym_namespace_statement, 3, 0, 0),
+  [744] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym_keyframes_statement, 3, 0, 10),
+  [746] = {.entry = {.count = 1, .reusable = false}}, REDUCE(sym_keyframes_statement, 3, 0, 10),
+  [748] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym_declaration, 6, 0, 16),
+  [750] = {.entry = {.count = 1, .reusable = false}}, REDUCE(sym_declaration, 6, 0, 16),
+  [752] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym_import_statement, 7, 0, 0),
+  [754] = {.entry = {.count = 1, .reusable = false}}, REDUCE(sym_import_statement, 7, 0, 0),
+  [756] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym_supports_statement, 3, 0, 0),
+  [758] = {.entry = {.count = 1, .reusable = false}}, REDUCE(sym_supports_statement, 3, 0, 0),
+  [760] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym_scope_statement, 7, 0, 0),
+  [762] = {.entry = {.count = 1, .reusable = false}}, REDUCE(sym_scope_statement, 7, 0, 0),
+  [764] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym_scope_statement, 9, 0, 0),
+  [766] = {.entry = {.count = 1, .reusable = false}}, REDUCE(sym_scope_statement, 9, 0, 0),
+  [768] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym_scope_statement, 10, 0, 0),
+  [770] = {.entry = {.count = 1, .reusable = false}}, REDUCE(sym_scope_statement, 10, 0, 0),
+  [772] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym_scope_statement, 11, 0, 0),
+  [774] = {.entry = {.count = 1, .reusable = false}}, REDUCE(sym_scope_statement, 11, 0, 0),
+  [776] = {.entry = {.count = 1, .reusable = false}}, REDUCE(sym_rule_set, 2, 0, 0),
+  [778] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym_rule_set, 2, 0, 0),
+  [780] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym_keyframe_block_list, 2, 0, 0),
+  [782] = {.entry = {.count = 1, .reusable = false}}, REDUCE(sym_keyframe_block_list, 2, 0, 0),
+  [784] = {.entry = {.count = 1, .reusable = false}}, REDUCE(sym_block, 2, 0, 0),
+  [786] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym_block, 2, 0, 0),
+  [788] = {.entry = {.count = 1, .reusable = false}}, REDUCE(sym_container_statement, 3, 0, 0),
+  [790] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym_container_statement, 3, 0, 0),
+  [792] = {.entry = {.count = 1, .reusable = false}}, REDUCE(sym_import_statement, 4, 0, 0),
+  [794] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym_import_statement, 4, 0, 0),
+  [796] = {.entry = {.count = 1, .reusable = false}}, REDUCE(sym_media_statement, 4, 0, 0),
+  [798] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym_media_statement, 4, 0, 0),
+  [800] = {.entry = {.count = 1, .reusable = false}}, REDUCE(sym_namespace_statement, 4, 0, 15),
+  [802] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym_namespace_statement, 4, 0, 15),
+  [804] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym_string_value, 2, 0, 0),
+  [806] = {.entry = {.count = 1, .reusable = false}}, REDUCE(sym_string_value, 2, 0, 0),
+  [808] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym_string_value, 3, 0, 0),
+  [810] = {.entry = {.count = 1, .reusable = false}}, REDUCE(sym_string_value, 3, 0, 0),
+  [812] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym_at_rule, 2, 0, 0),
+  [814] = {.entry = {.count = 1, .reusable = false}}, REDUCE(sym_at_rule, 2, 0, 0),
+  [816] = {.entry = {.count = 1, .reusable = true}}, SHIFT(23),
+  [818] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym_at_rule, 3, 0, 0),
+  [820] = {.entry = {.count = 1, .reusable = false}}, REDUCE(sym_at_rule, 3, 0, 0),
+  [822] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym__selector, 1, 0, 0),
+  [824] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym__value, 1, 0, 0),
+  [826] = {.entry = {.count = 1, .reusable = false}}, REDUCE(sym__selector, 1, 0, 0),
+  [828] = {.entry = {.count = 1, .reusable = false}}, REDUCE(sym__value, 1, 0, 0),
+  [830] = {.entry = {.count = 1, .reusable = true}}, SHIFT(219),
+  [832] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym_class_name, 2, 0, 0),
+  [834] = {.entry = {.count = 1, .reusable = false}}, REDUCE(sym_class_name, 2, 0, 0),
+  [836] = {.entry = {.count = 1, .reusable = true}}, SHIFT(149),
+  [838] = {.entry = {.count = 1, .reusable = true}}, SHIFT(339),
+  [840] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym__container_condition, 1, 0, 5),
+  [842] = {.entry = {.count = 1, .reusable = true}}, SHIFT(151),
+  [844] = {.entry = {.count = 1, .reusable = false}}, SHIFT(42),
+  [846] = {.entry = {.count = 1, .reusable = false}}, REDUCE(sym__query, 1, 0, 4),
+  [848] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym_class_name, 1, 0, 0),
+  [850] = {.entry = {.count = 1, .reusable = false}}, REDUCE(sym_class_name, 1, 0, 0),
+  [852] = {.entry = {.count = 1, .reusable = true}}, SHIFT(142),
+  [854] = {.entry = {.count = 1, .reusable = true}}, REDUCE(aux_sym_pseudo_class_arguments_repeat2, 2, 0, 0),
+  [856] = {.entry = {.count = 1, .reusable = true}}, SHIFT(83),
+  [858] = {.entry = {.count = 1, .reusable = true}}, SHIFT(334),
+  [860] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym__query, 1, 0, 4),
+  [862] = {.entry = {.count = 1, .reusable = true}}, SHIFT(159),
+  [864] = {.entry = {.count = 1, .reusable = true}}, REDUCE(aux_sym_class_name_repeat1, 2, 0, 0),
+  [866] = {.entry = {.count = 1, .reusable = false}}, REDUCE(aux_sym_class_name_repeat1, 2, 0, 0),
+  [868] = {.entry = {.count = 2, .reusable = true}}, REDUCE(aux_sym_class_name_repeat1, 2, 0, 0), SHIFT_REPEAT(149),
+  [871] = {.entry = {.count = 1, .reusable = true}}, SHIFT(108),
+  [873] = {.entry = {.count = 1, .reusable = true}}, SHIFT(156),
+  [875] = {.entry = {.count = 1, .reusable = true}}, SHIFT(345),
+  [877] = {.entry = {.count = 1, .reusable = true}}, SHIFT(179),
+  [879] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym__feature, 3, 0, 9),
+  [881] = {.entry = {.count = 1, .reusable = false}}, REDUCE(sym_integer_value, 2, 0, 0),
+  [883] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym_integer_value, 2, 0, 0),
+  [885] = {.entry = {.count = 1, .reusable = true}}, SHIFT(327),
+  [887] = {.entry = {.count = 1, .reusable = true}}, SHIFT(398),
+  [889] = {.entry = {.count = 1, .reusable = true}}, SHIFT(262),
+  [891] = {.entry = {.count = 1, .reusable = true}}, SHIFT(287),
+  [893] = {.entry = {.count = 1, .reusable = true}}, SHIFT(170),
+  [895] = {.entry = {.count = 1, .reusable = true}}, SHIFT(139),
+  [897] = {.entry = {.count = 1, .reusable = false}}, REDUCE(sym_float_value, 2, 0, 0),
+  [899] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym_float_value, 2, 0, 0),
+  [901] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym_pseudo_class_selector, 2, 0, 2),
+  [903] = {.entry = {.count = 1, .reusable = true}}, SHIFT(19),
+  [905] = {.entry = {.count = 1, .reusable = false}}, REDUCE(sym_pseudo_class_selector, 2, 0, 2),
+  [907] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym__url_arguments, 3, 0, 0),
+  [909] = {.entry = {.count = 1, .reusable = false}}, REDUCE(sym__url_arguments, 3, 0, 0),
+  [911] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym_pseudo_class_selector, 3, 0, 12),
+  [913] = {.entry = {.count = 1, .reusable = false}}, REDUCE(sym_pseudo_class_selector, 3, 0, 12),
+  [915] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym_pseudo_class_selector, 2, 0, 0),
+  [917] = {.entry = {.count = 1, .reusable = true}}, SHIFT(11),
+  [919] = {.entry = {.count = 1, .reusable = false}}, REDUCE(sym_pseudo_class_selector, 2, 0, 0),
+  [921] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym_pseudo_class_selector, 3, 0, 0),
+  [923] = {.entry = {.count = 1, .reusable = false}}, REDUCE(sym_pseudo_class_selector, 3, 0, 0),
+  [925] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym__query, 1, 0, 0),
+  [927] = {.entry = {.count = 1, .reusable = false}}, REDUCE(sym__query, 1, 0, 0),
+  [929] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym_pseudo_element_selector, 3, 0, 13),
+  [931] = {.entry = {.count = 1, .reusable = true}}, SHIFT(12),
+  [933] = {.entry = {.count = 1, .reusable = false}}, REDUCE(sym_pseudo_element_selector, 3, 0, 13),
+  [935] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym_arguments, 2, 0, 0),
+  [937] = {.entry = {.count = 1, .reusable = false}}, REDUCE(sym_arguments, 2, 0, 0),
+  [939] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym__url_arguments, 2, 0, 0),
+  [941] = {.entry = {.count = 1, .reusable = false}}, REDUCE(sym__url_arguments, 2, 0, 0),
+  [943] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym_arguments, 3, 0, 0),
+  [945] = {.entry = {.count = 1, .reusable = false}}, REDUCE(sym_arguments, 3, 0, 0),
+  [947] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym_arguments, 4, 0, 0),
+  [949] = {.entry = {.count = 1, .reusable = false}}, REDUCE(sym_arguments, 4, 0, 0),
+  [951] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym_pseudo_element_selector, 2, 0, 6),
+  [953] = {.entry = {.count = 1, .reusable = false}}, REDUCE(sym_pseudo_element_selector, 2, 0, 6),
+  [955] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym__url, 2, 0, 8),
+  [957] = {.entry = {.count = 1, .reusable = false}}, REDUCE(sym__url, 2, 0, 8),
+  [959] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym_call_expression, 2, 0, 8),
+  [961] = {.entry = {.count = 1, .reusable = false}}, REDUCE(sym_call_expression, 2, 0, 8),
+  [963] = {.entry = {.count = 1, .reusable = true}}, SHIFT(22),
+  [965] = {.entry = {.count = 1, .reusable = false}}, SHIFT(22),
+  [967] = {.entry = {.count = 1, .reusable = true}}, SHIFT(201),
+  [969] = {.entry = {.count = 1, .reusable = true}}, SHIFT(454),
+  [971] = {.entry = {.count = 1, .reusable = false}}, SHIFT(401),
+  [973] = {.entry = {.count = 1, .reusable = false}}, SHIFT(454),
+  [975] = {.entry = {.count = 1, .reusable = true}}, SHIFT(416),
+  [977] = {.entry = {.count = 1, .reusable = false}}, SHIFT(416),
+  [979] = {.entry = {.count = 1, .reusable = true}}, SHIFT(18),
+  [981] = {.entry = {.count = 1, .reusable = false}}, SHIFT(18),
+  [983] = {.entry = {.count = 1, .reusable = true}}, SHIFT(472),
+  [985] = {.entry = {.count = 1, .reusable = false}}, SHIFT(472),
+  [987] = {.entry = {.count = 1, .reusable = true}}, SHIFT(307),
+  [989] = {.entry = {.count = 1, .reusable = false}}, SHIFT(307),
+  [991] = {.entry = {.count = 1, .reusable = true}}, SHIFT(458),
+  [993] = {.entry = {.count = 1, .reusable = false}}, SHIFT(458),
+  [995] = {.entry = {.count = 1, .reusable = true}}, SHIFT(460),
+  [997] = {.entry = {.count = 1, .reusable = false}}, SHIFT(460),
+  [999] = {.entry = {.count = 1, .reusable = true}}, SHIFT(442),
+  [1001] = {.entry = {.count = 1, .reusable = true}}, SHIFT(261),
+  [1003] = {.entry = {.count = 1, .reusable = false}}, SHIFT(261),
+  [1005] = {.entry = {.count = 1, .reusable = true}}, SHIFT(283),
+  [1007] = {.entry = {.count = 1, .reusable = false}}, SHIFT(283),
+  [1009] = {.entry = {.count = 1, .reusable = true}}, SHIFT(554),
+  [1011] = {.entry = {.count = 1, .reusable = true}}, SHIFT(21),
+  [1013] = {.entry = {.count = 1, .reusable = false}}, SHIFT(21),
+  [1015] = {.entry = {.count = 1, .reusable = true}}, SHIFT(421),
+  [1017] = {.entry = {.count = 1, .reusable = false}}, SHIFT(421),
+  [1019] = {.entry = {.count = 1, .reusable = true}}, SHIFT(183),
+  [1021] = {.entry = {.count = 1, .reusable = true}}, SHIFT(645),
+  [1023] = {.entry = {.count = 1, .reusable = true}}, SHIFT(354),
+  [1025] = {.entry = {.count = 1, .reusable = true}}, SHIFT(484),
+  [1027] = {.entry = {.count = 1, .reusable = true}}, SHIFT(485),
+  [1029] = {.entry = {.count = 1, .reusable = false}}, SHIFT(343),
+  [1031] = {.entry = {.count = 1, .reusable = false}}, SHIFT(340),
+  [1033] = {.entry = {.count = 1, .reusable = true}}, SHIFT(197),
+  [1035] = {.entry = {.count = 1, .reusable = false}}, SHIFT(336),
+  [1037] = {.entry = {.count = 1, .reusable = false}}, SHIFT(337),
+  [1039] = {.entry = {.count = 1, .reusable = false}}, SHIFT(354),
+  [1041] = {.entry = {.count = 1, .reusable = true}}, SHIFT(40),
+  [1043] = {.entry = {.count = 1, .reusable = false}}, SHIFT(40),
+  [1045] = {.entry = {.count = 1, .reusable = true}}, SHIFT(463),
+  [1047] = {.entry = {.count = 1, .reusable = false}}, SHIFT(463),
+  [1049] = {.entry = {.count = 1, .reusable = true}}, SHIFT(423),
+  [1051] = {.entry = {.count = 1, .reusable = false}}, SHIFT(423),
+  [1053] = {.entry = {.count = 1, .reusable = true}}, SHIFT(436),
+  [1055] = {.entry = {.count = 1, .reusable = false}}, SHIFT(436),
+  [1057] = {.entry = {.count = 1, .reusable = true}}, SHIFT(457),
+  [1059] = {.entry = {.count = 1, .reusable = false}}, SHIFT(457),
+  [1061] = {.entry = {.count = 1, .reusable = true}}, SHIFT(426),
+  [1063] = {.entry = {.count = 1, .reusable = false}}, SHIFT(426),
+  [1065] = {.entry = {.count = 1, .reusable = true}}, SHIFT(425),
+  [1067] = {.entry = {.count = 1, .reusable = false}}, SHIFT(425),
+  [1069] = {.entry = {.count = 1, .reusable = true}}, SHIFT(41),
+  [1071] = {.entry = {.count = 1, .reusable = false}}, SHIFT(41),
+  [1073] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym_namespace_selector, 2, 0, 0),
+  [1075] = {.entry = {.count = 1, .reusable = true}}, SHIFT(565),
+  [1077] = {.entry = {.count = 1, .reusable = false}}, REDUCE(sym_namespace_selector, 2, 0, 0),
+  [1079] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym_pseudo_class_with_selector_arguments, 3, 0, 0),
+  [1081] = {.entry = {.count = 1, .reusable = false}}, REDUCE(sym_pseudo_class_with_selector_arguments, 3, 0, 0),
+  [1083] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym_pseudo_class_nth_child_arguments, 3, 0, 0),
+  [1085] = {.entry = {.count = 1, .reusable = false}}, REDUCE(sym_pseudo_class_nth_child_arguments, 3, 0, 0),
+  [1087] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym_child_selector, 2, 0, 0),
+  [1089] = {.entry = {.count = 1, .reusable = false}}, REDUCE(sym_child_selector, 2, 0, 0),
+  [1091] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym_integer_value, 1, 0, 0),
+  [1093] = {.entry = {.count = 1, .reusable = false}}, REDUCE(sym_integer_value, 1, 0, 0),
+  [1095] = {.entry = {.count = 1, .reusable = false}}, SHIFT(273),
+  [1097] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym_float_value, 1, 0, 0),
+  [1099] = {.entry = {.count = 1, .reusable = false}}, REDUCE(sym_float_value, 1, 0, 0),
+  [1101] = {.entry = {.count = 1, .reusable = false}}, SHIFT(274),
+  [1103] = {.entry = {.count = 1, .reusable = true}}, SHIFT(444),
+  [1105] = {.entry = {.count = 1, .reusable = true}}, SHIFT(158),
+  [1107] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym_pseudo_class_arguments, 3, 0, 0),
+  [1109] = {.entry = {.count = 1, .reusable = false}}, REDUCE(sym_pseudo_class_arguments, 3, 0, 0),
+  [1111] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym_sibling_selector, 2, 0, 0),
+  [1113] = {.entry = {.count = 1, .reusable = false}}, REDUCE(sym_sibling_selector, 2, 0, 0),
+  [1115] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym_adjacent_sibling_selector, 2, 0, 0),
+  [1117] = {.entry = {.count = 1, .reusable = false}}, REDUCE(sym_adjacent_sibling_selector, 2, 0, 0),
+  [1119] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym_descendant_selector, 3, 0, 0),
+  [1121] = {.entry = {.count = 1, .reusable = false}}, REDUCE(sym_descendant_selector, 3, 0, 0),
+  [1123] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym_universal_selector, 1, 0, 0),
+  [1125] = {.entry = {.count = 1, .reusable = false}}, REDUCE(sym_universal_selector, 1, 0, 0),
+  [1127] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym_class_selector, 3, 0, 0),
+  [1129] = {.entry = {.count = 1, .reusable = false}}, REDUCE(sym_class_selector, 3, 0, 0),
+  [1131] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym_id_selector, 3, 0, 14),
+  [1133] = {.entry = {.count = 1, .reusable = false}}, REDUCE(sym_id_selector, 3, 0, 14),
+  [1135] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym_child_selector, 3, 0, 0),
+  [1137] = {.entry = {.count = 1, .reusable = false}}, REDUCE(sym_child_selector, 3, 0, 0),
+  [1139] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym_class_selector, 2, 0, 0),
+  [1141] = {.entry = {.count = 1, .reusable = false}}, REDUCE(sym_class_selector, 2, 0, 0),
+  [1143] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym_sibling_selector, 3, 0, 0),
+  [1145] = {.entry = {.count = 1, .reusable = false}}, REDUCE(sym_sibling_selector, 3, 0, 0),
+  [1147] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym_pseudo_element_arguments, 3, 0, 0),
+  [1149] = {.entry = {.count = 1, .reusable = false}}, REDUCE(sym_pseudo_element_arguments, 3, 0, 0),
+  [1151] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym_attribute_selector, 5, 0, 11),
+  [1153] = {.entry = {.count = 1, .reusable = false}}, REDUCE(sym_attribute_selector, 5, 0, 11),
+  [1155] = {.entry = {.count = 1, .reusable = true}}, SHIFT(445),
+  [1157] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym_adjacent_sibling_selector, 3, 0, 0),
+  [1159] = {.entry = {.count = 1, .reusable = false}}, REDUCE(sym_adjacent_sibling_selector, 3, 0, 0),
+  [1161] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym_namespace_selector, 3, 0, 0),
+  [1163] = {.entry = {.count = 1, .reusable = false}}, REDUCE(sym_namespace_selector, 3, 0, 0),
+  [1165] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym_pseudo_class_with_selector_arguments, 4, 0, 0),
+  [1167] = {.entry = {.count = 1, .reusable = false}}, REDUCE(sym_pseudo_class_with_selector_arguments, 4, 0, 0),
+  [1169] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym_pseudo_class_with_selector_arguments, 2, 0, 0),
+  [1171] = {.entry = {.count = 1, .reusable = false}}, REDUCE(sym_pseudo_class_with_selector_arguments, 2, 0, 0),
+  [1173] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym_pseudo_class_arguments, 4, 0, 0),
+  [1175] = {.entry = {.count = 1, .reusable = false}}, REDUCE(sym_pseudo_class_arguments, 4, 0, 0),
+  [1177] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym_id_selector, 2, 0, 7),
+  [1179] = {.entry = {.count = 1, .reusable = false}}, REDUCE(sym_id_selector, 2, 0, 7),
+  [1181] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym_pseudo_class_arguments, 2, 0, 0),
+  [1183] = {.entry = {.count = 1, .reusable = false}}, REDUCE(sym_pseudo_class_arguments, 2, 0, 0),
+  [1185] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym_pseudo_element_arguments, 2, 0, 0),
+  [1187] = {.entry = {.count = 1, .reusable = false}}, REDUCE(sym_pseudo_element_arguments, 2, 0, 0),
+  [1189] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym_pseudo_class_selector, 3, 0, 2),
+  [1191] = {.entry = {.count = 1, .reusable = false}}, REDUCE(sym_pseudo_class_selector, 3, 0, 2),
+  [1193] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym__nth_child_pseudo_class_selector, 2, 0, 0),
+  [1195] = {.entry = {.count = 1, .reusable = false}}, REDUCE(sym__nth_child_pseudo_class_selector, 2, 0, 0),
+  [1197] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym_pseudo_element_arguments, 4, 0, 0),
+  [1199] = {.entry = {.count = 1, .reusable = false}}, REDUCE(sym_pseudo_element_arguments, 4, 0, 0),
+  [1201] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym_pseudo_element_selector, 3, 0, 6),
+  [1203] = {.entry = {.count = 1, .reusable = false}}, REDUCE(sym_pseudo_element_selector, 3, 0, 6),
+  [1205] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym_attribute_selector, 6, 0, 17),
+  [1207] = {.entry = {.count = 1, .reusable = false}}, REDUCE(sym_attribute_selector, 6, 0, 17),
+  [1209] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym_pseudo_class_nth_child_arguments, 5, 0, 0),
+  [1211] = {.entry = {.count = 1, .reusable = false}}, REDUCE(sym_pseudo_class_nth_child_arguments, 5, 0, 0),
+  [1213] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym_attribute_selector, 3, 0, 11),
+  [1215] = {.entry = {.count = 1, .reusable = false}}, REDUCE(sym_attribute_selector, 3, 0, 11),
+  [1217] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym_pseudo_class_selector, 4, 0, 12),
+  [1219] = {.entry = {.count = 1, .reusable = false}}, REDUCE(sym_pseudo_class_selector, 4, 0, 12),
+  [1221] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym_pseudo_class_selector, 4, 0, 0),
+  [1223] = {.entry = {.count = 1, .reusable = false}}, REDUCE(sym_pseudo_class_selector, 4, 0, 0),
+  [1225] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym_pseudo_element_selector, 4, 0, 13),
+  [1227] = {.entry = {.count = 1, .reusable = false}}, REDUCE(sym_pseudo_element_selector, 4, 0, 13),
+  [1229] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym_attribute_selector, 4, 0, 17),
+  [1231] = {.entry = {.count = 1, .reusable = false}}, REDUCE(sym_attribute_selector, 4, 0, 17),
+  [1233] = {.entry = {.count = 1, .reusable = false}}, SHIFT(297),
+  [1235] = {.entry = {.count = 1, .reusable = true}}, SHIFT(116),
+  [1237] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym_parenthesized_value, 3, 0, 0),
+  [1239] = {.entry = {.count = 1, .reusable = false}}, REDUCE(sym_parenthesized_value, 3, 0, 0),
+  [1241] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym_grid_value, 3, 0, 0),
+  [1243] = {.entry = {.count = 1, .reusable = false}}, REDUCE(sym_grid_value, 3, 0, 0),
+  [1245] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym_binary_expression, 3, 0, 0),
+  [1247] = {.entry = {.count = 1, .reusable = false}}, REDUCE(sym_binary_expression, 3, 0, 0),
+  [1249] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym_grid_value, 4, 0, 0),
+  [1251] = {.entry = {.count = 1, .reusable = false}}, REDUCE(sym_grid_value, 4, 0, 0),
+  [1253] = {.entry = {.count = 1, .reusable = false}}, SHIFT(311),
+  [1255] = {.entry = {.count = 1, .reusable = false}}, SHIFT(144),
+  [1257] = {.entry = {.count = 1, .reusable = true}}, SHIFT(155),
+  [1259] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym_color_value, 2, 0, 0),
+  [1261] = {.entry = {.count = 1, .reusable = false}}, REDUCE(sym_color_value, 2, 0, 0),
+  [1263] = {.entry = {.count = 1, .reusable = true}}, SHIFT(75),
+  [1265] = {.entry = {.count = 1, .reusable = false}}, SHIFT(432),
+  [1267] = {.entry = {.count = 1, .reusable = true}}, REDUCE(aux_sym_pseudo_class_arguments_repeat1, 1, 0, 0),
+  [1269] = {.entry = {.count = 1, .reusable = false}}, REDUCE(aux_sym_pseudo_class_arguments_repeat1, 1, 0, 0),
+  [1271] = {.entry = {.count = 1, .reusable = true}}, REDUCE(aux_sym_postcss_statement_repeat1, 1, 0, 0),
+  [1273] = {.entry = {.count = 1, .reusable = true}}, SHIFT(190),
+  [1275] = {.entry = {.count = 1, .reusable = false}}, SHIFT(190),
+  [1277] = {.entry = {.count = 1, .reusable = false}}, REDUCE(aux_sym_postcss_statement_repeat1, 1, 0, 0),
+  [1279] = {.entry = {.count = 1, .reusable = true}}, REDUCE(aux_sym_declaration_repeat1, 1, 0, 0),
+  [1281] = {.entry = {.count = 1, .reusable = false}}, REDUCE(aux_sym_declaration_repeat1, 1, 0, 0),
+  [1283] = {.entry = {.count = 1, .reusable = false}}, REDUCE(aux_sym_declaration_repeat1, 2, 0, 0),
+  [1285] = {.entry = {.count = 1, .reusable = true}}, SHIFT(123),
+  [1287] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym_last_declaration, 5, 0, 16),
+  [1289] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym_binary_query, 3, 0, 0),
+  [1291] = {.entry = {.count = 1, .reusable = false}}, REDUCE(sym_binary_query, 3, 0, 0),
+  [1293] = {.entry = {.count = 1, .reusable = true}}, SHIFT(186),
+  [1295] = {.entry = {.count = 1, .reusable = true}}, SHIFT(254),
+  [1297] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym_unary_query, 2, 0, 0),
+  [1299] = {.entry = {.count = 1, .reusable = false}}, REDUCE(sym_unary_query, 2, 0, 0),
+  [1301] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym_parenthesized_query, 3, 0, 0),
+  [1303] = {.entry = {.count = 1, .reusable = false}}, REDUCE(sym_parenthesized_query, 3, 0, 0),
+  [1305] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym_feature_query, 3, 0, 0),
+  [1307] = {.entry = {.count = 1, .reusable = false}}, REDUCE(sym_feature_query, 3, 0, 0),
+  [1309] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym_range_query, 3, 0, 0),
+  [1311] = {.entry = {.count = 1, .reusable = false}}, REDUCE(sym_range_query, 3, 0, 0),
+  [1313] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym_style_query, 4, 0, 0),
+  [1315] = {.entry = {.count = 1, .reusable = false}}, REDUCE(sym_style_query, 4, 0, 0),
+  [1317] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym_selector_query, 4, 0, 0),
+  [1319] = {.entry = {.count = 1, .reusable = false}}, REDUCE(sym_selector_query, 4, 0, 0),
+  [1321] = {.entry = {.count = 1, .reusable = true}}, SHIFT(185),
+  [1323] = {.entry = {.count = 1, .reusable = true}}, SHIFT(250),
+  [1325] = {.entry = {.count = 1, .reusable = true}}, SHIFT(91),
+  [1327] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym__at_rule_query, 1, 0, 0),
+  [1329] = {.entry = {.count = 1, .reusable = false}}, REDUCE(sym__at_rule_query, 1, 0, 0),
+  [1331] = {.entry = {.count = 1, .reusable = false}}, SHIFT(298),
+  [1333] = {.entry = {.count = 1, .reusable = true}}, SHIFT(430),
+  [1335] = {.entry = {.count = 1, .reusable = true}}, SHIFT(152),
+  [1337] = {.entry = {.count = 1, .reusable = false}}, SHIFT(161),
+  [1339] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym__dotted_value, 1, 0, 3),
+  [1341] = {.entry = {.count = 1, .reusable = false}}, REDUCE(sym__dotted_value, 1, 0, 3),
+  [1343] = {.entry = {.count = 1, .reusable = false}}, SHIFT(154),
+  [1345] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym__range_operand, 1, 0, 9),
+  [1347] = {.entry = {.count = 1, .reusable = false}}, REDUCE(sym__range_operand, 1, 0, 9),
+  [1349] = {.entry = {.count = 1, .reusable = true}}, SHIFT(176),
+  [1351] = {.entry = {.count = 1, .reusable = true}}, SHIFT(366),
+  [1353] = {.entry = {.count = 1, .reusable = true}}, SHIFT(360),
+  [1355] = {.entry = {.count = 1, .reusable = false}}, SHIFT(182),
+  [1357] = {.entry = {.count = 1, .reusable = true}}, SHIFT(28),
+  [1359] = {.entry = {.count = 1, .reusable = true}}, SHIFT(211),
+  [1361] = {.entry = {.count = 1, .reusable = true}}, SHIFT(622),
+  [1363] = {.entry = {.count = 1, .reusable = true}}, SHIFT(625),
+  [1365] = {.entry = {.count = 1, .reusable = true}}, SHIFT(30),
+  [1367] = {.entry = {.count = 1, .reusable = true}}, SHIFT(31),
+  [1369] = {.entry = {.count = 1, .reusable = true}}, SHIFT(32),
+  [1371] = {.entry = {.count = 1, .reusable = true}}, SHIFT(34),
+  [1373] = {.entry = {.count = 1, .reusable = true}}, SHIFT(35),
+  [1375] = {.entry = {.count = 1, .reusable = true}}, SHIFT(27),
+  [1377] = {.entry = {.count = 1, .reusable = true}}, SHIFT(382),
+  [1379] = {.entry = {.count = 1, .reusable = true}}, SHIFT(604),
+  [1381] = {.entry = {.count = 1, .reusable = true}}, SHIFT(597),
+  [1383] = {.entry = {.count = 1, .reusable = true}}, SHIFT(596),
+  [1385] = {.entry = {.count = 1, .reusable = true}}, REDUCE(aux_sym_scope_statement_repeat1, 2, 0, 0),
+  [1387] = {.entry = {.count = 1, .reusable = true}}, SHIFT(546),
+  [1389] = {.entry = {.count = 1, .reusable = false}}, SHIFT(178),
+  [1391] = {.entry = {.count = 1, .reusable = true}}, SHIFT(600),
+  [1393] = {.entry = {.count = 1, .reusable = true}}, SHIFT(590),
+  [1395] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym_selectors, 1, 0, 0),
+  [1397] = {.entry = {.count = 1, .reusable = false}}, SHIFT(195),
+  [1399] = {.entry = {.count = 1, .reusable = true}}, SHIFT(601),
+  [1401] = {.entry = {.count = 1, .reusable = true}}, SHIFT(535),
+  [1403] = {.entry = {.count = 1, .reusable = true}}, SHIFT(104),
+  [1405] = {.entry = {.count = 1, .reusable = true}}, SHIFT(477),
+  [1407] = {.entry = {.count = 1, .reusable = true}}, SHIFT(580),
+  [1409] = {.entry = {.count = 1, .reusable = false}}, SHIFT(482),
+  [1411] = {.entry = {.count = 1, .reusable = false}}, SHIFT(592),
+  [1413] = {.entry = {.count = 1, .reusable = false}}, SHIFT(162),
+  [1415] = {.entry = {.count = 1, .reusable = false}}, SHIFT(582),
+  [1417] = {.entry = {.count = 1, .reusable = true}}, SHIFT(145),
+  [1419] = {.entry = {.count = 1, .reusable = false}}, SHIFT(145),
+  [1421] = {.entry = {.count = 1, .reusable = false}}, SHIFT(605),
+  [1423] = {.entry = {.count = 1, .reusable = false}}, SHIFT(165),
+  [1425] = {.entry = {.count = 1, .reusable = true}}, REDUCE(aux_sym_keyframe_block_list_repeat1, 2, 0, 0),
+  [1427] = {.entry = {.count = 2, .reusable = true}}, REDUCE(aux_sym_keyframe_block_list_repeat1, 2, 0, 0), SHIFT_REPEAT(477),
+  [1430] = {.entry = {.count = 2, .reusable = true}}, REDUCE(aux_sym_keyframe_block_list_repeat1, 2, 0, 0), SHIFT_REPEAT(580),
+  [1433] = {.entry = {.count = 2, .reusable = false}}, REDUCE(aux_sym_keyframe_block_list_repeat1, 2, 0, 0), SHIFT_REPEAT(403),
+  [1436] = {.entry = {.count = 2, .reusable = false}}, REDUCE(aux_sym_keyframe_block_list_repeat1, 2, 0, 0), SHIFT_REPEAT(404),
+  [1439] = {.entry = {.count = 2, .reusable = false}}, REDUCE(aux_sym_keyframe_block_list_repeat1, 2, 0, 0), SHIFT_REPEAT(482),
+  [1442] = {.entry = {.count = 1, .reusable = true}}, SHIFT(76),
+  [1444] = {.entry = {.count = 1, .reusable = true}}, SHIFT(117),
+  [1446] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym__range_operand, 1, 0, 0),
+  [1448] = {.entry = {.count = 1, .reusable = false}}, REDUCE(sym__range_operand, 1, 0, 0),
+  [1450] = {.entry = {.count = 1, .reusable = true}}, SHIFT(112),
+  [1452] = {.entry = {.count = 1, .reusable = true}}, SHIFT(249),
+  [1454] = {.entry = {.count = 1, .reusable = true}}, SHIFT(441),
+  [1456] = {.entry = {.count = 1, .reusable = true}}, SHIFT(323),
+  [1458] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym__import_layer, 2, 0, 8),
+  [1460] = {.entry = {.count = 1, .reusable = false}}, REDUCE(sym__import_layer, 2, 0, 8),
+  [1462] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym__range_number, 1, 0, 0),
+  [1464] = {.entry = {.count = 1, .reusable = false}}, REDUCE(sym__range_number, 1, 0, 0),
+  [1466] = {.entry = {.count = 1, .reusable = true}}, SHIFT(431),
+  [1468] = {.entry = {.count = 1, .reusable = true}}, SHIFT(154),
+  [1470] = {.entry = {.count = 1, .reusable = true}}, SHIFT(161),
+  [1472] = {.entry = {.count = 1, .reusable = false}}, SHIFT(594),
+  [1474] = {.entry = {.count = 1, .reusable = false}}, SHIFT(598),
+  [1476] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym_supports_query, 4, 0, 0),
+  [1478] = {.entry = {.count = 1, .reusable = false}}, REDUCE(sym_supports_query, 4, 0, 0),
+  [1480] = {.entry = {.count = 1, .reusable = false}}, SHIFT(418),
+  [1482] = {.entry = {.count = 1, .reusable = true}}, SHIFT(583),
+  [1484] = {.entry = {.count = 1, .reusable = true}}, SHIFT(204),
+  [1486] = {.entry = {.count = 1, .reusable = true}}, SHIFT(181),
+  [1488] = {.entry = {.count = 1, .reusable = true}}, SHIFT(355),
+  [1490] = {.entry = {.count = 1, .reusable = false}}, SHIFT(181),
+  [1492] = {.entry = {.count = 1, .reusable = false}}, SHIFT(410),
+  [1494] = {.entry = {.count = 1, .reusable = true}}, SHIFT(415),
+  [1496] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym__range, 3, 0, 0),
+  [1498] = {.entry = {.count = 1, .reusable = true}}, SHIFT(408),
+  [1500] = {.entry = {.count = 1, .reusable = false}}, SHIFT(408),
+  [1502] = {.entry = {.count = 1, .reusable = true}}, SHIFT(308),
+  [1504] = {.entry = {.count = 1, .reusable = true}}, SHIFT(259),
+  [1506] = {.entry = {.count = 1, .reusable = false}}, SHIFT(405),
+  [1508] = {.entry = {.count = 1, .reusable = false}}, SHIFT(462),
+  [1510] = {.entry = {.count = 1, .reusable = true}}, SHIFT(349),
+  [1512] = {.entry = {.count = 1, .reusable = true}}, SHIFT(563),
+  [1514] = {.entry = {.count = 1, .reusable = true}}, SHIFT(389),
+  [1516] = {.entry = {.count = 1, .reusable = true}}, SHIFT(567),
+  [1518] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym_keyframe_block, 3, 0, 0),
+  [1520] = {.entry = {.count = 1, .reusable = false}}, REDUCE(sym_keyframe_block, 3, 0, 0),
+  [1522] = {.entry = {.count = 1, .reusable = true}}, REDUCE(aux_sym_grid_value_repeat1, 2, 0, 0),
+  [1524] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym__ratio, 3, 0, 0),
+  [1526] = {.entry = {.count = 1, .reusable = false}}, REDUCE(sym__ratio, 3, 0, 0),
+  [1528] = {.entry = {.count = 1, .reusable = true}}, SHIFT(326),
+  [1530] = {.entry = {.count = 1, .reusable = true}}, SHIFT(545),
+  [1532] = {.entry = {.count = 1, .reusable = true}}, SHIFT(278),
+  [1534] = {.entry = {.count = 1, .reusable = true}}, SHIFT(551),
+  [1536] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym_keyframe_block, 2, 0, 0),
+  [1538] = {.entry = {.count = 1, .reusable = false}}, REDUCE(sym_keyframe_block, 2, 0, 0),
+  [1540] = {.entry = {.count = 1, .reusable = true}}, SHIFT(171),
+  [1542] = {.entry = {.count = 1, .reusable = true}}, SHIFT(579),
+  [1544] = {.entry = {.count = 1, .reusable = true}}, SHIFT(306),
+  [1546] = {.entry = {.count = 1, .reusable = true}}, SHIFT(558),
+  [1548] = {.entry = {.count = 1, .reusable = true}}, SHIFT(286),
+  [1550] = {.entry = {.count = 1, .reusable = true}}, SHIFT(282),
+  [1552] = {.entry = {.count = 1, .reusable = true}}, SHIFT(407),
+  [1554] = {.entry = {.count = 1, .reusable = false}}, SHIFT(407),
+  [1556] = {.entry = {.count = 1, .reusable = true}}, SHIFT(80),
+  [1558] = {.entry = {.count = 1, .reusable = true}}, SHIFT(86),
+  [1560] = {.entry = {.count = 1, .reusable = true}}, SHIFT(258),
+  [1562] = {.entry = {.count = 1, .reusable = true}}, SHIFT(233),
+  [1564] = {.entry = {.count = 1, .reusable = true}}, SHIFT(192),
+  [1566] = {.entry = {.count = 1, .reusable = true}}, SHIFT(78),
+  [1568] = {.entry = {.count = 1, .reusable = true}}, SHIFT(248),
+  [1570] = {.entry = {.count = 1, .reusable = true}}, REDUCE(aux_sym_import_statement_repeat1, 2, 0, 0),
+  [1572] = {.entry = {.count = 1, .reusable = true}}, SHIFT(404),
+  [1574] = {.entry = {.count = 1, .reusable = true}}, SHIFT(102),
+  [1576] = {.entry = {.count = 1, .reusable = true}}, SHIFT(121),
+  [1578] = {.entry = {.count = 1, .reusable = true}}, SHIFT(88),
+  [1580] = {.entry = {.count = 1, .reusable = true}}, SHIFT(588),
+  [1582] = {.entry = {.count = 1, .reusable = false}}, SHIFT(566),
+  [1584] = {.entry = {.count = 1, .reusable = true}}, SHIFT(304),
+  [1586] = {.entry = {.count = 1, .reusable = true}}, SHIFT(414),
+  [1588] = {.entry = {.count = 1, .reusable = true}}, SHIFT(350),
+  [1590] = {.entry = {.count = 1, .reusable = true}}, SHIFT(72),
+  [1592] = {.entry = {.count = 1, .reusable = false}}, SHIFT(284),
+  [1594] = {.entry = {.count = 1, .reusable = false}}, SHIFT(524),
+  [1596] = {.entry = {.count = 1, .reusable = false}}, SHIFT(213),
+  [1598] = {.entry = {.count = 1, .reusable = false}}, SHIFT(528),
+  [1600] = {.entry = {.count = 1, .reusable = true}}, SHIFT(409),
+  [1602] = {.entry = {.count = 1, .reusable = true}}, SHIFT(5),
+  [1604] = {.entry = {.count = 1, .reusable = false}}, SHIFT(530),
+  [1606] = {.entry = {.count = 1, .reusable = true}}, SHIFT(267),
+  [1608] = {.entry = {.count = 1, .reusable = false}}, SHIFT(225),
+  [1610] = {.entry = {.count = 1, .reusable = false}}, SHIFT(476),
+  [1612] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym__container_condition, 2, 0, 5),
+  [1614] = {.entry = {.count = 1, .reusable = true}}, SHIFT(51),
+  [1616] = {.entry = {.count = 1, .reusable = true}}, SHIFT(647),
+  [1618] = {.entry = {.count = 1, .reusable = false}}, SHIFT(316),
+  [1620] = {.entry = {.count = 1, .reusable = false}}, SHIFT(489),
+  [1622] = {.entry = {.count = 1, .reusable = false}}, SHIFT(490),
+  [1624] = {.entry = {.count = 2, .reusable = true}}, REDUCE(aux_sym_arguments_repeat1, 2, 0, 0), SHIFT_REPEAT(164),
+  [1627] = {.entry = {.count = 1, .reusable = false}}, SHIFT(318),
+  [1629] = {.entry = {.count = 2, .reusable = true}}, REDUCE(aux_sym__nested_at_rule_repeat1, 2, 0, 0), SHIFT_REPEAT(192),
+  [1632] = {.entry = {.count = 1, .reusable = true}}, REDUCE(aux_sym__nested_at_rule_repeat1, 2, 0, 0),
+  [1634] = {.entry = {.count = 1, .reusable = true}}, SHIFT(196),
+  [1636] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym__container_condition, 1, 0, 0),
+  [1638] = {.entry = {.count = 2, .reusable = true}}, REDUCE(aux_sym_scope_statement_repeat1, 2, 0, 0), SHIFT_REPEAT(28),
+  [1641] = {.entry = {.count = 1, .reusable = true}}, SHIFT(344),
+  [1643] = {.entry = {.count = 1, .reusable = false}}, SHIFT(411),
+  [1645] = {.entry = {.count = 1, .reusable = false}}, SHIFT(502),
+  [1647] = {.entry = {.count = 1, .reusable = false}}, SHIFT(533),
+  [1649] = {.entry = {.count = 1, .reusable = false}}, SHIFT(417),
+  [1651] = {.entry = {.count = 2, .reusable = true}}, REDUCE(aux_sym_at_rule_repeat2, 2, 0, 0), SHIFT_REPEAT(134),
+  [1654] = {.entry = {.count = 1, .reusable = true}}, SHIFT(330),
+  [1656] = {.entry = {.count = 1, .reusable = false}}, SHIFT(348),
+  [1658] = {.entry = {.count = 1, .reusable = false}}, SHIFT(507),
+  [1660] = {.entry = {.count = 1, .reusable = false}}, SHIFT(508),
+  [1662] = {.entry = {.count = 1, .reusable = false}}, SHIFT(347),
+  [1664] = {.entry = {.count = 1, .reusable = true}}, SHIFT(402),
+  [1666] = {.entry = {.count = 1, .reusable = false}}, SHIFT(256),
+  [1668] = {.entry = {.count = 1, .reusable = false}}, SHIFT(513),
+  [1670] = {.entry = {.count = 1, .reusable = false}}, SHIFT(514),
+  [1672] = {.entry = {.count = 1, .reusable = false}}, SHIFT(260),
+  [1674] = {.entry = {.count = 1, .reusable = false}}, SHIFT(478),
+  [1676] = {.entry = {.count = 1, .reusable = true}}, SHIFT(265),
+  [1678] = {.entry = {.count = 1, .reusable = false}}, SHIFT(129),
+  [1680] = {.entry = {.count = 1, .reusable = false}}, SHIFT(519),
+  [1682] = {.entry = {.count = 1, .reusable = false}}, SHIFT(520),
+  [1684] = {.entry = {.count = 1, .reusable = false}}, SHIFT(130),
+  [1686] = {.entry = {.count = 1, .reusable = true}}, SHIFT(173),
+  [1688] = {.entry = {.count = 1, .reusable = false}}, SHIFT(523),
+  [1690] = {.entry = {.count = 1, .reusable = false}}, SHIFT(285),
+  [1692] = {.entry = {.count = 1, .reusable = true}}, SHIFT(47),
+  [1694] = {.entry = {.count = 1, .reusable = true}}, SHIFT(626),
+  [1696] = {.entry = {.count = 1, .reusable = true}}, SHIFT(290),
+  [1698] = {.entry = {.count = 1, .reusable = true}}, SHIFT(585),
+  [1700] = {.entry = {.count = 1, .reusable = false}}, REDUCE(aux_sym_string_value_repeat1, 2, 0, 0),
+  [1702] = {.entry = {.count = 2, .reusable = false}}, REDUCE(aux_sym_string_value_repeat1, 2, 0, 0), SHIFT_REPEAT(528),
+  [1705] = {.entry = {.count = 1, .reusable = false}}, REDUCE(aux_sym_string_value_repeat2, 2, 0, 0),
+  [1707] = {.entry = {.count = 2, .reusable = false}}, REDUCE(aux_sym_string_value_repeat2, 2, 0, 0), SHIFT_REPEAT(530),
+  [1710] = {.entry = {.count = 2, .reusable = true}}, REDUCE(aux_sym_import_statement_repeat1, 2, 0, 0), SHIFT_REPEAT(286),
+  [1713] = {.entry = {.count = 1, .reusable = true}}, SHIFT(606),
+  [1715] = {.entry = {.count = 2, .reusable = true}}, REDUCE(aux_sym_grid_value_repeat1, 2, 0, 0), SHIFT_REPEAT(204),
+  [1718] = {.entry = {.count = 1, .reusable = true}}, SHIFT(648),
+  [1720] = {.entry = {.count = 1, .reusable = true}}, SHIFT(649),
+  [1722] = {.entry = {.count = 1, .reusable = true}}, SHIFT(124),
+  [1724] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym_selectors, 2, 0, 0),
+  [1726] = {.entry = {.count = 1, .reusable = true}}, SHIFT(237),
+  [1728] = {.entry = {.count = 2, .reusable = true}}, REDUCE(aux_sym_keyframe_block_repeat1, 2, 0, 0), SHIFT_REPEAT(409),
+  [1731] = {.entry = {.count = 1, .reusable = true}}, REDUCE(aux_sym_keyframe_block_repeat1, 2, 0, 0),
+  [1733] = {.entry = {.count = 1, .reusable = true}}, SHIFT(92),
+  [1735] = {.entry = {.count = 1, .reusable = true}}, SHIFT(263),
+  [1737] = {.entry = {.count = 1, .reusable = true}}, SHIFT(328),
+  [1739] = {.entry = {.count = 1, .reusable = true}}, SHIFT(560),
+  [1741] = {.entry = {.count = 1, .reusable = true}}, SHIFT(624),
+  [1743] = {.entry = {.count = 1, .reusable = true}}, SHIFT(239),
+  [1745] = {.entry = {.count = 1, .reusable = true}}, SHIFT(450),
+  [1747] = {.entry = {.count = 1, .reusable = true}}, SHIFT(570),
+  [1749] = {.entry = {.count = 1, .reusable = true}}, SHIFT(292),
+  [1751] = {.entry = {.count = 1, .reusable = true}}, SHIFT(280),
+  [1753] = {.entry = {.count = 1, .reusable = true}}, SHIFT(351),
+  [1755] = {.entry = {.count = 1, .reusable = true}}, SHIFT(319),
+  [1757] = {.entry = {.count = 2, .reusable = true}}, REDUCE(aux_sym_container_statement_repeat1, 2, 0, 0), SHIFT_REPEAT(267),
+  [1760] = {.entry = {.count = 1, .reusable = true}}, REDUCE(aux_sym_container_statement_repeat1, 2, 0, 0),
+  [1762] = {.entry = {.count = 1, .reusable = true}}, SHIFT(440),
+  [1764] = {.entry = {.count = 1, .reusable = true}}, SHIFT(309),
+  [1766] = {.entry = {.count = 1, .reusable = true}}, REDUCE(aux_sym__url_arguments_repeat1, 2, 0, 0),
+  [1768] = {.entry = {.count = 2, .reusable = true}}, REDUCE(aux_sym__url_arguments_repeat1, 2, 0, 0), SHIFT_REPEAT(560),
+  [1771] = {.entry = {.count = 1, .reusable = true}}, SHIFT(406),
+  [1773] = {.entry = {.count = 1, .reusable = true}}, SHIFT(412),
+  [1775] = {.entry = {.count = 1, .reusable = true}}, SHIFT(352),
+  [1777] = {.entry = {.count = 2, .reusable = true}}, REDUCE(aux_sym_pseudo_class_arguments_repeat2, 2, 0, 0), SHIFT_REPEAT(13),
+  [1780] = {.entry = {.count = 1, .reusable = false}}, SHIFT(360),
+  [1782] = {.entry = {.count = 1, .reusable = true}}, SHIFT(392),
+  [1784] = {.entry = {.count = 1, .reusable = true}}, SHIFT(591),
+  [1786] = {.entry = {.count = 1, .reusable = true}}, SHIFT(621),
+  [1788] = {.entry = {.count = 1, .reusable = true}}, SHIFT(322),
+  [1790] = {.entry = {.count = 1, .reusable = true}}, SHIFT(538),
+  [1792] = {.entry = {.count = 1, .reusable = true}}, SHIFT(599),
+  [1794] = {.entry = {.count = 1, .reusable = true}}, SHIFT(581),
+  [1796] = {.entry = {.count = 1, .reusable = true}}, SHIFT(593),
+  [1798] = {.entry = {.count = 1, .reusable = true}}, SHIFT(246),
+  [1800] = {.entry = {.count = 1, .reusable = true}}, SHIFT(163),
+  [1802] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym_to, 1, 0, 0),
+  [1804] = {.entry = {.count = 1, .reusable = true}}, SHIFT(467),
+  [1806] = {.entry = {.count = 1, .reusable = true}}, SHIFT(387),
+  [1808] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym__keyframe_percentage, 2, 0, 3),
+  [1810] = {.entry = {.count = 1, .reusable = true}}, SHIFT(439),
+  [1812] = {.entry = {.count = 1, .reusable = true}}, SHIFT(212),
+  [1814] = {.entry = {.count = 1, .reusable = true}}, SHIFT(25),
+  [1816] = {.entry = {.count = 1, .reusable = false}}, SHIFT(269),
+  [1818] = {.entry = {.count = 1, .reusable = false}}, SHIFT(240),
+  [1820] = {.entry = {.count = 1, .reusable = true}}, SHIFT(379),
+  [1822] = {.entry = {.count = 1, .reusable = true}}, SHIFT(320),
+  [1824] = {.entry = {.count = 1, .reusable = true}},  ACCEPT_INPUT(),
+  [1826] = {.entry = {.count = 1, .reusable = true}}, SHIFT(438),
+  [1828] = {.entry = {.count = 1, .reusable = true}}, SHIFT(81),
+  [1830] = {.entry = {.count = 1, .reusable = true}}, SHIFT(118),
+  [1832] = {.entry = {.count = 1, .reusable = true}}, SHIFT(240),
+  [1834] = {.entry = {.count = 1, .reusable = true}}, SHIFT(269),
+  [1836] = {.entry = {.count = 1, .reusable = true}}, SHIFT(38),
+  [1838] = {.entry = {.count = 1, .reusable = true}}, SHIFT(169),
+  [1840] = {.entry = {.count = 1, .reusable = true}}, SHIFT(449),
+  [1842] = {.entry = {.count = 1, .reusable = true}}, SHIFT(36),
+  [1844] = {.entry = {.count = 1, .reusable = true}}, SHIFT(228),
+  [1846] = {.entry = {.count = 1, .reusable = true}}, SHIFT(50),
+  [1848] = {.entry = {.count = 1, .reusable = true}}, REDUCE(sym__range, 5, 0, 0),
+  [1850] = {.entry = {.count = 1, .reusable = true}}, SHIFT(413),
+  [1852] = {.entry = {.count = 1, .reusable = true}}, SHIFT(111),
+  [1854] = {.entry = {.count = 1, .reusable = true}}, SHIFT(301),
+  [1856] = {.entry = {.count = 1, .reusable = true}}, SHIFT(136),
+  [1858] = {.entry = {.count = 1, .reusable = true}}, SHIFT(453),
+  [1860] = {.entry = {.count = 1, .reusable = true}}, SHIFT(103),
+  [1862] = {.entry = {.count = 1, .reusable = true}}, SHIFT(272),
+  [1864] = {.entry = {.count = 1, .reusable = true}}, SHIFT(174),
+  [1866] = {.entry = {.count = 1, .reusable = true}}, SHIFT(89),
+  [1868] = {.entry = {.count = 1, .reusable = true}}, SHIFT(43),
+  [1870] = {.entry = {.count = 1, .reusable = true}}, SHIFT(48),
+  [1872] = {.entry = {.count = 1, .reusable = true}}, SHIFT(49),
+  [1874] = {.entry = {.count = 1, .reusable = true}}, SHIFT(44),
+  [1876] = {.entry = {.count = 1, .reusable = true}}, SHIFT(356),
+  [1878] = {.entry = {.count = 1, .reusable = true}}, SHIFT(52),
+  [1880] = {.entry = {.count = 1, .reusable = true}}, SHIFT(53),
+  [1882] = {.entry = {.count = 1, .reusable = true}}, SHIFT(37),
+  [1884] = {.entry = {.count = 1, .reusable = true}}, SHIFT(321),
 };
 
 enum ts_external_scanner_symbol_identifiers {

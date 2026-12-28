@@ -2034,8 +2034,15 @@
       }
     },
     "important": {
-      "type": "STRING",
-      "value": "!important"
+      "type": "TOKEN",
+      "content": {
+        "type": "PREC",
+        "value": 1,
+        "content": {
+          "type": "PATTERN",
+          "value": "![ \\t\\r\\n\\f]*[iI][mM][pP][oO][rR][tT][aA][nN][tT]"
+        }
+      }
     },
     "_query": {
       "type": "CHOICE",
