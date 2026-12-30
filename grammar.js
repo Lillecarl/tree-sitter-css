@@ -440,7 +440,7 @@ export default grammar({
 
     grid_value: $ => seq(
       '[',
-      sep1(',', $._value),
+      sep(',', repeat1($._value)),
       ']',
     ),
 

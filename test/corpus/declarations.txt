@@ -366,3 +366,31 @@ Comments in declarations
         (property_name)
         (comment)
         (plain_value)))))
+
+==========================
+Grid lines with several names or none
+==========================
+
+a { b: [c d] 1fr [] 2fr [e, f g]; }
+
+---
+
+(stylesheet
+  (rule_set
+    (selectors
+      (tag_name))
+    (block
+      (declaration
+        (property_name)
+        (grid_value
+          (plain_value)
+          (plain_value))
+        (integer_value
+          (unit))
+        (grid_value)
+        (integer_value
+          (unit))
+        (grid_value
+          (plain_value)
+          (plain_value)
+          (plain_value))))))
