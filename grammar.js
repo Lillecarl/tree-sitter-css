@@ -365,7 +365,9 @@ export default grammar({
       $.unary_query,
       $.selector_query,
       $.style_query,
-      alias(choice('style', 'scroll-state', 'supports'), $.keyword_query),
+      alias(choice('style', 'scroll-state', 'supports', 'media'), $.keyword_query),
+      $.media_query,
+      $.supports_query,
       $.call_expression,
       $.parenthesized_query,
     ),
@@ -453,6 +455,8 @@ export default grammar({
       $.binary_expression,
       $.parenthesized_value,
       $.call_expression,
+      alias($._if, $.call_expression),
+      alias('if', $.plain_value),
       $.important,
     )),
 
@@ -523,6 +527,35 @@ export default grammar({
     call_expression: $ => seq(
       alias($.identifier, $.function_name),
       $.arguments,
+    ),
+
+    _if: $ => seq(
+      alias('if', $.function_name),
+      alias($._if_arguments, $.arguments),
+    ),
+
+    _if_arguments: $ => seq(
+      token.immediate('('),
+      $.if_branch,
+      repeat(seq(';', $.if_branch)),
+      optional(';'),
+      ')',
+    ),
+
+    if_branch: $ => seq(
+      choice(
+        $._query,
+        alias('else', $.keyword_query),
+      ),
+      ':',
+      sep(',', repeat1($._value)),
+    ),
+
+    media_query: $ => seq(
+      alias('media', $.function_name),
+      token.immediate('('),
+      choice($._feature, $._range, $._query),
+      ')',
     ),
 
     binary_expression: $ => prec.left(seq(
