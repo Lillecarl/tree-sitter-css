@@ -20,12 +20,18 @@ export default grammar({
   externals: $ => [
     $._descendant_operator,
     $._pseudo_class_selector_colon,
+    $._url_name,
+    $._custom_property_name,
     $.__error_recovery,
   ],
 
   inline: $ => [
     $._top_level_item,
     $._block_item,
+  ],
+
+  conflicts: $ => [
+    [$._value, $._range_number],
   ],
 
   rules: {
@@ -41,21 +47,39 @@ export default grammar({
       $.keyframes_statement,
       $.supports_statement,
       $.scope_statement,
+      $.container_statement,
       $.at_rule,
     ),
 
     // Statements
 
-    import_statement: $ => seq(
+    import_statement: $ => prec(1, seq(
       '@import',
       $._value,
+      optional(choice(
+        alias('layer', $.keyword_query),
+        alias($._import_layer, $.call_expression),
+      )),
+      optional($.supports_query),
       sep(',', $._query),
       ';',
+    )),
+
+    _import_layer: $ => seq(
+      alias('layer', $.function_name),
+      $.arguments,
+    ),
+
+    supports_query: $ => seq(
+      alias('supports', $.function_name),
+      token.immediate('('),
+      choice($._feature, $._query),
+      ')',
     ),
 
     media_statement: $ => seq(
       '@media',
-      sep1(',', $._query),
+      sep(',', $._query),
       $.block,
     ),
 
@@ -68,7 +92,7 @@ export default grammar({
     namespace_statement: $ => seq(
       '@namespace',
       optional(alias($.identifier, $.namespace_name)),
-      choice($.string_value, $.call_expression),
+      choice($.string_value, $.call_expression, alias($._url, $.call_expression)),
       ';',
     ),
 
@@ -77,7 +101,7 @@ export default grammar({
         '@keyframes',
         alias(/@[-a-z]+keyframes/, $.at_keyword),
       ),
-      alias($.identifier, $.keyframes_name),
+      choice(alias(choice($.identifier, $._escaped_identifier), $.keyframes_name), $.string_value),
       $.keyframe_block_list,
     ),
 
@@ -88,12 +112,17 @@ export default grammar({
     ),
 
     keyframe_block: $ => seq(
-      sep1(',', choice($.from, $.to, $.integer_value)),
+      sep1(',', choice($.from, $.to, $._keyframe_percentage)),
       $.block,
     ),
 
-    from: _ => 'from',
-    to: _ => 'to',
+    _keyframe_percentage: $ => seq(
+      optional(alias($.identifier, $.plain_value)),
+      choice($.integer_value, $.float_value),
+    ),
+
+    from: _ => token(prec(1, /[fF][rR][oO][mM]/)),
+    to: _ => alias(token(prec(1, /[tT][oO]/)), 'to'),
 
     supports_statement: $ => seq(
       '@supports',
@@ -103,26 +132,52 @@ export default grammar({
 
     scope_statement: $ => seq(
       '@scope',
-      optional(
-        seq(
-          '(', $._selector, ')',
-          optional(seq('to', '(', $._selector, ')')),
-        ),
-      ),
+      optional(seq('(', sep1(',', $._selector), ')')),
+      optional(seq('to', '(', sep1(',', $._selector), ')')),
       $.block,
+    ),
+
+    container_statement: $ => seq(
+      '@container',
+      sep1(',', $._container_condition),
+      $.block,
+    ),
+
+    _container_condition: $ => choice(
+      prec(1, alias($.identifier, $.container_name)),
+      seq(optional(alias($.identifier, $.container_name)), $._query),
     ),
 
     postcss_statement: $ => prec(-1, seq(
       $.at_keyword,
-      repeat(choice($._value, $.important_value)),
+      repeat(choice($._value, $._dotted_value, $.important_value)),
       ';',
     )),
 
     at_rule: $ => seq(
       $.at_keyword,
-      sep(',', $._query),
+      sep(',', repeat1(choice($._at_rule_query, $.string_value))),
       choice(';', $.block),
     ),
+
+    // In a block, several words belong to a `postcss_statement`.
+    _nested_at_rule: $ => seq(
+      $.at_keyword,
+      sep(',', $._at_rule_query),
+      choice(';', $.block),
+    ),
+
+    _at_rule_query: $ => choice(
+      $._query,
+      alias($._dotted_name, $.keyword_query),
+      $.page_selector,
+    ),
+
+    _dotted_name: _ => /-?[a-zA-Z_\u{A0}-\u{10FFFF}][a-zA-Z0-9-_\u{A0}-\u{10FFFF}]*(\.-?[a-zA-Z_\u{A0}-\u{10FFFF}][a-zA-Z0-9-_\u{A0}-\u{10FFFF}]*)+/u,
+
+    _dotted_value: $ => prec(-1, alias(choice($._dotted_name, $.page_selector), $.plain_value)),
+
+    page_selector: _ => /(-?[a-zA-Z_\u{A0}-\u{10FFFF}][a-zA-Z0-9-_\u{A0}-\u{10FFFF}]*)?(:([lL][eE][fF][tT]|[rR][iI][gG][hH][tT]|[fF][iI][rR][sS][tT]|[bB][lL][aA][nN][kK]))+/u,
 
     // Rule sets
 
@@ -150,15 +205,17 @@ export default grammar({
       $.keyframes_statement,
       $.supports_statement,
       $.scope_statement,
+      $.container_statement,
       $.postcss_statement,
-      $.at_rule,
+      alias($._nested_at_rule, $.at_rule),
+      ';',
     ),
 
     // Selectors
 
     _selector: $ => choice(
       $.universal_selector,
-      alias($.identifier, $.tag_name),
+      alias(choice($.identifier, $._escaped_identifier), $.tag_name),
       $.class_selector,
       $.nesting_selector,
       $.pseudo_class_selector,
@@ -171,9 +228,22 @@ export default grammar({
       $.sibling_selector,
       $.adjacent_sibling_selector,
       $.namespace_selector,
+      $._nesting_type_selector,
+      $._nesting_suffix_selector,
     ),
 
     nesting_selector: _ => '&',
+
+    // `a&`
+    _nesting_suffix_selector: $ => prec(1, seq(
+      $._selector,
+      alias(token.immediate('&'), $.nesting_selector),
+    )),
+
+    _nesting_type_selector: $ => seq(
+      $.nesting_selector,
+      alias(token.immediate(/(--|-?[a-zA-Z_\u{A0}-\u{10FFFF}])[a-zA-Z0-9-_\u{A0}-\u{10FFFF}]*/u), $.tag_name),
+    ),
 
     universal_selector: _ => '*',
 
@@ -232,19 +302,22 @@ export default grammar({
     id_selector: $ => seq(
       optional($._selector),
       '#',
-      alias($.identifier, $.id_name),
+      alias(choice($.identifier, $._escaped_identifier), $.id_name),
     ),
 
     attribute_selector: $ => seq(
       optional($._selector),
       token(prec(1, '[')),
-      alias(choice($.identifier, $.namespace_selector), $.attribute_name),
+      alias(choice($.identifier, $._escaped_identifier, $.namespace_selector), $.attribute_name),
       optional(seq(
         choice('=', '~=', '^=', '|=', '*=', '$='),
         $._value,
+        optional($.attribute_flag),
       )),
       ']',
     ),
+
+    attribute_flag: _ => choice('i', 'I', 's', 'S'),
 
     child_selector: $ => prec.left(seq(optional($._selector), '>', $._selector)),
 
@@ -258,9 +331,23 @@ export default grammar({
 
     pseudo_class_arguments: $ => seq(
       token.immediate('('),
-      sep(',', choice($._selector, repeat1($._value))),
+      sep(',', choice($._selector, repeat1($._selector_value))),
       ')',
     ),
+
+    // No `plain_value`: it can have a colon in it, as in `a:not`.
+    _selector_value: $ => prec(-1, choice(
+      alias($.identifier, $.plain_value),
+      $.integer_value,
+      $.float_value,
+      $.string_value,
+      $.call_expression,
+      alias($._url, $.call_expression),
+      alias($._nth_argument, $.plain_value),
+    )),
+
+    // Not a lone `n`, which is a type selector here.
+    _nth_argument: _ => /[+-]?\d+[nN](\s*[+-]\s*\d+)?|[+-]?[nN]\s*[+-]\s*\d+/,
 
     pseudo_class_with_selector_arguments: $ => seq(
       token.immediate('('),
@@ -271,22 +358,22 @@ export default grammar({
     pseudo_class_nth_child_arguments: $ => prec(-1, seq(
       token.immediate('('),
       choice(
-        alias('even', $.plain_value),
-        alias('odd', $.plain_value),
+        alias(/[eE][vV][eE][nN]/, $.plain_value),
+        alias(/[oO][dD][dD]/, $.plain_value),
         $.integer_value,
         alias($._nth_functional_notation, $.plain_value),
       ),
       optional(
         seq(
           'of',
-          $._selector,
+          sep1(',', $._selector),
         ),
       ),
       ')',
     )),
 
     // An+B notation for `nth-child`/`nth-last-child`.
-    _nth_functional_notation: _ => /-?(\d)*n\s*(\+\s*\d+)?/,
+    _nth_functional_notation: _ => /[+-]?\d*[nN](\s*[+-]\s*\d+)?/,
 
     pseudo_element_arguments: $ => seq(
       token.immediate('('),
@@ -296,49 +383,114 @@ export default grammar({
 
     // Declarations
 
-    declaration: $ => seq(
-      alias($.identifier, $.property_name),
-      ':',
-      $._value,
-      repeat(seq(
-        optional(','),
+    declaration: $ => choice(
+      seq(
+        alias(choice($.identifier, $._escaped_identifier), $.property_name),
+        ':',
         $._value,
-      )),
-      optional($.important),
-      ';',
+        repeat(seq(
+          optional(','),
+          $._value,
+        )),
+        optional($.important),
+        ';',
+      ),
+      seq($._custom_property, ';'),
     ),
 
-    last_declaration: $ => prec(1, seq(
-      alias($.identifier, $.property_name),
-      ':',
-      $._value,
-      repeat(seq(
-        optional(','),
+    last_declaration: $ => prec(1, choice(
+      seq(
+        alias(choice($.identifier, $._escaped_identifier), $.property_name),
+        ':',
         $._value,
-      )),
-      optional($.important),
+        repeat(seq(
+          optional(','),
+          $._value,
+        )),
+        optional($.important),
+      ),
+      $._custom_property,
     )),
 
-    important: _ => '!important',
+    _custom_property: $ => seq(
+      alias($._custom_property_name, $.property_name),
+      ':',
+      repeat(choice(
+        $._value,
+        $.at_keyword,
+        $.block,
+        ',',
+        $._custom_property_punctuation,
+      )),
+    ),
+
+    _custom_property_punctuation: _ => /[:.&|~^?$<>]|=>?/,
+
+    important: _ => /![ \t\r\n\f]*[iI][mM][pP][oO][rR][tT][aA][nN][tT]/,
 
     // Media queries
 
     _query: $ => choice(
       alias($.identifier, $.keyword_query),
       $.feature_query,
+      $.range_query,
       $.binary_query,
       $.unary_query,
       $.selector_query,
+      $.style_query,
+      alias(choice('style', 'scroll-state', 'supports', 'media'), $.keyword_query),
+      $.media_query,
+      $.supports_query,
+      $.call_expression,
+      alias($._url, $.call_expression),
       $.parenthesized_query,
     ),
 
     feature_query: $ => seq(
       '(',
-      alias($.identifier, $.feature_name),
-      ':',
-      repeat1($._value),
+      $._feature,
       ')',
     ),
+
+    _feature: $ => seq(
+      alias($.identifier, $.feature_name),
+      ':',
+      sep1(',', repeat1($._value)),
+    ),
+
+    style_query: $ => seq(
+      alias(choice('style', 'scroll-state'), $.function_name),
+      token.immediate('('),
+      choice($._feature, $._range, $._query),
+      ')',
+    ),
+
+    // `(width >= 600px)` or `(400px <= width <= 700px)`
+    range_query: $ => seq(
+      '(',
+      $._range,
+      ')',
+    ),
+
+    _range: $ => seq(
+      $._range_operand,
+      $._range_operator,
+      $._range_operand,
+      optional(seq($._range_operator, $._range_operand)),
+    ),
+
+    _range_operator: _ => choice('<', '<=', '>', '>=', '='),
+
+    _range_operand: $ => choice(
+      alias($.identifier, $.feature_name),
+      $._range_number,
+      $.call_expression,
+      alias($._ratio, $.binary_expression),
+    ),
+
+    _range_number: $ => prec(-1, choice($.integer_value, $.float_value)),
+
+    _ratio: $ => seq($._range_number, '/', $._range_number),
 
     parenthesized_query: $ => seq(
       '(',
@@ -377,12 +529,18 @@ export default grammar({
       $.binary_expression,
       $.parenthesized_value,
       $.call_expression,
+      alias($._url, $.call_expression),
+      alias($._progid, $.call_expression),
+      alias($._progid_name, $.plain_value),
+      alias($._if, $.call_expression),
+      alias('if', $.plain_value),
+      alias($._syntax_type, $.plain_value),
       $.important,
     )),
 
     parenthesized_value: $ => seq(
       '(',
-      $._value,
+      sep1(',', repeat1($._value)),
       ')',
     ),
 
@@ -394,6 +552,7 @@ export default grammar({
         repeat(choice(
           alias(/[^\\'\n]+/, $.string_content),
           $.escape_sequence,
+          alias($._escaped_newline, $.escape_sequence),
         )),
         '\'',
       ),
@@ -402,10 +561,13 @@ export default grammar({
         repeat(choice(
           alias(/[^\\"\n]+/, $.string_content),
           $.escape_sequence,
+          alias($._escaped_newline, $.escape_sequence),
         )),
         '"',
       ),
     ),
+
+    _escaped_newline: _ => /\\(\r\n?|\n)/,
 
     escape_sequence: _ => token(seq(
       '\\',
@@ -440,7 +602,7 @@ export default grammar({
 
     grid_value: $ => seq(
       '[',
-      sep1(',', $._value),
+      sep(',', repeat1($._value)),
       ']',
     ),
 
@@ -448,6 +610,63 @@ export default grammar({
       alias($.identifier, $.function_name),
       $.arguments,
     ),
+
+    _if: $ => seq(
+      alias('if', $.function_name),
+      alias($._if_arguments, $.arguments),
+    ),
+
+    _if_arguments: $ => seq(
+      token.immediate('('),
+      $.if_branch,
+      repeat(seq(';', $.if_branch)),
+      optional(';'),
+      ')',
+    ),
+
+    if_branch: $ => seq(
+      choice(
+        $._query,
+        alias('else', $.keyword_query),
+      ),
+      ':',
+      sep(',', repeat1($._value)),
+    ),
+
+    media_query: $ => seq(
+      alias('media', $.function_name),
+      token.immediate('('),
+      choice($._feature, $._range, $._query),
+      ')',
+    ),
+
+    _progid: $ => seq(
+      alias($._progid_name, $.function_name),
+      $.arguments,
+    ),
+
+    _progid_name: _ => token(prec(1, /progid:[^/\s,;!{}()\[\]]+/)),
+
+    // `<length>`, `<color>#`, …
+    _syntax_type: _ => token(prec(1, /<[a-zA-Z-]+(\(\))?>[+#]?/)),
+
+    _url: $ => seq(
+      alias($._url_name, $.function_name),
+      alias($._url_arguments, $.arguments),
+    ),
+
+    _url_arguments: $ => seq(
+      token.immediate('('),
+      optional(choice(
+        seq($.string_value, repeat($._value)),
+        // Whitespace in the URL is an error in CSS, but real data URLs have it.
+        repeat1(alias($._unquoted_url, $.plain_value)),
+      )),
+      ')',
+    ),
+
+    // Braces are valid in a URL, but without them an unclosed one ends sooner.
+    _unquoted_url: _ => token(prec(1, /([^"'(){}\\\s]|\\.)([^(){}\\\s]|\\.)*/)),
 
     binary_expression: $ => prec.left(seq(
       $._value,
@@ -457,19 +676,22 @@ export default grammar({
 
     arguments: $ => seq(
       token.immediate('('),
-      sep(choice(',', ';'), repeat1($._value)),
+      sep(choice(',', ';'), repeat($._value)),
       ')',
     ),
 
     class_name: $ => seq(
       choice($.identifier, $.escape_sequence),
       repeat(choice(
-        alias(/[a-zA-Z0-9-_\xA0-\xFF]+/, $.identifier),
+        alias(/[a-zA-Z0-9-_\u{A0}-\u{10FFFF}]+/u, $.identifier),
         $.escape_sequence,
       )),
     ),
 
-    identifier: _ => /(--|-?[a-zA-Z_\xA0-\xFF])[a-zA-Z0-9-_\xA0-\xFF]*/,
+    identifier: _ => /(--|-?[a-zA-Z_\u{A0}-\u{10FFFF}])[a-zA-Z0-9-_\u{A0}-\u{10FFFF}]*/u,
+
+    // An identifier with at least one escape
+    _escaped_identifier: _ => /(--[a-zA-Z0-9-_\u{A0}-\u{10FFFF}]*|-?([a-zA-Z_\u{A0}-\u{10FFFF}][a-zA-Z0-9-_\u{A0}-\u{10FFFF}]*)?)(\\([0-9a-fA-F]{1,6}\s?|[^0-9a-fA-F\r\n])[a-zA-Z0-9-_\u{A0}-\u{10FFFF}]*)+/u,
 
     at_keyword: _ => /@[a-zA-Z-_]+/,
 

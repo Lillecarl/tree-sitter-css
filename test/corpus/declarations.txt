@@ -438,6 +438,498 @@ a:hover /* ; { **/ { color: red /* } { */; }
         (plain_value)
         (comment)))))
 
+==============================
+Unquoted URLs
+==============================
+
+a {
+  a: url(../a.png) no-repeat, url(./b.png), url(.c.png), url(~d/e.png);
+  b: url(#mask) center/contain;
+  c: url(data:image/svg+xml,<svg><g/></svg>);
+  d: url( //example.com/a?b=c&d=e;f );
+  e: URL(a\)b.png);
+  f: url();
+  g: url("a b.png");
+  h: url;
+  i: url(data:image/png;
+    base64, iVBOR);
+}
+[type=url] {}
+@import url(chrome://communicator/skin/);
+
+---
+
+(stylesheet
+  (rule_set
+    (selectors
+      (tag_name))
+    (block
+      (declaration
+        (property_name)
+        (call_expression
+          (function_name)
+          (arguments
+            (plain_value)))
+        (plain_value)
+        (call_expression
+          (function_name)
+          (arguments
+            (plain_value)))
+        (call_expression
+          (function_name)
+          (arguments
+            (plain_value)))
+        (call_expression
+          (function_name)
+          (arguments
+            (plain_value))))
+      (declaration
+        (property_name)
+        (call_expression
+          (function_name)
+          (arguments
+            (plain_value)))
+        (plain_value))
+      (declaration
+        (property_name)
+        (call_expression
+          (function_name)
+          (arguments
+            (plain_value))))
+      (declaration
+        (property_name)
+        (call_expression
+          (function_name)
+          (arguments
+            (plain_value))))
+      (declaration
+        (property_name)
+        (call_expression
+          (function_name)
+          (arguments
+            (plain_value))))
+      (declaration
+        (property_name)
+        (call_expression
+          (function_name)
+          (arguments)))
+      (declaration
+        (property_name)
+        (call_expression
+          (function_name)
+          (arguments
+            (string_value
+              (string_content)))))
+      (declaration
+        (property_name)
+        (plain_value))
+      (declaration
+        (property_name)
+        (call_expression
+          (function_name)
+          (arguments
+            (plain_value)
+            (plain_value)
+            (plain_value))))))
+  (rule_set
+    (selectors
+      (attribute_selector
+        (attribute_name)
+        (plain_value)))
+    (block))
+  (import_statement
+    (call_expression
+      (function_name)
+      (arguments
+        (plain_value)))))
+
+==============================
+Important with whitespace or in uppercase
+==============================
+
+a { b: c ! important; d: e !IMPORTANT; f: g!
+important }
+
+---
+
+(stylesheet
+  (rule_set
+    (selectors
+      (tag_name))
+    (block
+      (declaration
+        (property_name)
+        (plain_value)
+        (important))
+      (declaration
+        (property_name)
+        (plain_value)
+        (important))
+      (declaration
+        (property_name)
+        (plain_value)
+        (important)))))
+
+==============================
+Empty statements
+==============================
+
+a { ; b: c;; d: e;; }
+a { b { c: d; }; e: f; }
+
+---
+
+(stylesheet
+  (rule_set
+    (selectors
+      (tag_name))
+    (block
+      (declaration
+        (property_name)
+        (plain_value))
+      (declaration
+        (property_name)
+        (plain_value))))
+  (rule_set
+    (selectors
+      (tag_name))
+    (block
+      (rule_set
+        (selectors
+          (tag_name))
+        (block
+          (declaration
+            (property_name)
+            (plain_value))))
+      (declaration
+        (property_name)
+        (plain_value)))))
+
+==============================
+Custom properties with any value
+==============================
+
+a {
+  --a: ;
+  --b:;
+  --c: {d: e};
+  --f: g => (h, i j);
+  --k: l > m @n 30%/53% 5%;
+  --spacing-1\.5: 0.375rem !important;
+  --o:
+}
+b { --p:}
+
+---
+
+(stylesheet
+  (rule_set
+    (selectors
+      (tag_name))
+    (block
+      (declaration
+        (property_name))
+      (declaration
+        (property_name))
+      (declaration
+        (property_name)
+        (block
+          (declaration
+            (property_name)
+            (plain_value))))
+      (declaration
+        (property_name)
+        (plain_value)
+        (parenthesized_value
+          (plain_value)
+          (plain_value)
+          (plain_value)))
+      (declaration
+        (property_name)
+        (plain_value)
+        (plain_value)
+        (at_keyword)
+        (binary_expression
+          (integer_value
+            (unit))
+          (integer_value
+            (unit)))
+        (integer_value
+          (unit)))
+      (declaration
+        (property_name)
+        (float_value
+          (unit))
+        (important))
+      (declaration
+        (property_name))))
+  (rule_set
+    (selectors
+      (tag_name))
+    (block
+      (declaration
+        (property_name)))))
+
+==============================
+Empty function arguments
+==============================
+
+a { b: var(--c, ); d: var(--e,); f: g(); }
+
+---
+
+(stylesheet
+  (rule_set
+    (selectors
+      (tag_name))
+    (block
+      (declaration
+        (property_name)
+        (call_expression
+          (function_name)
+          (arguments
+            (plain_value))))
+      (declaration
+        (property_name)
+        (call_expression
+          (function_name)
+          (arguments
+            (plain_value))))
+      (declaration
+        (property_name)
+        (call_expression
+          (function_name)
+          (arguments))))))
+
+==============================
+Syntax types
+==============================
+
+a { b: attr(data-w type(<length>), 0px); }
+
+---
+
+(stylesheet
+  (rule_set
+    (selectors
+      (tag_name))
+    (block
+      (declaration
+        (property_name)
+        (call_expression
+          (function_name)
+          (arguments
+            (plain_value)
+            (call_expression
+              (function_name)
+              (arguments
+                (plain_value)))
+            (integer_value
+              (unit))))))))
+
+==============================
+Grid lines with several names
+==============================
+
+a { grid-template-columns: [a b] 1fr [] repeat(2, [c] 1fr); }
+
+---
+
+(stylesheet
+  (rule_set
+    (selectors
+      (tag_name))
+    (block
+      (declaration
+        (property_name)
+        (grid_value
+          (plain_value)
+          (plain_value))
+        (integer_value
+          (unit))
+        (grid_value)
+        (call_expression
+          (function_name)
+          (arguments
+            (integer_value)
+            (grid_value
+              (plain_value))
+            (integer_value
+              (unit))))))))
+
+==============================
+Internet Explorer filters
+==============================
+
+a { filter: progid:DXImageTransform.Microsoft.gradient(startColorstr="#1", endColorstr="#2"); }
+
+---
+
+(stylesheet
+  (rule_set
+    (selectors
+      (tag_name))
+    (block
+      (declaration
+        (property_name)
+        (call_expression
+          (function_name)
+          (arguments
+            (plain_value)
+            (plain_value)))))))
+
+==============================
+Conditional values
+==============================
+
+a {
+  b: if(media(width > 1px): 1px; else: 2px);
+  c: if(style(--d: "e") and style(--f): var(--g); supports(h: i): j k;);
+}
+
+---
+
+(stylesheet
+  (rule_set
+    (selectors
+      (tag_name))
+    (block
+      (declaration
+        (property_name)
+        (call_expression
+          (function_name)
+          (arguments
+            (if_branch
+              (media_query
+                (function_name)
+                (feature_name)
+                (integer_value
+                  (unit)))
+              (integer_value
+                (unit)))
+            (if_branch
+              (keyword_query)
+              (integer_value
+                (unit))))))
+      (declaration
+        (property_name)
+        (call_expression
+          (function_name)
+          (arguments
+            (if_branch
+              (binary_query
+                (style_query
+                  (function_name)
+                  (feature_name)
+                  (string_value
+                    (string_content)))
+                (style_query
+                  (function_name)
+                  (keyword_query)))
+              (call_expression
+                (function_name)
+                (arguments
+                  (plain_value))))
+            (if_branch
+              (supports_query
+                (function_name)
+                (feature_name)
+                (plain_value))
+              (plain_value)
+              (plain_value))))))))
+
+==============================
+Strings on several lines
+==============================
+
+a { content: "b\
+c"; }
+
+---
+
+(stylesheet
+  (rule_set
+    (selectors
+      (tag_name))
+    (block
+      (declaration
+        (property_name)
+        (string_value
+          (string_content)
+          (escape_sequence)
+          (string_content))))))
+
+==========================
+Words that start with !important
+==========================
+
+a { @apply !importantly; @apply b !important-ish c; }
+
+---
+
+(stylesheet
+  (rule_set
+    (selectors
+      (tag_name))
+    (block
+      (postcss_statement
+        (at_keyword)
+        (important_value))
+      (postcss_statement
+        (at_keyword)
+        (plain_value)
+        (important_value)
+        (plain_value)))))
+
+==========================
+Property names with escapes
+==========================
+
+a {
+  --space-1\.5: 1rem;
+  b\:c: d;
+  e: f
+}
+
+---
+
+(stylesheet
+  (rule_set
+    (selectors
+      (tag_name))
+    (block
+      (declaration
+        (property_name)
+        (integer_value
+          (unit)))
+      (declaration
+        (property_name)
+        (plain_value))
+      (declaration
+        (property_name)
+        (plain_value)))))
+
+==========================
+Escaped newline in single quotes
+==========================
+
+a { b: 'c\
+d'; }
+
+---
+
+(stylesheet
+  (rule_set
+    (selectors
+      (tag_name))
+    (block
+      (declaration
+        (property_name)
+        (string_value
+          (string_content)
+          (escape_sequence)
+          (string_content))))))
+
 ==========================
 Comment that looks like the start of another one
 ==========================
@@ -473,3 +965,224 @@ g:hover { h: i }
       (declaration
         (property_name)
         (plain_value)))))
+
+==========================
+Selectors that start with two dashes
+==========================
+
+--a { b: c }
+--a, --b > c { d: e }
+a { --b: c; --d { e: f } }
+a { --b/* c */ : d }
+
+---
+
+(stylesheet
+  (rule_set
+    (selectors
+      (tag_name))
+    (block
+      (declaration
+        (property_name)
+        (plain_value))))
+  (rule_set
+    (selectors
+      (tag_name)
+      (child_selector
+        (tag_name)
+        (tag_name)))
+    (block
+      (declaration
+        (property_name)
+        (plain_value))))
+  (rule_set
+    (selectors
+      (tag_name))
+    (block
+      (declaration
+        (property_name)
+        (plain_value))
+      (rule_set
+        (selectors
+          (tag_name))
+        (block
+          (declaration
+            (property_name)
+            (plain_value))))))
+  (rule_set
+    (selectors
+      (tag_name))
+    (block
+      (declaration
+        (property_name)
+        (comment)
+        (plain_value)))))
+
+==========================
+URLs with modifiers, and url as a name
+==========================
+
+a {
+  b: url("c.png" d(e)), uRl(../f.png);
+  g: url(it's);
+  h: url;
+}
+@media url { a { b: c } }
+@layer url;
+@namespace url url(http://x);
+
+---
+
+(stylesheet
+  (rule_set
+    (selectors
+      (tag_name))
+    (block
+      (declaration
+        (property_name)
+        (call_expression
+          (function_name)
+          (arguments
+            (string_value
+              (string_content))
+            (call_expression
+              (function_name)
+              (arguments
+                (plain_value)))))
+        (call_expression
+          (function_name)
+          (arguments
+            (plain_value))))
+      (declaration
+        (property_name)
+        (call_expression
+          (function_name)
+          (arguments
+            (plain_value))))
+      (declaration
+        (property_name)
+        (plain_value))))
+  (media_statement
+    (keyword_query)
+    (block
+      (rule_set
+        (selectors
+          (tag_name))
+        (block
+          (declaration
+            (property_name)
+            (plain_value))))))
+  (at_rule
+    (at_keyword)
+    (keyword_query))
+  (namespace_statement
+    (namespace_name)
+    (call_expression
+      (function_name)
+      (arguments
+        (plain_value)))))
+
+==========================
+Conditions with several parts in if()
+==========================
+
+a {
+  b: if(supports(c: d) and media(print): 1px; else: 2px);
+  b: if(not media(width > 1px): 1px);
+  b: if(style(--a) or media(print): 1px);
+  b: if;
+}
+
+---
+
+(stylesheet
+  (rule_set
+    (selectors
+      (tag_name))
+    (block
+      (declaration
+        (property_name)
+        (call_expression
+          (function_name)
+          (arguments
+            (if_branch
+              (binary_query
+                (supports_query
+                  (function_name)
+                  (feature_name)
+                  (plain_value))
+                (media_query
+                  (function_name)
+                  (keyword_query)))
+              (integer_value
+                (unit)))
+            (if_branch
+              (keyword_query)
+              (integer_value
+                (unit))))))
+      (declaration
+        (property_name)
+        (call_expression
+          (function_name)
+          (arguments
+            (if_branch
+              (unary_query
+                (media_query
+                  (function_name)
+                  (feature_name)
+                  (integer_value
+                    (unit))))
+              (integer_value
+                (unit))))))
+      (declaration
+        (property_name)
+        (call_expression
+          (function_name)
+          (arguments
+            (if_branch
+              (binary_query
+                (style_query
+                  (function_name)
+                  (keyword_query))
+                (media_query
+                  (function_name)
+                  (keyword_query)))
+              (integer_value
+                (unit))))))
+      (declaration
+        (property_name)
+        (plain_value)))))
+
+==========================
+Names that start with progid:
+==========================
+
+a { b: progid:c; d: progid:E.F (g=1) progid:h-i(j=1); }
+a[b=progid:c] {}
+
+---
+
+(stylesheet
+  (rule_set
+    (selectors
+      (tag_name))
+    (block
+      (declaration
+        (property_name)
+        (plain_value))
+      (declaration
+        (property_name)
+        (plain_value)
+        (parenthesized_value
+          (plain_value))
+        (call_expression
+          (function_name)
+          (arguments
+            (plain_value))))))
+  (rule_set
+    (selectors
+      (attribute_selector
+        (tag_name)
+        (attribute_name)
+        (plain_value)))
+    (block)))

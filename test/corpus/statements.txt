@@ -207,3 +207,606 @@ Other at-statements
         (call_expression (function_name) (arguments (string_value (string_content))))
         (call_expression (function_name) (arguments (string_value (string_content))))
         (call_expression (function_name) (arguments (string_value (string_content))))))))
+
+==============================
+Range queries
+==============================
+
+@media (width >= 600px) {}
+@media (400px<=width<=70.5em) and (height > calc(1px + 2em)), print {}
+@media (16/9 < aspect-ratio) or (not (width = 400px)) {}
+
+---
+
+(stylesheet
+  (media_statement
+    (range_query
+      (feature_name)
+      (integer_value
+        (unit)))
+    (block))
+  (media_statement
+    (binary_query
+      (range_query
+        (integer_value
+          (unit))
+        (feature_name)
+        (float_value
+          (unit)))
+      (range_query
+        (feature_name)
+        (call_expression
+          (function_name)
+          (arguments
+            (binary_expression
+              (integer_value
+                (unit))
+              (integer_value
+                (unit)))))))
+    (keyword_query)
+    (block))
+  (media_statement
+    (binary_query
+      (range_query
+        (binary_expression
+          (integer_value)
+          (integer_value))
+        (feature_name))
+      (parenthesized_query
+        (unary_query
+          (range_query
+            (feature_name)
+            (integer_value
+              (unit))))))
+    (block)))
+
+==============================
+Container statements
+==============================
+
+@container sidebar (min-width: 400px) {}
+@container sidebar {}
+@container card style(--theme: dark) and (width > 1px), not style(--a) {}
+@container scroll-state(stuck: top) {}
+@container style(--a > 1px) {}
+@container (400px < inline-size) {}
+a { @container b (width > 1px) { color: red; } }
+
+---
+
+(stylesheet
+  (container_statement
+    (container_name)
+    (feature_query
+      (feature_name)
+      (integer_value
+        (unit)))
+    (block))
+  (container_statement
+    (container_name)
+    (block))
+  (container_statement
+    (container_name)
+    (binary_query
+      (style_query
+        (function_name)
+        (feature_name)
+        (plain_value))
+      (range_query
+        (feature_name)
+        (integer_value
+          (unit))))
+    (unary_query
+      (style_query
+        (function_name)
+        (keyword_query)))
+    (block))
+  (container_statement
+    (style_query
+      (function_name)
+      (feature_name)
+      (plain_value))
+    (block))
+  (container_statement
+    (style_query
+      (function_name)
+      (feature_name)
+      (integer_value
+        (unit)))
+    (block))
+  (container_statement
+    (range_query
+      (integer_value
+        (unit))
+      (feature_name))
+    (block))
+  (rule_set
+    (selectors
+      (tag_name))
+    (block
+      (container_statement
+        (container_name)
+        (range_query
+          (feature_name)
+          (integer_value
+            (unit)))
+        (block
+          (declaration
+            (property_name)
+            (plain_value)))))))
+
+==============================
+Function calls in queries
+==============================
+
+@supports font-tech(color-COLRv1) {}
+
+---
+
+(stylesheet
+  (supports_statement
+    (call_expression
+      (function_name)
+      (arguments
+        (plain_value)))
+    (block)))
+
+==============================
+Cascade layers
+==============================
+
+@layer reset, theme.dark, a;
+@layer theme.dark { a { @layer b.c.d { color: red; } } }
+@layer { b { color: red; } }
+
+---
+
+(stylesheet
+  (at_rule
+    (at_keyword)
+    (keyword_query)
+    (keyword_query)
+    (keyword_query))
+  (at_rule
+    (at_keyword)
+    (keyword_query)
+    (block
+      (rule_set
+        (selectors
+          (tag_name))
+        (block
+          (at_rule
+            (at_keyword)
+            (keyword_query)
+            (block
+              (declaration
+                (property_name)
+                (plain_value))))))))
+  (at_rule
+    (at_keyword)
+    (block
+      (rule_set
+        (selectors
+          (tag_name))
+        (block
+          (declaration
+            (property_name)
+            (plain_value)))))))
+
+==============================
+Page statements
+==============================
+
+@page { margin: 1in; }
+@page :first { margin: 1in; }
+@page wide:left, :right:blank { @top-left { content: "x"; } }
+@media print { @page :right { margin: 1in; } }
+
+---
+
+(stylesheet
+  (at_rule
+    (at_keyword)
+    (block
+      (declaration
+        (property_name)
+        (integer_value
+          (unit)))))
+  (at_rule
+    (at_keyword)
+    (page_selector)
+    (block
+      (declaration
+        (property_name)
+        (integer_value
+          (unit)))))
+  (at_rule
+    (at_keyword)
+    (page_selector)
+    (page_selector)
+    (block
+      (at_rule
+        (at_keyword)
+        (block
+          (declaration
+            (property_name)
+            (string_value
+              (string_content)))))))
+  (media_statement
+    (keyword_query)
+    (block
+      (at_rule
+        (at_keyword)
+        (page_selector)
+        (block
+          (declaration
+            (property_name)
+            (integer_value
+              (unit))))))))
+
+==============================
+At-rules with several prelude parts
+==============================
+
+@custom-media --narrow (width < 30em);
+@source "./src/**/*.tsx";
+@plugin "forms" { strategy: base; }
+@font-feature-values Font One { @styleset { nice-style: 12; } }
+@-moz-document url-prefix() { a { color: red; } }
+
+---
+
+(stylesheet
+  (at_rule
+    (at_keyword)
+    (keyword_query)
+    (range_query
+      (feature_name)
+      (integer_value
+        (unit))))
+  (at_rule
+    (at_keyword)
+    (string_value
+      (string_content)))
+  (at_rule
+    (at_keyword)
+    (string_value
+      (string_content))
+    (block
+      (declaration
+        (property_name)
+        (plain_value))))
+  (at_rule
+    (at_keyword)
+    (keyword_query)
+    (keyword_query)
+    (block
+      (at_rule
+        (at_keyword)
+        (block
+          (declaration
+            (property_name)
+            (integer_value))))))
+  (at_rule
+    (at_keyword)
+    (call_expression
+      (function_name)
+      (arguments))
+    (block
+      (rule_set
+        (selectors
+          (tag_name))
+        (block
+          (declaration
+            (property_name)
+            (plain_value)))))))
+
+==============================
+Statements with several words in a block
+==============================
+
+a { @apply px-4 py-2; @include b.c; }
+
+---
+
+(stylesheet
+  (rule_set
+    (selectors
+      (tag_name))
+    (block
+      (postcss_statement
+        (at_keyword)
+        (plain_value)
+        (plain_value))
+      (at_rule
+        (at_keyword)
+        (keyword_query)))))
+
+==============================
+Scope statements with lists
+==============================
+
+@scope (.a, .b) to (.c > .d, .e) {}
+@scope to (.b) {}
+@scope {}
+
+---
+
+(stylesheet
+  (scope_statement
+    (class_selector
+      (class_name
+        (identifier)))
+    (class_selector
+      (class_name
+        (identifier)))
+    (child_selector
+      (class_selector
+        (class_name
+          (identifier)))
+      (class_selector
+        (class_name
+          (identifier))))
+    (class_selector
+      (class_name
+        (identifier)))
+    (block))
+  (scope_statement
+    (class_selector
+      (class_name
+        (identifier)))
+    (block))
+  (scope_statement
+    (block)))
+
+==============================
+Import statements with conditions
+==============================
+
+@import "a.css" layer;
+@import url("a.css") layer(b.c) supports(not (display: grid)) screen and (width > 1px);
+@import "a.css" supports(display: grid) screen, print;
+
+---
+
+(stylesheet
+  (import_statement
+    (string_value
+      (string_content))
+    (keyword_query))
+  (import_statement
+    (call_expression
+      (function_name)
+      (arguments
+        (string_value
+          (string_content))))
+    (call_expression
+      (function_name)
+      (arguments
+        (plain_value)))
+    (supports_query
+      (function_name)
+      (unary_query
+        (feature_query
+          (feature_name)
+          (plain_value))))
+    (binary_query
+      (keyword_query)
+      (range_query
+        (feature_name)
+        (integer_value
+          (unit)))))
+  (import_statement
+    (string_value
+      (string_content))
+    (supports_query
+      (function_name)
+      (feature_name)
+      (plain_value))
+    (keyword_query)
+    (keyword_query)))
+
+==============================
+Keyframes statements with other selectors
+==============================
+
+@keyframes "fade in" {
+  0%, 24.99% { color: red; }
+  entry 0%, exit 50.5% { color: red; }
+  FROM { color: red; }
+  To { color: red; }
+}
+
+---
+
+(stylesheet
+  (keyframes_statement
+    (string_value
+      (string_content))
+    (keyframe_block_list
+      (keyframe_block
+        (integer_value
+          (unit))
+        (float_value
+          (unit))
+        (block
+          (declaration
+            (property_name)
+            (plain_value))))
+      (keyframe_block
+        (plain_value)
+        (integer_value
+          (unit))
+        (plain_value)
+        (float_value
+          (unit))
+        (block
+          (declaration
+            (property_name)
+            (plain_value))))
+      (keyframe_block
+        (from)
+        (block
+          (declaration
+            (property_name)
+            (plain_value))))
+      (keyframe_block
+        (to)
+        (block
+          (declaration
+            (property_name)
+            (plain_value)))))))
+
+==============================
+Feature queries with commas
+==============================
+
+@supports (transition: opacity 1s, color 1s) {}
+@media {}
+
+---
+
+(stylesheet
+  (supports_statement
+    (feature_query
+      (feature_name)
+      (plain_value)
+      (integer_value
+        (unit))
+      (plain_value)
+      (integer_value
+        (unit)))
+    (block))
+  (media_statement
+    (block)))
+
+==============================
+At-rules with a colon or a dot in a word
+==============================
+
+@page :LEFT { margin: 1in; }
+a { @apply md:left-4; @apply foo:left bar; @apply first:left-0 md:left-1/2; }
+a { @include a.b/c; }
+
+---
+
+(stylesheet
+  (at_rule
+    (at_keyword)
+    (page_selector)
+    (block
+      (declaration
+        (property_name)
+        (integer_value
+          (unit)))))
+  (rule_set
+    (selectors
+      (tag_name))
+    (block
+      (postcss_statement
+        (at_keyword)
+        (plain_value))
+      (postcss_statement
+        (at_keyword)
+        (plain_value)
+        (plain_value))
+      (postcss_statement
+        (at_keyword)
+        (plain_value)
+        (plain_value))))
+  (rule_set
+    (selectors
+      (tag_name))
+    (block
+      (postcss_statement
+        (at_keyword)
+        (plain_value)))))
+
+==============================
+At-rules with a division in parentheses
+==============================
+
+a { @foo (1/2); @foo (1 / 2 + 3); }
+
+---
+
+(stylesheet
+  (rule_set
+    (selectors
+      (tag_name))
+    (block
+      (postcss_statement
+        (at_keyword)
+        (parenthesized_value
+          (binary_expression
+            (integer_value)
+            (integer_value))))
+      (postcss_statement
+        (at_keyword)
+        (parenthesized_value
+          (binary_expression
+            (binary_expression
+              (integer_value)
+              (integer_value))
+            (integer_value)))))))
+
+==============================
+At-rules with a name that is also a function of @container
+==============================
+
+@layer reset, style;
+@layer scroll-state { a { b: c } }
+a { @apply style; }
+
+---
+
+(stylesheet
+  (at_rule
+    (at_keyword)
+    (keyword_query)
+    (keyword_query))
+  (at_rule
+    (at_keyword)
+    (keyword_query)
+    (block
+      (rule_set
+        (selectors
+          (tag_name))
+        (block
+          (declaration
+            (property_name)
+            (plain_value))))))
+  (rule_set
+    (selectors
+      (tag_name))
+    (block
+      (at_rule
+        (at_keyword)
+        (keyword_query)))))
+
+==============================
+Import statements with commas in a condition
+==============================
+
+@import "a.css" supports(b: c 1s, d 1s);
+@import "a.css" supports;
+
+---
+
+(stylesheet
+  (import_statement
+    (string_value
+      (string_content))
+    (supports_query
+      (function_name)
+      (feature_name)
+      (plain_value)
+      (integer_value
+        (unit))
+      (plain_value)
+      (integer_value
+        (unit))))
+  (import_statement
+    (string_value
+      (string_content))
+    (keyword_query)))

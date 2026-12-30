@@ -11,6 +11,9 @@
 "*" @operator
 "/" @operator
 "=" @operator
+"<" @operator
+"<=" @operator
+">=" @operator
 "^=" @operator
 "|=" @operator
 "~=" @operator
@@ -32,12 +35,15 @@
 (class_name) @property
 (id_name) @property
 (namespace_name) @property
+(page_selector) @property
+(container_name) @property
 (property_name) @property
 (feature_name) @property
 
 (pseudo_element_selector (tag_name) @attribute)
 (pseudo_class_selector (class_name) @attribute)
 (attribute_name) @attribute
+(attribute_flag) @keyword
 
 (function_name) @function
 
@@ -47,6 +53,7 @@
 "@namespace" @keyword
 "@supports" @keyword
 "@keyframes" @keyword
+"@container" @keyword
 (at_keyword) @keyword
 (to) @keyword
 (from) @keyword

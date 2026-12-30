@@ -392,3 +392,460 @@ Escape sequences
           (escape_sequence)
           (identifier))))
     (block)))
+
+==============================
+Attribute selectors with a case flag
+==============================
+
+[a="b" i], [c='d's], [e=f I][g] {}
+
+---
+
+(stylesheet
+  (rule_set
+    (selectors
+      (attribute_selector
+        (attribute_name)
+        (string_value
+          (string_content))
+        (attribute_flag))
+      (attribute_selector
+        (attribute_name)
+        (string_value
+          (string_content))
+        (attribute_flag))
+      (attribute_selector
+        (attribute_selector
+          (attribute_name)
+          (plain_value)
+          (attribute_flag))
+        (attribute_name)))
+    (block)))
+
+==============================
+Attribute selectors with an escaped name
+==============================
+
+[wire\:id], [x-on\:click\.away="a"] {}
+
+---
+
+(stylesheet
+  (rule_set
+    (selectors
+      (attribute_selector
+        (attribute_name))
+      (attribute_selector
+        (attribute_name)
+        (string_value
+          (string_content))))
+    (block)))
+
+==============================
+Names with escapes
+==============================
+
+#\#hash, #\31 23, a\:b #c\.d, e \66 {}
+@keyframes a\!b {}
+
+---
+
+(stylesheet
+  (rule_set
+    (selectors
+      (id_selector
+        (id_name))
+      (id_selector
+        (id_name))
+      (descendant_selector
+        (tag_name)
+        (id_selector
+          (id_name)))
+      (descendant_selector
+        (tag_name)
+        (tag_name)))
+    (block))
+  (keyframes_statement
+    (keyframes_name)
+    (keyframe_block_list)))
+
+==============================
+Names outside Latin-1
+==============================
+
+.日本語 größe, .a 한글 _b, .😀 { content: 한글; }
+
+---
+
+(stylesheet
+  (rule_set
+    (selectors
+      (descendant_selector
+        (class_selector
+          (class_name
+            (identifier)))
+        (tag_name))
+      (descendant_selector
+        (descendant_selector
+          (class_selector
+            (class_name
+              (identifier)))
+          (tag_name))
+        (tag_name))
+      (class_selector
+        (class_name
+          (identifier))))
+    (block
+      (declaration
+        (property_name)
+        (plain_value)))))
+
+==============================
+Nesting selectors in other places
+==============================
+
+a {
+  .dark & {}
+  & & {}
+  .b & .c {}
+  &div {}
+  input&, .c& d {}
+  b:not(&) &:hover {}
+}
+
+---
+
+(stylesheet
+  (rule_set
+    (selectors
+      (tag_name))
+    (block
+      (rule_set
+        (selectors
+          (descendant_selector
+            (class_selector
+              (class_name
+                (identifier)))
+            (nesting_selector)))
+        (block))
+      (rule_set
+        (selectors
+          (descendant_selector
+            (nesting_selector)
+            (nesting_selector)))
+        (block))
+      (rule_set
+        (selectors
+          (descendant_selector
+            (descendant_selector
+              (class_selector
+                (class_name
+                  (identifier)))
+              (nesting_selector))
+            (class_selector
+              (class_name
+                (identifier)))))
+        (block))
+      (rule_set
+        (selectors
+          (nesting_selector)
+          (tag_name))
+        (block))
+      (rule_set
+        (selectors
+          (tag_name)
+          (nesting_selector)
+          (descendant_selector
+            (class_selector
+              (class_name
+                (identifier)))
+            (nesting_selector)
+            (tag_name)))
+        (block))
+      (rule_set
+        (selectors
+          (pseudo_class_selector
+            (descendant_selector
+              (pseudo_class_selector
+                (tag_name)
+                (class_name)
+                (arguments
+                  (nesting_selector)))
+              (nesting_selector))
+            (class_name
+              (identifier))))
+        (block)))))
+
+==============================
+Pseudo-classes with any selector
+==============================
+
+:global(a:not([b="c"], [d="e"])) {}
+:global(a:not(b c), d &) .e {}
+:lang(en, "fr"), :state(a) {}
+
+---
+
+(stylesheet
+  (rule_set
+    (selectors
+      (pseudo_class_selector
+        (class_name
+          (identifier))
+        (arguments
+          (pseudo_class_selector
+            (tag_name)
+            (class_name)
+            (arguments
+              (attribute_selector
+                (attribute_name)
+                (string_value
+                  (string_content)))
+              (attribute_selector
+                (attribute_name)
+                (string_value
+                  (string_content))))))))
+    (block))
+  (rule_set
+    (selectors
+      (descendant_selector
+        (pseudo_class_selector
+          (class_name
+            (identifier))
+          (arguments
+            (pseudo_class_selector
+              (tag_name)
+              (class_name)
+              (arguments
+                (descendant_selector
+                  (tag_name)
+                  (tag_name))))
+            (descendant_selector
+              (tag_name)
+              (nesting_selector))))
+        (class_selector
+          (class_name
+            (identifier)))))
+    (block))
+  (rule_set
+    (selectors
+      (pseudo_class_selector
+        (class_name
+          (identifier))
+        (arguments
+          (tag_name)
+          (string_value
+            (string_content))))
+      (pseudo_class_selector
+        (class_name
+          (identifier))
+        (arguments
+          (tag_name))))
+    (block)))
+
+==============================
+All forms of An+B
+==============================
+
+:nth-child(-2n-1), :nth-child(2n - 1), :nth-child(+3N+1), :nth-child(ODD) {}
+:nth-child(2n of .a, .b), :nth-last-child(even of.c) {}
+:nth-of-type(-n + 3), :nth-last-of-type(2n+1), :nth-of-type(3) {}
+
+---
+
+(stylesheet
+  (rule_set
+    (selectors
+      (pseudo_class_selector
+        (class_name)
+        (arguments
+          (plain_value)))
+      (pseudo_class_selector
+        (class_name)
+        (arguments
+          (plain_value)))
+      (pseudo_class_selector
+        (class_name)
+        (arguments
+          (plain_value)))
+      (pseudo_class_selector
+        (class_name)
+        (arguments
+          (plain_value))))
+    (block))
+  (rule_set
+    (selectors
+      (pseudo_class_selector
+        (class_name)
+        (arguments
+          (plain_value)
+          (class_selector
+            (class_name
+              (identifier)))
+          (class_selector
+            (class_name
+              (identifier)))))
+      (pseudo_class_selector
+        (class_name)
+        (arguments
+          (plain_value)
+          (class_selector
+            (class_name
+              (identifier))))))
+    (block))
+  (rule_set
+    (selectors
+      (pseudo_class_selector
+        (class_name
+          (identifier))
+        (arguments
+          (plain_value)))
+      (pseudo_class_selector
+        (class_name
+          (identifier))
+        (arguments
+          (plain_value)))
+      (pseudo_class_selector
+        (class_name
+          (identifier))
+        (arguments
+          (integer_value))))
+    (block)))
+
+=========================
+Descendants that start with an underscore or an escape
+=========================
+
+.a _b {}
+.a \:b {}
+
+---
+
+(stylesheet
+  (rule_set
+    (selectors
+      (descendant_selector
+        (class_selector
+          (class_name
+            (identifier)))
+        (tag_name)))
+    (block))
+  (rule_set
+    (selectors
+      (descendant_selector
+        (class_selector
+          (class_name
+            (identifier)))
+        (tag_name)))
+    (block)))
+
+=========================
+Nesting selectors with a suffix
+=========================
+
+.btn { &-foo {} &__bar {} &--primary {} &größe {} }
+
+---
+
+(stylesheet
+  (rule_set
+    (selectors
+      (class_selector
+        (class_name
+          (identifier))))
+    (block
+      (rule_set
+        (selectors
+          (nesting_selector)
+          (tag_name))
+        (block))
+      (rule_set
+        (selectors
+          (nesting_selector)
+          (tag_name))
+        (block))
+      (rule_set
+        (selectors
+          (nesting_selector)
+          (tag_name))
+        (block))
+      (rule_set
+        (selectors
+          (nesting_selector)
+          (tag_name))
+        (block)))))
+
+=========================
+Pseudo-classes with other arguments
+=========================
+
+:a(n > b), :a(n b), :a(n.b) {}
+:a(b(c)), :a("b" "c"), :a(1 b) {}
+:a(2n - 1), :a(n + 3) {}
+
+---
+
+(stylesheet
+  (rule_set
+    (selectors
+      (pseudo_class_selector
+        (class_name
+          (identifier))
+        (arguments
+          (child_selector
+            (tag_name)
+            (tag_name))))
+      (pseudo_class_selector
+        (class_name
+          (identifier))
+        (arguments
+          (descendant_selector
+            (tag_name)
+            (tag_name))))
+      (pseudo_class_selector
+        (class_name
+          (identifier))
+        (arguments
+          (class_selector
+            (tag_name)
+            (class_name
+              (identifier))))))
+    (block))
+  (rule_set
+    (selectors
+      (pseudo_class_selector
+        (class_name
+          (identifier))
+        (arguments
+          (call_expression
+            (function_name)
+            (arguments
+              (plain_value)))))
+      (pseudo_class_selector
+        (class_name
+          (identifier))
+        (arguments
+          (string_value
+            (string_content))
+          (string_value
+            (string_content))))
+      (pseudo_class_selector
+        (class_name
+          (identifier))
+        (arguments
+          (integer_value)
+          (plain_value))))
+    (block))
+  (rule_set
+    (selectors
+      (pseudo_class_selector
+        (class_name
+          (identifier))
+        (arguments
+          (plain_value)))
+      (pseudo_class_selector
+        (class_name
+          (identifier))
+        (arguments
+          (plain_value))))
+    (block)))
