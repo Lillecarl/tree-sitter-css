@@ -1868,6 +1868,15 @@
                   {
                     "type": "SYMBOL",
                     "name": "escape_sequence"
+                  },
+                  {
+                    "type": "ALIAS",
+                    "content": {
+                      "type": "SYMBOL",
+                      "name": "_escaped_newline"
+                    },
+                    "named": true,
+                    "value": "escape_sequence"
                   }
                 ]
               }
@@ -1902,6 +1911,15 @@
                   {
                     "type": "SYMBOL",
                     "name": "escape_sequence"
+                  },
+                  {
+                    "type": "ALIAS",
+                    "content": {
+                      "type": "SYMBOL",
+                      "name": "_escaped_newline"
+                    },
+                    "named": true,
+                    "value": "escape_sequence"
                   }
                 ]
               }
@@ -1913,6 +1931,10 @@
           ]
         }
       ]
+    },
+    "_escaped_newline": {
+      "type": "PATTERN",
+      "value": "\\\\(\\r\\n?|\\n)"
     },
     "escape_sequence": {
       "type": "TOKEN",

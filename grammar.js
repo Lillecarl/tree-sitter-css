@@ -394,6 +394,7 @@ export default grammar({
         repeat(choice(
           alias(/[^\\'\n]+/, $.string_content),
           $.escape_sequence,
+          alias($._escaped_newline, $.escape_sequence),
         )),
         '\'',
       ),
@@ -402,10 +403,13 @@ export default grammar({
         repeat(choice(
           alias(/[^\\"\n]+/, $.string_content),
           $.escape_sequence,
+          alias($._escaped_newline, $.escape_sequence),
         )),
         '"',
       ),
     ),
+
+    _escaped_newline: _ => /\\(\r\n?|\n)/,
 
     escape_sequence: _ => token(seq(
       '\\',
