@@ -366,3 +366,38 @@ Comments in declarations
         (property_name)
         (comment)
         (plain_value)))))
+
+==============================
+Empty statements
+==============================
+
+a { ; b: c;; d: e;; }
+a { b { c: d; }; e: f; }
+
+---
+
+(stylesheet
+  (rule_set
+    (selectors
+      (tag_name))
+    (block
+      (declaration
+        (property_name)
+        (plain_value))
+      (declaration
+        (property_name)
+        (plain_value))))
+  (rule_set
+    (selectors
+      (tag_name))
+    (block
+      (rule_set
+        (selectors
+          (tag_name))
+        (block
+          (declaration
+            (property_name)
+            (plain_value))))
+      (declaration
+        (property_name)
+        (plain_value)))))

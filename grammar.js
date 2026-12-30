@@ -152,6 +152,7 @@ export default grammar({
       $.scope_statement,
       $.postcss_statement,
       $.at_rule,
+      ';',
     ),
 
     // Selectors

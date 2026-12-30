@@ -619,6 +619,10 @@
         {
           "type": "SYMBOL",
           "name": "at_rule"
+        },
+        {
+          "type": "STRING",
+          "value": ";"
         }
       ]
     },
