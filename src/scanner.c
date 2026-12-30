@@ -5,12 +5,66 @@
 enum TokenType {
     DESCENDANT_OP,
     PSEUDO_CLASS_SELECTOR_COLON,
+    CUSTOM_PROPERTY_NAME,
     ERROR_RECOVERY,
 };
 
 static inline void advance(TSLexer *lexer) { lexer->advance(lexer, false); }
 
 static inline void skip(TSLexer *lexer) { lexer->advance(lexer, true); }
+
+// `--name` is a custom property if a colon follows it, and a type selector
+// otherwise. Whitespace and comments can be in between.
+static bool scan_custom_property_name(TSLexer *lexer) {
+    for (int i = 0; i < 2; i++) {
+        if (lexer->lookahead != '-') {
+            return false;
+        }
+        advance(lexer);
+    }
+    while (iswalnum(lexer->lookahead) || lexer->lookahead == '-' || lexer->lookahead == '_' ||
+           lexer->lookahead == '\\' || lexer->lookahead >= 0xA0) {
+        bool is_escape = lexer->lookahead == '\\';
+        advance(lexer);
+        if (is_escape) {
+            if (lexer->eof(lexer) || lexer->lookahead == '\n' || lexer->lookahead == '\r') {
+                return false;
+            }
+            if (iswxdigit(lexer->lookahead)) {
+                for (int i = 0; i < 6 && iswxdigit(lexer->lookahead); i++) {
+                    advance(lexer);
+                }
+                if (iswspace(lexer->lookahead)) {
+                    advance(lexer);
+                }
+            } else {
+                advance(lexer);
+            }
+        }
+    }
+    lexer->mark_end(lexer);
+    lexer->result_symbol = CUSTOM_PROPERTY_NAME;
+
+    for (;;) {
+        while (iswspace(lexer->lookahead)) {
+            advance(lexer);
+        }
+        if (lexer->lookahead != '/') {
+            return lexer->lookahead == ':';
+        }
+        advance(lexer);
+        if (lexer->lookahead != '*') {
+            return false;
+        }
+        advance(lexer);
+        int32_t previous = 0;
+        while (!lexer->eof(lexer) && !(previous == '*' && lexer->lookahead == '/')) {
+            previous = lexer->lookahead;
+            advance(lexer);
+        }
+        advance(lexer);
+    }
+}
 
 void *tree_sitter_css_external_scanner_create() { return NULL; }
 
@@ -53,6 +107,15 @@ bool tree_sitter_css_external_scanner_scan(void *payload, TSLexer *lexer, const 
                 }
                 advance(lexer);
             }
+        }
+    }
+
+    if (valid_symbols[CUSTOM_PROPERTY_NAME]) {
+        while (iswspace(lexer->lookahead)) {
+            skip(lexer);
+        }
+        if (lexer->lookahead == '-') {
+            return scan_custom_property_name(lexer);
         }
     }
 
