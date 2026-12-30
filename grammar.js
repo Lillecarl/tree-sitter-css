@@ -28,6 +28,10 @@ export default grammar({
     $._block_item,
   ],
 
+  conflicts: $ => [
+    [$._value, $._range_number],
+  ],
+
   rules: {
     stylesheet: $ => repeat($._top_level_item),
 
@@ -326,6 +330,7 @@ export default grammar({
     _query: $ => choice(
       alias($.identifier, $.keyword_query),
       $.feature_query,
+      $.range_query,
       $.binary_query,
       $.unary_query,
       $.selector_query,
@@ -339,6 +344,33 @@ export default grammar({
       repeat1($._value),
       ')',
     ),
+
+    // `(width >= 600px)` or `(400px <= width <= 700px)`
+    range_query: $ => seq(
+      '(',
+      $._range,
+      ')',
+    ),
+
+    _range: $ => seq(
+      $._range_operand,
+      $._range_operator,
+      $._range_operand,
+      optional(seq($._range_operator, $._range_operand)),
+    ),
+
+    _range_operator: _ => choice('<', '<=', '>', '>=', '='),
+
+    _range_operand: $ => choice(
+      alias($.identifier, $.feature_name),
+      $._range_number,
+      $.call_expression,
+      alias($._ratio, $.binary_expression),
+    ),
+
+    _range_number: $ => prec(-1, choice($.integer_value, $.float_value)),
+
+    _ratio: $ => seq($._range_number, '/', $._range_number),
 
     parenthesized_query: $ => seq(
       '(',
