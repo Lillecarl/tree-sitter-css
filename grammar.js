@@ -114,15 +114,34 @@ export default grammar({
 
     postcss_statement: $ => prec(-1, seq(
       $.at_keyword,
-      repeat(choice($._value, $.important_value)),
+      repeat(choice($._value, $._dotted_value, $.important_value)),
       ';',
     )),
 
     at_rule: $ => seq(
       $.at_keyword,
-      sep(',', $._query),
+      sep(',', repeat1(choice($._at_rule_query, $.string_value))),
       choice(';', $.block),
     ),
+
+    // In a block, several words belong to a `postcss_statement`.
+    _nested_at_rule: $ => seq(
+      $.at_keyword,
+      sep(',', $._at_rule_query),
+      choice(';', $.block),
+    ),
+
+    _at_rule_query: $ => choice(
+      $._query,
+      alias($._dotted_name, $.keyword_query),
+      $.page_selector,
+    ),
+
+    _dotted_name: _ => /-?[a-zA-Z_\xA0-\xFF][a-zA-Z0-9-_\xA0-\xFF]*(\.-?[a-zA-Z_\xA0-\xFF][a-zA-Z0-9-_\xA0-\xFF]*)+/,
+
+    _dotted_value: $ => prec(-1, alias(choice($._dotted_name, $.page_selector), $.plain_value)),
+
+    page_selector: _ => /(-?[a-zA-Z_\xA0-\xFF][a-zA-Z0-9-_\xA0-\xFF]*)?(:([lL][eE][fF][tT]|[rR][iI][gG][hH][tT]|[fF][iI][rR][sS][tT]|[bB][lL][aA][nN][kK]))+/,
 
     // Rule sets
 
@@ -151,7 +170,7 @@ export default grammar({
       $.supports_statement,
       $.scope_statement,
       $.postcss_statement,
-      $.at_rule,
+      alias($._nested_at_rule, $.at_rule),
     ),
 
     // Selectors

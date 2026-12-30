@@ -32,6 +32,7 @@
 (class_name) @property
 (id_name) @property
 (namespace_name) @property
+(page_selector) @property
 (property_name) @property
 (feature_name) @property
 

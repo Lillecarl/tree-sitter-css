@@ -207,3 +207,202 @@ Other at-statements
         (call_expression (function_name) (arguments (string_value (string_content))))
         (call_expression (function_name) (arguments (string_value (string_content))))
         (call_expression (function_name) (arguments (string_value (string_content))))))))
+
+==============================
+Cascade layers
+==============================
+
+@layer reset, theme.dark, a;
+@layer theme.dark { a { @layer b.c.d { color: red; } } }
+@layer { b { color: red; } }
+
+---
+
+(stylesheet
+  (at_rule
+    (at_keyword)
+    (keyword_query)
+    (keyword_query)
+    (keyword_query))
+  (at_rule
+    (at_keyword)
+    (keyword_query)
+    (block
+      (rule_set
+        (selectors
+          (tag_name))
+        (block
+          (at_rule
+            (at_keyword)
+            (keyword_query)
+            (block
+              (declaration
+                (property_name)
+                (plain_value))))))))
+  (at_rule
+    (at_keyword)
+    (block
+      (rule_set
+        (selectors
+          (tag_name))
+        (block
+          (declaration
+            (property_name)
+            (plain_value)))))))
+
+==============================
+Page statements
+==============================
+
+@page { margin: 1in; }
+@page :first { margin: 1in; }
+@page wide:left, :right:blank { @top-left { content: "x"; } }
+@media print { @page :right { margin: 1in; } }
+
+---
+
+(stylesheet
+  (at_rule
+    (at_keyword)
+    (block
+      (declaration
+        (property_name)
+        (integer_value
+          (unit)))))
+  (at_rule
+    (at_keyword)
+    (page_selector)
+    (block
+      (declaration
+        (property_name)
+        (integer_value
+          (unit)))))
+  (at_rule
+    (at_keyword)
+    (page_selector)
+    (page_selector)
+    (block
+      (at_rule
+        (at_keyword)
+        (block
+          (declaration
+            (property_name)
+            (string_value
+              (string_content)))))))
+  (media_statement
+    (keyword_query)
+    (block
+      (at_rule
+        (at_keyword)
+        (page_selector)
+        (block
+          (declaration
+            (property_name)
+            (integer_value
+              (unit))))))))
+
+==============================
+At-rules with several prelude parts
+==============================
+
+@custom-media --narrow (min-width: 30em);
+@source "./src/**/*.tsx";
+@plugin "forms" { strategy: base; }
+@font-feature-values Font One { @styleset { nice-style: 12; } }
+
+---
+
+(stylesheet
+  (at_rule
+    (at_keyword)
+    (keyword_query)
+    (feature_query
+      (feature_name)
+      (integer_value
+        (unit))))
+  (at_rule
+    (at_keyword)
+    (string_value
+      (string_content)))
+  (at_rule
+    (at_keyword)
+    (string_value
+      (string_content))
+    (block
+      (declaration
+        (property_name)
+        (plain_value))))
+  (at_rule
+    (at_keyword)
+    (keyword_query)
+    (keyword_query)
+    (block
+      (at_rule
+        (at_keyword)
+        (block
+          (declaration
+            (property_name)
+            (integer_value)))))))
+
+==============================
+Statements with several words in a block
+==============================
+
+a { @apply px-4 py-2; @include b.c; }
+
+---
+
+(stylesheet
+  (rule_set
+    (selectors
+      (tag_name))
+    (block
+      (postcss_statement
+        (at_keyword)
+        (plain_value)
+        (plain_value))
+      (at_rule
+        (at_keyword)
+        (keyword_query)))))
+
+==============================
+At-rules with a colon or a dot in a word
+==============================
+
+@page :LEFT { margin: 1in; }
+a { @apply md:left-4; @apply foo:left bar; @apply first:left-0 md:left-1/2; }
+a { @include a.b/c; }
+
+---
+
+(stylesheet
+  (at_rule
+    (at_keyword)
+    (page_selector)
+    (block
+      (declaration
+        (property_name)
+        (integer_value
+          (unit)))))
+  (rule_set
+    (selectors
+      (tag_name))
+    (block
+      (postcss_statement
+        (at_keyword)
+        (plain_value))
+      (postcss_statement
+        (at_keyword)
+        (plain_value)
+        (plain_value))
+      (postcss_statement
+        (at_keyword)
+        (plain_value)
+        (plain_value))))
+  (rule_set
+    (selectors
+      (tag_name))
+    (block
+      (postcss_statement
+        (at_keyword)
+        (plain_value)))))
