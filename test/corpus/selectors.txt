@@ -392,3 +392,32 @@ Escape sequences
           (escape_sequence)
           (identifier))))
     (block)))
+
+==============================
+Attribute selectors with a case flag
+==============================
+
+[a="b" i], [c='d's], [e=f I][g] {}
+
+---
+
+(stylesheet
+  (rule_set
+    (selectors
+      (attribute_selector
+        (attribute_name)
+        (string_value
+          (string_content))
+        (attribute_flag))
+      (attribute_selector
+        (attribute_name)
+        (string_value
+          (string_content))
+        (attribute_flag))
+      (attribute_selector
+        (attribute_selector
+          (attribute_name)
+          (plain_value)
+          (attribute_flag))
+        (attribute_name)))
+    (block)))

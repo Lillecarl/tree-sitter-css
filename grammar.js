@@ -242,9 +242,12 @@ export default grammar({
       optional(seq(
         choice('=', '~=', '^=', '|=', '*=', '$='),
         $._value,
+        optional($.attribute_flag),
       )),
       ']',
     ),
+
+    attribute_flag: _ => choice('i', 'I', 's', 'S'),
 
     child_selector: $ => prec.left(seq(optional($._selector), '>', $._selector)),
 
