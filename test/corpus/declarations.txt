@@ -366,3 +366,62 @@ Comments in declarations
         (property_name)
         (comment)
         (plain_value)))))
+
+==========================
+Filters of Internet Explorer
+==========================
+
+a { filter: progid:DXImageTransform.Microsoft.gradient(b="#1", c="#2") progid:D.E(f=1); }
+
+---
+
+(stylesheet
+  (rule_set
+    (selectors
+      (tag_name))
+    (block
+      (declaration
+        (property_name)
+        (call_expression
+          (function_name)
+          (arguments
+            (plain_value)
+            (plain_value)))
+        (call_expression
+          (function_name)
+          (arguments
+            (plain_value)))))))
+
+==========================
+Names that start with progid:
+==========================
+
+a { b: progid:c; d: progid:E.F (g=1) progid:h-i(j=1); }
+a[b=progid:c] {}
+
+---
+
+(stylesheet
+  (rule_set
+    (selectors
+      (tag_name))
+    (block
+      (declaration
+        (property_name)
+        (plain_value))
+      (declaration
+        (property_name)
+        (plain_value)
+        (parenthesized_value
+          (plain_value))
+        (call_expression
+          (function_name)
+          (arguments
+            (plain_value))))))
+  (rule_set
+    (selectors
+      (attribute_selector
+        (tag_name)
+        (attribute_name)
+        (plain_value)))
+    (block)))

@@ -1802,6 +1802,24 @@
             "name": "call_expression"
           },
           {
+            "type": "ALIAS",
+            "content": {
+              "type": "SYMBOL",
+              "name": "_progid"
+            },
+            "named": true,
+            "value": "call_expression"
+          },
+          {
+            "type": "ALIAS",
+            "content": {
+              "type": "SYMBOL",
+              "name": "_progid_name"
+            },
+            "named": true,
+            "value": "plain_value"
+          },
+          {
             "type": "SYMBOL",
             "name": "important"
           }
@@ -2177,6 +2195,35 @@
           "name": "arguments"
         }
       ]
+    },
+    "_progid": {
+      "type": "SEQ",
+      "members": [
+        {
+          "type": "ALIAS",
+          "content": {
+            "type": "SYMBOL",
+            "name": "_progid_name"
+          },
+          "named": true,
+          "value": "function_name"
+        },
+        {
+          "type": "SYMBOL",
+          "name": "arguments"
+        }
+      ]
+    },
+    "_progid_name": {
+      "type": "TOKEN",
+      "content": {
+        "type": "PREC",
+        "value": 1,
+        "content": {
+          "type": "PATTERN",
+          "value": "progid:[^/\\s,;!{}()\\[\\]]+"
+        }
+      }
     },
     "binary_expression": {
       "type": "PREC_LEFT",

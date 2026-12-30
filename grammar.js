@@ -377,6 +377,8 @@ export default grammar({
       $.binary_expression,
       $.parenthesized_value,
       $.call_expression,
+      alias($._progid, $.call_expression),
+      alias($._progid_name, $.plain_value),
       $.important,
     )),
 
@@ -448,6 +450,13 @@ export default grammar({
       alias($.identifier, $.function_name),
       $.arguments,
     ),
+
+    _progid: $ => seq(
+      alias($._progid_name, $.function_name),
+      $.arguments,
+    ),
+
+    _progid_name: _ => token(prec(1, /progid:[^/\s,;!{}()\[\]]+/)),
 
     binary_expression: $ => prec.left(seq(
       $._value,
