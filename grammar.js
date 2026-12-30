@@ -319,7 +319,7 @@ export default grammar({
       optional($.important),
     )),
 
-    important: _ => '!important',
+    important: _ => /![ \t\r\n\f]*[iI][mM][pP][oO][rR][tT][aA][nN][tT]/,
 
     // Media queries
 

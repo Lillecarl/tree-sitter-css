@@ -366,3 +366,52 @@ Comments in declarations
         (property_name)
         (comment)
         (plain_value)))))
+
+==============================
+Important with whitespace or in uppercase
+==============================
+
+a { b: c ! important; d: e !IMPORTANT; f: g!
+important }
+
+---
+
+(stylesheet
+  (rule_set
+    (selectors
+      (tag_name))
+    (block
+      (declaration
+        (property_name)
+        (plain_value)
+        (important))
+      (declaration
+        (property_name)
+        (plain_value)
+        (important))
+      (declaration
+        (property_name)
+        (plain_value)
+        (important)))))
+
+==========================
+Words that start with !important
+==========================
+
+a { @apply !importantly; @apply b !important-ish c; }
+
+---
+
+(stylesheet
+  (rule_set
+    (selectors
+      (tag_name))
+    (block
+      (postcss_statement
+        (at_keyword)
+        (important_value))
+      (postcss_statement
+        (at_keyword)
+        (plain_value)
+        (important_value)
+        (plain_value)))))
