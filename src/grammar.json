@@ -224,13 +224,22 @@
           ]
         },
         {
-          "type": "ALIAS",
-          "content": {
-            "type": "SYMBOL",
-            "name": "identifier"
-          },
-          "named": true,
-          "value": "keyframes_name"
+          "type": "CHOICE",
+          "members": [
+            {
+              "type": "ALIAS",
+              "content": {
+                "type": "SYMBOL",
+                "name": "identifier"
+              },
+              "named": true,
+              "value": "keyframes_name"
+            },
+            {
+              "type": "SYMBOL",
+              "name": "string_value"
+            }
+          ]
         },
         {
           "type": "SYMBOL",
@@ -277,7 +286,7 @@
                 },
                 {
                   "type": "SYMBOL",
-                  "name": "integer_value"
+                  "name": "_keyframe_percentage"
                 }
               ]
             },
@@ -303,7 +312,7 @@
                       },
                       {
                         "type": "SYMBOL",
-                        "name": "integer_value"
+                        "name": "_keyframe_percentage"
                       }
                     ]
                   }
@@ -318,12 +327,66 @@
         }
       ]
     },
+    "_keyframe_percentage": {
+      "type": "SEQ",
+      "members": [
+        {
+          "type": "CHOICE",
+          "members": [
+            {
+              "type": "ALIAS",
+              "content": {
+                "type": "SYMBOL",
+                "name": "identifier"
+              },
+              "named": true,
+              "value": "plain_value"
+            },
+            {
+              "type": "BLANK"
+            }
+          ]
+        },
+        {
+          "type": "CHOICE",
+          "members": [
+            {
+              "type": "SYMBOL",
+              "name": "integer_value"
+            },
+            {
+              "type": "SYMBOL",
+              "name": "float_value"
+            }
+          ]
+        }
+      ]
+    },
     "from": {
-      "type": "STRING",
-      "value": "from"
+      "type": "TOKEN",
+      "content": {
+        "type": "PREC",
+        "value": 1,
+        "content": {
+          "type": "PATTERN",
+          "value": "[fF][rR][oO][mM]"
+        }
+      }
     },
     "to": {
-      "type": "STRING",
+      "type": "ALIAS",
+      "content": {
+        "type": "TOKEN",
+        "content": {
+          "type": "PREC",
+          "value": 1,
+          "content": {
+            "type": "PATTERN",
+            "value": "[tT][oO]"
+          }
+        }
+      },
+      "named": false,
       "value": "to"
     },
     "supports_statement": {

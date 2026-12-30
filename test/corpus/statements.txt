@@ -207,3 +207,54 @@ Other at-statements
         (call_expression (function_name) (arguments (string_value (string_content))))
         (call_expression (function_name) (arguments (string_value (string_content))))
         (call_expression (function_name) (arguments (string_value (string_content))))))))
+
+==============================
+Keyframes statements with other selectors
+==============================
+
+@keyframes "fade in" {
+  0%, 24.99% { color: red; }
+  entry 0%, exit 50.5% { color: red; }
+  FROM { color: red; }
+  To { color: red; }
+}
+
+---
+
+(stylesheet
+  (keyframes_statement
+    (string_value
+      (string_content))
+    (keyframe_block_list
+      (keyframe_block
+        (integer_value
+          (unit))
+        (float_value
+          (unit))
+        (block
+          (declaration
+            (property_name)
+            (plain_value))))
+      (keyframe_block
+        (plain_value)
+        (integer_value
+          (unit))
+        (plain_value)
+        (float_value
+          (unit))
+        (block
+          (declaration
+            (property_name)
+            (plain_value))))
+      (keyframe_block
+        (from)
+        (block
+          (declaration
+            (property_name)
+            (plain_value))))
+      (keyframe_block
+        (to)
+        (block
+          (declaration
+            (property_name)
+            (plain_value)))))))

@@ -77,7 +77,7 @@ export default grammar({
         '@keyframes',
         alias(/@[-a-z]+keyframes/, $.at_keyword),
       ),
-      alias($.identifier, $.keyframes_name),
+      choice(alias($.identifier, $.keyframes_name), $.string_value),
       $.keyframe_block_list,
     ),
 
@@ -88,12 +88,17 @@ export default grammar({
     ),
 
     keyframe_block: $ => seq(
-      sep1(',', choice($.from, $.to, $.integer_value)),
+      sep1(',', choice($.from, $.to, $._keyframe_percentage)),
       $.block,
     ),
 
-    from: _ => 'from',
-    to: _ => 'to',
+    _keyframe_percentage: $ => seq(
+      optional(alias($.identifier, $.plain_value)),
+      choice($.integer_value, $.float_value),
+    ),
+
+    from: _ => token(prec(1, /[fF][rR][oO][mM]/)),
+    to: _ => alias(token(prec(1, /[tT][oO]/)), 'to'),
 
     supports_statement: $ => seq(
       '@supports',
