@@ -377,6 +377,7 @@ export default grammar({
       $.binary_expression,
       $.parenthesized_value,
       $.call_expression,
+      alias($._syntax_type, $.plain_value),
       $.important,
     )),
 
@@ -448,6 +449,9 @@ export default grammar({
       alias($.identifier, $.function_name),
       $.arguments,
     ),
+
+    // `<length>`, `<color>#`, …
+    _syntax_type: _ => token(prec(1, /<[a-zA-Z-]+(\(\))?>[+#]?/)),
 
     binary_expression: $ => prec.left(seq(
       $._value,

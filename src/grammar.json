@@ -1802,6 +1802,15 @@
             "name": "call_expression"
           },
           {
+            "type": "ALIAS",
+            "content": {
+              "type": "SYMBOL",
+              "name": "_syntax_type"
+            },
+            "named": true,
+            "value": "plain_value"
+          },
+          {
             "type": "SYMBOL",
             "name": "important"
           }
@@ -2177,6 +2186,17 @@
           "name": "arguments"
         }
       ]
+    },
+    "_syntax_type": {
+      "type": "TOKEN",
+      "content": {
+        "type": "PREC",
+        "value": 1,
+        "content": {
+          "type": "PATTERN",
+          "value": "<[a-zA-Z-]+(\\(\\))?>[+#]?"
+        }
+      }
     },
     "binary_expression": {
       "type": "PREC_LEFT",
