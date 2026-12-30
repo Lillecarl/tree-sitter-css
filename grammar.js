@@ -20,6 +20,7 @@ export default grammar({
   externals: $ => [
     $._descendant_operator,
     $._pseudo_class_selector_colon,
+    $._url_name,
     $.__error_recovery,
   ],
 
@@ -68,7 +69,7 @@ export default grammar({
     namespace_statement: $ => seq(
       '@namespace',
       optional(alias($.identifier, $.namespace_name)),
-      choice($.string_value, $.call_expression),
+      choice($.string_value, $.call_expression, alias($._url, $.call_expression)),
       ';',
     ),
 
@@ -329,6 +330,7 @@ export default grammar({
       $.binary_query,
       $.unary_query,
       $.selector_query,
+      alias($._url, $.call_expression),
       $.parenthesized_query,
     ),
 
@@ -377,6 +379,7 @@ export default grammar({
       $.binary_expression,
       $.parenthesized_value,
       $.call_expression,
+      alias($._url, $.call_expression),
       $.important,
     )),
 
@@ -448,6 +451,24 @@ export default grammar({
       alias($.identifier, $.function_name),
       $.arguments,
     ),
+
+    _url: $ => seq(
+      alias($._url_name, $.function_name),
+      alias($._url_arguments, $.arguments),
+    ),
+
+    _url_arguments: $ => seq(
+      token.immediate('('),
+      optional(choice(
+        seq($.string_value, repeat($._value)),
+        // Whitespace in the URL is an error in CSS, but real data URLs have it.
+        repeat1(alias($._unquoted_url, $.plain_value)),
+      )),
+      ')',
+    ),
+
+    // Braces are valid in a URL, but without them an unclosed one ends sooner.
+    _unquoted_url: _ => token(prec(1, /([^"'(){}\\\s]|\\.)([^(){}\\\s]|\\.)*/)),
 
     binary_expression: $ => prec.left(seq(
       $._value,

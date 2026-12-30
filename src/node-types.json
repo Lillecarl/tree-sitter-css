@@ -190,6 +190,10 @@
           "named": true
         },
         {
+          "type": "call_expression",
+          "named": true
+        },
+        {
           "type": "feature_query",
           "named": true
         },
@@ -447,6 +451,10 @@
       "types": [
         {
           "type": "binary_query",
+          "named": true
+        },
+        {
+          "type": "call_expression",
           "named": true
         },
         {
@@ -1245,6 +1253,10 @@
           "named": true
         },
         {
+          "type": "call_expression",
+          "named": true
+        },
+        {
           "type": "feature_query",
           "named": true
         },
@@ -1367,6 +1379,10 @@
       "types": [
         {
           "type": "binary_query",
+          "named": true
+        },
+        {
+          "type": "call_expression",
           "named": true
         },
         {
@@ -2027,6 +2043,10 @@
           "named": true
         },
         {
+          "type": "call_expression",
+          "named": true
+        },
+        {
           "type": "feature_query",
           "named": true
         },
@@ -2064,6 +2084,10 @@
       "types": [
         {
           "type": "binary_query",
+          "named": true
+        },
+        {
+          "type": "call_expression",
           "named": true
         },
         {

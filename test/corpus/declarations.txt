@@ -366,3 +366,172 @@ Comments in declarations
         (property_name)
         (comment)
         (plain_value)))))
+
+==============================
+Unquoted URLs
+==============================
+
+a {
+  a: url(../a.png) no-repeat, url(./b.png), url(.c.png), url(~d/e.png);
+  b: url(#mask) center/contain;
+  c: url(data:image/svg+xml,<svg><g/></svg>);
+  d: url( //example.com/a?b=c&d=e;f );
+  e: URL(a\)b.png);
+  f: url();
+  g: url("a b.png");
+  h: url;
+  i: url(data:image/png;
+    base64, iVBOR);
+}
+[type=url] {}
+@import url(chrome://communicator/skin/);
+
+---
+
+(stylesheet
+  (rule_set
+    (selectors
+      (tag_name))
+    (block
+      (declaration
+        (property_name)
+        (call_expression
+          (function_name)
+          (arguments
+            (plain_value)))
+        (plain_value)
+        (call_expression
+          (function_name)
+          (arguments
+            (plain_value)))
+        (call_expression
+          (function_name)
+          (arguments
+            (plain_value)))
+        (call_expression
+          (function_name)
+          (arguments
+            (plain_value))))
+      (declaration
+        (property_name)
+        (call_expression
+          (function_name)
+          (arguments
+            (plain_value)))
+        (plain_value))
+      (declaration
+        (property_name)
+        (call_expression
+          (function_name)
+          (arguments
+            (plain_value))))
+      (declaration
+        (property_name)
+        (call_expression
+          (function_name)
+          (arguments
+            (plain_value))))
+      (declaration
+        (property_name)
+        (call_expression
+          (function_name)
+          (arguments
+            (plain_value))))
+      (declaration
+        (property_name)
+        (call_expression
+          (function_name)
+          (arguments)))
+      (declaration
+        (property_name)
+        (call_expression
+          (function_name)
+          (arguments
+            (string_value
+              (string_content)))))
+      (declaration
+        (property_name)
+        (plain_value))
+      (declaration
+        (property_name)
+        (call_expression
+          (function_name)
+          (arguments
+            (plain_value)
+            (plain_value)
+            (plain_value))))))
+  (rule_set
+    (selectors
+      (attribute_selector
+        (attribute_name)
+        (plain_value)))
+    (block))
+  (import_statement
+    (call_expression
+      (function_name)
+      (arguments
+        (plain_value)))))
+
+==========================
+URLs with modifiers, and url as a name
+==========================
+
+a {
+  b: url("c.png" d(e)), uRl(../f.png);
+  g: url(it's);
+  h: url;
+}
+@media url { a { b: c } }
+@layer url;
+@namespace url url(http://x);
+
+---
+
+(stylesheet
+  (rule_set
+    (selectors
+      (tag_name))
+    (block
+      (declaration
+        (property_name)
+        (call_expression
+          (function_name)
+          (arguments
+            (string_value
+              (string_content))
+            (call_expression
+              (function_name)
+              (arguments
+                (plain_value)))))
+        (call_expression
+          (function_name)
+          (arguments
+            (plain_value))))
+      (declaration
+        (property_name)
+        (call_expression
+          (function_name)
+          (arguments
+            (plain_value))))
+      (declaration
+        (property_name)
+        (plain_value))))
+  (media_statement
+    (keyword_query)
+    (block
+      (rule_set
+        (selectors
+          (tag_name))
+        (block
+          (declaration
+            (property_name)
+            (plain_value))))))
+  (at_rule
+    (at_keyword)
+    (keyword_query))
+  (namespace_statement
+    (namespace_name)
+    (call_expression
+      (function_name)
+      (arguments
+        (plain_value)))))

@@ -5,12 +5,28 @@
 enum TokenType {
     DESCENDANT_OP,
     PSEUDO_CLASS_SELECTOR_COLON,
+    URL_NAME,
     ERROR_RECOVERY,
 };
 
 static inline void advance(TSLexer *lexer) { lexer->advance(lexer, false); }
 
 static inline void skip(TSLexer *lexer) { lexer->advance(lexer, true); }
+
+// The name of `url(…)`. It's only a function, with its own syntax for the
+// argument, if a parenthesis follows it.
+static bool scan_url_name(TSLexer *lexer) {
+    const char *name = "url";
+    for (unsigned i = 0; i < 3; i++) {
+        if (towlower(lexer->lookahead) != (wint_t)name[i]) {
+            return false;
+        }
+        advance(lexer);
+    }
+    lexer->mark_end(lexer);
+    lexer->result_symbol = URL_NAME;
+    return lexer->lookahead == '(';
+}
 
 void *tree_sitter_css_external_scanner_create() { return NULL; }
 
@@ -53,6 +69,15 @@ bool tree_sitter_css_external_scanner_scan(void *payload, TSLexer *lexer, const 
                 }
                 advance(lexer);
             }
+        }
+    }
+
+    if (valid_symbols[URL_NAME]) {
+        while (iswspace(lexer->lookahead)) {
+            skip(lexer);
+        }
+        if (lexer->lookahead == 'u' || lexer->lookahead == 'U') {
+            return scan_url_name(lexer);
         }
     }
 
