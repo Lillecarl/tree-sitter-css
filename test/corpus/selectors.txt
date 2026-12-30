@@ -392,3 +392,108 @@ Escape sequences
           (escape_sequence)
           (identifier))))
     (block)))
+
+==============================
+Names with escapes
+==============================
+
+#\#hash, #\31 23, a\:b #c\.d, e \66 {}
+@keyframes a\!b {}
+
+---
+
+(stylesheet
+  (rule_set
+    (selectors
+      (id_selector
+        (id_name))
+      (id_selector
+        (id_name))
+      (descendant_selector
+        (tag_name)
+        (id_selector
+          (id_name)))
+      (descendant_selector
+        (tag_name)
+        (tag_name)))
+    (block))
+  (keyframes_statement
+    (keyframes_name)
+    (keyframe_block_list)))
+
+==============================
+Names outside Latin-1
+==============================
+
+.日本語 größe, .a 한글 _b, .😀 { content: 한글; }
+
+---
+
+(stylesheet
+  (rule_set
+    (selectors
+      (descendant_selector
+        (class_selector
+          (class_name
+            (identifier)))
+        (tag_name))
+      (descendant_selector
+        (descendant_selector
+          (class_selector
+            (class_name
+              (identifier)))
+          (tag_name))
+        (tag_name))
+      (class_selector
+        (class_name
+          (identifier))))
+    (block
+      (declaration
+        (property_name)
+        (plain_value)))))
+
+=========================
+Descendants that start with an underscore or an escape
+=========================
+
+.a _b {}
+.a \:b {}
+
+---
+
+(stylesheet
+  (rule_set
+    (selectors
+      (descendant_selector
+        (class_selector
+          (class_name
+            (identifier)))
+        (tag_name)))
+    (block))
+  (rule_set
+    (selectors
+      (descendant_selector
+        (class_selector
+          (class_name
+            (identifier)))
+        (tag_name)))
+    (block)))
+
+=========================
+Attribute names with escapes
+=========================
+
+[wire\:id], [svg|a\:b] {}
+
+---
+
+(stylesheet
+  (rule_set
+    (selectors
+      (attribute_selector
+        (attribute_name))
+      (attribute_selector
+        (attribute_name
+          (tag_name)
+          (tag_name))))
+    (block)))
