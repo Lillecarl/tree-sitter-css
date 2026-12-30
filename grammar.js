@@ -171,9 +171,22 @@ export default grammar({
       $.sibling_selector,
       $.adjacent_sibling_selector,
       $.namespace_selector,
+      $._nesting_type_selector,
+      $._nesting_suffix_selector,
     ),
 
     nesting_selector: _ => '&',
+
+    // `a&`
+    _nesting_suffix_selector: $ => prec(1, seq(
+      $._selector,
+      alias(token.immediate('&'), $.nesting_selector),
+    )),
+
+    _nesting_type_selector: $ => seq(
+      $.nesting_selector,
+      alias(token.immediate(/(--|-?[a-zA-Z_\xA0-\xFF])[a-zA-Z0-9-_\xA0-\xFF]*/), $.tag_name),
+    ),
 
     universal_selector: _ => '*',
 

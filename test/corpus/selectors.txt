@@ -392,3 +392,115 @@ Escape sequences
           (escape_sequence)
           (identifier))))
     (block)))
+
+==============================
+Nesting selectors in other places
+==============================
+
+a {
+  .dark & {}
+  & & {}
+  .b & .c {}
+  &div {}
+  input&, .c& d {}
+  b:not(&) &:hover {}
+}
+
+---
+
+(stylesheet
+  (rule_set
+    (selectors
+      (tag_name))
+    (block
+      (rule_set
+        (selectors
+          (descendant_selector
+            (class_selector
+              (class_name
+                (identifier)))
+            (nesting_selector)))
+        (block))
+      (rule_set
+        (selectors
+          (descendant_selector
+            (nesting_selector)
+            (nesting_selector)))
+        (block))
+      (rule_set
+        (selectors
+          (descendant_selector
+            (descendant_selector
+              (class_selector
+                (class_name
+                  (identifier)))
+              (nesting_selector))
+            (class_selector
+              (class_name
+                (identifier)))))
+        (block))
+      (rule_set
+        (selectors
+          (nesting_selector)
+          (tag_name))
+        (block))
+      (rule_set
+        (selectors
+          (tag_name)
+          (nesting_selector)
+          (descendant_selector
+            (class_selector
+              (class_name
+                (identifier)))
+            (nesting_selector)
+            (tag_name)))
+        (block))
+      (rule_set
+        (selectors
+          (pseudo_class_selector
+            (descendant_selector
+              (pseudo_class_selector
+                (tag_name)
+                (class_name)
+                (arguments
+                  (nesting_selector)))
+              (nesting_selector))
+            (class_name
+              (identifier))))
+        (block)))))
+
+=========================
+Nesting selectors with a suffix
+=========================
+
+.btn { &-foo {} &__bar {} &--primary {} &größe {} }
+
+---
+
+(stylesheet
+  (rule_set
+    (selectors
+      (class_selector
+        (class_name
+          (identifier))))
+    (block
+      (rule_set
+        (selectors
+          (nesting_selector)
+          (tag_name))
+        (block))
+      (rule_set
+        (selectors
+          (nesting_selector)
+          (tag_name))
+        (block))
+      (rule_set
+        (selectors
+          (nesting_selector)
+          (tag_name))
+        (block))
+      (rule_set
+        (selectors
+          (nesting_selector)
+          (tag_name))
+        (block)))))
