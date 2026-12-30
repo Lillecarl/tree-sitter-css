@@ -35,6 +35,7 @@
 (class_name) @property
 (id_name) @property
 (namespace_name) @property
+(container_name) @property
 (property_name) @property
 (feature_name) @property
 
@@ -50,6 +51,7 @@
 "@namespace" @keyword
 "@supports" @keyword
 "@keyframes" @keyword
+"@container" @keyword
 (at_keyword) @keyword
 (to) @keyword
 (from) @keyword

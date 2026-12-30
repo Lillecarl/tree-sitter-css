@@ -45,6 +45,7 @@ export default grammar({
       $.keyframes_statement,
       $.supports_statement,
       $.scope_statement,
+      $.container_statement,
       $.at_rule,
     ),
 
@@ -116,6 +117,17 @@ export default grammar({
       $.block,
     ),
 
+    container_statement: $ => seq(
+      '@container',
+      sep1(',', $._container_condition),
+      $.block,
+    ),
+
+    _container_condition: $ => choice(
+      prec(1, alias($.identifier, $.container_name)),
+      seq(optional(alias($.identifier, $.container_name)), $._query),
+    ),
+
     postcss_statement: $ => prec(-1, seq(
       $.at_keyword,
       repeat(choice($._value, $.important_value)),
@@ -154,6 +166,7 @@ export default grammar({
       $.keyframes_statement,
       $.supports_statement,
       $.scope_statement,
+      $.container_statement,
       $.postcss_statement,
       $.at_rule,
     ),
@@ -334,14 +347,28 @@ export default grammar({
       $.binary_query,
       $.unary_query,
       $.selector_query,
+      $.style_query,
+      alias(choice('style', 'scroll-state'), $.keyword_query),
+      $.call_expression,
       $.parenthesized_query,
     ),
 
     feature_query: $ => seq(
       '(',
+      $._feature,
+      ')',
+    ),
+
+    _feature: $ => seq(
       alias($.identifier, $.feature_name),
       ':',
-      repeat1($._value),
+      sep1(',', repeat1($._value)),
+    ),
+
+    style_query: $ => seq(
+      alias(choice('style', 'scroll-state'), $.function_name),
+      token.immediate('('),
+      choice($._feature, $._range, $._query),
       ')',
     ),
 
