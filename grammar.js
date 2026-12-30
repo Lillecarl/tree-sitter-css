@@ -51,11 +51,28 @@ export default grammar({
 
     // Statements
 
-    import_statement: $ => seq(
+    import_statement: $ => prec(1, seq(
       '@import',
       $._value,
+      optional(choice(
+        alias('layer', $.keyword_query),
+        alias($._import_layer, $.call_expression),
+      )),
+      optional($.supports_query),
       sep(',', $._query),
       ';',
+    )),
+
+    _import_layer: $ => seq(
+      alias('layer', $.function_name),
+      $.arguments,
+    ),
+
+    supports_query: $ => seq(
+      alias('supports', $.function_name),
+      token.immediate('('),
+      choice($._feature, $._query),
+      ')',
     ),
 
     media_statement: $ => seq(
@@ -348,7 +365,7 @@ export default grammar({
       $.unary_query,
       $.selector_query,
       $.style_query,
-      alias(choice('style', 'scroll-state'), $.keyword_query),
+      alias(choice('style', 'scroll-state', 'supports'), $.keyword_query),
       $.call_expression,
       $.parenthesized_query,
     ),

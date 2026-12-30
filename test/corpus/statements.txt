@@ -412,3 +412,77 @@ a { @apply style; }
       (at_rule
         (at_keyword)
         (keyword_query)))))
+
+==============================
+Import statements with conditions
+==============================
+
+@import "a.css" layer;
+@import url("a.css") layer(b.c) supports(not (display: grid)) screen and (width > 1px);
+@import "a.css" supports(display: grid) screen, print;
+
+---
+
+(stylesheet
+  (import_statement
+    (string_value
+      (string_content))
+    (keyword_query))
+  (import_statement
+    (call_expression
+      (function_name)
+      (arguments
+        (string_value
+          (string_content))))
+    (call_expression
+      (function_name)
+      (arguments
+        (plain_value)))
+    (supports_query
+      (function_name)
+      (unary_query
+        (feature_query
+          (feature_name)
+          (plain_value))))
+    (binary_query
+      (keyword_query)
+      (range_query
+        (feature_name)
+        (integer_value
+          (unit)))))
+  (import_statement
+    (string_value
+      (string_content))
+    (supports_query
+      (function_name)
+      (feature_name)
+      (plain_value))
+    (keyword_query)
+    (keyword_query)))
+
+==============================
+Import statements with commas in a condition
+==============================
+
+@import "a.css" supports(b: c 1s, d 1s);
+@import "a.css" supports;
+
+---
+
+(stylesheet
+  (import_statement
+    (string_value
+      (string_content))
+    (supports_query
+      (function_name)
+      (feature_name)
+      (plain_value)
+      (integer_value
+        (unit))
+      (plain_value)
+      (integer_value
+        (unit))))
+  (import_statement
+    (string_value
+      (string_content))
+    (keyword_query)))
